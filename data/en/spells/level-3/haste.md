@@ -24,13 +24,13 @@ properties:
 
 # Haste
 
-**Haste** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to allow their allies to become [Hastened](https://bg3.wiki/wiki/Hastened_(condition)).
+**Haste** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to allow their allies to become [Hastened](../../conditions/hastened-condition.md).
 
 ## Description
 
-Target yourself or an ally to become [Hastened](https://bg3.wiki/wiki/Hastened_(condition)). The creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled, and can take one additional [Action](../../core-rules/resources.md) per turn.
+Target yourself or an ally to become [Hastened](../../conditions/hastened-condition.md). The creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) is doubled, and can take one additional [Action](../../core-rules/resources.md) per turn.
 
-When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+When the condition ends, the creature becomes [Lethargic](../../conditions/lethargic.md).
 
 ## Properties
 
@@ -55,34 +55,34 @@ Spell flags
 
 ## Condition: Hastened
 
-**[Hastened](https://bg3.wiki/wiki/Hastened_(condition))**
+**[Hastened](../../conditions/hastened-condition.md)**
 
 Duration: 10 turns
 
-- Creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Hastened_(condition)#Bugs)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/hastened-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](../../conditions/lethargic.md).
 
 ## Condition: Lethargic
 
-**[Lethargic](https://bg3.wiki/wiki/Lethargic)**
+**[Lethargic](../../conditions/lethargic.md)**
 
 Duration: 1 turn
 
 - Consumed by exhaustion in the aftermath of Haste.
-- Can't [move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Can't [move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Arctic or Grassland), and [Warlock](../../classes/warlock.md) (via [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome) once per long rest)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
-- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Arctic or Grassland), and [Warlock](../../classes/warlock.md) (via [Pact of the Tome](../../features/passive/pact-of-the-tome.md) once per long rest)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Darkfire Shortbow](https://bg3.wiki/wiki/Darkfire_Shortbow) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Darkfire Shortbow](../../equipment/weapons/darkfire-shortbow.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
@@ -90,10 +90,10 @@ Other ways to learn:
 
 ## Notes
 
-- If a creature casts Haste on themselves and then casts another [Concentration](../../core-rules/concentration.md) spell, they immediately gain the [Lethargic](https://bg3.wiki/wiki/Lethargic) condition and the new spell ends, resulting in the loss of the spell slot or scroll used.
-- Casting Haste on an already [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) creature immediately ends their turn, as they become Lethargic, but the duration of Haste on the creature is refreshed. If the caster and the target are on the same turn in initiative, this can be used to "chain" casts of Haste on a creature while delaying the negative effects of Lethargic by casting Haste on the creature after they finish their turn, but before actually pressing "End Turn".
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael) grants [Celestial Haste](https://bg3.wiki/wiki/Celestial_Haste), a variant of this spell which only lasts 5 turns but does not trigger Lethargic when it ends. Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- If a creature casts Haste on themselves and then casts another [Concentration](../../core-rules/concentration.md) spell, they immediately gain the [Lethargic](../../conditions/lethargic.md) condition and the new spell ends, resulting in the loss of the spell slot or scroll used.
+- Casting Haste on an already [Hastened](../../conditions/hastened-condition.md) creature immediately ends their turn, as they become Lethargic, but the duration of Haste on the creature is refreshed. If the caster and the target are on the same turn in initiative, this can be used to "chain" casts of Haste on a creature while delaying the negative effects of Lethargic by casting Haste on the creature after they finish their turn, but before actually pressing "End Turn".
+- [Gontr Mael](../../equipment/weapons/gontr-mael.md) grants [Celestial Haste](celestial-haste.md), a variant of this spell which only lasts 5 turns but does not trigger Lethargic when it ends. Recharge: [Long rest](../../core-rules/resting.md)
 - While the description of Haste states that it doubles the target's movement speed, it only adds 9 m (30 ft) to their total.
-- The granted extra Action is significantly stronger than the one given by the D&D 5e version of the spell; in the tabletop game, that Action can instead only be used to take the [Dash](https://bg3.wiki/wiki/Dash), [Disengage](https://bg3.wiki/wiki/Disengage), or Use an Object actions, or to make a single weapon attack.
-  - [Honour mode](https://bg3.wiki/wiki/Honour_mode) largely returns the granted extra Action to tabletop functionality.
+- The granted extra Action is significantly stronger than the one given by the D&D 5e version of the spell; in the tabletop game, that Action can instead only be used to take the [Dash](../../features/actions/dash.md), [Disengage](../../features/actions/disengage.md), or Use an Object actions, or to make a single weapon attack.
+  - [Honour mode](../../core-rules/difficulty.md) largely returns the granted extra Action to tabletop functionality.
 - The incantation for Haste is *Provolo*, Latin for "Fly forth" or "Rush out".

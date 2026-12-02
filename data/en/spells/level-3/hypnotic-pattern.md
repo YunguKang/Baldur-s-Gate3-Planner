@@ -28,22 +28,22 @@ properties:
 
 # Hypnotic Pattern
 
-**Hypnotic Pattern** is a [level 3 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to hypnotise all creatures within an area.
+**Hypnotic Pattern** is a [level 3 illusion spell](../spells.md). It allows spellcasters to hypnotise all creatures within an area.
 
 ## Description
 
 [Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -65,23 +65,23 @@ Spell flags
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Removed by taking damage, being [Shoved](https://bg3.wiki/wiki/Shove), or [Helped](https://bg3.wiki/wiki/Help).
+- Can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Removed by taking damage, being [Shoved](../../features/actions/shove.md), or [Helped](../../features/actions/help.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Desert)
+- Class level 5: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Desert)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Hypnotic Pattern](https://bg3.wiki/wiki/Scroll_of_Hypnotic_Pattern) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hypnotic Pattern](https://bg3.wiki/wiki/Scroll_of_Hypnotic_Pattern) to their spellbooks.
 
 ## Notes
 
-- [Undead](https://bg3.wiki/wiki/Undead) creatures (except [Zombies](https://bg3.wiki/wiki/Zombie_(Animate_Dead))), as well as [Constructs](https://bg3.wiki/wiki/Construct) and [Doppelgangers](https://bg3.wiki/wiki/Doppelganger_(creature)), are immune to Hypnotic Pattern.[*verify*]
-- If a companion is hit by the player character's use of the spell, they incur a -10 [approval](https://bg3.wiki/wiki/Approval) upon being released.
-- The caster and its allies will be hit by this spell if in range. To avoid this, the caster may use [Metamagic: Careful Spell](https://bg3.wiki/wiki/Metamagic:_Careful_Spell).
+- [Undead](../../races/undead.md) creatures (except [Zombies](https://bg3.wiki/wiki/Zombie_(Animate_Dead))), as well as [Constructs](../../creatures/construct.md) and [Doppelgangers](https://bg3.wiki/wiki/Doppelganger_(creature)), are immune to Hypnotic Pattern.[*verify*]
+- If a companion is hit by the player character's use of the spell, they incur a -10 [approval](../../core-rules/approval.md) upon being released.
+- The caster and its allies will be hit by this spell if in range. To avoid this, the caster may use [Metamagic: Careful Spell](../../features/passive/metamagic-careful-spell.md).

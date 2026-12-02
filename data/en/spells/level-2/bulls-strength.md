@@ -24,22 +24,22 @@ properties:
 
 # Bull's Strength
 
-**Bull's Strength** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to bestow upon a creature the might of a bull. Recipients double their [Carrying Capacity](https://bg3.wiki/wiki/Carrying_Capacity) and gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check).
+**Bull's Strength** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to bestow upon a creature the might of a bull. Recipients double their [Carrying Capacity](../../core-rules/carrying-capacity.md) and gain [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md).
 
 ## Description
 
-Creature gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and its [Weight Limit](https://bg3.wiki/wiki/Carrying_Capacity) is doubled.
+Creature gains [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and its [Weight Limit](../../core-rules/carrying-capacity.md) is doubled.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -53,13 +53,13 @@ Spell flags
 
 ## Condition: Bull's Strength
 
-**[Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength_(condition))**
+**[Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check).
-- [Weight Limit](https://bg3.wiki/wiki/Carrying_Capacity) doubled.
+- Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md).
+- [Weight Limit](../../core-rules/carrying-capacity.md) doubled.
 
 ## How to learn
 
-This spell is a variation of:<br>[Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability)
+This spell is a variation of:<br>[Enhance Ability](enhance-ability.md)

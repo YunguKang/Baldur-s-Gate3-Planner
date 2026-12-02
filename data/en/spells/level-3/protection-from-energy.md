@@ -24,18 +24,18 @@ properties:
 
 # Protection from Energy
 
-**Protection from Energy** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to grant a creature they touch Resistance to an element of their choice.
+**Protection from Energy** is a [level 3 abjuration spell](../spells.md). It allows spellcasters to grant a creature they touch Resistance to an element of their choice.
 
 ## Description
 
-Touch a creature to grant it [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), or [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Touch a creature to grant it [Resistance](../../core-rules/damage.md) to [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -63,9 +63,9 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Desert)
-- Class level 9: [Ranger](https://bg3.wiki/wiki/Ranger), [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients), and [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+- Class level 5: [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Desert)
+- Class level 9: [Ranger](../../classes/ranger.md), [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md), and [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Protection from Energy](https://bg3.wiki/wiki/Scroll_of_Protection_from_Energy) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Energy](https://bg3.wiki/wiki/Scroll_of_Protection_from_Energy) to their spellbooks.

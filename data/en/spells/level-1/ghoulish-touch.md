@@ -28,22 +28,22 @@ properties:
 
 # Ghoulish Touch
 
-**Ghoulish Touch** is a [level 1 necromancy spell](https://bg3.wiki/wiki/Spells). This spell is only found granted by [Ring of Exalted Marrow](https://bg3.wiki/wiki/Ring_of_Exalted_Marrow). It allows the user to attack a target and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) them.
+**Ghoulish Touch** is a [level 1 necromancy spell](../spells.md). This spell is only found granted by [Ring of Exalted Marrow](../../equipment/rings/ring-of-exalted-marrow.md). It allows the user to attack a target and possibly [Paralyse](../../conditions/paralysed.md) them.
 
 ## Description
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../../conditions/paralysed.md) the target.
 
 Elves and undead cannot be Paralysed by this attack.*[See: Bugs]*
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -61,22 +61,22 @@ Spell flags
 
 ## Condition: Paralysed
 
-**[Paralysed](https://bg3.wiki/wiki/Paralysed)**
+**[Paralysed](../../conditions/paralysed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affected entity can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Attacks against the entity are always [critical hits](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 3 m (10 ft).
-- Attack rolls against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity are always [critical hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Attack rolls against the entity have [Advantage](../../core-rules/advantage.md).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Ring of Exalted Marrow](https://bg3.wiki/wiki/Ring_of_Exalted_Marrow) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Ring of Exalted Marrow](../../equipment/rings/ring-of-exalted-marrow.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Bugs
 

@@ -25,28 +25,28 @@ properties:
 
 # Invisibility (spell)
 
-> See also: [Invisibility (disambiguation)](https://bg3.wiki/wiki/Invisibility_(disambiguation))
+> See also: [Invisibility (disambiguation)](../../disambiguation/invisibility-disambiguation.md)
 
-**Invisibility** is a [level 2 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to turn themselves and other creatures [Invisible](https://bg3.wiki/wiki/Invisible) to the naked eye.
+**Invisibility** is a [level 2 illusion spell](../spells.md). It allows spellcasters to turn themselves and other creatures [Invisible](../../conditions/invisible.md) to the naked eye.
 
 ## Description
 
-Touch a creature to turn it [Invisible](https://bg3.wiki/wiki/Invisible). Attacks against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). It attacks with [Advantage](https://bg3.wiki/wiki/Advantage).
+Touch a creature to turn it [Invisible](../../conditions/invisible.md). Attacks against it have [Disadvantage](../../core-rules/advantage.md). It attacks with [Advantage](../../core-rules/advantage.md).
 
-[Invisibility](https://bg3.wiki/wiki/Invisible_(condition)) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[See Notes]*
+[Invisibility](../../conditions/invisible.md) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[See Notes]*
 
 Condition ends early if the creature attacks or casts a spell.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -60,11 +60,11 @@ Spell flags
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -72,26 +72,26 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Grassland)
-- Class level 7: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 8: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Grassland)
+- Class level 7: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 8: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by items:
 
-- [Shifting Corpus Ring](https://bg3.wiki/wiki/Shifting_Corpus_Ring) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Fetish of Callarduran Smoothhands](https://bg3.wiki/wiki/Fetish_of_Callarduran_Smoothhands) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Shifting Corpus Ring](../../equipment/rings/shifting-corpus-ring.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Fetish of Callarduran Smoothhands](../../equipment/rings/fetish-of-callarduran-smoothhands.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) to their spellbooks.
 
 ## Notes
 
 - Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag can be safely performed without breaking invisibility. These include:
-  - Many movement actions, such as [Dash](https://bg3.wiki/wiki/Dash) and [Jump](https://bg3.wiki/wiki/Jump).
+  - Many movement actions, such as [Dash](../../features/actions/dash.md) and [Jump](../../features/actions/jump.md).
   - Using certain items, including potions.
   - Opening most containers without adding or removing anything.
-  - Casting certain spells such as [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion).
-- Becoming [Wet](https://bg3.wiki/wiki/Wet) breaks invisibility.
-- [Duergar](https://bg3.wiki/wiki/Duergar) acquire a [cantrip](https://bg3.wiki/wiki/Invisibility_(duergar)) version of this spell at character level 5.
+  - Casting certain spells such as [Minor Illusion](../level-0/minor-illusion.md).
+- Becoming [Wet](../../conditions/wet.md) breaks invisibility.
+- [Duergar](../../races/dwarf.md) acquire a [cantrip](../level-0/invisibility-duergar.md) version of this spell at character level 5.
 - Invisibility has two incantations: **Evanesco**, Latin for *"I disappear/vanish"*, and **Invisiblis**, Latin for *"Invisibility"*.

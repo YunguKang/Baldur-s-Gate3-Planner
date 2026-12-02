@@ -27,7 +27,7 @@ properties:
 
 > For the creature, see [Grasping Vine (Creature)](https://bg3.wiki/wiki/Grasping_Vine_(Creature)).
 
-**Grasping Vine** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to summon a [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine_(Creature)) which can pull enemies toward itself.
+**Grasping Vine** is a [level 4 conjuration spell](../spells.md). It allows spellcasters to summon a [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine_(Creature)) which can pull enemies toward itself.
 
 ## Description
 
@@ -35,7 +35,7 @@ Summon a giant vine capable of dragging creatures toward itself.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Creates Area: Twisting Vines
@@ -56,7 +56,7 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Creature: Grasping Vine (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **16** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **2** (-4) | [CHA](https://bg3.wiki/wiki/Charisma) **2** (-4) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **16** (+3) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **2** (-4) | [CHA](../../core-rules/abilities/charisma.md) **2** (-4) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
@@ -67,17 +67,17 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Area: Twisting Vines
 
-**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Entangled **[Entangled](https://bg3.wiki/wiki/Entangled)**Duration: 1 turn[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Cannot move.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](../../core-rules/areas.md) Condition: Entangled **[Entangled](../../conditions/entangled.md)**Duration: 1 turn[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Druid](https://bg3.wiki/wiki/Druid), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Forest or Swamp)
+- Class level 7: [Druid](../../classes/druid.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Forest or Swamp)
 
 ## Notes
 
-- Prior to Patch 8, this spell required an [Action](https://bg3.wiki/wiki/Resources#Action) instead of a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) when upcast.
+- Prior to Patch 8, this spell required an [Action](../../core-rules/resources.md) instead of a [Bonus Action](../../core-rules/resources.md) when upcast.
 
 ## Bugs
 

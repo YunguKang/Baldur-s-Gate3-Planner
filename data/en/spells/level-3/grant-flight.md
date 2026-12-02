@@ -28,7 +28,7 @@ properties:
 
 > See also: [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation))
 
-**Grant Flight** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to grant a creature they touch the ability to fly.
+**Grant Flight** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to grant a creature they touch the ability to fly.
 
 ## Description
 
@@ -36,14 +36,14 @@ Bestow the ability to [Fly](https://bg3.wiki/wiki/Flight) upon yourself or an al
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 3rd.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -61,23 +61,23 @@ Spell flags
 
 Duration: 10 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Mountain)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Mountain)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Fly](https://bg3.wiki/wiki/Scroll_of_Fly) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fly](https://bg3.wiki/wiki/Scroll_of_Fly) to their spellbooks.
 
 ## Notes
 
-- This spell has been renamed from **Fly**, the tabletop version's name, to distinguish it from the [Fly](https://bg3.wiki/wiki/Fly) action that naturally flying creatures have.
+- This spell has been renamed from **Fly**, the tabletop version's name, to distinguish it from the [Fly](../../disambiguation/fly.md) action that naturally flying creatures have.
 - Affected creatures do not have true flight, and instead have to land at the end of each movement.
 - The incantation for Grant Flight is **Tibi Do Penna**, Latin for *"I give you (a) feather"*.
 

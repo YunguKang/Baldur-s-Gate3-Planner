@@ -23,18 +23,18 @@ properties:
 
 # Shield of Faith
 
-**Shield of Faith** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to surround themselves or an ally with divine protection and gain a bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+**Shield of Faith** is a [level 1 abjuration spell](../spells.md). It allows spellcasters to surround themselves or an ally with divine protection and gain a bonus to their [Armour Class](../../core-rules/armour-class.md).
 
 ## Description
 
-Surround a creature with a shimmering field of magic that increases its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Surround a creature with a shimmering field of magic that increases its [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -52,28 +52,28 @@ Spell flags
 
 ## Condition: Shield of Faith
 
-**[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition))**
+**[Shield of Faith](../../conditions/shield-of-faith-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Receives +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- Receives +2 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric) and [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Cleric](../../classes/cleric.md) and [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
+- Class level 2: [Paladin](../../classes/paladin.md)
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Shield of Faith](https://bg3.wiki/wiki/Scroll_of_Shield_of_Faith) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Shield of Faith](https://bg3.wiki/wiki/Scroll_of_Shield_of_Faith) has been entirely removed from the game.
 
 ## Notes
 
 - A few versions of this spell are available from items:
-  - [Tyr's Protection](https://bg3.wiki/wiki/Tyr%27s_Protection) from [Sword of Justice](https://bg3.wiki/wiki/Sword_of_Justice) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-  - [Shar's Aegis](https://bg3.wiki/wiki/Shar%27s_Aegis) from [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)) and [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+  - [Tyr's Protection](tyrs-protection.md) from [Sword of Justice](../../equipment/weapons/sword-of-justice.md) (Recharge: [Short rest](../../core-rules/resting.md))
+  - [Shar's Aegis](shars-aegis.md) from [Dark Justiciar Half-Plate (Rare)](../../equipment/armour/dark-justiciar-half-plate-rare.md) and [Dark Justiciar Half-Plate (Very Rare)](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) (Recharge: [Long rest](../../core-rules/resting.md))
 - The incantation for Shield of Faith is **Mactē Virtutē**, the Latin command *"honour with virtue!"*, or **Tu Es Forte**, Latin for *"you are strong."*

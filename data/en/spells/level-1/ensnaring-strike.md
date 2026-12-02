@@ -31,27 +31,27 @@ properties:
 
 # Ensnaring Strike
 
-**Ensnaring Strike** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to use weapon attacks to ensnare enemies with thorny vines and deal [Piercing](https://bg3.wiki/wiki/Piercing) damage to them each turn.
+**Ensnaring Strike** is a [level 1 conjuration spell](../spells.md). This spell allows spellcasters to use weapon attacks to ensnare enemies with thorny vines and deal [Piercing](../../core-rules/damage-types/piercing.md) damage to them each turn.
 
 ## Description
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../../conditions/ensnared-ensnaring-strike.md) your target.
 
-Ensnared creatures cannot move and take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the start of each turn. An ally can use their [Help](https://bg3.wiki/wiki/Help) action to try and tear away the vines.
+Ensnared creatures cannot move and take 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage at the start of each turn. An ally can use their [Help](../../features/actions/help.md) action to try and tear away the vines.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~6**: Normal weapon damage+ 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 1~6**: Normal weapon damage+ 1d6 [Piercing](../../core-rules/damage-types/piercing.md) (Per turn)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(condition)) condition deals an extra 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per level.
+[Upcasting](../../core-rules/upcasting.md): [Ensnared](../../conditions/ensnared-ensnaring-strike.md) condition deals an extra 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage per level.
 
 ## Technical details
 
@@ -65,27 +65,27 @@ Spell flags
 
 ## Variants
 
-- [Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged))
-- [Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee))
+- [Ensnaring Strike (Ranged)](ensnaring-strike-ranged.md)
+- [Ensnaring Strike (Melee)](ensnaring-strike-melee.md)
 
 ## Condition: Ensnared (Ensnaring Strike)
 
-**[Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike))**
+**[Ensnared](../../conditions/ensnared-ensnaring-strike.md)**
 
 Duration: 10 turns
 
-- Cannot move and takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- Remove when [Helped](https://bg3.wiki/wiki/Help).
+- Cannot move and takes 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn.
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
+- Remove when [Helped](../../features/actions/help.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Ranger](https://bg3.wiki/wiki/Ranger)
-- Class level 3: [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) (Oath Spell)
+- Class level 2: [Ranger](../../classes/ranger.md)
+- Class level 3: [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) (Oath Spell)
 
 ## Notes
 
-- Ensnaring Strike triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
-- Ensnaring Strike pairs well with [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) or [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass).
+- Ensnaring Strike triggers [Extra Attack](../../features/passive/extra-attack.md).
+- Ensnaring Strike pairs well with [Bounty Hunter](../../features/passive/bounty-hunter.md) or [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md).

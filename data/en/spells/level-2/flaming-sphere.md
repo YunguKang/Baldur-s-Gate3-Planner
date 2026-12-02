@@ -34,28 +34,28 @@ properties:
 
 # Flaming Sphere
 
-**Flaming Sphere** is a [level 2 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to conjure a Flaming Sphere which can attack and burn enemies.
+**Flaming Sphere** is a [level 2 conjuration spell](../spells.md). It allows spellcasters to conjure a Flaming Sphere which can attack and burn enemies.
 
 ## Description
 
-Summon a [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(creature)) that deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage to nearby enemies and objects. It also sheds bright light in a 6 m (20 ft) radius, and dim light for an additional 6 m (20 ft). You can move the sphere.
+Summon a [Flaming Sphere](../../creatures/flaming-sphere-creature.md) that deals 2d6 [Fire](../../core-rules/damage-types/fire.md) damage to nearby enemies and objects. It also sheds bright light in a 6 m (20 ft) radius, and dim light for an additional 6 m (20 ft). You can move the sphere.
 
 You can remain hidden while casting this spell.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~12**: 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 2 m (7 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 10 turns
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d6 [Fire](../../core-rules/damage-types/fire.md) damage for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -69,13 +69,13 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Flaming Sphere (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
 | Armour Class | Armour Class | Armour Class | 16 | 16 | 16 |
 
-- **[Ablaze](https://bg3.wiki/wiki/Ablaze)**: When the sphere is ablaze, it leaves behind a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface and deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) to nearby creatures and objects.
+- **[Ablaze](https://bg3.wiki/wiki/Ablaze)**: When the sphere is ablaze, it leaves behind a [Fire](../../core-rules/surfaces/fire-surface.md) surface and deals 2d6 [Fire](../../core-rules/damage-types/fire.md) to nearby creatures and objects.
 
 - **[Ram](https://bg3.wiki/wiki/Ram) (Bonus Action)**: Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 
@@ -83,20 +83,20 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 Classes:
 
-- Class level 3: [Druid](https://bg3.wiki/wiki/Druid), [Wizard](https://bg3.wiki/wiki/Wizard), and [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Druid](../../classes/druid.md), [Wizard](../../classes/wizard.md), and [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Flaming Sphere](https://bg3.wiki/wiki/Scroll_of_Flaming_Sphere) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Flaming Sphere](https://bg3.wiki/wiki/Scroll_of_Flaming_Sphere) to their spellbooks.
 
 ## Notes
 
 - Flaming Sphere might look fragile at first sight, but:
-  - It is resistant to [Slashing](https://bg3.wiki/wiki/Slashing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), [Acid](https://bg3.wiki/wiki/Acid), and [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-  - It is also immune to [Necrotic](https://bg3.wiki/wiki/Necrotic), [Psychic](https://bg3.wiki/wiki/Psychic), [Poison](https://bg3.wiki/wiki/Poison), and [Fire](https://bg3.wiki/wiki/Fire).
+  - It is resistant to [Slashing](../../core-rules/damage-types/slashing.md), [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), [Acid](../../core-rules/damage-types/acid.md), and [Lightning](../../core-rules/damage-types/lightning.md) damage.
+  - It is also immune to [Necrotic](../../core-rules/damage-types/necrotic.md), [Psychic](../../core-rules/damage-types/psychic.md), [Poison](../../core-rules/damage-types/poison.md), and [Fire](../../core-rules/damage-types/fire.md).
 - The Sphere can jump without using a bonus action, only the regular movement cost.
 
 ## Bugs
 
-- The DC for both **Ram** attack and **Ablaze** is always calculated using the caster's Wisdom modifier, even for [wizards](https://bg3.wiki/wiki/Wizard).
+- The DC for both **Ram** attack and **Ablaze** is always calculated using the caster's Wisdom modifier, even for [wizards](../../classes/wizard.md).

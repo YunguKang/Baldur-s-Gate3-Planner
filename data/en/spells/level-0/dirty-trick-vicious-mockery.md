@@ -31,26 +31,26 @@ properties:
 
 > See also: [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation))
 
-**Dirty Trick: Vicious Mockery** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). It is only available to [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) rogues.
+**Dirty Trick: Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). It is only available to [Swashbuckler](../../classes/subclasses/swashbuckler.md) rogues.
 
 ## Description
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../../core-rules/advantage.md) on its next [Attack Roll](../../core-rules/attacks.md).
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next attack.
+Gain [Advantage](../../core-rules/advantage.md) on your next attack.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d4 [Psychic](https://bg3.wiki/wiki/Psychic).
-- At character level 10, the damage increases to 3d4 [Psychic](https://bg3.wiki/wiki/Psychic).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d4 [Psychic](../../core-rules/damage-types/psychic.md).
+- At character level 10, the damage increases to 3d4 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -68,7 +68,7 @@ Spell flags
 
 Duration: 1 turn
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Disadvantage](../../core-rules/advantage.md) on the next [Attack Roll](../../core-rules/attacks.md).
 
 ## Condition: Dirty Advantage
 
@@ -76,17 +76,17 @@ Duration: 1 turn
 
 Duration: 2 turns
 
-- Gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next attack.
+- Gain [Advantage](../../core-rules/advantage.md) on your next attack.
 
 ## How to learn
 
 Classes:
 
-- Class level 4: [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler)
+- Class level 4: [Swashbuckler](../../classes/subclasses/swashbuckler.md)
 
 ## Notes
 
-- This action uses [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) calculated using [Charisma](https://bg3.wiki/wiki/Charisma).
+- This action uses [spell save DC](../../core-rules/dice-rolls.md) calculated using [Charisma](../../core-rules/abilities/charisma.md).
 
 ## Bugs
 

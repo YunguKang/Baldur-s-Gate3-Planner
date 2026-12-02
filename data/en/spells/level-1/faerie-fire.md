@@ -28,20 +28,20 @@ properties:
 
 > See also: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire)
 
-**Faerie Fire** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to conjure a brilliant light. Any creature caught in the radius temporarily sheds faint light and prevents [Invisibility](https://bg3.wiki/wiki/Invisible).
+**Faerie Fire** is a [level 1 evocation spell](../spells.md). It allows spellcasters to conjure a brilliant light. Any creature caught in the radius temporarily sheds faint light and prevents [Invisibility](../../conditions/invisible.md).
 
 ## Description
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../../core-rules/attacks.md) against them have [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,27 +59,27 @@ Spell flags
 
 ## Condition: Faerie Fire
 
-**[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition))**
+**[Faerie Fire](../../conditions/faerie-fire-condition.md)**
 
 Duration: 10 turns
 
-- Shedding dim light. Incoming attacks have [Advantage](https://bg3.wiki/wiki/Advantage). Cannot be [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Shedding dim light. Incoming attacks have [Advantage](../../core-rules/advantage.md). Cannot be [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Druid](https://bg3.wiki/wiki/Druid), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), and [The Archfey](https://bg3.wiki/wiki/The_Archfey)
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), and [The Archfey](../../classes/subclasses/the-archfey.md)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard) and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md) and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 ## Notes
 
-- [Drow](https://bg3.wiki/wiki/Drow) and [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf) characters receive a unique variant at level 3, [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire), which they can cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not cost a spell slot.
+- [Drow](../../races/drow.md) and [Drow Half-Elf](../../races/half-elf.md) characters receive a unique variant at level 3, [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
 
 ## Related items
 
-- [Hellrider Longbow](https://bg3.wiki/wiki/Hellrider_Longbow) - Apply [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) with a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) when dealing damage from this weapon.
-- [Xyanyde](https://bg3.wiki/wiki/Xyanyde) - Once per short rest, apply [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) on a miss with the weapon.
-- [Circlet of Hunting](https://bg3.wiki/wiki/Circlet_of_Hunting) - Gain +1d4 bonus to attack rolls against creatures marked with [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)).
+- [Hellrider Longbow](../../equipment/weapons/hellrider-longbow.md) - Apply [Faerie Fire](../../conditions/faerie-fire-condition.md) with a [DC](../../core-rules/dice-rolls.md) 12 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) when dealing damage from this weapon.
+- [Xyanyde](../../equipment/weapons/xyanyde.md) - Once per short rest, apply [Faerie Fire](../../conditions/faerie-fire-condition.md) on a miss with the weapon.
+- [Circlet of Hunting](../../equipment/headwear/circlet-of-hunting.md) - Gain +1d4 bonus to attack rolls against creatures marked with [Faerie Fire](../../conditions/faerie-fire-condition.md).

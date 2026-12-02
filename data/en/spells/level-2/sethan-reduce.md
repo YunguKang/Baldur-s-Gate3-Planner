@@ -25,7 +25,7 @@ properties:
 
 # Sethan: Reduce
 
-**Sethan: Reduce** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). This spell allows users to decrease a creature's body size. Affected creatures deal less damage with their weapons and have Disadvantage on Strength Ability Checks and Saving Throws.
+**Sethan: Reduce** is a [level 2 transmutation spell](../spells.md). This spell allows users to decrease a creature's body size. Affected creatures deal less damage with their weapons and have Disadvantage on Strength Ability Checks and Saving Throws.
 
 This item spell is a variant of [Reduce](https://bg3.wiki/wiki/Reduce).
 
@@ -33,15 +33,15 @@ This item spell is a variant of [Reduce](https://bg3.wiki/wiki/Reduce).
 
 Make a creature smaller.
 
-Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_check) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
   - Range: 9 m (30 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -63,17 +63,17 @@ Spell flags
 
 Duration: 5 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
-- [Size](https://bg3.wiki/wiki/Size) is reduced.
-- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is also reduced by 25%.
+- [Size](../../core-rules/creature-size.md) is reduced.
+- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
+- [Carrying capacity](../../core-rules/carrying-capacity.md) is also reduced by 25%.
 
 ## How to learn
 
 Granted by items:
 
-- [Sethan](https://bg3.wiki/wiki/Sethan)
+- [Sethan](../../equipment/weapons/sethan.md)
 
 ## Notes
 

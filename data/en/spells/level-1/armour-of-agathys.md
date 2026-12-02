@@ -27,23 +27,23 @@ properties:
 
 # Armour of Agathys
 
-**Armour of Agathys** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to create a spectral armour of frost that covers the caster and their equipment. This armour provides additional [Hit Points](https://bg3.wiki/wiki/Hit_Points) to the caster and damages hostile targets while the added hit points are present.
+**Armour of Agathys** is a [level 1 abjuration spell](../spells.md). It allows spellcasters to create a spectral armour of frost that covers the caster and their equipment. This armour provides additional [Hit Points](../../core-rules/hit-points.md) to the caster and damages hostile targets while the added hit points are present.
 
 ## Description
 
-Gain 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and deal 5 [Cold](https://bg3.wiki/wiki/Cold) damage to any creature that hits you with a melee attack.
+Gain 5 [temporary hit points](../../core-rules/hit-points.md) and deal 5 [Cold](../../core-rules/damage-types/cold.md) damage to any creature that hits you with a melee attack.
 
-Can only have [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) from one source.
+Can only have [Temporary Hit Points](../../core-rules/hit-points.md) from one source.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5**: 5 [Cold](https://bg3.wiki/wiki/Cold) (When hit by a melee attack)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 5**: 5 [Cold](../../core-rules/damage-types/cold.md) (When hit by a melee attack)
 - **Details**: Range: Self
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Gain an additional 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and deal an additional 5 [Cold](https://bg3.wiki/wiki/Cold) damage per level.
+[Upcasting](../../core-rules/upcasting.md): Gain an additional 5 [temporary hit points](../../core-rules/hit-points.md) and deal an additional 5 [Cold](../../core-rules/damage-types/cold.md) damage per level.
 
 ## Technical details
 
@@ -59,35 +59,35 @@ Spell flags
 
 **[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Gained 5 × spell level [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If hit with a melee attack, the attacker takes 5 × spell level [Cold](https://bg3.wiki/wiki/Cold) damage. This effect ends when the temporary hit points are lost.
+- Gained 5 × spell level [temporary hit points](../../core-rules/hit-points.md). If hit with a melee attack, the attacker takes 5 × spell level [Cold](../../core-rules/damage-types/cold.md) damage. This effect ends when the temporary hit points are lost.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Warlock](https://bg3.wiki/wiki/Warlock) and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (White/Cold Ancestry)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Warlock](../../classes/warlock.md) and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (White/Cold Ancestry)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
-Granted by feats: [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
+Granted by feats: [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
 
 Granted by items:
 
-- [Icebite Robe](https://bg3.wiki/wiki/Icebite_Robe) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Icebite Robe](../../equipment/armour/icebite-robe.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Armour of Agathys](https://bg3.wiki/wiki/Scroll_of_Armour_of_Agathys) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Armour of Agathys](https://bg3.wiki/wiki/Scroll_of_Armour_of_Agathys) has been entirely removed from the game.
 
 ## Notes
 
-- The [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) from [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) can be used to increase the temporary hit points from Armour of Agathys if the former are greater than the latter. Otherwise, most sources of temporary hit points treat this spell like any other source of temporary hit points:
+- The [temporary hit points](../../core-rules/hit-points.md) from [Symbiotic Entity](../../features/actions/symbiotic-entity.md) can be used to increase the temporary hit points from Armour of Agathys if the former are greater than the latter. Otherwise, most sources of temporary hit points treat this spell like any other source of temporary hit points:
   - If they are lower than the *maximum* hit points granted by Armor of Agathys, they do nothing.
   - If they are higher than the *maximum* hit points granted by Armor of Agathys, they replace the temporary hit points and end Armor of Agathys.
 - The incantation for Armour of Agathys is *Mactē Virtutē*, the Latin command "honour with virtue!"
-- If cast via the [Icebite Robe](https://bg3.wiki/wiki/Icebite_Robe), the spell ends if the Icebite Robe is unequipped.
+- If cast via the [Icebite Robe](../../equipment/armour/icebite-robe.md), the spell ends if the Icebite Robe is unequipped.
 
 ## Bugs
 

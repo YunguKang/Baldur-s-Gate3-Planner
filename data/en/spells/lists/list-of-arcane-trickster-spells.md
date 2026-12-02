@@ -13,55 +13,55 @@ wiki_categories:
 
 # List of Arcane Trickster spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• [6th level](list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• Arcane Trickster<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• [Paladin](list-of-paladin-spells.md)<br>• [Ranger](list-of-ranger-spells.md)<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• [Warlock](list-of-warlock-spells.md)<br>• [Wizard](list-of-wizard-spells.md)<br>• Arcane Trickster<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• [Ritual spells](list-of-ritual-spells.md)<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-A lists of spells available to be prepared by the [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) subclass of [Rogue](https://bg3.wiki/wiki/Rogue).
+A lists of spells available to be prepared by the [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) subclass of [Rogue](../../classes/rogue.md).
 
 ## Overview
 
-The spell list is the same as the Wizard's, but with only non-cantrip spells from the schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) plus every wizard cantrip. However, Arcane Tricksters may learn a spell from the entire wizard spell list at levels 3 and 8. **The Replacement Spell Feature** also allows an Arcane Trickster to swap any known spell with any spell from the full wizard spell list, once per level starting at class level 4.
+The spell list is the same as the Wizard's, but with only non-cantrip spells from the schools of [Enchantment](../../lists/enchantment-school.md) or [Illusion](../../lists/illusion.md) plus every wizard cantrip. However, Arcane Tricksters may learn a spell from the entire wizard spell list at levels 3 and 8. **The Replacement Spell Feature** also allows an Arcane Trickster to swap any known spell with any spell from the full wizard spell list, once per level starting at class level 4.
 
-Arcane Trickster spells will use the caster's [Intelligence](https://bg3.wiki/wiki/Intelligence) modifier for [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+Arcane Trickster spells will use the caster's [Intelligence](../../core-rules/abilities/intelligence.md) modifier for [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
-The following spell list is the limited version. For the full list of Wizard spells from every spell school, see the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+The following spell list is the limited version. For the full list of Wizard spells from every spell school, see the [Wizard Spell List](list-of-wizard-spells.md).
 
 ## Arcane Trickster spell list
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Acid Splash](https://bg3.wiki/wiki/Acid_Splash) | C |  | Action | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d6 [Acid](https://bg3.wiki/wiki/Acid) |
-| [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) | C |  | Action | 2 turns | Self | - | - |
-| [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew) | C |  | Action | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
-| [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Friends](https://bg3.wiki/wiki/Friends) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
-| [Light](https://bg3.wiki/wiki/Light) | C |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Poison Spray](https://bg3.wiki/wiki/Poison_Spray) | C |  | Action | - | 3 m (10 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Poison](https://bg3.wiki/wiki/Poison) |
-| [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead) | C |  | Action | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [True Strike](https://bg3.wiki/wiki/True_Strike) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
-| [Charm Person](https://bg3.wiki/wiki/Charm_Person) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 5 m (17 ft) Cone | - | - |
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Sleep](https://bg3.wiki/wiki/Sleep) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | - |
-| [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Blur](https://bg3.wiki/wiki/Blur) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Hold Person](https://bg3.wiki/wiki/Hold_Person) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Invisibility (spell)](https://bg3.wiki/wiki/Invisibility_(spell)) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
+| [Acid Splash](../level-0/acid-splash.md) | C |  | Action | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d6 [Acid](../../core-rules/damage-types/acid.md) |
+| [Blade Ward](../level-0/blade-ward.md) | C |  | Action | 2 turns | Self | - | - |
+| [Bone Chill](../level-0/bone-chill.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Booming Blade](../level-0/booming-blade.md) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](../../core-rules/damage-types/thunder.md) |
+| [Bursting Sinew](../level-0/bursting-sinew.md) | C |  | Action | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d10 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Dancing Lights](../level-0/dancing-lights.md) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
+| [Fire Bolt](../level-0/fire-bolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
+| [Friends](../level-0/friends.md) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
+| [Light](../level-0/light.md) | C |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Mage Hand](../level-0/mage-hand.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Minor Illusion](../level-0/minor-illusion.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Poison Spray](../level-0/poison-spray.md) | C |  | Action | - | 3 m (10 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Poison](../../core-rules/damage-types/poison.md) |
+| [Ray of Frost](../level-0/ray-of-frost.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](../../core-rules/damage-types/cold.md) |
+| [Shocking Grasp](../level-0/shocking-grasp.md) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Toll the Dead](../level-0/toll-the-dead.md) | C |  | Action | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [True Strike](../level-0/true-strike.md) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
+| [Charm Person](../level-1/charm-person.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Colour Spray](../level-1/colour-spray.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 5 m (17 ft) Cone | - | - |
+| [Disguise Self](../level-1/disguise-self.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Sleep](../level-1/sleep.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | - |
+| [Tasha's Hideous Laughter](../level-1/tashas-hideous-laughter.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Blur](../level-2/blur.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Crown of Madness](../level-2/crown-of-madness.md) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Hold Person](../level-2/hold-person.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Invisibility (spell)](../level-2/invisibility-spell.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Mirror Image](../level-2/mirror-image.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Phantasmal Force](../level-2/phantasmal-force.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) | - |

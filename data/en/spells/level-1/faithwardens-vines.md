@@ -26,23 +26,23 @@ properties:
 
 # Faithwarden's Vines
 
-**Faithwarden's Vines** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to conjure magical vines and turn an area within range into difficult terrain. Creatures are possibly [Entangled](https://bg3.wiki/wiki/Entangled) and move at half speed while standing in this area. It is equivalent in effect to the Druid's Level 1 Spell [Entangle](https://bg3.wiki/wiki/Entangle).
+**Faithwarden's Vines** is a [level 1 conjuration spell](../spells.md). This spell allows spellcasters to conjure magical vines and turn an area within range into difficult terrain. Creatures are possibly [Entangled](../../conditions/entangled.md) and move at half speed while standing in this area. It is equivalent in effect to the Druid's Level 1 Spell [Entangle](entangle.md).
 
 ## Description
 
-Vines sprout from the ground, turning it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and possibly [Entangling](https://bg3.wiki/wiki/Entangled) creatures within.
+Vines sprout from the ground, turning it into [Difficult Terrain](../../conditions/difficult-terrain.md) and possibly [Entangling](../../conditions/entangled.md) creatures within.
 
 Entangled creatures cannot move. An ally can use its help action to try and tear away the vines.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
   - Creates Area: Twisting Vines
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,10 +60,10 @@ Spell flags
 
 ## Area: Twisting Vines
 
-**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Entangled **[Entangled](https://bg3.wiki/wiki/Entangled)**Duration: 1 turn[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Cannot move.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](../../core-rules/areas.md) Condition: Entangled **[Entangled](../../conditions/entangled.md)**Duration: 1 turn[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Granted by items:
 
-- [Pale Oak](https://bg3.wiki/wiki/Pale_Oak) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Pale Oak](../../equipment/weapons/pale-oak.md) (Recharge: [Long rest](../../core-rules/resting.md))

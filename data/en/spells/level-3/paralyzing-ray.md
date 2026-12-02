@@ -26,17 +26,17 @@ properties:
 
 > This article is about the version available through the Burnished Ring. For the version used by spectator NPCs, see [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray).
 
-**Paralyzing Ray** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It [paralyses](https://bg3.wiki/wiki/Paralysed) its target.
+**Paralyzing Ray** is a [level 3 necromancy spell](../spells.md). It [paralyses](../../conditions/paralysed.md) its target.
 
 ## Description
 
-[Paralyses](https://bg3.wiki/wiki/Paralysed) its target.
+[Paralyses](../../conditions/paralysed.md) its target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -55,19 +55,19 @@ Spell flags
 
 ## Condition: Paralysed
 
-**[Paralysed](https://bg3.wiki/wiki/Paralysed)**
+**[Paralysed](../../conditions/paralysed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Attacks against the entity are always [critical hits](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 3 m (10 ft).
-- Attack rolls against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity are always [critical hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Attack rolls against the entity have [Advantage](../../core-rules/advantage.md).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Burnished Ring](https://bg3.wiki/wiki/Burnished_Ring) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Burnished Ring](../../equipment/rings/burnished-ring.md) (Recharge: [Long rest](../../core-rules/resting.md))

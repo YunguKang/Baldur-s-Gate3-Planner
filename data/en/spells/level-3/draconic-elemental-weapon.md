@@ -26,17 +26,17 @@ properties:
 
 # Draconic Elemental Weapon
 
-**Draconic Elemental Weapon** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It imbues a weapon with a chosen energy type, increasing its damage and accuracy.
+**Draconic Elemental Weapon** is a [level 3 transmutation spell](../spells.md). It imbues a weapon with a chosen energy type, increasing its damage and accuracy.
 
-This item spell is similar to the [Paladin](https://bg3.wiki/wiki/Paladin) spell [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon).
+This item spell is similar to the [Paladin](../../classes/paladin.md) spell [Elemental Weapon](elemental-weapon.md).
 
 ## Description
 
-Imbue a weapon with elemental power. It receives a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional **1d4** damage of your choice.
+Imbue a weapon with elemental power. It receives a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional **1d4** damage of your choice.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -65,12 +65,12 @@ Spell flags
 
 Granted by items:
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
 - This spell can be used to enchant a different weapon instead, by either dropping the intended weapon on the ground then casting the spell on it or by having another party member equip that weapon and cast the spell on them.
-- A [Sorcerer](https://bg3.wiki/wiki/Sorcerer) can target two weapons using [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell).
+- A [Sorcerer](../../classes/sorcerer.md) can target two weapons using [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - This spell can target weapons and non-enemy creatures with a weapon in their main hand.
-- This effect does not stack with [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) or [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) and [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver).
+- This effect does not stack with [Elemental Weapon](elemental-weapon.md) or [Elemental Age](elemental-age.md).
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md) and [Elemental Cleaver](../../features/actions/elemental-cleaver.md).

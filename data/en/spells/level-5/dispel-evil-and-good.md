@@ -29,7 +29,7 @@ properties:
 
 ## Description
 
-[Aberrations](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration)*[See: Bugs]*, [Celestials](https://bg3.wiki/wiki/List_of_Creature_Types#Celestial), [Elementals](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental), [Fey](https://bg3.wiki/wiki/List_of_Creature_Types#Fey), [Fiends](https://bg3.wiki/wiki/List_of_Creature_Types#Fiend), and [Undead](https://bg3.wiki/wiki/List_of_Creature_Types#Undead) have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against you.
+[Aberrations](../../lists/list-of-creature-types.md)*[See: Bugs]*, [Celestials](../../lists/list-of-creature-types.md), [Elementals](../../lists/list-of-creature-types.md), [Fey](../../lists/list-of-creature-types.md), [Fiends](../../lists/list-of-creature-types.md), and [Undead](../../lists/list-of-creature-types.md) have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against you.
 
 You can also break Enchantments that [Charm](../../conditions/charmed.md), [Frighten](../../conditions/frightened.md), or [Possesses](https://bg3.wiki/wiki/Malefic_Possession) allies.
 
@@ -56,7 +56,7 @@ Spell flags
 
 ## Grants:
 
-- [Dispel Evil And Good: Break Enchantment](https://bg3.wiki/wiki/Dispel_Evil_And_Good:_Break_Enchantment)
+- [Dispel Evil And Good: Break Enchantment](dispel-evil-and-good-break-enchantment.md)
 
 ## Condition: Dispel Evil and Good
 

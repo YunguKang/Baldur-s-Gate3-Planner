@@ -31,7 +31,7 @@ properties:
 
 # Blinding Smite
 
-**Blinding Smite** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows a [Paladin](https://bg3.wiki/wiki/Paladin) to expend a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots) to deal additional [Radiant](https://bg3.wiki/wiki/Radiant) damage with a melee weapon attack and possibly blind their target.
+**Blinding Smite** is a [level 3 evocation spell](../spells.md). It allows a [Paladin](../../classes/paladin.md) to expend a [Spell Slot](../spells.md) to deal additional [Radiant](../../core-rules/damage-types/radiant.md) damage with a melee weapon attack and possibly blind their target.
 
 ## Description
 
@@ -39,12 +39,12 @@ Evoke a heavenly flare and possibly [Blind](https://bg3.wiki/wiki/Blinded_(Blind
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: Normal weapon damage+ 3d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 3~24**: Normal weapon damage+ 3d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Target takes full damage but isn't blinded)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Target takes full damage but isn't blinded)
   - Range: Normal weapon range
 
 ## At higher levels
@@ -67,23 +67,23 @@ Spell flags
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The affected creature has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).
 - Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the end of each turn, the affected creature makes a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed.
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- At the end of each turn, the affected creature makes a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). If successful, the condition is removed.
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 9: [Paladin](../../classes/paladin.md)
 
 ## Notes
 
-- See [Smite](https://bg3.wiki/wiki/Smite) for additional functionality information.
+- See [Smite](../other/smite.md) for additional functionality information.
 
 ## Bugs
 
-- All [spell slot](https://bg3.wiki/wiki/Spell_slot) versions of this action change attack animations in Honour mode due to an override in the code.
+- All [spell slot](../spells.md) versions of this action change attack animations in Honour mode due to an override in the code.

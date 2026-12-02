@@ -31,18 +31,18 @@ properties:
 
 # Thunderwave
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Fist of Four Thunders](https://bg3.wiki/wiki/Fist_of_Four_Thunders).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Fist of Four Thunders](../../features/actions/fist-of-four-thunders.md).
 
 **Thunderwave** is a [level 1 evocation spell](../spells.md). It allows spellcasters to project out a deafening force that can hit multiple creatures and objects. Creatures hit by this force may be pushed away from the spellcaster.
 
 ## Description
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
-- **Damage: 2~16**: 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) ([Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- **Damage: 2~16**: 2d8 [Thunder](../../core-rules/damage-types/thunder.md) ([Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 - **Details**
   - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets take half damage; aren't pushed away.)
   - Melee: 1.5 m (5 ft)
@@ -51,7 +51,7 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Thunder](../../core-rules/damage-types/thunder.md) damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -67,21 +67,21 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) (Domain Spell)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 6: [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) (Storm Spell)
+- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Tempest Domain](../../classes/subclasses/tempest-domain.md) (Domain Spell)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 6: [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) (Storm Spell)
 
 Granted by features:
 
-- [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
-- [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
+- [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Ring of Absolute Force](https://bg3.wiki/wiki/Ring_of_Absolute_Force) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
@@ -89,9 +89,9 @@ Other ways to learn:
 
 ## Notes
 
-- If an affected creature passes the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), in addition to only taking half damage, they are also not pushed back.
+- If an affected creature passes the [Saving Throw](../../core-rules/saving-throws.md), in addition to only taking half damage, they are also not pushed back.
 - This spell can be used to push opponents into chasms.
-- Thunderwave has the same incantation as [Shatter](https://bg3.wiki/wiki/Shatter): **Dētonō**, Latin for *"To expend one's thunder"* or *"To roar out"*.[1]
+- Thunderwave has the same incantation as [Shatter](../level-2/shatter.md): **Dētonō**, Latin for *"To expend one's thunder"* or *"To roar out"*.[1]
 
 ## Notes and references
 

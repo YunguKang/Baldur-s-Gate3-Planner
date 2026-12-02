@@ -26,7 +26,7 @@ properties:
 
 # Dancing Lights
 
-**Dancing Lights** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It creates magical orbs of light that brighten an area.
+**Dancing Lights** is a [cantrip (Evocation)](../spells.md). It creates magical orbs of light that brighten an area.
 
 ## Description
 
@@ -34,12 +34,12 @@ Illuminate a 9 m (30 ft) radius.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
   - Creates Area: Dancing Lights
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -53,31 +53,31 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 5: [Druid](https://bg3.wiki/wiki/Druid) (via [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9))
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 5: [Druid](../../classes/druid.md) (via [Wild Shape: Deep Rothé](../../features/actions/wild-shape-deep-rothe.md))
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf), [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf), [Drow](https://bg3.wiki/wiki/Drow), and [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md), [High Half-Elf](../../races/half-elf.md), [Drow](../../races/drow.md), and [Drow Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Komira's Locket](https://bg3.wiki/wiki/Komira%27s_Locket)
+- [Komira's Locket](../../equipment/amulets/komiras-locket.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 

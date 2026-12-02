@@ -31,34 +31,34 @@ properties:
 
 # Booming Blade
 
-**Booming Blade** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It allows the caster to strike with their melee weapon, dealing further damage if the target moves afterwards.
+**Booming Blade** is a [cantrip (Evocation)](../spells.md). It allows the caster to strike with their melee weapon, dealing further damage if the target moves afterwards.
 
 ## Description
 
-Strike with your weapon, afflicting your foe with a resonance that hurts them for 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) when they move.
+Strike with your weapon, afflicting your foe with a resonance that hurts them for 1d8 [Thunder](../../core-rules/damage-types/thunder.md) when they move.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
-Requires [proficiency](https://bg3.wiki/wiki/Proficiency) with the equipped weapon
+Requires [proficiency](../../core-rules/proficiency.md) with the equipped weapon
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) (When the target moves)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](../../core-rules/damage-types/thunder.md) (When the target moves)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per action
 
 ## At higher levels
 
-At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to
+At [character level](../../core-rules/character-level.md) 5, the damage increases to
 
-Damage: 3~24Normal weapon damage+ 1d8 [Thunder](https://bg3.wiki/wiki/Thunder)+ 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) (When the target moves)
+Damage: 3~24Normal weapon damage+ 1d8 [Thunder](../../core-rules/damage-types/thunder.md)+ 2d8 [Thunder](../../core-rules/damage-types/thunder.md) (When the target moves)
 
 At character level 11, the damage increases to
 
-Damage: 5~40Normal weapon damage+ 2d8 [Thunder](https://bg3.wiki/wiki/Thunder)+ 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) (When the target moves)
+Damage: 5~40Normal weapon damage+ 2d8 [Thunder](../../core-rules/damage-types/thunder.md)+ 3d8 [Thunder](../../core-rules/damage-types/thunder.md) (When the target moves)
 
 ## Technical details
 
@@ -76,52 +76,52 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Duration: 1 turn
 
-- Affected entity will take 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage when it moves.
+- Affected entity will take 1d8 [Thunder](../../core-rules/damage-types/thunder.md) damage when it moves.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), and [Warlock](https://bg3.wiki/wiki/Warlock)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Warlock](../../classes/warlock.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- Since this cantrip uses a weapon attack roll, it qualifies for [Extra Attack](https://bg3.wiki/wiki/Extra_Attack). Whenever the caster could make a normal melee attack, this cantrip can be cast instead; although it is limited to one cast per action.
-  - Receiving Extra Attack via the [Sentinel: Vengeance](https://bg3.wiki/wiki/Sentinel:_Vengeance) passive on a character who has already begun their turn will allow that character to attack once with Booming Blade, and then again by using an Action, circumventing the one cast per action restriction.
+- Since this cantrip uses a weapon attack roll, it qualifies for [Extra Attack](../../features/passive/extra-attack.md). Whenever the caster could make a normal melee attack, this cantrip can be cast instead; although it is limited to one cast per action.
+  - Receiving Extra Attack via the [Sentinel: Vengeance](../../features/passive/sentinel-vengeance.md) passive on a character who has already begun their turn will allow that character to attack once with Booming Blade, and then again by using an Action, circumventing the one cast per action restriction.
 - Unlike every other cantrip in the game, Booming Blade receives its final upgrade at level 11, not level 10.
-- Because its damage includes weapon's damage, this spell allows to trigger effects that care about spell damage type (e.g., [Poisoner's Robe](https://bg3.wiki/wiki/Poisoner%27s_Robe), [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost)) with weapon damage.
-- Booming Blade causes [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy) to grant [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy) as it inflicts a condition.
-- It also triggers the [Ring of Arcane Synergy](https://bg3.wiki/wiki/Ring_of_Arcane_Synergy) by virtue of being a damage-dealing cantrip.
-- Although the spell can be cast while [Silenced](https://bg3.wiki/wiki/Silenced) other creatures that are also Silenced will be immune to the extra [Thunder](https://bg3.wiki/wiki/Thunder) damage afforded by it.
+- Because its damage includes weapon's damage, this spell allows to trigger effects that care about spell damage type (e.g., [Poisoner's Robe](../../equipment/armour/poisoners-robe.md), [Mourning Frost](../../equipment/weapons/mourning-frost.md)) with weapon damage.
+- Booming Blade causes [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md) to grant [Arcane Synergy](../../conditions/arcane-synergy.md) as it inflicts a condition.
+- It also triggers the [Ring of Arcane Synergy](../../equipment/rings/ring-of-arcane-synergy.md) by virtue of being a damage-dealing cantrip.
+- Although the spell can be cast while [Silenced](../../conditions/silenced.md) other creatures that are also Silenced will be immune to the extra [Thunder](../../core-rules/damage-types/thunder.md) damage afforded by it.
 
 ## Bugs
 
-- Though it is not displayed in its description, Booming Blade can be cast while [Silenced](https://bg3.wiki/wiki/Silenced).
-- This cantrip is not correctly classified as a [Thunder](https://bg3.wiki/wiki/Thunder) spell so it does not work with the following effects:
+- Though it is not displayed in its description, Booming Blade can be cast while [Silenced](../../conditions/silenced.md).
+- This cantrip is not correctly classified as a [Thunder](../../core-rules/damage-types/thunder.md) spell so it does not work with the following effects:
   - [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
-  - [Destructive Wrath](https://bg3.wiki/wiki/Destructive_Wrath)
-  - [Elemental Adept: Thunder](https://bg3.wiki/wiki/Elemental_Adept:_Thunder)
-  - [Heart of the Storm: Thunder](https://bg3.wiki/wiki/Heart_of_the_Storm:_Thunder)
-  - [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation)
-  - [Ring of Absolute Force](https://bg3.wiki/wiki/Ring_of_Absolute_Force)
+  - [Destructive Wrath](../../features/passive/destructive-wrath.md)
+  - [Elemental Adept: Thunder](../../features/passive/elemental-adept-thunder.md)
+  - [Heart of the Storm: Thunder](../../features/actions/heart-of-the-storm-thunder.md)
+  - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md)
+  - [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md)
   - [Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause)
-- Some other elemental effects are implemented differently and work with the [Thunder](https://bg3.wiki/wiki/Thunder) damage Booming Blade receives at level 5. These effects include:
-  - [Boots of Elemental Momentum](https://bg3.wiki/wiki/Boots_of_Elemental_Momentum)
+- Some other elemental effects are implemented differently and work with the [Thunder](../../core-rules/damage-types/thunder.md) damage Booming Blade receives at level 5. These effects include:
+  - [Boots of Elemental Momentum](../../equipment/footwear/boots-of-elemental-momentum.md)
   - [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies)
-  - [Hat of Storm Scion's Power](https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power)
-  - [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion)
-    - Due to an additional bug, these items do *not* work in Honour mode unless the weapon itself deals elemental damage (e.g., from [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) or any innate elemental damage bonus).
+  - [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md)
+  - [Ring of Elemental Infusion](../../equipment/rings/ring-of-elemental-infusion.md)
+    - Due to an additional bug, these items do *not* work in Honour mode unless the weapon itself deals elemental damage (e.g., from [Elemental Weapon](../level-3/elemental-weapon.md) or any innate elemental damage bonus).
 - Both the caster and the target of Booming Blade receive a technical passive named "%%% Empty" visible in their respective Notable Features lists for one turn.

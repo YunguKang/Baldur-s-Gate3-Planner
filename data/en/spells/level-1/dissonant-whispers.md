@@ -27,23 +27,23 @@ properties:
 
 # Dissonant Whispers
 
-**Dissonant Whispers** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to fill a target with terror and deal [Psychic](https://bg3.wiki/wiki/Psychic) damage to them.
+**Dissonant Whispers** is a [level 1 enchantment spell](../spells.md). It allows spellcasters to fill a target with terror and deal [Psychic](../../core-rules/damage-types/psychic.md) damage to them.
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Frightened) a creature: they'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and they cannot move.
+[Frighten](../../conditions/frightened.md) a creature: they'll have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md) and they cannot move.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~18**: 3d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~18**: 3d6 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage per level.
+[Upcasting](../../core-rules/upcasting.md): Deal an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage per level.
 
 ## Technical details
 
@@ -57,16 +57,16 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard) and [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 1: [Bard](../../classes/bard.md) and [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)

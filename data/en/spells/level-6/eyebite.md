@@ -27,21 +27,21 @@ properties:
 
 # Eyebite
 
-**Eyebite** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It allows casters to choose amongst one of three debilitating conditions to impose on a single target.
+**Eyebite** is a [level 6 necromancy spell](../spells.md). It allows casters to choose amongst one of three debilitating conditions to impose on a single target.
 
 ## Description
 
 Your eyes become black corridors walled in teeth, your gaze capable of inflicting dread, sickness, or putting creatures to sleep.
 
-While [Concentrating](https://bg3.wiki/wiki/Concentration), you may cast **Eyebite** without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+While [Concentrating](../../core-rules/concentration.md), you may cast **Eyebite** without expending a [spell slot](../spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -67,14 +67,14 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Eyebite](https://bg3.wiki/wiki/Scroll_of_Eyebite) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Eyebite](https://bg3.wiki/wiki/Scroll_of_Eyebite) to their spellbooks.
 
 ## Notes
 
 - Enemies affected by [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep) do not count as being asleep for the purpose of being vulnerable to [Devour (Animate Dead Ghoul)](https://bg3.wiki/wiki/Devour_(Animate_Dead_Ghoul))[*verify*].
-- Eyebite grants three variants to the caster as indicated above: [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked), [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened) and [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep). These variants are "granted" spells. *Granted* spells are issued to the caster after casting the original, and can be cast again without spending another spell slot as long as [Concentration](https://bg3.wiki/wiki/Concentration) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, for example, [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Eyebite. In this case, it may result in an unexpectedly low spell save DC.
+- Eyebite grants three variants to the caster as indicated above: [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked), [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened) and [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep). These variants are "granted" spells. *Granted* spells are issued to the caster after casting the original, and can be cast again without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, for example, [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Eyebite. In this case, it may result in an unexpectedly low spell save DC.
 - The incantation for Eyebite is **Deminuo Te**, Latin for *"I lessen/diminish you"*.

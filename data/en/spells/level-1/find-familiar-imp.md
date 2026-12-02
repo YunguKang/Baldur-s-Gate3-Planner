@@ -26,7 +26,7 @@ properties:
 
 # Find Familiar: Imp
 
-**Find Familiar: Imp** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons a small imp.
+**Find Familiar: Imp** is a [level 1 conjuration spell](../spells.md). This spell is a variant of the spell [Find Familiar](find-familiar.md) that summons a small imp.
 
 ## Description
 
@@ -34,11 +34,11 @@ Summon a familiar with the form of an imp that can fly, turn Invisible, and [Sti
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -56,7 +56,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Conjured Imp
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **11** | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **14** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **6** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **11** | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **14** (+2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 10 | 10 | 10 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
@@ -64,7 +64,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 - **[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)**: Lash out with deadly claws.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 - **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Imp)) (Action)**: Become Invisible.
 
@@ -74,6 +74,6 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock) (via [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain))
+- Class level 3: [Warlock](../../classes/warlock.md) (via [Pact of the Chain](../../features/passive/pact-of-the-chain.md))
 
-This spell is a variation of:<br>[Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+This spell is a variation of:<br>[Find Familiar](find-familiar.md)

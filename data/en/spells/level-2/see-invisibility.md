@@ -30,17 +30,17 @@ properties:
 
 > This article is about the spell. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
 
-**See Invisibility** is a [level 2 divination spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to see [Invisible](https://bg3.wiki/wiki/Invisible) objects and creatures within range while not [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)). Creatures within range which fail a Dexterity Saving Throw lose their [invisibility](https://bg3.wiki/wiki/Invisible).
+**See Invisibility** is a [level 2 divination spell](../spells.md). It allows spellcasters to see [Invisible](../../conditions/invisible.md) objects and creatures within range while not [Incapacitated](../../conditions/incapacitated-condition.md). Creatures within range which fail a Dexterity Saving Throw lose their [invisibility](../../conditions/invisible.md).
 
 ## Description
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../../conditions/invisible.md) creatures, and possibly reveal them to others.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
@@ -60,40 +60,40 @@ Spell flags
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Condition: Revealed
 
 **[Revealed](https://bg3.wiki/wiki/Revealed)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-Affected entity lost its [Invisibility](https://bg3.wiki/wiki/Invisible) due to the effects of [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)).
+Affected entity lost its [Invisibility](../../conditions/invisible.md) due to the effects of [See Invisibility](../../conditions/see-invisibility-condition.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by items:
 
-- [Assassin of Bhaal Cowl](https://bg3.wiki/wiki/Assassin_of_Bhaal_Cowl) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Assassin of Bhaal Cowl](../../equipment/headwear/assassin-of-bhaal-cowl.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of See Invisibility](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of See Invisibility](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) to their spellbooks.
 
 ## Notes
 
-- If cast by a [wizard](https://bg3.wiki/wiki/Wizard), this spell must remain [prepared](https://bg3.wiki/wiki/Prepared_spells); removing it from the caster's Prepared Spells list removes the buff. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) directly, instead of [transcribing](https://bg3.wiki/wiki/Transcribing_scrolls) it into the wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
+- If cast by a [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells list removes the buff. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into the wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
 
 ## Bugs
 
-- This incorrectly costs a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) when upcast to spell level 5 and 6.
+- This incorrectly costs a [Level 2 Spell Slot](../spells.md) when upcast to spell level 5 and 6.

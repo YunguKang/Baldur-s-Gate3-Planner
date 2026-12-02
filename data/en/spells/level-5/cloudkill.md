@@ -30,26 +30,26 @@ properties:
 
 # Cloudkill
 
-**Cloudkill** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). It conjures a moveable cloud which damages and obscures everything it envelops.
+**Cloudkill** is a [level 5 conjuration spell](../spells.md). It conjures a moveable cloud which damages and obscures everything it envelops.
 
 ## Description
 
-Craft a large cloud that inflicts 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. You can reposition the cloud every turn.
+Craft a large cloud that inflicts 5d8 [Poison](../../core-rules/damage-types/poison.md) damage per turn. You can reposition the cloud every turn.
 
 The cloud Heavily Obscures everything within it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5~40**: 5d8 [Poison](https://bg3.wiki/wiki/Poison) ([Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
+- **Damage: 5~40**: 5d8 [Poison](../../core-rules/damage-types/poison.md) ([Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Cloudkill
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Poison](https://bg3.wiki/wiki/Poison) damage for each spell slot level above 5th.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Poison](../../core-rules/damage-types/poison.md) damage for each spell slot level above 5th.
 
 ## Technical details
 
@@ -63,26 +63,26 @@ Spell flags
 
 ## Area: Cloudkill
 
-**[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures who remain in the cloud take heavy poison damage. The cloud also heavily obscures what's in it. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Cloudkill **[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition))**Duration: Whilst on surface • While it remains in the cloud, affected entity takes 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage every turn.
+**[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures who remain in the cloud take heavy poison damage. The cloud also heavily obscures what's in it. Type: [Cloud](../../core-rules/areas.md) Condition: Cloudkill **[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition))**Duration: Whilst on surface • While it remains in the cloud, affected entity takes 5d8 [Poison](../../core-rules/damage-types/poison.md) damage every turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) (Circle Spell), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Swamp and Underdark), and [Death Domain](https://bg3.wiki/wiki/Death_Domain) (Domain Spell)
+- Class level 9: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) (Circle Spell), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Swamp and Underdark), and [Death Domain](../../classes/subclasses/death-domain.md) (Domain Spell)
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Cloudkill](https://bg3.wiki/wiki/Scroll_of_Cloudkill) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Cloudkill](https://bg3.wiki/wiki/Scroll_of_Cloudkill) to their spellbooks.
 
 ## Notes
 
-- Characters under the effects of [Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed), [Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance), [Nature's Ward](https://bg3.wiki/wiki/Nature%27s_Ward), or [Purity of Body](https://bg3.wiki/wiki/Purity_of_Body) are immune to this spell's damage.
-- **Cloudkill** can be recast without spending another spell slot, as long as [Concentration](https://bg3.wiki/wiki/Concentration) is not broken, effectively 'moving' the cloud area. This recast is treated as a *granted* spell, which uses the spellcasting modifier of the most recently acquired spellcasting class rather than the modifier used for the initial casting of Cloudkill. This can result in an unexpectedly low spell save DC.
+- Characters under the effects of [Thoroughly Stuffed](../../conditions/thoroughly-stuffed.md), [Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance), [Nature's Ward](../../features/passive/natures-ward.md), or [Purity of Body](../../features/passive/purity-of-body.md) are immune to this spell's damage.
+- **Cloudkill** can be recast without spending another spell slot, as long as [Concentration](../../core-rules/concentration.md) is not broken, effectively 'moving' the cloud area. This recast is treated as a *granted* spell, which uses the spellcasting modifier of the most recently acquired spellcasting class rather than the modifier used for the initial casting of Cloudkill. This can result in an unexpectedly low spell save DC.
 - When recast, Cloudkill has a shorter range of 9 m (30 ft).
 
 ## Bugs

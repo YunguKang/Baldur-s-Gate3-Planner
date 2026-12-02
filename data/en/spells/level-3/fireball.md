@@ -29,7 +29,7 @@ properties:
 
 # Fireball
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Flames of the Phoenix](https://bg3.wiki/wiki/Flames_of_the_Phoenix).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Flames of the Phoenix](../../features/actions/flames-of-the-phoenix.md).
 
 **Fireball** is a [level 3 evocation spell](../spells.md). It allows spellcasters to unleash a streak of fire from their hands which ignites into a large explosion at a chosen point within range.
 
@@ -64,14 +64,14 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), [Sorcerer](../../classes/sorcerer.md), [The Fiend](https://bg3.wiki/wiki/The_Fiend), and [Wizard](../../classes/wizard.md)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), [Sorcerer](../../classes/sorcerer.md), [The Fiend](../../classes/subclasses/the-fiend.md), and [Wizard](../../classes/wizard.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Incandescent Staff](https://bg3.wiki/wiki/Incandescent_Staff) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Incandescent Staff](../../equipment/weapons/incandescent-staff.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 

@@ -27,21 +27,21 @@ properties:
 
 # Dominate Person
 
-**Dominate Person** is a [level 5 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to force a [humanoid](https://bg3.wiki/wiki/Humanoid) to temporarily fight as an ally.
+**Dominate Person** is a [level 5 enchantment spell](../spells.md). It allows spellcasters to force a [humanoid](../../races/humanoid.md) to temporarily fight as an ally.
 
 ## Description
 
 [Dominate](https://bg3.wiki/wiki/Dominated) a nearby humanoid. Allies are unaffected.
 
-Every time the creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Every time the creature takes damage, it may repeat the [Saving Throw](../../core-rules/saving-throws.md) against your domination.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -63,24 +63,24 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Affected entity will follow and fight alongside the caster of this spell.
-- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Archfey](https://bg3.wiki/wiki/The_Archfey), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell), and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) (Domain Spell)
+- Class level 9: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Archfey](../../classes/subclasses/the-archfey.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell), and [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) (Domain Spell)
 
 Granted by items:
 
-- [Nymph Cloak](https://bg3.wiki/wiki/Nymph_Cloak) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Nymph Cloak](../../equipment/cloaks/nymph-cloak.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Dominate Person](https://bg3.wiki/wiki/Scroll_of_Dominate_Person) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dominate Person](https://bg3.wiki/wiki/Scroll_of_Dominate_Person) to their spellbooks.
 
 ## Notes
 
@@ -88,4 +88,4 @@ Other ways to learn:
 
 ## Bugs
 
-- Both the level 10 Enchantment Wizard feature [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment) and the Sorcerer feature [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell) allow the caster to target two humanoids with this spell, but only dominates one - even with failed saves - as the second instance of domination ends the effect of the first.
+- Both the level 10 Enchantment Wizard feature [Split Enchantment](../../features/passive/split-enchantment.md) and the Sorcerer feature [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md) allow the caster to target two humanoids with this spell, but only dominates one - even with failed saves - as the second instance of domination ends the effect of the first.

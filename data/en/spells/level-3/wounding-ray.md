@@ -28,7 +28,7 @@ properties:
 
 # Wounding Ray
 
-**Wounding Ray** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It is a spell granted by [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes) which allows the user to shoot a deadly necrotic beam.
+**Wounding Ray** is a [level 3 necromancy spell](../spells.md). It is a spell granted by [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md) which allows the user to shoot a deadly necrotic beam.
 
 ## Description
 
@@ -36,12 +36,12 @@ Shoot an eye ray that deals immense damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -61,4 +61,4 @@ Spell flags
 
 Granted by items:
 
-- [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md) (Recharge: [Long rest](../../core-rules/resting.md))

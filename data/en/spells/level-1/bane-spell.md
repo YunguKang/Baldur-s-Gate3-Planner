@@ -30,7 +30,7 @@ properties:
 
 ## Description
 
-Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
@@ -42,7 +42,7 @@ Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../../core-rules/
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -60,20 +60,20 @@ Spell flags
 
 Duration: 10 turns
 
-- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
 - Class level 1: [Bard](../../classes/bard.md) and [Cleric](../../classes/cleric.md)
-- Class level 3: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) (Oath Spell)
+- Class level 3: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md) (Oath Spell)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard) and [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md) and [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 Other ways to learn:
 
-- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Thief of Five Fates](https://bg3.wiki/wiki/Thief_of_Five_Fates) at level 2+. When gained in this way, the spell can be cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) using a Warlock [Spell Slot](../spells.md).
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Thief of Five Fates](../../features/passive/thief-of-five-fates.md) at level 2+. When gained in this way, the spell can be cast once per [Long Rest](../../core-rules/resting.md) using a Warlock [Spell Slot](../spells.md).
 - There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Bane](https://bg3.wiki/wiki/Scroll_of_Bane) has been entirely removed from the game.
 
 ## Notes

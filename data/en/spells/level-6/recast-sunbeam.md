@@ -27,18 +27,18 @@ properties:
 
 # Recast Sunbeam
 
-**Recast Sunbeam** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to project a beam of light, Blinding and dealing Radiant damage to everything in its path. It can then be recast on subsequent turns without expending a Spell Slot.
+**Recast Sunbeam** is a [level 6 evocation spell](../spells.md). This spell allows spellcasters to project a beam of light, Blinding and dealing Radiant damage to everything in its path. It can then be recast on subsequent turns without expending a Spell Slot.
 
 ## Description
 
-Call forth another beam of light that sears and [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path, without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+Call forth another beam of light that sears and [Blinds](../../conditions/blinded.md) all creatures in its path, without expending a [spell slot](../spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~48**: 6d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~48**: 6d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 18 m (60 ft) Line
 
@@ -62,13 +62,13 @@ Spell flags
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by spells:
 
-- [Sunbeam](https://bg3.wiki/wiki/Sunbeam)
+- [Sunbeam](sunbeam.md)

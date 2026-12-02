@@ -25,24 +25,24 @@ properties:
 
 # Sleep
 
-**Sleep** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to temporarily make conscious creatures fall into a deep slumber.
+**Sleep** is a [level 1 enchantment spell](../spells.md). It allows the spellcaster to temporarily make conscious creatures fall into a deep slumber.
 
 ## Description
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../../core-rules/hit-points.md).
 
 The condition ends upon taking damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: Creatures with cumulative HP less than 24
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affect creatures with more hit points at higher levels. The total hit points of creatures this spell can affect is increased by 8 hit points per level.
+[Upcasting](../../core-rules/upcasting.md): Affect creatures with more hit points at higher levels. The total hit points of creatures this spell can affect is increased by 8 hit points per level.
 
 ## Technical details
 
@@ -56,33 +56,33 @@ Spell flags
 
 ## Condition: Sleeping
 
-**[Sleeping](https://bg3.wiki/wiki/Sleeping)**
+**[Sleeping](../../conditions/sleeping.md)**
 
 Duration: 2 turns
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), and any attack that hits the creature is a [critical hit](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 1.5 m (5 ft) of the creature.
-- Removed by taking damage, becoming [Wet](https://bg3.wiki/wiki/Wet), receiving [Help](https://bg3.wiki/wiki/Help) or being [Shoved](https://bg3.wiki/wiki/Shove).
+- Moreover, the creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
+- Removed by taking damage, becoming [Wet](../../conditions/wet.md), receiving [Help](../../features/actions/help.md) or being [Shoved](../../features/actions/shove.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) (Domain Spell), [The Archfey](https://bg3.wiki/wiki/The_Archfey), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Brass/Fire Ancestry)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) (Domain Spell), [The Archfey](../../classes/subclasses/the-archfey.md), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Brass/Fire Ancestry)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Sleep](https://bg3.wiki/wiki/Scroll_of_Sleep) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Sleep](https://bg3.wiki/wiki/Scroll_of_Sleep) to their spellbooks.
 
 ## Notes
 
-- This spell cannot be used against [Undead](https://bg3.wiki/wiki/Undead) or creatures immune to magical sleep. Magical sleep immunity is most commonly seen among races with [Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry). For those not born with this immunity, an [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus) grants the same benefit.
-- This spell cannot be used against any creature already affected by [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)).
+- This spell cannot be used against [Undead](../../races/undead.md) or creatures immune to magical sleep. Magical sleep immunity is most commonly seen among races with [Fey Ancestry](../../features/passive/fey-ancestry.md). For those not born with this immunity, an [Elixir of Peerless Focus](../../items/consumables/elixir-of-peerless-focus.md) grants the same benefit.
+- This spell cannot be used against any creature already affected by [Unconscious](../../conditions/technical/unconscious-status-group.md).

@@ -29,22 +29,22 @@ properties:
 
 # Elemental Weapon
 
-**Elemental Weapon** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It imbues a weapon with a chosen energy type, increasing its damage and accuracy.
+**Elemental Weapon** is a [level 3 transmutation spell](../spells.md). It imbues a weapon with a chosen energy type, increasing its damage and accuracy.
 
 ## Description
 
-Imbue a weapon with elemental power. It receives a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional **1d4** damage of your choice.
+Imbue a weapon with elemental power. It receives a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional **1d4** damage of your choice.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell using a 5th or 6th level [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) increases the [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) bonus by 1 and additional **1d4** damage of your choice.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell using a 5th or 6th level [Spell Slot](../spells.md) increases the [Attack Rolls](../../core-rules/attacks.md) bonus by 1 and additional **1d4** damage of your choice.
 
 ## Technical details
 
@@ -68,13 +68,13 @@ Spell flags
 
 Classes:
 
-- Class level 5: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 5: [The Hexblade](../../classes/subclasses/the-hexblade.md)
+- Class level 9: [Paladin](../../classes/paladin.md)
 
 ## Notes
 
-- Also granted by [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) as [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon) and [Flail of Ages](https://bg3.wiki/wiki/Flail_of_Ages) as [Elemental Age](https://bg3.wiki/wiki/Elemental_Age), both with Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).
-- A [Sorcerer](https://bg3.wiki/wiki/Sorcerer) can target two weapons using [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell).
+- Also granted by [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) as [Draconic Elemental Weapon](draconic-elemental-weapon.md) and [Flail of Ages](../../equipment/weapons/flail-of-ages.md) as [Elemental Age](elemental-age.md), both with Recharge: [Long rest](../../core-rules/resting.md).
+- A [Sorcerer](../../classes/sorcerer.md) can target two weapons using [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - This spell can target weapons and non-enemy creatures with a weapon in their main hand.
-- This spell stacks with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) and [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver), but not with [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon) or [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- Elemental damage is not applied when a weapon is [Thown](https://bg3.wiki/wiki/Throw) even if it is has the [Thrown](https://bg3.wiki/wiki/Thrown) property.
+- This spell stacks with [Magic Weapon](../level-2/magic-weapon.md) and [Elemental Cleaver](../../features/actions/elemental-cleaver.md), but not with [Draconic Elemental Weapon](draconic-elemental-weapon.md) or [Elemental Age](elemental-age.md).
+- Elemental damage is not applied when a weapon is [Thown](../../features/actions/throw.md) even if it is has the [Thrown](../../equipment/weapon-properties/thrown.md) property.

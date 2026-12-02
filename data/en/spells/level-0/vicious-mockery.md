@@ -30,24 +30,24 @@ properties:
 
 > This article is about the version used by bards and warlocks. For the version used by Milil in the epilogue, see [Vicious Mockery (Milil)](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)). For other users, see [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation)).
 
-**Vicious Mockery** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). It deals Psychic damage to enemies and inflicts Disadvantage on their Attack Rolls.
+**Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). It deals Psychic damage to enemies and inflicts Disadvantage on their Attack Rolls.
 
 ## Description
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../../core-rules/advantage.md) on its next [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4**: 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Spell is negated)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Spell is negated)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d4 [Psychic](https://bg3.wiki/wiki/Psychic).
-- At character level 10, the damage increases to 3d4 [Psychic](https://bg3.wiki/wiki/Psychic).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d4 [Psychic](../../core-rules/damage-types/psychic.md).
+- At character level 10, the damage increases to 3d4 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -65,30 +65,30 @@ Spell flags
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Disadvantage](../../core-rules/advantage.md) on the next [Attack Roll](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard)
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock) (via [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome))
+- Class level 1: [Bard](../../classes/bard.md)
+- Class level 3: [Warlock](../../classes/warlock.md) (via [Pact of the Tome](../../features/passive/pact-of-the-tome.md))
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- In most cases casting this spell causes the caster to make a verbal quip or insult the target. [These remarks](https://bg3.wiki/wiki/List_of_Vicious_Mockery_insults) are fully voice acted, including for characters who do not normally have access to the spell. (These same lines are also used for the [College of Lore](https://bg3.wiki/wiki/College_of_Lore) Bard feature [Cutting Words](https://bg3.wiki/wiki/Cutting_Words).)
+- In most cases casting this spell causes the caster to make a verbal quip or insult the target. [These remarks](https://bg3.wiki/wiki/List_of_Vicious_Mockery_insults) are fully voice acted, including for characters who do not normally have access to the spell. (These same lines are also used for the [College of Lore](../../classes/subclasses/college-of-lore.md) Bard feature [Cutting Words](../../features/passive/cutting-words.md).)
 
 - Targets hit by this spell turn to face the caster.
 
 ## Bugs
 
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition)) is removed on *any* "attack" made by the target, which includes virtually any attack or spell which targets another creature (including allies), and does not need to include an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition)) is removed on *any* "attack" made by the target, which includes virtually any attack or spell which targets another creature (including allies), and does not need to include an [Attack Roll](../../core-rules/attacks.md).
 - Due to a coding error, neutral creatures who successfully save against Vicious Mockery are not considered to have been attacked and do not turn hostile.

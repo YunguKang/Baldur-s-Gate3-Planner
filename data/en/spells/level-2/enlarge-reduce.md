@@ -24,20 +24,20 @@ properties:
 
 # Enlarge/Reduce
 
-**Enlarge/Reduce** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to alter a creature's body size. The caster can choose to double or halve the size of the affected creature.
+**Enlarge/Reduce** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to alter a creature's body size. The caster can choose to double or halve the size of the affected creature.
 
 ## Description
 
 Make a creature larger or smaller. Either option has a duration of 10 turns.
 
-This affects their weapon damage and [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+This affects their weapon damage and [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -55,40 +55,40 @@ Spell flags
 
 ## Variants
 
-- [Enlarge](https://bg3.wiki/wiki/Enlarge)
+- [Enlarge](enlarge.md)
 - [Reduce](https://bg3.wiki/wiki/Reduce)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Races:
 
-- Character level 3: [Duergar](https://bg3.wiki/wiki/Duergar)
+- Character level 3: [Duergar](../../races/dwarf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by items:
 
-- [Sethan](https://bg3.wiki/wiki/Sethan) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Sethan](../../equipment/weapons/sethan.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Enlarge](https://bg3.wiki/wiki/Scroll_of_Enlarge) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Enlarge](https://bg3.wiki/wiki/Scroll_of_Enlarge) to their spellbooks.
 
 ## Notes
 
-- The [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) only applies when the spell is cast on a creature that is not a member of the party.
+- The [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) only applies when the spell is cast on a creature that is not a member of the party.
 - The effects of Enlarge/Reduce on a target creature are as follows:
-  - Increases the target's [size category](https://bg3.wiki/wiki/Creature_size) by 1 (Enlarge) or reduces it by 1 (Reduce)
-  - Increases the target's [carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) by +25% (Enlarge) or reduces it by -25% (Reduce)
-  - Grants [Advantage](https://bg3.wiki/wiki/Advantage) on Strength saving throws and skill checks (Enlarge) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on them (Reduce)
+  - Increases the target's [size category](../../core-rules/creature-size.md) by 1 (Enlarge) or reduces it by 1 (Reduce)
+  - Increases the target's [carrying capacity](../../core-rules/carrying-capacity.md) by +25% (Enlarge) or reduces it by -25% (Reduce)
+  - Grants [Advantage](../../core-rules/advantage.md) on Strength saving throws and skill checks (Enlarge) or [Disadvantage](../../core-rules/advantage.md) on them (Reduce)
   - Increases its weapon or unarmed damage by +1d4 (Enlarge)
   - Multiplies its weight by 2.35 (Enlarge) or divides it by 2.35 (Reduce)
   - Increases its visual size by 33% (Enlarge) or reduces it by 33% (Reduce)
-- The change in size from the spell stacks with the change in size from [Disguise Self](https://bg3.wiki/wiki/Disguise_Self), making it possible to become a tiny creature (small race + Reduce). As a tiny creature it is possible to go through even the smallest of passageways such as pipes or jumping through the bars of a fence, something even small races cannot do.
-- [Sethan](https://bg3.wiki/wiki/Sethan) only grants the Reduce variant of the spell, while [Duergar](https://bg3.wiki/wiki/Duergar) only receive the Enlarge variant of the spell. Both variants are usable once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The change in size from the spell stacks with the change in size from [Disguise Self](../level-1/disguise-self.md), making it possible to become a tiny creature (small race + Reduce). As a tiny creature it is possible to go through even the smallest of passageways such as pipes or jumping through the bars of a fence, something even small races cannot do.
+- [Sethan](../../equipment/weapons/sethan.md) only grants the Reduce variant of the spell, while [Duergar](../../races/dwarf.md) only receive the Enlarge variant of the spell. Both variants are usable once per [Long Rest](../../core-rules/resting.md).
 - The incantations for Enlarge are **Gigans** (*"Giant"*) and **Extende** (*"Extend"*). The incantations for Reduce are **Minimus** (*"Smaller"*) and **Diminue** (*"Diminish"*).

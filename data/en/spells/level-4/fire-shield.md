@@ -25,15 +25,15 @@ properties:
 
 # Fire Shield
 
-**Fire Shield** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It shields the spellcaster with luminous energy.
+**Fire Shield** is a [level 4 evocation spell](../spells.md). It shields the spellcaster with luminous energy.
 
 ## Description
 
-Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) or [Cold](https://bg3.wiki/wiki/Cold) damage, and retaliate against melee attacks.
+Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) or [Cold](../../core-rules/damage-types/cold.md) damage, and retaliate against melee attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -52,23 +52,23 @@ Spell flags
 
 ## Variants
 
-- [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm)
+- [Fire Shield: Warm](fire-shield-warm.md)
 - [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Wizard](https://bg3.wiki/wiki/Wizard) and [The Fiend](https://bg3.wiki/wiki/The_Fiend)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 7: [Wizard](../../classes/wizard.md) and [The Fiend](../../classes/subclasses/the-fiend.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Emblazoned Plate of the Marshal](../../equipment/armour/emblazoned-plate-of-the-marshal.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Fire Shield](https://bg3.wiki/wiki/Scroll_of_Fire_Shield) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fire Shield](https://bg3.wiki/wiki/Scroll_of_Fire_Shield) to their spellbooks.
 
 ## Notes
 

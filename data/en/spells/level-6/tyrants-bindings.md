@@ -27,22 +27,22 @@ properties:
 
 # Tyrant's Bindings
 
-**Tyrant's Bindings** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). It allows [Gortash](https://bg3.wiki/wiki/Enver_Gortash) to restrict the party's movement and deal significant damage to it. It cannot be learned by party members.
+**Tyrant's Bindings** is a [level 6 conjuration spell](../spells.md). It allows [Gortash](../../creatures/enver-gortash.md) to restrict the party's movement and deal significant damage to it. It cannot be learned by party members.
 
 ## Description
 
-Create heavy magical chains that bind to your targets, halving their [Movement](https://bg3.wiki/wiki/Movement_Speed) speed.
+Create heavy magical chains that bind to your targets, halving their [Movement](../../core-rules/resources.md) speed.
 
-If the chains are still present at the beginning of your next turn, they break, dealing 8d8 [Force](https://bg3.wiki/wiki/Force) damage to all targets.
+If the chains are still present at the beginning of your next turn, they break, dealing 8d8 [Force](../../core-rules/damage-types/force.md) damage to all targets.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 8~64**: 8d8 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 8~64**: 8d8 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Targets still take half damage but are able to use [Reactions](https://bg3.wiki/wiki/Resources#Reaction).)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Targets still take half damage but are able to use [Reactions](../../core-rules/resources.md).)
   - Range: 12 m (40 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -64,14 +64,14 @@ Spell flags
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- Affected entity has only half its movement speed. When the chain breaks, it takes 8d8 [Force](https://bg3.wiki/wiki/Force) damage.
+- Affected entity has only half its movement speed. When the chain breaks, it takes 8d8 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## How to learn
 
-Used by creatures: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+Used by creatures: [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- The damage is dealt at the start of Gortash's next turn. Prematurely breaking the chains by breaking Gortash's [concentration](https://bg3.wiki/wiki/Concentration) does not apply the damage despite the vague wording of [Chain of Tyranny](https://bg3.wiki/wiki/Chain_of_Tyranny).
+- The damage is dealt at the start of Gortash's next turn. Prematurely breaking the chains by breaking Gortash's [concentration](../../core-rules/concentration.md) does not apply the damage despite the vague wording of [Chain of Tyranny](https://bg3.wiki/wiki/Chain_of_Tyranny).

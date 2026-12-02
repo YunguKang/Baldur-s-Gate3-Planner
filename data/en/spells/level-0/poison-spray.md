@@ -27,24 +27,24 @@ properties:
 
 # Poison Spray
 
-**Poison Spray** is a [cantrip (Conjuration)](https://bg3.wiki/wiki/Spells). It allows spellcasters to deal [Poison](https://bg3.wiki/wiki/Poison) damage to a target.
+**Poison Spray** is a [cantrip (Conjuration)](../spells.md). It allows spellcasters to deal [Poison](../../core-rules/damage-types/poison.md) damage to a target.
 
 ## Description
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../../core-rules/damage-types/poison.md) to a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~12**: 1d12 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~12**: 1d12 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Damage is negated.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Damage is negated.)
   - Range: 3 m (10 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d12 [Poison](https://bg3.wiki/wiki/Poison).
-- At character level 10, the damage increases to 3d12 [Poison](https://bg3.wiki/wiki/Poison).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d12 [Poison](../../core-rules/damage-types/poison.md).
+- At character level 10, the damage increases to 3d12 [Poison](../../core-rules/damage-types/poison.md).
 
 ## Technical details
 
@@ -60,21 +60,21 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell)
-- Class level 2: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
+- Class level 1: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell)
+- Class level 2: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 

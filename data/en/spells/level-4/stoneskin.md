@@ -24,18 +24,18 @@ properties:
 
 # Stoneskin
 
-**Stoneskin** is a [level 4 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to harden the skin of their ally, granting them Resistance to non-magical physical damage.
+**Stoneskin** is a [level 4 abjuration spell](../spells.md). It allows spellcasters to harden the skin of their ally, granting them Resistance to non-magical physical damage.
 
 ## Description
 
-Turn a creature's flesh hard as stone. It takes only half the damage of all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Turn a creature's flesh hard as stone. It takes only half the damage of all non-magical [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -55,16 +55,16 @@ Spell flags
 
 **[Stoneskin](https://bg3.wiki/wiki/Stoneskin_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to non-magical Bludgeoning, Piercing, and Slashing damage.
+- Has [Resistance](../../core-rules/resistances.md) to non-magical Bludgeoning, Piercing, and Slashing damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Mountain)
+- Class level 7: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Mountain)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Stoneskin](https://bg3.wiki/wiki/Scroll_of_Stoneskin) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Stoneskin](https://bg3.wiki/wiki/Scroll_of_Stoneskin) to their spellbooks.

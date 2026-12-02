@@ -31,22 +31,22 @@ properties:
 
 # Wrathful Smite
 
-**Wrathful Smite** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to channel their wrath through their melee weapon, possibly [Frightening](https://bg3.wiki/wiki/Frightened) their target on hit.
+**Wrathful Smite** is a [level 1 evocation spell](../spells.md). It allows spellcasters to channel their wrath through their melee weapon, possibly [Frightening](../../conditions/frightened.md) their target on hit.
 
 ## Description
 
-Your weapon absorbs your wrath as you strike, possibly [Frightening](https://bg3.wiki/wiki/Frightened) your target.
+Your weapon absorbs your wrath as you strike, possibly [Frightening](../../conditions/frightened.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~6**: Normal weapon damage+ 1d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 1~6**: Normal weapon damage+ 1d6 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target takes full damage but isn't frightened)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target takes full damage but isn't frightened)
   - Range: Normal weapon range
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -64,25 +64,25 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [The Hexblade](../../classes/subclasses/the-hexblade.md)
+- Class level 2: [Paladin](../../classes/paladin.md)
 
 Granted by items:
 
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Voss' Silver Sword](../../equipment/weapons/voss-silver-sword.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- See [Smite](https://bg3.wiki/wiki/Smite) for additional functionality information.
+- See [Smite](../other/smite.md) for additional functionality information.

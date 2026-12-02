@@ -22,15 +22,15 @@ properties:
 
 # Elemental Age
 
-**Elemental Age** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It enhances the caster's main hand weapon with a chosen element, increasing its damage and accuracy.
+**Elemental Age** is a [level 3 transmutation spell](../spells.md). It enhances the caster's main hand weapon with a chosen element, increasing its damage and accuracy.
 
 ## Description
 
-Give your main hand weapon a +1 bonus to its [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and an additional 1d4 [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold) or [Fire](https://bg3.wiki/wiki/Fire) damage to its strikes depending on the elemental age embodied.
+Give your main hand weapon a +1 bonus to its [Attack Rolls](../../core-rules/attacks.md) and an additional 1d4 [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md) or [Fire](../../core-rules/damage-types/fire.md) damage to its strikes depending on the elemental age embodied.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -57,15 +57,15 @@ Spell flags
 
 Granted by items:
 
-- [Flail of Ages](https://bg3.wiki/wiki/Flail_of_Ages) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Flail of Ages](../../equipment/weapons/flail-of-ages.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
 - This spell can be used to enchant a different melee weapon as follows:
-  - Equipping the weapon to be enchanted to the main-hand and the flail to the off-hand of a party member with the [Dual Wielder](https://bg3.wiki/wiki/Dual_Wielder) [Feat](https://bg3.wiki/wiki/Feat).
+  - Equipping the weapon to be enchanted to the main-hand and the flail to the off-hand of a party member with the [Dual Wielder](../../features/passive/dual-wielder.md) [Feat](../../feats/feats.md).
   - Casting the spell to enchant the main-hand melee weapon; the enchanted weapon remains enchanted regardless if transferred to another party member or if the flail is unequipped or transferred to another party member.
-- This spell does not stack with [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon), [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon), or another variant of Elemental Age.
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) and [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver).
+- This spell does not stack with [Draconic Elemental Weapon](draconic-elemental-weapon.md), [Elemental Weapon](elemental-weapon.md), or another variant of Elemental Age.
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md) and [Elemental Cleaver](../../features/actions/elemental-cleaver.md).
 
 ## Bugs
 

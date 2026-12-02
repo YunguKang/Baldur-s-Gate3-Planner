@@ -27,23 +27,23 @@ properties:
 
 # Inflict Wounds
 
-**Inflict Wounds** is a [level 1 necromancy spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to make a melee attack which inflicts Necrotic damage.
+**Inflict Wounds** is a [level 1 necromancy spell](../spells.md). It allows the spellcaster to make a melee attack which inflicts Necrotic damage.
 
 ## Description
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~30**: 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~30**: 3d10 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Deals an additional 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per level.
+[Upcasting](../../core-rules/upcasting.md): Deals an additional 1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per level.
 
 ## Technical details
 
@@ -59,18 +59,18 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric)
-- Class level 3: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) (Oath Spell)
+- Class level 1: [Cleric](../../classes/cleric.md)
+- Class level 3: [Oathbreaker](../../classes/subclasses/oathbreaker.md) (Oath Spell)
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 Granted by items:
 
-- [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard%27s_Gauntlets) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard's_Gauntlets) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Inflict Wounds](https://bg3.wiki/wiki/Scroll_of_Inflict_Wounds) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Inflict Wounds](https://bg3.wiki/wiki/Scroll_of_Inflict_Wounds) has been entirely removed from the game.
 
 ## Notes
 

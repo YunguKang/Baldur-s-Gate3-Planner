@@ -26,13 +26,13 @@ properties:
 
 # Charm Person
 
-**Charm Person** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily charm a humanoid creature, granting Advantage on Charisma Checks.
+**Charm Person** is a [level 1 enchantment spell](../spells.md). It allows spellcasters to temporarily charm a humanoid creature, granting Advantage on Charisma Checks.
 
 ## Description
 
-Charm a [humanoid](https://bg3.wiki/wiki/List_of_Creature_Types#Humanoids) to prevent it from attacking you. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Checks) in dialogue.
+Charm a [humanoid](../../lists/list-of-creature-types.md) to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
-Enemies have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed).
+Enemies have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/charmed.md).
 
 Condition ends early if you or an ally hurts the target.
 
@@ -40,14 +40,14 @@ In higher difficulty modes, the target might accuse you of enchanting them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affect an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affect an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -61,31 +61,31 @@ Spell flags
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 10 turns
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
-- [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
+- [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Shar's Temptation](https://bg3.wiki/wiki/Shar%27s_Temptation)
+- [Shar's Temptation](../../equipment/amulets/shars-temptation.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Charm Person](https://bg3.wiki/wiki/Scroll_of_Charm_Person) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Charm Person](https://bg3.wiki/wiki/Scroll_of_Charm_Person) to their spellbooks.

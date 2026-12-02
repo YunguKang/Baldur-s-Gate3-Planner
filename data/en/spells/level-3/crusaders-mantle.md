@@ -28,20 +28,20 @@ properties:
 
 # Crusader's Mantle
 
-**Crusader's Mantle** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to imbue their allies' weapons with holy power, causing them to deal additional Radiant damage.
+**Crusader's Mantle** is a [level 3 evocation spell](../spells.md). It allows spellcasters to imbue their allies' weapons with holy power, causing them to deal additional Radiant damage.
 
 ## Description
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~4**: 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) (Per weapon attack)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 1~4**: 1d4 [Radiant](../../core-rules/damage-types/radiant.md) (Per weapon attack)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 10 turns
 
 ## At higher levels
@@ -60,24 +60,24 @@ Spell flags
 
 ## Condition: Crusader's Mantle Aura
 
-**[Crusader's Mantle Aura](https://bg3.wiki/wiki/Crusader%27s_Mantle_Aura)**
+**[Crusader's Mantle Aura](https://bg3.wiki/wiki/Crusader's_Mantle_Aura)**
 
 Duration: 10 turns
 
-- Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin) and [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) (Oath Spell)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Paladin](../../classes/paladin.md) and [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) (Oath Spell)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Mantle of the Holy Warrior](https://bg3.wiki/wiki/Mantle_of_the_Holy_Warrior) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Mantle of the Holy Warrior](../../equipment/cloaks/mantle-of-the-holy-warrior.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Bugs
 

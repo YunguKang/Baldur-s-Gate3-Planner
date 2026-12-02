@@ -27,20 +27,20 @@ properties:
 
 # Star Map: Guiding Bolt
 
-> See also: [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt)
+> See also: [Guiding Bolt](guiding-bolt.md)
 
-**Star Map: Guiding Bolt** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell exclusive to the [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druid, allows spellcasters to hit enemies with radiant bolt that deals [Radiant](https://bg3.wiki/wiki/Radiant) damage and grants [advantage](https://bg3.wiki/wiki/Advantage) to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) made against them.
+**Star Map: Guiding Bolt** is a [level 1 evocation spell](../spells.md). This spell exclusive to the [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid, allows spellcasters to hit enemies with radiant bolt that deals [Radiant](../../core-rules/damage-types/radiant.md) damage and grants [advantage](../../core-rules/advantage.md) to [attack rolls](../../core-rules/attacks.md) made against them.
 
 ## Description
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Star Map](https://bg3.wiki/wiki/Star_Map)
-- **Damage: 4~24**: 4d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md) + [Star Map](../../features/other/star-map.md)
+- **Damage: 4~24**: 4d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -59,18 +59,18 @@ Spell flags
 
 ## Condition: Guiding Bolt
 
-**[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition))**
+**[Guiding Bolt](../../conditions/guiding-bolt-condition.md)**
 
 Duration: 2 turns
 
-- The next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) made against this creature has [Advantage](https://bg3.wiki/wiki/Advantage).
+- The next [Attack Roll](../../core-rules/attacks.md) made against this creature has [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 ## Notes
 
-- Circle of the Stars Druids gain 2 [Star Maps](https://bg3.wiki/wiki/Star_Map) at level 2, as well as an additional Star Map at levels 5 and 9. Star maps are exclusively used to cast Star Map: Guiding Bolt, and can only be obtained through the [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) subclass.
+- Circle of the Stars Druids gain 2 [Star Maps](../../features/other/star-map.md) at level 2, as well as an additional Star Map at levels 5 and 9. Star maps are exclusively used to cast Star Map: Guiding Bolt, and can only be obtained through the [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) subclass.

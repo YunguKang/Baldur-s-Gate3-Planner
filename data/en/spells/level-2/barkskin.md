@@ -23,18 +23,18 @@ properties:
 
 # Barkskin
 
-**Barkskin** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to fortify the defense of a willing creature and increase their [Armour Class](https://bg3.wiki/wiki/Armour_Class). While under the effect of this spell, the target's skin has a bark-like texture.
+**Barkskin** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to fortify the defense of a willing creature and increase their [Armour Class](../../core-rules/armour-class.md). While under the effect of this spell, the target's skin has a bark-like texture.
 
 ## Description
 
-Touch a willing creature to toughen its skin and increase its [Armour Class](https://bg3.wiki/wiki/Armour_Class) up to 16.
+Touch a willing creature to toughen its skin and increase its [Armour Class](../../core-rules/armour-class.md) up to 16.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -52,29 +52,29 @@ Spell flags
 
 ## Condition: Barkskin
 
-**[Barkskin](https://bg3.wiki/wiki/Barkskin_(condition))**
+**[Barkskin](../../conditions/barkskin-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16.
+- [Armour Class](../../core-rules/armour-class.md) increased to 16.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Druid](https://bg3.wiki/wiki/Druid), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Forest)
-- Class level 5: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 3: [Druid](../../classes/druid.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Forest)
+- Class level 5: [Ranger](../../classes/ranger.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Barkskin](https://bg3.wiki/wiki/Scroll_of_Barkskin) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Barkskin](https://bg3.wiki/wiki/Scroll_of_Barkskin) has been entirely removed from the game.
 
 ## Notes
 
-- If the recipient's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is lower than 16, Barkskin changes it to 16 with no other bonuses allowed from any source.
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)), [Draconic Resilience](https://bg3.wiki/wiki/Draconic_Resilience), [Unarmoured Defence (Barbarian)](https://bg3.wiki/wiki/Unarmoured_Defence_(Barbarian)), [Unarmoured Defence (Monk)](https://bg3.wiki/wiki/Unarmoured_Defence_(Monk)) and [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)) all change base armour class; their benefits do not stack.
-  - If the recipient has multiple instances of these, they receive the benefit of that which provides the most [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Barkskin can work while in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
-  - This effect only works on forms with an [Armour Class](https://bg3.wiki/wiki/Armour_Class) of less than 16.
+- If the recipient's [Armour Class](../../core-rules/armour-class.md) is lower than 16, Barkskin changes it to 16 with no other bonuses allowed from any source.
+- [Mage Armour](../../conditions/mage-armour-condition.md), [Draconic Resilience](../../features/passive/draconic-resilience.md), [Unarmoured Defence (Barbarian)](../../features/passive/unarmoured-defence-barbarian.md), [Unarmoured Defence (Monk)](../../features/passive/unarmoured-defence-monk.md) and [Barkskin](../../conditions/barkskin-condition.md) all change base armour class; their benefits do not stack.
+  - If the recipient has multiple instances of these, they receive the benefit of that which provides the most [Armour Class](../../core-rules/armour-class.md).
+- Barkskin can work while in [Wild Shape](../../features/actions/wild-shape.md).
+  - This effect only works on forms with an [Armour Class](../../core-rules/armour-class.md) of less than 16.
 
 - The incantation for Barkskin is **Mactē Virtutē**, the Latin command *"Honour with virtue!"*

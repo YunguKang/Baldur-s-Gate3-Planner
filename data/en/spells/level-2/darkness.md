@@ -25,13 +25,13 @@ properties:
 
 # Darkness
 
-> See also: [Shadow Arts: Darkness](https://bg3.wiki/wiki/Shadow_Arts:_Darkness) and [Darkness (cloud)](https://bg3.wiki/wiki/Darkness_(cloud))
+> See also: [Shadow Arts: Darkness](../../features/actions/shadow-arts-darkness.md) and [Darkness (cloud)](../../core-rules/surfaces/darkness-cloud.md)
 
 **Darkness** is a [level 2 evocation spell](../spells.md). It allows spellcasters to conjure a cloud of darkness in an area within range which obscures and inflicts [Blindness](../../conditions/blinded.md) to those within it.
 
 ## Description
 
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](../../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Create a cloud of magical darkness that [Heavily Obscures](../../conditions/heavily-obscured.md) and inflicts [Blind](../../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
 
 ## Properties
 
@@ -57,18 +57,18 @@ Spell flags
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+**[Darkness](../../core-rules/surfaces/darkness-cloud.md)**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Swamp), and [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic)
-- Class level 5: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) (Oath Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 7: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Swamp), and [Shadow Magic](../../classes/subclasses/shadow-magic.md)
+- Class level 5: [Oathbreaker](../../classes/subclasses/oathbreaker.md) (Oath Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 7: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Races:
 
@@ -82,7 +82,7 @@ Other ways to learn:
 
 ## Notes
 
-- The racial version of this spell granted to [drow](../../races/drow.md), [drow half-elves](../../races/half-elf.md), and [Asmodeus tieflings](../../races/tiefling.md) can only be cast once per [long rest](https://bg3.wiki/wiki/Long_rest).
-- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight), the [Eversight Ring](https://bg3.wiki/wiki/Eversight_Ring) from [Act Two](https://bg3.wiki/wiki/Act_Two), [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar's_Spear_of_Evening) from Act Two, the [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) from Act Three, [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)), and [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness), allow ranged attacks into and out of this spell's area.
-- Ranged attacks made from the spell's area have [Advantage](../../core-rules/advantage.md) with the tag "Attacking from shadows", provided that the target does not have [Darkvision](../../features/passive/darkvision.md) or the attacker is outside its range. This effect is in spite of Darkvision not allowing attacks into or seeing in [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
+- The racial version of this spell granted to [drow](../../races/drow.md), [drow half-elves](../../races/half-elf.md), and [Asmodeus tieflings](../../races/tiefling.md) can only be cast once per [long rest](../../core-rules/resting.md).
+- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Devil's Sight](../../features/passive/devils-sight.md), the [Eversight Ring](../../equipment/rings/eversight-ring.md) from [Act Two](../../quests/acts/act-two.md), [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md) from Act Two, the [Steelwatcher Helmet](../../equipment/headwear/steelwatcher-helmet.md) from Act Three, [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)), and [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness), allow ranged attacks into and out of this spell's area.
+- Ranged attacks made from the spell's area have [Advantage](../../core-rules/advantage.md) with the tag "Attacking from shadows", provided that the target does not have [Darkvision](../../features/passive/darkvision.md) or the attacker is outside its range. This effect is in spite of Darkvision not allowing attacks into or seeing in [Darkness](../../core-rules/surfaces/darkness-cloud.md).
 - The incantation for Darkness is *"Umbra"*, Latin for "Shadow" or "Shade".

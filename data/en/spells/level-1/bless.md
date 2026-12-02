@@ -25,23 +25,23 @@ properties:
 
 # Bless
 
-**Bless** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily bolster themselves and their allies’ attacks and saving throws.
+**Bless** is a [level 1 enchantment spell](../spells.md). It allows spellcasters to temporarily bolster themselves and their allies’ attacks and saving throws.
 
 ## Description
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Targets: 3 non-hostile creatures
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -55,33 +55,33 @@ Spell flags
 
 ## Condition: Bless
 
-**[Bless](https://bg3.wiki/wiki/Bless_(condition))**
+**[Bless](../../conditions/bless-condition.md)**
 
 Duration: 10 turns
 
-- Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric) and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Cleric](../../classes/cleric.md) and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
+- Class level 2: [Paladin](../../classes/paladin.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 Granted by items:
 
-- [Staff of Arcane Blessing](https://bg3.wiki/wiki/Staff_of_Arcane_Blessing) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Staff of Arcane Blessing](../../equipment/weapons/staff-of-arcane-blessing.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Bless](https://bg3.wiki/wiki/Scroll_of_Bless) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Bless](https://bg3.wiki/wiki/Scroll_of_Bless) has been entirely removed from the game.
 
 ## Notes
 
-- A similar effect (without the visuals), [Sweet Stone Features](https://bg3.wiki/wiki/Sweet_Stone_Features) can be obtained permanently by purchasing a statue of the character from [Boney](https://bg3.wiki/wiki/Boney) in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
-- If a character wears [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) ring, they will also **Bless** any creature(s) they heal through *any* Healing action (including non-Spell actions and self-healing). Although this version of Bless only lasts for 2 turns, it does not require [Concentration](https://bg3.wiki/wiki/Concentration).
+- A similar effect (without the visuals), [Sweet Stone Features](../../conditions/sweet-stone-features.md) can be obtained permanently by purchasing a statue of the character from [Boney](../../creatures/boney.md) in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
+- If a character wears [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) ring, they will also **Bless** any creature(s) they heal through *any* Healing action (including non-Spell actions and self-healing). Although this version of Bless only lasts for 2 turns, it does not require [Concentration](../../core-rules/concentration.md).
 - The incantation for Bless is **Mactē Virtutē**, Latin for *"with great virtue"*.

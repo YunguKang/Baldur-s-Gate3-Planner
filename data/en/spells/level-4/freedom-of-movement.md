@@ -23,17 +23,17 @@ properties:
 
 # Freedom of Movement
 
-**Freedom of Movement** is a [level 4 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to imbue an ally with the ability to avoid some slowing effects.
+**Freedom of Movement** is a [level 4 abjuration spell](../spells.md). It allows spellcasters to imbue an ally with the ability to avoid some slowing effects.
 
 ## Description
 
-Snap an ally out of any [Stun](https://bg3.wiki/wiki/Stunned). [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) can't slow them down, and they can't be magically [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained).
+Snap an ally out of any [Stun](../../conditions/stunned.md). [Difficult Terrain](../../conditions/difficult-terrain.md) can't slow them down, and they can't be magically [Paralysed](../../conditions/paralysed.md) or [Restrained](../../conditions/restrained.md).
 
-If the target is restrained by non-magical means, it can spend 1.5 m (5 ft) of [Movement](https://bg3.wiki/wiki/Movement_Speed) to free itself.
+If the target is restrained by non-magical means, it can spend 1.5 m (5 ft) of [Movement](../../core-rules/resources.md) to free itself.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -52,25 +52,25 @@ Spell flags
 
 ## Condition: Freedom of Movement
 
-**[Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))**
+**[Freedom of Movement](../../conditions/freedom-of-movement-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.
-- The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) cannot be reduced by [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md), spells or magical effects.
+- The affected creature cannot be [Paralyzed](../../conditions/technical/paralyzed-status-group.md) or [Restrained](../../conditions/technical/restrained-status-group.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell), [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Coast or Grassland)
+- Class level 7: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell), [Tempest Domain](../../classes/subclasses/tempest-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Coast or Grassland)
 
 ## Notes
 
-- Freedom of Movement only ignores the additional movement cost of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain). Secondary effects of terrain (such as falling [Prone](https://bg3.wiki/wiki/Prone) on an [Ice](https://bg3.wiki/wiki/Ice) surface or taking [Lightning](https://bg3.wiki/wiki/Lightning) damage on an [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) surface) can still affect a party member who has Freedom of Movement.
-- If cast by a [Cleric](https://bg3.wiki/wiki/Cleric) or [Druid](https://bg3.wiki/wiki/Druid) who does not have Freedom of Movement as a Domain/Circle Spell, this spell must remain [Prepared](https://bg3.wiki/wiki/Spells#Prepared_Spells). Removing this spell from the caster's Prepared Spells list removes the buff from all party members whom the caster applied it to.
+- Freedom of Movement only ignores the additional movement cost of [Difficult Terrain](../../conditions/difficult-terrain.md). Secondary effects of terrain (such as falling [Prone](../../conditions/prone.md) on an [Ice](../../core-rules/surfaces/ice.md) surface or taking [Lightning](../../core-rules/damage-types/lightning.md) damage on an [Electrified Water](../../core-rules/surfaces/electrified-water.md) surface) can still affect a party member who has Freedom of Movement.
+- If cast by a [Cleric](../../classes/cleric.md) or [Druid](../../classes/druid.md) who does not have Freedom of Movement as a Domain/Circle Spell, this spell must remain [Prepared](../spells.md). Removing this spell from the caster's Prepared Spells list removes the buff from all party members whom the caster applied it to.
 
 ## Bugs
 
-- Despite the description, there is no differentiation between magical and non-magical sources of [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained) (all are removed/prevented), nor is there any function which allows an affected creature to spend 1.5 m (5 ft) of Movement to free itself from any effects.
-- Ineffective against [Maimed](https://bg3.wiki/wiki/Maimed).
+- Despite the description, there is no differentiation between magical and non-magical sources of [Paralysed](../../conditions/paralysed.md) or [Restrained](../../conditions/restrained.md) (all are removed/prevented), nor is there any function which allows an affected creature to spend 1.5 m (5 ft) of Movement to free itself from any effects.
+- Ineffective against [Maimed](../../conditions/maimed.md).

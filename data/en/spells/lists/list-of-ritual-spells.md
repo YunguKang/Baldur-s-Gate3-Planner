@@ -14,28 +14,28 @@ wiki_categories:
 
 # List of Ritual spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• [6th level](list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• [Paladin](list-of-paladin-spells.md)<br>• [Ranger](list-of-ranger-spells.md)<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• [Warlock](list-of-warlock-spells.md)<br>• [Wizard](list-of-wizard-spells.md)<br>• [Arcane Trickster](list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• Ritual spells<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• Ritual spells<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-A list of all [ritual spells](https://bg3.wiki/wiki/Ritual_spell).
+A list of all [ritual spells](../spells.md).
 
 ## Overview
 
-**Ritual spells** are [spells](https://bg3.wiki/wiki/Spells) that, when prepared, do not require a [spell slot](https://bg3.wiki/wiki/Spells#Spell_slots) to cast unless when cast in combat or in turn-based mode. They are usually utility spells.
+**Ritual spells** are [spells](../spells.md) that, when prepared, do not require a [spell slot](../spells.md) to cast unless when cast in combat or in turn-based mode. They are usually utility spells.
 
 ## List of ritual spells
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Disguise Self](../level-1/disguise-self.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Disguise Self: Femme Dragonborn](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dragonborn) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Disguise Self: Femme Drow](https://bg3.wiki/wiki/Disguise_Self:_Femme_Drow) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Disguise Self: Femme Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dwarf) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
@@ -68,22 +68,22 @@ A list of all [ritual spells](https://bg3.wiki/wiki/Ritual_spell).
 | [Disguise Self: Masc Strong Human](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Human) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Disguise Self: Masc Strong Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Tiefling) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Disguise Self: Masc Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Masc_Tiefling) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
-| [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Enhance Leap](../level-1/enhance-leap.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Feather Fall](../level-1/feather-fall.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
+| [Find Familiar](../level-1/find-familiar.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Find Familiar: Cat](https://bg3.wiki/wiki/Find_Familiar:_Cat) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Find Familiar: Cheeky Quasit](https://bg3.wiki/wiki/Find_Familiar:_Cheeky_Quasit) | 1 |  | - | - | 18 m (60 ft) | - | - |
+| [Find Familiar: Cheeky Quasit](../level-1/find-familiar-cheeky-quasit.md) | 1 |  | - | - | 18 m (60 ft) | - | - |
 | [Find Familiar: Crab](https://bg3.wiki/wiki/Find_Familiar:_Crab) | 1 |  | Action + Level 1 Spell Slot | Permanent | 18 m (60 ft) | - | - |
 | [Find Familiar: Frog](https://bg3.wiki/wiki/Find_Familiar:_Frog) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) | 1 |  | Action | - | 18 m (60 ft) | - | - |
+| [Find Familiar: Imp](../level-1/find-familiar-imp.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Find Familiar: Quasit](../level-1/find-familiar-quasit.md) | 1 |  | Action | - | 18 m (60 ft) | - | - |
 | [Find Familiar: Rat](https://bg3.wiki/wiki/Find_Familiar:_Rat) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Find Familiar: Scratch](https://bg3.wiki/wiki/Find_Familiar:_Scratch) | 1 |  | Action | - | 18 m (60 ft) | - | - |
+| [Find Familiar: Scratch](../level-1/find-familiar-scratch.md) | 1 |  | Action | - | 18 m (60 ft) | - | - |
 | [Find Familiar: Spider](https://bg3.wiki/wiki/Find_Familiar:_Spider) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) | 1 |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
-| [Longstrider](https://bg3.wiki/wiki/Longstrider) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
-| [Silence](https://bg3.wiki/wiki/Silence) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
-| [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Githyanki Psionics: Jump](../level-1/githyanki-psionics-jump.md) | 1 |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
+| [Longstrider](../level-1/longstrider.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Speak with Animals](../level-1/speak-with-animals.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Detect Thoughts](../level-2/detect-thoughts.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
+| [Silence](../level-2/silence.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
+| [Speak with Dead](../level-3/speak-with-dead.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 9 m (30 ft) | - | - |

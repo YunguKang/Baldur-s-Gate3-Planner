@@ -26,7 +26,7 @@ properties:
 
 # Firebolt?
 
-**Firebolt?** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It functions the same as the [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) cantrip, but has a 1/20 chance to cause a [Fireball](https://bg3.wiki/wiki/Fireball) explosion.
+**Firebolt?** is a [cantrip (Evocation)](../spells.md). It functions the same as the [Fire Bolt](fire-bolt.md) cantrip, but has a 1/20 chance to cause a [Fireball](../level-3/fireball.md) explosion.
 
 ## Description
 
@@ -34,10 +34,10 @@ Hurl a mote of fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10**: 1d10 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10**: 1d10 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -54,10 +54,10 @@ Spell flags
 
 Granted by items:
 
-- [Staff of a Mumbling Wizard](https://bg3.wiki/wiki/Staff_of_a_Mumbling_Wizard)
+- [Staff of a Mumbling Wizard](../../equipment/weapons/staff-of-a-mumbling-wizard.md)
 
 ## Notes
 
-- This spell used to have a 100% hit chance. However, this is no longer the case. Now it is a ranged spell attack that uses your normal [spell attack roll](https://bg3.wiki/wiki/Spells#Spell_attack_rolls).
-- This spell has a 5% chance of causing a [Fireball](https://bg3.wiki/wiki/Fireball) explosion to occur at the point of impact. Creatures make a Dexterity saving throw against the Fireball as per normal to halve the damage.
-- Unlike normal [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), this cantrip does not scale with your level and will always deal 1d10 damage.
+- This spell used to have a 100% hit chance. However, this is no longer the case. Now it is a ranged spell attack that uses your normal [spell attack roll](../spells.md).
+- This spell has a 5% chance of causing a [Fireball](../level-3/fireball.md) explosion to occur at the point of impact. Creatures make a Dexterity saving throw against the Fireball as per normal to halve the damage.
+- Unlike normal [Fire Bolt](fire-bolt.md), this cantrip does not scale with your level and will always deal 1d10 damage.

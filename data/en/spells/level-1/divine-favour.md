@@ -24,18 +24,18 @@ properties:
 
 # Divine Favour
 
-**Divine Favour** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to empower their [Weapons](https://bg3.wiki/wiki/Weapons) to deal extra Radiant damage.
+**Divine Favour** is a [level 1 evocation spell](../spells.md). It allows spellcasters to empower their [Weapons](../../equipment/weapons/weapons.md) to deal extra Radiant damage.
 
 ## Description
 
-Your prayer empowers you with divine radiance. Your weapons deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Your prayer empowers you with divine radiance. Your weapons deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -57,16 +57,16 @@ Spell flags
 
 Duration: 3 turns
 
-- Your weapons deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Your weapons deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
+- Class level 2: [Paladin](../../classes/paladin.md)
 
 ## Notes
 
-- This spell pairs well and early in the game with [Luminous Armour](https://bg3.wiki/wiki/Luminous_Armour) to inflict the [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) debuff to lower enemy attack rolls. As this is a [condition](https://bg3.wiki/wiki/Condition) it can in turn also trigger the [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour) to further debuff enemies by lowering their physical [Saving throws](https://bg3.wiki/wiki/Saving_throws).
+- This spell pairs well and early in the game with [Luminous Armour](../../equipment/armour/luminous-armour.md) to inflict the [Radiating Orb](../../conditions/radiating-orb.md) debuff to lower enemy attack rolls. As this is a [condition](../../core-rules/conditions.md) it can in turn also trigger the [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md) to further debuff enemies by lowering their physical [Saving throws](../../core-rules/saving-throws.md).
 - Unlike in *Dungeons & Dragons* 5th Edition, unarmed attacks in *Baldur's Gate 3* are not counted as "weapon attacks" and do not benefit from Divine Favour.

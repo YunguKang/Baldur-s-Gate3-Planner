@@ -28,20 +28,20 @@ properties:
 
 # Hellfire Orb
 
-**Hellfire Orb** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to unleash a streak of fire from their hands that ignites into a large explosion at a chosen point within range. It cannot be learned by party members.
+**Hellfire Orb** is a [level 6 evocation spell](../spells.md). It allows spellcasters to unleash a streak of fire from their hands that ignites into a large explosion at a chosen point within range. It cannot be learned by party members.
 
 ## Description
 
 Hurl an exploding ball of hellfire that damages all nearby creatures and objects.
 
-Hellfire ignores [resistance](https://bg3.wiki/wiki/Resistance) and [immunity](https://bg3.wiki/wiki/Damage_types#Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hellfire ignores [resistance](../../core-rules/resistances.md) and [immunity](https://bg3.wiki/wiki/Damage_types#Immunity) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 20~120**: 20d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 20~120**: 20d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
   - Recharge: Per combat

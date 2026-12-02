@@ -28,23 +28,23 @@ properties:
 
 # Hellflame Cleave
 
-**Hellflame Cleave** is a [cantrip](https://bg3.wiki/wiki/Spells). It is a unique attack granted by the [Hellfire Greataxe](https://bg3.wiki/wiki/Hellfire_Greataxe) which cleaves through an area, covering it with deadly hellfire.
+**Hellflame Cleave** is a [cantrip](../spells.md). It is a unique attack granted by the [Hellfire Greataxe](../../equipment/weapons/hellfire-greataxe.md) which cleaves through an area, covering it with deadly hellfire.
 
 ## Description
 
 Spew hellish flames and strike your foes.
 
-Hellfire ignores [resistance](https://bg3.wiki/wiki/Resistance) and [immunity](https://bg3.wiki/wiki/Damage_types#Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hellfire ignores [resistance](../../core-rules/resistances.md) and [immunity](https://bg3.wiki/wiki/Damage_types#Immunity) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 3 m (10 ft) Cone
   - Creates Area: Hellfire
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -58,40 +58,40 @@ Spell flags
 
 ## Condition: Roiling Hellfire
 
-**[Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire)**
+**[Roiling Hellfire](../../conditions/roiling-hellfire.md)**
 
 Duration: 1 turn
 
-- Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Area: Hellfire
 
-**[Hellfire](https://bg3.wiki/wiki/Hellfire)**Duration: 2 turnsAoE: 3 m (10 ft) Cone Deals 6d6 Fire damage per turn that ignores [Resistances](https://bg3.wiki/wiki/Resistant) and [Immunities](https://bg3.wiki/wiki/Immune). Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Roiling Hellfire **[Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Hellfire](../../core-rules/surfaces/hellfire.md)**Duration: 2 turnsAoE: 3 m (10 ft) Cone Deals 6d6 Fire damage per turn that ignores [Resistances](../../core-rules/resistances.md) and [Immunities](../../core-rules/resistances.md). Type: [Surface](../../core-rules/areas.md) Condition: Roiling Hellfire **[Roiling Hellfire](../../conditions/roiling-hellfire.md)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by items:
 
-- [Hellfire Greataxe](https://bg3.wiki/wiki/Hellfire_Greataxe)
+- [Hellfire Greataxe](../../equipment/weapons/hellfire-greataxe.md)
 
 ## Notes
 
-- This weapon action does not count as an attack for the purposes of [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and requires a full [Action](https://bg3.wiki/wiki/Resources#Action) to use.
+- This weapon action does not count as an attack for the purposes of [Extra Attack](../../features/passive/extra-attack.md) and requires a full [Action](../../core-rules/resources.md) to use.
 - Instead, this is actually classified as a cantrip which results in some unexpected interactions.
-  - It can be [Counterspelled](https://bg3.wiki/wiki/Counterspell).
-  - A [sorcerer](https://bg3.wiki/wiki/Sorcerer) can apply [Metamagic](https://bg3.wiki/wiki/Metamagic) to it. The applicable options are [Careful Spell](https://bg3.wiki/wiki/Metamagic:_Careful_Spell), [Extended Spell](https://bg3.wiki/wiki/Metamagic:_Extended_Spell), [Heightened Spell](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell), [Subtle Spell](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell), and perhaps most importantly, [Quickened Spell](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell).
-  - It benefits from spell and cantrip specific damage bonuses like [Elemental Affinity: Damage](https://bg3.wiki/wiki/Elemental_Affinity:_Damage) and [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation).
-  - It activates [Eldritch Knight's](https://bg3.wiki/wiki/Eldritch_Knight) [War Magic](https://bg3.wiki/wiki/War_Magic).
-  - It can still be cast while [Silenced](https://bg3.wiki/wiki/Silenced).
-  - It cannot be cast while [Raging](https://bg3.wiki/wiki/Rage).
-- The Roiling Hellfire condition is applied by both the weapon action itself and the [Hellfire](https://bg3.wiki/wiki/Hellfire) surface it creates. Even if a target saves against the attack, it will still be inflicted with Roiling Hellfire cause by the surface.
+  - It can be [Counterspelled](../level-3/counterspell.md).
+  - A [sorcerer](../../classes/sorcerer.md) can apply [Metamagic](../../features/other/metamagic.md) to it. The applicable options are [Careful Spell](../../features/passive/metamagic-careful-spell.md), [Extended Spell](../../features/passive/metamagic-extended-spell.md), [Heightened Spell](../../features/passive/metamagic-heightened-spell.md), [Subtle Spell](../../features/passive/metamagic-subtle-spell.md), and perhaps most importantly, [Quickened Spell](../../features/passive/metamagic-quickened-spell.md).
+  - It benefits from spell and cantrip specific damage bonuses like [Elemental Affinity: Damage](../../features/passive/elemental-affinity-damage.md) and [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md).
+  - It activates [Eldritch Knight's](../../classes/subclasses/eldritch-knight.md) [War Magic](../../features/passive/war-magic.md).
+  - It can still be cast while [Silenced](../../conditions/silenced.md).
+  - It cannot be cast while [Raging](../../features/actions/rage.md).
+- The Roiling Hellfire condition is applied by both the weapon action itself and the [Hellfire](../../core-rules/surfaces/hellfire.md) surface it creates. Even if a target saves against the attack, it will still be inflicted with Roiling Hellfire cause by the surface.
 
 ## Bugs
 
 - Despite the tooltip saying that Hellfire ignores resistances and immunities, it does not.
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
-  - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)
-  - [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)
-  - [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-  - [Prepare](https://bg3.wiki/wiki/Prepare)
-  - [Wrath](https://bg3.wiki/wiki/Wrath)
+  - [Arcane Synergy](../../conditions/arcane-synergy.md)
+  - [Great Weapon Master: All In](../../features/passive/great-weapon-master-all-in.md)
+  - [Hunter's Mark](../level-1/hunters-mark.md)
+  - [Prepare](../../features/actions/prepare.md)
+  - [Wrath](../../conditions/wrath.md)

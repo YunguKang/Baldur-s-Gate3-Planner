@@ -25,21 +25,21 @@ properties:
 
 # Shar's Aegis
 
-**Shar's Aegis** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to surround themselves with [Shar's](https://bg3.wiki/wiki/Shar) protection and gain a bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class), reduce incoming damage and apply [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to all attackers.*[See: Bugs]*
+**Shar's Aegis** is a [level 1 abjuration spell](../spells.md). It allows spellcasters to surround themselves with [Shar's](../../creatures/shar.md) protection and gain a bonus to their [Armour Class](../../core-rules/armour-class.md), reduce incoming damage and apply [Necrotic](../../core-rules/damage-types/necrotic.md) damage to all attackers.*[See: Bugs]*
 
 ## Description
 
-Encase yourself with a shimmering field of magic that increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Encase yourself with a shimmering field of magic that increases your [Armour Class](../../core-rules/armour-class.md) by 2.
 
 Spell ends if the armour is unequipped.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -57,27 +57,27 @@ Spell flags
 
 ## Condition: Shield of Faith
 
-**[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition))**
+**[Shield of Faith](../../conditions/shield-of-faith-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Receives +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- Receives +2 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## Condition: Sharran Retribution
 
 **[Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition)) reduces all damage by 2 and deals 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage back at the attacker.
+- [Shield of Faith](../../conditions/shield-of-faith-condition.md) reduces all damage by 2 and deals 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage back at the attacker.
 
 ## How to learn
 
 Granted by items:
 
-- [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Dark Justiciar Half-Plate (Rare)](../../equipment/armour/dark-justiciar-half-plate-rare.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Dark Justiciar Half-Plate (Very Rare)](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Bugs
 
-- This spell always applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)), regardless of which Dark Justiciar Half-Plate variant is used to cast it, despite this condition only being listed on the [very rare variant](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)) under [Shar's Protection](https://bg3.wiki/wiki/Shar%27s_Protection). However, when applied through the [rare variant](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)), the condition only reduces damage and has no damaging effect.
+- This spell always applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)), regardless of which Dark Justiciar Half-Plate variant is used to cast it, despite this condition only being listed on the [very rare variant](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) under [Shar's Protection](../../features/passive/shars-protection.md). However, when applied through the [rare variant](../../equipment/armour/dark-justiciar-half-plate-rare.md), the condition only reduces damage and has no damaging effect.

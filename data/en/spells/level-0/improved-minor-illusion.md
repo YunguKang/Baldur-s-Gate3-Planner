@@ -23,15 +23,15 @@ properties:
 
 # Improved Minor Illusion
 
-**Improved Minor Illusion** is a [cantrip (Illusion)](https://bg3.wiki/wiki/Spells). It is an upgraded version of [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) available to [Illusion School](https://bg3.wiki/wiki/Illusion_School) wizards which only costs a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+**Improved Minor Illusion** is a [cantrip (Illusion)](../spells.md). It is an upgraded version of [Minor Illusion](minor-illusion.md) available to [Illusion School](../../classes/subclasses/illusion-school.md) wizards which only costs a [Bonus Action](../../core-rules/resources.md).
 
 ## Description
 
-You can cast [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) as a bonus action.
+You can cast [Minor Illusion](minor-illusion.md) as a bonus action.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -46,7 +46,7 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Creature: Cat (Minor Illusion)
 
-| [STR](https://bg3.wiki/wiki/Strength) **0** (-5) | [DEX](https://bg3.wiki/wiki/Dexterity) **0** (-5) | [CON](https://bg3.wiki/wiki/Constitution) **0** (-5) | [INT](https://bg3.wiki/wiki/Intelligence) **0** (-5) | [WIS](https://bg3.wiki/wiki/Wisdom) **0** (-5) | [CHA](https://bg3.wiki/wiki/Charisma) **0** (-5) |
+| [STR](../../core-rules/abilities/strength.md) **0** (-5) | [DEX](../../core-rules/abilities/dexterity.md) **0** (-5) | [CON](../../core-rules/abilities/constitution.md) **0** (-5) | [INT](../../core-rules/abilities/intelligence.md) **0** (-5) | [WIS](../../core-rules/abilities/wisdom.md) **0** (-5) | [CHA](../../core-rules/abilities/charisma.md) **0** (-5) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 20 turns | 20 turns | 20 turns |
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
@@ -57,10 +57,10 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 Classes:
 
-- Class level 2: [Illusion School](https://bg3.wiki/wiki/Illusion_School)
+- Class level 2: [Illusion School](../../classes/subclasses/illusion-school.md)
 
 ## Notes
 
-- The summoned illusion lasts 20 rounds instead of 10 like the normal [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion).
+- The summoned illusion lasts 20 rounds instead of 10 like the normal [Minor Illusion](minor-illusion.md).
 - The caster can remain hidden while casting this spell.
-- This spell can be cast while [Silenced](https://bg3.wiki/wiki/Silenced).
+- This spell can be cast while [Silenced](../../conditions/silenced.md).

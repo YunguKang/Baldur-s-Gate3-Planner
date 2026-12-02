@@ -24,20 +24,20 @@ properties:
 
 # Wall of Stone
 
-**Wall of Stone** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to create a solid stone barrier.
+**Wall of Stone** is a [level 5 evocation spell](../spells.md). It allows spellcasters to create a solid stone barrier.
 
 ## Description
 
 Raise a wall of non-magical, solid stone.
 
-The wall can be created between any two points within range as long as there is a clear path between them. It is made up of Stone Pillars with 30 HP each, immune to [Psychic](https://bg3.wiki/wiki/Psychic) and vulnerable to [Force](https://bg3.wiki/wiki/Force) and [Thunder](https://bg3.wiki/wiki/Thunder) damage. Pillars block movement and line of sight.
+The wall can be created between any two points within range as long as there is a clear path between them. It is made up of Stone Pillars with 30 HP each, immune to [Psychic](../../core-rules/damage-types/psychic.md) and vulnerable to [Force](../../core-rules/damage-types/force.md) and [Thunder](../../core-rules/damage-types/thunder.md) damage. Pillars block movement and line of sight.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -57,9 +57,9 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Desert or Mountain)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 9: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Desert or Mountain)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Wall of Stone](https://bg3.wiki/wiki/Scroll_of_Wall_of_Stone) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Stone](https://bg3.wiki/wiki/Scroll_of_Wall_of_Stone) to their spellbooks.

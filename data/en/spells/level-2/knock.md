@@ -22,7 +22,7 @@ properties:
 
 # Knock
 
-**Knock** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to unlock non-magical locks.
+**Knock** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to unlock non-magical locks.
 
 ## Description
 
@@ -30,7 +30,7 @@ Unlock an object that is held shut by a mundane lock.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -51,16 +51,16 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by items:
 
-- [Knock Knuckle Gloves](https://bg3.wiki/wiki/Knock_Knuckle_Gloves) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Knock Knuckle Gloves](https://bg3.wiki/wiki/Knock_Knuckle_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Knock](https://bg3.wiki/wiki/Scroll_of_Knock) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Knock](https://bg3.wiki/wiki/Scroll_of_Knock) to their spellbooks.
 
 ## Notes
 

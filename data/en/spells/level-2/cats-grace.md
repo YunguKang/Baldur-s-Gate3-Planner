@@ -24,22 +24,22 @@ properties:
 
 # Cat's Grace
 
-**Cat's Grace** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to bestow upon a creature the finesse of a cat. Affected creatures gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [falling damage](https://bg3.wiki/wiki/Falling_damage).
+**Cat's Grace** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to bestow upon a creature the finesse of a cat. Affected creatures gain [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Checks](../../core-rules/abilities.md) and [Resistance](../../core-rules/damage.md) to [falling damage](../../core-rules/falling-damage.md).
 
 ## Description
 
-Creature gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check) and only takes half damage from falling.
+Creature gains [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Checks](../../core-rules/abilities.md) and only takes half damage from falling.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -53,13 +53,13 @@ Spell flags
 
 ## Condition: Cat's Grace
 
-**[Cat's Grace](https://bg3.wiki/wiki/Cat%27s_Grace_(condition))**
+**[Cat's Grace](../../conditions/cats-grace-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Checks](../../core-rules/abilities.md).
 - Only takes half damage from falling.
 
 ## How to learn
 
-This spell is a variation of:<br>[Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability)
+This spell is a variation of:<br>[Enhance Ability](enhance-ability.md)

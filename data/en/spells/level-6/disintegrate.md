@@ -27,18 +27,18 @@ properties:
 
 # Disintegrate
 
-**Disintegrate** is a [level 6 transmutation spell](https://bg3.wiki/wiki/Spells). It allows casters to deal devastating [Force](https://bg3.wiki/wiki/Force) damage to a single target, possibly destroying it completely.
+**Disintegrate** is a [level 6 transmutation spell](../spells.md). It allows casters to deal devastating [Force](../../core-rules/damage-types/force.md) damage to a single target, possibly destroying it completely.
 
 ## Description
 
-If the target fails a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
+If the target fails a Dexterity [Saving Throw](../../core-rules/saving-throws.md), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 50~100**: 10d6 + 40 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 50~100**: 10d6 + 40 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Damage is negated.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Damage is negated.)
   - Range: 9 m (30 ft)
 
 ## At higher levels
@@ -59,14 +59,14 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Disintegrate](https://bg3.wiki/wiki/Scroll_of_Disintegrate) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Disintegrate](https://bg3.wiki/wiki/Scroll_of_Disintegrate) to their spellbooks.
 
 ## Notes
 
 - Despite possible implications in the description, disintegrated targets can still be looted.
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) does not disintegrate when reduced to 0 hit points from this spell.
-- Damage can be guaranteed by first applying a condition that stuns or makes the target unconcious, such as [Stunned](https://bg3.wiki/wiki/Stunned) or [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)).
+- [The Netherbrain](../../creatures/the-netherbrain.md) does not disintegrate when reduced to 0 hit points from this spell.
+- Damage can be guaranteed by first applying a condition that stuns or makes the target unconcious, such as [Stunned](../../conditions/stunned.md) or [Hold Person](../../conditions/hold-person-condition.md).

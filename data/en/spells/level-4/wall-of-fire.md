@@ -31,25 +31,25 @@ properties:
 
 # Wall of Fire
 
-**Wall of Fire** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to create a long, fiery barrier, damaging anything in the area.
+**Wall of Fire** is a [level 4 evocation spell](../spells.md). It allows spellcasters to create a long, fiery barrier, damaging anything in the area.
 
 ## Description
 
-Create a blazing wall of fire, [Burning](https://bg3.wiki/wiki/Burning) anyone who dares stand too close. Deals [Fire](https://bg3.wiki/wiki/Fire) to anything that moves into or ends its turn in the area.
+Create a blazing wall of fire, [Burning](../../conditions/burning.md) anyone who dares stand too close. Deals [Fire](../../core-rules/damage-types/fire.md) to anything that moves into or ends its turn in the area.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5~40**: 5d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
+- **Damage: 5~40**: 5d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Creates Area: Wall of Fire
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell slot level above 4th.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Fire](../../core-rules/damage-types/fire.md) damage for each spell slot level above 4th.
 
 ## Technical details
 
@@ -63,22 +63,22 @@ Spell flags
 
 ## Area: Wall of Fire
 
-**[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area))**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Wall of Fire **[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(condition))**[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • A blazing wall of fire that deals 5d8 [Fire](https://bg3.wiki/wiki/Fire) to anyone within 3 m (10 ft). Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: Whilst on surface • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area))**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Fire **[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • A blazing wall of fire that deals 5d8 [Fire](../../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft). Condition: Burning **[Burning](../../conditions/burning.md)**Duration: Whilst on surface • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), [The Fiend](https://bg3.wiki/wiki/The_Fiend), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Desert)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 7: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), [The Fiend](../../classes/subclasses/the-fiend.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Desert)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Wall of Fire](https://bg3.wiki/wiki/Scroll_of_Wall_of_Fire) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Fire](https://bg3.wiki/wiki/Scroll_of_Wall_of_Fire) to their spellbooks.
 
 ## Notes
 
@@ -90,5 +90,5 @@ Other ways to learn:
 
 - The spell save DC for damage received when ending a turn inside the wall is fixed at 10.
 - The upcast description does not reference fire damage, and merely states the spell deals "an additional 1d8 per level."
-- Concentration is not broken when the wall duration ends after 10 turns, creating a permanent source of Concentration for [Strange Conduit Ring](https://bg3.wiki/wiki/Strange_Conduit_Ring).
+- Concentration is not broken when the wall duration ends after 10 turns, creating a permanent source of Concentration for [Strange Conduit Ring](../../equipment/rings/strange-conduit-ring.md).
 - Wall of Fire actually damages creatures within 2 m (7 ft).

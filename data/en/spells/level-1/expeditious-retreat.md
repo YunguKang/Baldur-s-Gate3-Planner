@@ -25,7 +25,7 @@ properties:
 
 # Expeditious Retreat
 
-**Expeditious Retreat** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to move more swiftly.
+**Expeditious Retreat** is a [level 1 transmutation spell](../spells.md). It allows spellcasters to move more swiftly.
 
 ## Description
 
@@ -33,10 +33,10 @@ Gain [Dash](https://bg3.wiki/wiki/Dash_(condition)) immediately and as a bonus a
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,29 +60,29 @@ Spell flags
 
 **[Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Dash](https://bg3.wiki/wiki/Dash) available as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action).
+- [Dash](../../features/actions/dash.md) available as a [Bonus Action](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Expeditious Retreat](https://bg3.wiki/wiki/Scroll_of_Expeditious_Retreat) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Expeditious Retreat](https://bg3.wiki/wiki/Scroll_of_Expeditious_Retreat) to their spellbooks.
 
 ## Bugs
 
 - Expeditious Retreat lacks the second-level of Dash-stacking functionality found on other Dash abilities.
-- Despite applying [Dash](https://bg3.wiki/wiki/Dash_(condition)) immediately, casting Expeditious Retreat will not trigger passives found on [Linebreaker Boots](https://bg3.wiki/wiki/Linebreaker_Boots), [The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet), [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers), [Springstep Boots](https://bg3.wiki/wiki/Springstep_Boots), and [Boots of Arcane Bolstering](https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering). These passives are only triggered by actions with a specific `SpellCategory`.
+- Despite applying [Dash](https://bg3.wiki/wiki/Dash_(condition)) immediately, casting Expeditious Retreat will not trigger passives found on [Linebreaker Boots](../../equipment/footwear/linebreaker-boots.md), [The Speedy Lightfeet](../../equipment/footwear/the-speedy-lightfeet.md), [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers), [Springstep Boots](../../equipment/footwear/springstep-boots.md), and [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md). These passives are only triggered by actions with a specific `SpellCategory`.
   - The subsequently granted [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) correctly triggers these passives.

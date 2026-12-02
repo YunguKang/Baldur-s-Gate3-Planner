@@ -24,19 +24,19 @@ properties:
 
 # Counterspell
 
-**Counterspell** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to interrupt another caster's spellcasting, causing it to fail and have no effect.
+**Counterspell** is a [level 3 abjuration spell](../spells.md). It allows spellcasters to interrupt another caster's spellcasting, causing it to fail and have no effect.
 
 ## Description
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[See: Bugs]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../../core-rules/abilities.md) using your spellcasting ability*[See: Bugs]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Reaction](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 
 ## At higher levels
 
@@ -56,7 +56,7 @@ Spell flags
 
 Counterspell (Reaction + Level 3 Spell Slot)
 
-Stop a spell from being cast. If it is higher level than the [spell slot](https://bg3.wiki/wiki/Spell_slot) used to Counterspell, you must roll to prevent it.
+Stop a spell from being cast. If it is higher level than the [spell slot](../spells.md) used to Counterspell, you must roll to prevent it.
 
 - Ask
 - UID `Interrupt_Counterspell`
@@ -65,27 +65,27 @@ Stop a spell from being cast. If it is higher level than the [spell slot](https:
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Staff of Interruption](https://bg3.wiki/wiki/Staff_of_Interruption) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Staff of Interruption](../../equipment/weapons/staff-of-interruption.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Counterspell](https://bg3.wiki/wiki/Scroll_of_Counterspell) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Counterspell](https://bg3.wiki/wiki/Scroll_of_Counterspell) is unobtainable without third party tools.
 
 ## Notes
 
-- Even a failed Counterspell feeds an [Abjuration School](https://bg3.wiki/wiki/Abjuration_School) Wizard's [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward).
+- Even a failed Counterspell feeds an [Abjuration School](../../classes/subclasses/abjuration-school.md) Wizard's [Arcane Ward](../../features/passive/arcane-ward.md).
 - When a scroll is successfully counterspelled, the scroll is not consumed.
 - Counterspell cannot be counterspelled
 
 ## Bugs
 
-- When attempting to Counterspell a spell of higher level, the Counterspell caster's [Intelligence](https://bg3.wiki/wiki/Intelligence) modifier is used, instead of their spellcasting ability modifier as the tooltip states.[1]
+- When attempting to Counterspell a spell of higher level, the Counterspell caster's [Intelligence](../../core-rules/abilities/intelligence.md) modifier is used, instead of their spellcasting ability modifier as the tooltip states.[1]
 - Arcane Ward can only be fed up to 3 charges, regardless of spell level used, due to how an additional hidden Counterspell is cast based on success or failure.
 
 ## References

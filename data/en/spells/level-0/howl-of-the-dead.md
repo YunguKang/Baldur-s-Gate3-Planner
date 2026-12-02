@@ -25,19 +25,19 @@ properties:
 
 # Howl of the Dead
 
-**Howl of the Dead** is a [cantrip](https://bg3.wiki/wiki/Spells). It afflicts all nearby creatures with the [Numbed](https://bg3.wiki/wiki/Numbed) condition and can be cast while wearing [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace).
+**Howl of the Dead** is a [cantrip](../spells.md). It afflicts all nearby creatures with the [Numbed](../../conditions/numbed.md) condition and can be cast while wearing [Reaper's Embrace](../../equipment/armour/reapers-embrace.md).
 
 ## Description
 
-Let out a bone-chilling howl that [Numbs](https://bg3.wiki/wiki/Numbed) all nearby creatures.
+Let out a bone-chilling howl that [Numbs](../../conditions/numbed.md) all nearby creatures.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - AoE: 3 m (10 ft) Radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,20 +51,20 @@ Spell flags
 
 ## Condition: Numbed
 
-**[Numbed](https://bg3.wiki/wiki/Numbed)**
+**[Numbed](../../conditions/numbed.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against the affected entity.
-- Removed by [Help](https://bg3.wiki/wiki/Help), or when hit by the spellcaster.
+- [Movement Speed](../../core-rules/resources.md) halved. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the affected entity.
+- Removed by [Help](../../features/actions/help.md), or when hit by the spellcaster.
 
 ## How to learn
 
 Granted by items:
 
-- [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace)
+- [Reaper's Embrace](../../equipment/armour/reapers-embrace.md)
 
 ## Notes
 

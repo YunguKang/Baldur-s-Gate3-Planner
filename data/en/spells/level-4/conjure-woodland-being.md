@@ -25,15 +25,15 @@ properties:
 
 # Conjure Woodland Being
 
-**Conjure Woodland Being** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It summons a [Dryad](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)) to fight alongside the caster.
+**Conjure Woodland Being** is a [level 4 conjuration spell](../spells.md). It summons a [Dryad](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)) to fight alongside the caster.
 
 ## Description
 
-Conjure a [dryad](https://bg3.wiki/wiki/Dryad) to fight alongside you. She can use [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step), [Entangle](https://bg3.wiki/wiki/Entangle) enemies, and [Summon](https://bg3.wiki/wiki/Fallen_Lover) a wood woad.
+Conjure a [dryad](../../creatures/dryad.md) to fight alongside you. She can use [Nature's Step](https://bg3.wiki/wiki/Nature's_Step), [Entangle](../level-1/entangle.md) enemies, and [Summon](https://bg3.wiki/wiki/Fallen_Lover) a wood woad.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -52,27 +52,27 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Creature: Dryad (Conjure Woodland Being)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **11** | [INT](https://bg3.wiki/wiki/Intelligence) **14** (+2) | [WIS](https://bg3.wiki/wiki/Wisdom) **15** (+2) | [CHA](https://bg3.wiki/wiki/Charisma) **18** (+4) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **11** | [INT](../../core-rules/abilities/intelligence.md) **14** (+2) | [WIS](../../core-rules/abilities/wisdom.md) **15** (+2) | [CHA](../../core-rules/abilities/charisma.md) **18** (+4) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 22 | 22 | 22 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 
-- **[Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)**: Your [staff](https://bg3.wiki/wiki/Quarterstaff) or [club](https://bg3.wiki/wiki/Club) becomes magical: it deals 4d8[Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Ability_Score_Modifier) for [Attack rolls](https://bg3.wiki/wiki/Attack_roll).
+- **[Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)**: Your [staff](../../equipment/weapons/quarterstaff.md) or [club](../../equipment/weapons/club.md) becomes magical: it deals 4d8[Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../../core-rules/abilities.md) for [Attack rolls](../../core-rules/attacks.md).
 
 - **[Entangle](https://bg3.wiki/wiki/Entangle_(Dryad)) (Action)**: Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled_(Condition)) them.
 
-- **[Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)**: Summon a [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) bound to your tree to fight alongside you. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)**: Summon a [Wood Woad](../../creatures/wood-woad.md) bound to your tree to fight alongside you. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Spike Growth](https://bg3.wiki/wiki/Spike_Growth) (Action)**: Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage for every 1.5 m (5 ft) it moves. The spikes are [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), halving a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- **[Spike Growth](../level-2/spike-growth.md) (Action)**: Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) damage for every 1.5 m (5 ft) it moves. The spikes are [Difficult Terrain](../../conditions/difficult-terrain.md), halving a creature's [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 7: [Druid](../../classes/druid.md)
 
 ## Notes
 
-- A [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) summoned by the Dryad remains intact and under player control if the Dryad is killed.
-- Each caster can only have one active instance of this spell, and each Dryad can only have one actively summoned [Wood Woad](https://bg3.wiki/wiki/Wood_Woad); casting it again despawns the previous one.
+- A [Wood Woad](../../creatures/wood-woad.md) summoned by the Dryad remains intact and under player control if the Dryad is killed.
+- Each caster can only have one active instance of this spell, and each Dryad can only have one actively summoned [Wood Woad](../../creatures/wood-woad.md); casting it again despawns the previous one.

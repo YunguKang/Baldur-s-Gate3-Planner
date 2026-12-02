@@ -24,23 +24,23 @@ properties:
 
 # Tyr's Protection
 
-> See also: [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith)
+> See also: [Shield of Faith](shield-of-faith.md)
 
-**Tyr's Protection** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to surround themselves or an ally with divine protection and gain a bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+**Tyr's Protection** is a [level 1 abjuration spell](../spells.md). This spell allows spellcasters to surround themselves or an ally with divine protection and gain a bonus to their [Armour Class](../../core-rules/armour-class.md).
 
 ## Description
 
-Protect a creature from attacks: increases its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Protect a creature from attacks: increases its [Armour Class](../../core-rules/armour-class.md) by 2.
 
 Spell ends when the Sword of Justice is unequipped.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -58,14 +58,14 @@ Spell flags
 
 ## Condition: Shield of Faith
 
-**[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition))**
+**[Shield of Faith](../../conditions/shield-of-faith-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Receives +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- Receives +2 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Sword of Justice](https://bg3.wiki/wiki/Sword_of_Justice) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Sword of Justice](../../equipment/weapons/sword-of-justice.md) (Recharge: [Short rest](../../core-rules/resting.md))

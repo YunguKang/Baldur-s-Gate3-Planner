@@ -25,20 +25,20 @@ properties:
 
 # True Strike
 
-**True Strike** is a [cantrip (Divination)](https://bg3.wiki/wiki/Spells). It gives the caster Advantage on their next Attack Roll against the target.
+**True Strike** is a [cantrip (Divination)](../spells.md). It gives the caster Advantage on their next Attack Roll against the target.
 
 ## Description
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Gain [Advantage](../../core-rules/advantage.md) on your next [Attack Roll](../../core-rules/attacks.md).
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -52,44 +52,44 @@ Spell flags
 
 ## Condition: True Strike
 
-**[True Strike](https://bg3.wiki/wiki/True_Strike_(condition))**
+**[True Strike](../../conditions/true-strike-condition.md)**
 
 Duration: 2 turns
 
-- The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer), [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster), and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md), [Arcane Trickster](../../classes/subclasses/arcane-trickster.md), and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Mage Breaker](https://bg3.wiki/wiki/Mage_Breaker) (Ranger class feature)
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- [Mage Breaker](../../features/passive/mage-breaker.md) (Ranger class feature)
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
 - The description of True Strike is among the more confusingly worded, and thus prone to being misunderstood. Specifically:
-  - Only the caster of this spell gains [Advantage](https://bg3.wiki/wiki/Advantage) on their next attack against the affected target, not their allies.
+  - Only the caster of this spell gains [Advantage](../../core-rules/advantage.md) on their next attack against the affected target, not their allies.
   - Only the first attack roll following the application of the condition gains Advantage. The condition is removed immediately afterward, regardless of the result.
   - The duration is 2 turns, but includes the turn on which the condition is applied. This is true of many spells, but is especially important here.
-- True Strike is rarely considered worth using due to its opportunity cost: a full [Action](https://bg3.wiki/wiki/Resources#Action) must be spent on it to improve the chances of hitting once. Attacking twice is often more effective.
+- True Strike is rarely considered worth using due to its opportunity cost: a full [Action](../../core-rules/resources.md) must be spent on it to improve the chances of hitting once. Attacking twice is often more effective.
   - At 50% hit chance, for example, True Strike brings that single attack up to 75%, while two normal attacks give a 50% chance to hit one and a 25% chance to hit *both*. If an enemy is eliminated on the first attack, the character can use their next turn action for something else.
 - *However*, True Strike is not considered "aggressive", so the caster could cast it just before combat to gain its benefits without having to spend an action mid-fight, thus eliminating the opportunity cost.
-- Another niche use case exists for an [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) making a [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)). If no allies can flank for a sneak attack *and* there is no other way to gain advantage for an attack roll (such as [Cunning Action: Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide)), spending the action on True Strike to enable an offhand sneak attack could be considered efficient.
-- True Strike can also be used when a [Concentration](https://bg3.wiki/wiki/Concentration) spell is needed, such as to activate [Vital Conduit](https://bg3.wiki/wiki/Vital_Conduit), [Concentrated Blast](https://bg3.wiki/wiki/Concentrated_Blast), or just to bait attacks from enemies looking to break the player's spell concentration.
+- Another niche use case exists for an [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) making a [Sneak Attack](../../features/actions/sneak-attack-melee.md). If no allies can flank for a sneak attack *and* there is no other way to gain advantage for an attack roll (such as [Cunning Action: Hide](../../features/actions/cunning-action-hide.md)), spending the action on True Strike to enable an offhand sneak attack could be considered efficient.
+- True Strike can also be used when a [Concentration](../../core-rules/concentration.md) spell is needed, such as to activate [Vital Conduit](../../features/passive/vital-conduit.md), [Concentrated Blast](../../features/illithid-powers/concentrated-blast.md), or just to bait attacks from enemies looking to break the player's spell concentration.
 
 ## Bugs
 
-- Though not displayed in its description, True Strike can be cast while [Silenced](https://bg3.wiki/wiki/Silenced).
+- Though not displayed in its description, True Strike can be cast while [Silenced](../../conditions/silenced.md).

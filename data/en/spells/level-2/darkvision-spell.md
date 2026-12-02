@@ -23,11 +23,11 @@ properties:
 
 # Darkvision (spell)
 
-> For the passive feature inherent to races and monsters, see [Darkvision](https://bg3.wiki/wiki/Darkvision).
+> For the passive feature inherent to races and monsters, see [Darkvision](../../features/passive/darkvision.md).
 
-> For the [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) Monk ability, see [Shadow Arts: Darkvision](https://bg3.wiki/wiki/Shadow_Arts:_Darkvision).
+> For the [Way of Shadow](../../classes/subclasses/way-of-shadow.md) Monk ability, see [Shadow Arts: Darkvision](../../features/actions/shadow-arts-darkvision.md).
 
-**Darkvision** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to alter a creature's sight, granting them the ability to see in the dark.
+**Darkvision** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to alter a creature's sight, granting them the ability to see in the dark.
 
 ## Description
 
@@ -35,7 +35,7 @@ Grant a creature the ability to see in the dark out to a range of {12 m (40 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -56,7 +56,7 @@ Spell flags
 
 **[Darkvision](https://bg3.wiki/wiki/Darkvision_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can see in the dark out to the range of 12 m (40 ft).
 
@@ -64,18 +64,18 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 3: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 5: [Ranger](https://bg3.wiki/wiki/Ranger)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 5: [Ranger](../../classes/ranger.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Darkvision](https://bg3.wiki/wiki/Scroll_of_Darkvision) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Darkvision](https://bg3.wiki/wiki/Scroll_of_Darkvision) to their spellbooks.
 
 ## Notes
 
-- If cast by a [druid](https://bg3.wiki/wiki/Druid) or [wizard](https://bg3.wiki/wiki/Wizard), this spell must remain [prepared](https://bg3.wiki/wiki/Prepared_spells); removing it from the caster's Prepared Spells removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_Darkvision) directly, instead of [transcribing](https://bg3.wiki/wiki/Transcribing_scrolls) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
-- This spell does not allow the recipient to see into magical [Darkness](https://bg3.wiki/wiki/Darkness).
-- More information on Darkvision mechanics and its potential combat implications can be found [here](https://bg3.wiki/wiki/Darkvision_Mechanics).
+- If cast by a [druid](../../classes/druid.md) or [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_Darkvision) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
+- This spell does not allow the recipient to see into magical [Darkness](darkness.md).
+- More information on Darkvision mechanics and its potential combat implications can be found [here](../../core-rules/darkvision-mechanics.md).

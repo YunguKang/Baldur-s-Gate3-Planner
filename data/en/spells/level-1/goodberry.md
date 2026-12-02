@@ -22,17 +22,17 @@ properties:
 
 # Goodberry
 
-**Goodberry** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to create [magical berries](https://bg3.wiki/wiki/Goodberry_(Item)) which have healing properties when eaten.
+**Goodberry** is a [level 1 transmutation spell](../spells.md). It allows spellcasters to create [magical berries](https://bg3.wiki/wiki/Goodberry_(Item)) which have healing properties when eaten.
 
 ## Description
 
-Conjure four magical berries for yourself or a companion. Creatures who eat a berry regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points). Each berry counts as one [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).
+Conjure four magical berries for yourself or a companion. Creatures who eat a berry regain 1d4 [Hit Points](../../core-rules/hit-points.md). Each berry counts as one [Camp Supplies](../../items/consumables/camp-supplies.md).
 
-The [berries](https://bg3.wiki/wiki/Goodberry_(Item)) appear in the targeted creature's inventory and disappear after a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The [berries](https://bg3.wiki/wiki/Goodberry_(Item)) appear in the targeted creature's inventory and disappear after a [Long Rest](../../core-rules/resting.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -51,16 +51,16 @@ Spell flags
 
 ## Item: Goodberry (Item)
 
-**[Goodberry](https://bg3.wiki/wiki/Goodberry_(item))** (4x) – Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+**[Goodberry](../../items/consumables/goodberry-item.md)** (4x) – Duration: Until [long rest](../../core-rules/resting.md)
 
-**Effect** ([Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action))
+**Effect** ([Bonus Action](../../core-rules/resources.md))
 
-- Consume the berry to regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Consume the berry to regain 1d4 [Hit Points](../../core-rules/hit-points.md)
 
 **Properties**
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- 1 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies)
+- [Food](../../items/consumables/camp-supplies.md)
+- 1 [Camp Supplies](../../items/consumables/camp-supplies.md)
 - Price: 0 gp
 - Weight: 0.05 kg (0.1 lb)
 
@@ -68,11 +68,11 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Druid](https://bg3.wiki/wiki/Druid)
-- Class level 2: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Druid](../../classes/druid.md)
+- Class level 2: [Ranger](../../classes/ranger.md)
 
-Granted by feats: [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) *cannot* [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Goodberry](https://bg3.wiki/wiki/Scroll_of_Goodberry) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Goodberry](https://bg3.wiki/wiki/Scroll_of_Goodberry) to their spellbooks.

@@ -21,18 +21,18 @@ properties:
 
 # Githborn: Flying Boots
 
-> This article is about a spell granted by the Boots of Psionic Movement. For the normal spell, see [Grant Flight](https://bg3.wiki/wiki/Grant_Flight). For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
+> This article is about a spell granted by the Boots of Psionic Movement. For the normal spell, see [Grant Flight](grant-flight.md). For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
 
-**Githborn: Flying Boots** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). Bestow the ability to Fly upon yourself.
+**Githborn: Flying Boots** is a [level 3 transmutation spell](../spells.md). Bestow the ability to Fly upon yourself.
 
 ## Description
 
-Bestow the ability to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) upon yourself.
+Bestow the ability to [Fly](../../features/actions/fly-class-action.md) upon yourself.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -54,10 +54,10 @@ Spell flags
 
 Duration: 10 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Boots of Psionic Movement](https://bg3.wiki/wiki/Boots_of_Psionic_Movement) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Boots of Psionic Movement](../../equipment/footwear/boots-of-psionic-movement.md) (Recharge: [Long rest](../../core-rules/resting.md))

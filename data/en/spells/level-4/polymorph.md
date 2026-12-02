@@ -26,21 +26,21 @@ properties:
 
 # Polymorph
 
-**Polymorph** is a [level 4 transmutation spell](https://bg3.wiki/wiki/Spells). It transforms a creature into a sheep.
+**Polymorph** is a [level 4 transmutation spell](../spells.md). It transforms a creature into a sheep.
 
 ## Description
 
 Transform a creature into a harmless sheep.
 
-If the sheep's [Hit Points](https://bg3.wiki/wiki/Hit_Points) drop to 0, the target reverts to its original form with its original Hit Points.
+If the sheep's [Hit Points](../../core-rules/hit-points.md) drop to 0, the target reverts to its original form with its original Hit Points.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -58,30 +58,30 @@ Spell flags
 
 ## Condition: Polymorphed
 
-**[Polymorphed](https://bg3.wiki/wiki/Polymorphed)**
+**[Polymorphed](../../conditions/polymorphed.md)**
 
 Duration: 5 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Changed into a beast.
 
 ### Creature: Sheep
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **11** |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **11** |
 |---|---|---|
 | Hit Points | Hit Points | 3 |
 | Armour Class | Armour Class | 10 |
 
-- **[Dash](https://bg3.wiki/wiki/Dash) (Action)**: Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- **[Dash](../../features/actions/dash.md) (Action)**: Cover more distance this turn: double your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Bard](https://bg3.wiki/wiki/Bard), [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Grassland), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
+- Class level 7: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Grassland), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
 
 Other ways to learn:
 
-- Also granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Sculptor of Flesh](https://bg3.wiki/wiki/Sculptor_of_Flesh) at level 7+.
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Polymorph](https://bg3.wiki/wiki/Scroll_of_Polymorph) to their spellbooks.
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Sculptor of Flesh](../../features/passive/sculptor-of-flesh.md) at level 7+.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Polymorph](https://bg3.wiki/wiki/Scroll_of_Polymorph) to their spellbooks.

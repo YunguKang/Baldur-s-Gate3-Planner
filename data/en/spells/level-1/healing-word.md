@@ -24,7 +24,7 @@ properties:
 
 # Healing Word
 
-**Healing Word** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heal allies that they can see and are within range.
+**Healing Word** is a [level 1 evocation spell](../spells.md). It allows spellcasters to heal allies that they can see and are within range.
 
 ## Description
 
@@ -34,13 +34,13 @@ No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Healing: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Heals an additional 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Heals an additional 1d4 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -56,19 +56,19 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), and [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 1: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), and [Druid](../../classes/druid.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric), and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md), and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Granted by items:
 
-- [Amulet of Restoration](https://bg3.wiki/wiki/Amulet_of_Restoration) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-Used by creatures: [Brynna](https://bg3.wiki/wiki/Brynna), [Chenti](https://bg3.wiki/wiki/Chenti), [Gut](https://bg3.wiki/wiki/Gut), [Halsin](https://bg3.wiki/wiki/Halsin), [Hope](https://bg3.wiki/wiki/Hope), [Lurgan](https://bg3.wiki/wiki/Lurgan), [Marcoryl](https://bg3.wiki/wiki/Marcoryl), [Morghal](https://bg3.wiki/wiki/Morghal), [Nettie](https://bg3.wiki/wiki/Nettie), and [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
+Used by creatures: [Brynna](https://bg3.wiki/wiki/Brynna), [Chenti](https://bg3.wiki/wiki/Chenti), [Gut](../../creatures/gut.md), [Halsin](../../creatures/halsin.md), [Hope](../../creatures/hope.md), [Lurgan](https://bg3.wiki/wiki/Lurgan), [Marcoryl](https://bg3.wiki/wiki/Marcoryl), [Morghal](../../creatures/morghal.md), [Nettie](../../creatures/nettie.md), and [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Healing Word](https://bg3.wiki/wiki/Scroll_of_Healing_Word) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Healing Word](https://bg3.wiki/wiki/Scroll_of_Healing_Word) has been entirely removed from the game.
 
 ## Notes
 

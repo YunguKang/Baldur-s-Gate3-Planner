@@ -31,9 +31,9 @@ properties:
 
 # Lightning Arrow
 
-> Not to be confused with [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)
+> Not to be confused with [Arrow of Lightning](../../items/consumables/arrow-of-lightning.md)
 
-**Lightning Arrow** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to fire an arrow of electricity that bursts on impact, dealing additional Lightning damage to creatures in the vicinity.
+**Lightning Arrow** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to fire an arrow of electricity that bursts on impact, dealing additional Lightning damage to creatures in the vicinity.
 
 ## Description
 
@@ -41,17 +41,17 @@ After the arrow hits, smaller bolts snake out from the target towards nearby cre
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 6~48**: 4d8 [Lightning](https://bg3.wiki/wiki/Lightning) (Primary target only)+ 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 6~48**: 4d8 [Lightning](../../core-rules/damage-types/lightning.md) (Primary target only)+ 2d8 [Lightning](../../core-rules/damage-types/lightning.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: The area of effect damage still applies)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage from the area of effect.)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md) (On Miss: The area of effect damage still applies)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage from the area of effect.)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
 
 ## At higher levels
 
-When the spell is cast at 4th level or higher, both the primary arrow damage and the burst damage increase by 1d8 [Lightning](https://bg3.wiki/wiki/Lightning) for each spell slot level above 3rd.
+When the spell is cast at 4th level or higher, both the primary arrow damage and the burst damage increase by 1d8 [Lightning](../../core-rules/damage-types/lightning.md) for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -67,18 +67,18 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 9: [Ranger](../../classes/ranger.md)
 
 Granted by items:
 
-- [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
-- There are two rolls involved with this spell: A spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) to determine if the 4d8 [Lightning](https://bg3.wiki/wiki/Lightning) damage applies to the main target and a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to determine if the 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) burst damage is halved.
+- There are two rolls involved with this spell: A spell [Attack Roll](../../core-rules/attacks.md) to determine if the 4d8 [Lightning](../../core-rules/damage-types/lightning.md) damage applies to the main target and a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to determine if the 2d8 [Lightning](../../core-rules/damage-types/lightning.md) burst damage is halved.
 
 ## Bugs
 
 - The hit chance shown in the preview when targeting the spell is for the saving throw rather than the attack roll.
 - If the target fails the initial saving throw, the attack roll always succeeds.
-- The attack roll is not shown in the combat log. If the attacker misses, there is no indication of why the primary 4d8 [Lightning](https://bg3.wiki/wiki/Lightning) damage was not applied.
+- The attack roll is not shown in the combat log. If the attacker misses, there is no indication of why the primary 4d8 [Lightning](../../core-rules/damage-types/lightning.md) damage was not applied.

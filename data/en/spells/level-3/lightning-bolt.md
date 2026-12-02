@@ -29,7 +29,7 @@ properties:
 
 # Lightning Bolt
 
-**Lightning Bolt** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to discharge a bolt of lightning in any direction, potentially hitting multiple creatures.
+**Lightning Bolt** is a [level 3 evocation spell](../spells.md). It allows spellcasters to discharge a bolt of lightning in any direction, potentially hitting multiple creatures.
 
 ## Description
 
@@ -37,16 +37,16 @@ Call forth a blast of lightning that hits all creatures in the line of the erupt
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 8~48**: 8d6 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 8~48**: 8d6 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 30 m (100 ft) Line
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) for each spell slot level above 3rd.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d6 [Lightning](../../core-rules/damage-types/lightning.md) for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -62,17 +62,17 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Mountain)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Mountain)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Lightning Bolt](https://bg3.wiki/wiki/Scroll_of_Lightning_Bolt) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Lightning Bolt](https://bg3.wiki/wiki/Scroll_of_Lightning_Bolt) to their spellbooks.
 
 ## Notes
 

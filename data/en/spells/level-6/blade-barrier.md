@@ -29,21 +29,21 @@ properties:
 
 # Blade Barrier
 
-**Blade Barrier** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to summon a wall of cutting blades.
+**Blade Barrier** is a [level 6 evocation spell](../spells.md). It allows spellcasters to summon a wall of cutting blades.
 
 ## Description
 
-Summons a wall of razor-sharp blades that turns the area into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and damages anyone foolish enough to come close.
+Summons a wall of razor-sharp blades that turns the area into [Difficult Terrain](../../conditions/difficult-terrain.md) and damages anyone foolish enough to come close.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 6~60**: 6d10 [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 6~60**: 6d10 [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Creates Area: Blade Barrier
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -61,13 +61,13 @@ Spell flags
 
 ## Area: Blade Barrier
 
-**[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(area))**Duration: 60 turnsAoE: 36 m (120 ft) Line Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Blade Barrier **[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(condition))**[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Creatures that approach the barrier are slit and sliced and cut and carved like so much meat on a blood-grouted block.<br>• Affected entities take 6d10 [Slashing](https://bg3.wiki/wiki/Slashing) damage per turn.
+**[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(area))**Duration: 60 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Blade Barrier **[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Creatures that approach the barrier are slit and sliced and cut and carved like so much meat on a blood-grouted block.<br>• Affected entities take 6d10 [Slashing](../../core-rules/damage-types/slashing.md) damage per turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 11: [Cleric](../../classes/cleric.md)
 
 ## Bugs
 

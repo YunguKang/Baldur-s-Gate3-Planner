@@ -25,19 +25,19 @@ properties:
 
 # Promise of Wealth
 
-**Promise of Wealth** is a [level 6 divination spell](https://bg3.wiki/wiki/Spells). It is unique to [Helsik](https://bg3.wiki/wiki/Helsik), marking a target and granting them [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)); it gains an additional 6d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage and [advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_Roll). It cannot be learned by party members.
+**Promise of Wealth** is a [level 6 divination spell](../spells.md). It is unique to [Helsik](../../creatures/helsik.md), marking a target and granting them [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)); it gains an additional 6d6 [Slashing](../../core-rules/damage-types/slashing.md) damage and [advantage](../../core-rules/advantage.md) on [attack rolls](../../core-rules/attacks.md). It cannot be learned by party members.
 
 ## Description
 
-Mark a target with [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)). Your Allies with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it, convinced it carries great wealth.
+Mark a target with [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)). Your Allies with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against it, convinced it carries great wealth.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,8 +59,8 @@ Spell flags
 
 Duration: 2 turns
 
-- Affected entity has been marked as wealthy by a follower of Mammon. Creatures with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it.
+- Affected entity has been marked as wealthy by a follower of Mammon. Creatures with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against it.
 
 ## How to learn
 
-Used by creatures: [Helsik](https://bg3.wiki/wiki/Helsik)
+Used by creatures: [Helsik](../../creatures/helsik.md)

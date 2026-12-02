@@ -22,7 +22,7 @@ properties:
 
 # Revoke Guest Status
 
-**Revoke Guest Status** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). It is a unique version of [Banishment](https://bg3.wiki/wiki/Banishment) available to [Hope](https://bg3.wiki/wiki/Hope) which can permanently banish an enemy from [House of Hope](https://bg3.wiki/wiki/House_of_Hope). It cannot be learned by party members.
+**Revoke Guest Status** is a [level 5 abjuration spell](../spells.md). It is a unique version of [Banishment](../level-4/banishment.md) available to [Hope](../../creatures/hope.md) which can permanently banish an enemy from [House of Hope](../../locations/house-of-hope.md). It cannot be learned by party members.
 
 ## Description
 
@@ -30,7 +30,7 @@ Hope banishes one of the unwelcome guests from her house forever.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -49,17 +49,17 @@ Spell flags
 
 ## Condition: Banished
 
-**[Banished](https://bg3.wiki/wiki/Banished)**
+**[Banished](../../conditions/banished.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Banished from this plane of existence.
 - Can't be targeted.
-- Can't move or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction)
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md)
 
 ## How to learn
 
-Used by creatures: [Hope](https://bg3.wiki/wiki/Hope)
+Used by creatures: [Hope](../../creatures/hope.md)
 
 ## Notes
 

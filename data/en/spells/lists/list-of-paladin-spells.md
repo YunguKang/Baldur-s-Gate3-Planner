@@ -13,58 +13,58 @@ wiki_categories:
 
 # List of Paladin spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• [6th level](list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• Paladin<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• Paladin<br>• [Ranger](list-of-ranger-spells.md)<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• [Warlock](list-of-warlock-spells.md)<br>• [Wizard](list-of-wizard-spells.md)<br>• [Arcane Trickster](list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• [Ritual spells](list-of-ritual-spells.md)<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-A list of spells available to be prepared by the [Paladin](https://bg3.wiki/wiki/Paladin) class.
+A list of spells available to be prepared by the [Paladin](../../classes/paladin.md) class.
 
 ## Overview
 
-Paladin spells are [Prepared spells](https://bg3.wiki/wiki/Prepared_spells), so all Paladins have access to these spells (up to their Paladin level) and prepare a limited number of them at any one time.
+Paladin spells are [Prepared spells](../spells.md), so all Paladins have access to these spells (up to their Paladin level) and prepare a limited number of them at any one time.
 
-Paladin spells will use the caster's [Charisma](https://bg3.wiki/wiki/Charisma) modifier for [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+Paladin spells will use the caster's [Charisma](../../core-rules/abilities/charisma.md) modifier for [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Paladin spell list
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Bless](https://bg3.wiki/wiki/Bless) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Command](https://bg3.wiki/wiki/Command) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Divine Favour](https://bg3.wiki/wiki/Divine_Favour) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | Self | - | - |
-| [Heroism](https://bg3.wiki/wiki/Heroism) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>1d6 [Fire](https://bg3.wiki/wiki/Fire)<br>1d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 1 turn | Weapon Range | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>2d6 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 2 turns | Weapon Range | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d6 [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Aid](https://bg3.wiki/wiki/Aid) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
-| [Branding Smite](https://bg3.wiki/wiki/Branding_Smite) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) | 3 |  | Action + Bonus Action + Level 3 Spell Slot | 10 turns | Weapon Range | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>3d8 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Daylight](https://bg3.wiki/wiki/Daylight) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Bless](../level-1/bless.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
+| [Command](../level-1/command.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Compelled Duel](../level-1/compelled-duel.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Cure Wounds](../level-1/cure-wounds.md) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
+| [Divine Favour](../level-1/divine-favour.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | Self | - | - |
+| [Heroism](../level-1/heroism.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Protection from Evil and Good](../level-1/protection-from-evil-and-good.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Searing Smite](../level-1/searing-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>1d6 [Fire](../../core-rules/damage-types/fire.md)<br>1d6 [Fire](../../core-rules/damage-types/fire.md) |
+| [Shield of Faith](../level-1/shield-of-faith.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Thunderous Smite](../level-1/thunderous-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 1 turn | Weapon Range | [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Thunder](../../core-rules/damage-types/thunder.md) |
+| [Wrathful Smite](../level-1/wrathful-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 2 turns | Weapon Range | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>1d6 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Aid](../level-2/aid.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
+| [Branding Smite](../level-2/branding-smite.md) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Lesser Restoration](../level-2/lesser-restoration.md) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Magic Weapon](../level-2/magic-weapon.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Protection from Poison](../level-2/protection-from-poison.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Blinding Smite](../level-3/blinding-smite.md) | 3 |  | Action + Bonus Action + Level 3 Spell Slot | 10 turns | Weapon Range | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>3d8 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Crusader's Mantle](../level-3/crusaders-mantle.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Daylight](../level-3/daylight.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon](../level-3/elemental-weapon.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Revivify](https://bg3.wiki/wiki/Revivify) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 9 m (30 ft) Radius | - | - |
-| [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
+| [Remove Curse](../level-3/remove-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Revivify](../level-3/revivify.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 9 m (30 ft) Radius | - | - |
+| [Warden of Vitality](../level-3/warden-of-vitality.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
 
 ## Notes
 
-- [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite), [Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite) and [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave) are spells that are exclusive to Paladins but cannot be learned by them as they are only unlocked at Levels 13 and 17 in D&D 5e.
+- [Staggering Smite](../level-4/staggering-smite.md), [Banishing Smite](../level-5/banishing-smite.md) and [Destructive Wave](../level-5/destructive-wave.md) are spells that are exclusive to Paladins but cannot be learned by them as they are only unlocked at Levels 13 and 17 in D&D 5e.

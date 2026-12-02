@@ -30,24 +30,24 @@ properties:
 
 # Witch Bolt
 
-**Witch Bolt** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to hit enemies with a blue ray of electrifying energy that deals [Lightning](https://bg3.wiki/wiki/Lightning) damage to them initially and also on subsequent turns.
+**Witch Bolt** is a [level 1 evocation spell](../spells.md). It allows spellcasters to hit enemies with a blue ray of electrifying energy that deals [Lightning](../../core-rules/damage-types/lightning.md) damage to them initially and also on subsequent turns.
 
 ## Description
 
-Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn by activating it.
+Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](../../core-rules/damage-types/lightning.md) damage each turn by activating it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~12**: 1d12 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 1~12**: 1d12 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-The initial damage increases by 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) per level; damage on subsequent turns is always 1d12 [Lightning](https://bg3.wiki/wiki/Lightning).
+The initial damage increases by 1d12 [Lightning](../../core-rules/damage-types/lightning.md) per level; damage on subsequent turns is always 1d12 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -69,27 +69,27 @@ Spell flags
 
 Duration: 10 turns
 
-- The spellcaster can use an [Action](https://bg3.wiki/wiki/Action) each turn to activate the arc linking it to this creature to automatically deal 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- The spellcaster can use an [Action](../../core-rules/resources.md) each turn to activate the arc linking it to this creature to automatically deal 1d12 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Blue/Lightning Ancestry)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Blue/Lightning Ancestry)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Witch Bolt](https://bg3.wiki/wiki/Scroll_of_Witch_Bolt) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Witch Bolt](https://bg3.wiki/wiki/Scroll_of_Witch_Bolt) to their spellbooks.
 
 ## Notes
 
 - The spell ends at the start of the next round if the caster doesn't use [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt) on their turn.
-- Witch Bolt cannot be used with [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell).
+- Witch Bolt cannot be used with [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - The incantation for Witch Bolt is **Perurē**, the Latin command *"Burn/scorch!"*

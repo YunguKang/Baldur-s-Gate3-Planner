@@ -22,15 +22,15 @@ properties:
 
 # Dispel Evil And Good: Break Enchantment
 
-**Dispel Evil And Good: Break Enchantment** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). This is only available after casting [Dispel Evil and Good](https://bg3.wiki/wiki/Dispel_Evil_and_Good) on yourself. This spell allows spellcasters to break enchantments cast on allies from otherworldly creatures.
+**Dispel Evil And Good: Break Enchantment** is a [level 5 abjuration spell](../spells.md). This is only available after casting [Dispel Evil and Good](dispel-evil-and-good.md) on yourself. This spell allows spellcasters to break enchantments cast on allies from otherworldly creatures.
 
 ## Description
 
-Touch a creature that is [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened)*[See: Bugs]*, or [Possessed](https://bg3.wiki/wiki/Malefic_Possession) by an otherworldly entity to free its mind.
+Touch a creature that is [Charmed](../../conditions/charmed.md), [Frightened](../../conditions/frightened.md)*[See: Bugs]*, or [Possessed](https://bg3.wiki/wiki/Malefic_Possession) by an otherworldly entity to free its mind.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -51,8 +51,8 @@ Spell flags
 
 Granted by spells:
 
-- [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good)
+- [Dispel Evil And Good](dispel-evil-and-good.md)
 
 ## Bugs
 
-- This spell removes [Frightened](https://bg3.wiki/wiki/Frightened) only, rather than any effect from the Frightened status group.
+- This spell removes [Frightened](../../conditions/frightened.md) only, rather than any effect from the Frightened status group.

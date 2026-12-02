@@ -29,24 +29,24 @@ properties:
 
 # Heat Metal: Reapply Damage
 
-**Heat Metal: Reapply Damage** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to repeat the effects of [Heat Metal](https://bg3.wiki/wiki/Heat_Metal) on the target.
+**Heat Metal: Reapply Damage** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to repeat the effects of [Heat Metal](heat-metal.md) on the target.
 
 ## Description
 
-Make the heated metal pulse with fire and force the creature touching it to drop it or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+Make the heated metal pulse with fire and force the creature touching it to drop it or receive [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target takes full damage, but suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls instead of being disarmed)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target takes full damage, but suffers [Disadvantage](../../core-rules/advantage.md) on attack rolls instead of being disarmed)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting [Heat Metal](https://bg3.wiki/wiki/Heat_Metal) at a higher level deals an extra 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell slot level above 2nd when reapplying it.
+[Upcasting](../../core-rules/upcasting.md): Casting [Heat Metal](heat-metal.md) at a higher level deals an extra 1d8 [Fire](../../core-rules/damage-types/fire.md) damage for each spell slot level above 2nd when reapplying it.
 
 ## Technical details
 
@@ -62,7 +62,7 @@ Spell flags
 
 **[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - An enemy has made you drop your weapon to the ground.
 
@@ -72,13 +72,13 @@ Spell flags
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check) until the start of the caster's next Turn.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md) until the start of the caster's next Turn.
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted the following turn after casting [Heat Metal](https://bg3.wiki/wiki/Heat_Metal) on a target so long as concentration is maintained.
+- Granted the following turn after casting [Heat Metal](heat-metal.md) on a target so long as concentration is maintained.
 
 ## Bugs
 

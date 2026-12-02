@@ -28,7 +28,7 @@ properties:
 
 # Find Familiar: Quasit
 
-**Find Familiar: Quasit** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons a small [quasit](https://bg3.wiki/wiki/Quasit).
+**Find Familiar: Quasit** is a [level 1 conjuration spell](../spells.md). This spell is a variant of the spell [Find Familiar](find-familiar.md) that summons a small [quasit](../../creatures/quasit.md).
 
 ## Description
 
@@ -36,11 +36,11 @@ Summon a familiar with the form of a quasit that can turn Invisible and [Scare](
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -58,7 +58,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Conjured Quasit
 
-| [STR](https://bg3.wiki/wiki/Strength) **5** (-3) | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **7** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **5** (-3) | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **7** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 7 | 7 | 7 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
@@ -68,16 +68,16 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 - **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Quasit)) (Action)**: Become Invisible.
 
-- **[Scare](https://bg3.wiki/wiki/Scare) (Action)**: Lash at a creature to [Frighten](https://bg3.wiki/wiki/Frightened) it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Scare](https://bg3.wiki/wiki/Scare) (Action)**: Lash at a creature to [Frighten](../../conditions/frightened.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock) (via [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain))
+- Class level 3: [Warlock](../../classes/warlock.md) (via [Pact of the Chain](../../features/passive/pact-of-the-chain.md))
 
-This spell is a variation of:<br>[Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+This spell is a variation of:<br>[Find Familiar](find-familiar.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Summon Quasit](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Summon Quasit](../../items/consumables/scroll-of-summon-quasit.md) to their spellbooks.

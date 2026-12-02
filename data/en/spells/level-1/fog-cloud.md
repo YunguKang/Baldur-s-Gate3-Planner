@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-Create a cloud of dense fog to [Heavily Obscure](https://bg3.wiki/wiki/Heavily_Obscured) and [Blind](../../conditions/blinded.md) creatures within.
+Create a cloud of dense fog to [Heavily Obscure](../../conditions/heavily-obscured.md) and [Blind](../../conditions/blinded.md) creatures within.
 
 ## Properties
 
@@ -45,7 +45,7 @@ Create a cloud of dense fog to [Heavily Obscure](https://bg3.wiki/wiki/Heavily_O
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When this spell is cast at 2nd level or higher, its area of effect increases by 2 m (7 ft) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): When this spell is cast at 2nd level or higher, its area of effect increases by 2 m (7 ft) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -65,19 +65,19 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) (Domain Spell), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Bronze/Lightning Ancestry)
+- Class level 1: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Tempest Domain](../../classes/subclasses/tempest-domain.md) (Domain Spell), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Bronze/Lightning Ancestry)
 - Class level 2: [Ranger](../../classes/ranger.md)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Hammergrim Mist Amulet](https://bg3.wiki/wiki/Hammergrim_Mist_Amulet)
+- [Hammergrim Mist Amulet](../../equipment/amulets/hammergrim-mist-amulet.md)
 
 Other ways to learn:
 

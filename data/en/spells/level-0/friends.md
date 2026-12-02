@@ -24,22 +24,22 @@ properties:
 
 # Friends
 
-**Friends** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). It makes the caster appear more charismatic to the affected creature.
+**Friends** is a [cantrip (Enchantment)](../spells.md). It makes the caster appear more charismatic to the affected creature.
 
 ## Description
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Checks) against a non-[hostile](https://bg3.wiki/wiki/Hostile) creature.
+Gain [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) against a non-[hostile](https://bg3.wiki/wiki/Hostile) creature.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 In higher difficulty modes, the target might accuse you of enchanting them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -57,7 +57,7 @@ Spell flags
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_check) directed at the target creature.
+- Has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) directed at the target creature.
 
 In higher difficulty modes, the target might accuse you of enchanting them.
 
@@ -65,23 +65,23 @@ In higher difficulty modes, the target might accuse you of enchanting them.
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- If cast on companions, they lose 10 [approval](https://bg3.wiki/wiki/Approval) when the effect ends, regardless of difficulty. On Tactician and above difficulty, casting the cantrip on someone is considered a crime. Some targets may immediately become [hostile](https://bg3.wiki/wiki/Hostile) if they see the caster upon the effect expiring.
+- If cast on companions, they lose 10 [approval](../../core-rules/approval.md) when the effect ends, regardless of difficulty. On Tactician and above difficulty, casting the cantrip on someone is considered a crime. Some targets may immediately become [hostile](https://bg3.wiki/wiki/Hostile) if they see the caster upon the effect expiring.
   - If using custom difficulty, this behaviour is specifically tied to the **Additional Combat Mechanics** option.
-- [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment), the level 10 feature of [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) Wizards, breaks the casting of this cantrip in dialogue dice rolling, and does not result in the roll being made with advantage.
+- [Split Enchantment](../../features/passive/split-enchantment.md), the level 10 feature of [Enchantment School](../../classes/subclasses/enchantment-school.md) Wizards, breaks the casting of this cantrip in dialogue dice rolling, and does not result in the roll being made with advantage.

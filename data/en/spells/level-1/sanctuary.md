@@ -21,7 +21,7 @@ properties:
 
 # Sanctuary
 
-**Sanctuary** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to ward themselves or an ally against enemy attacks.
+**Sanctuary** is a [level 1 abjuration spell](../spells.md). It allows spellcasters to ward themselves or an ally against enemy attacks.
 
 ## Description
 
@@ -31,7 +31,7 @@ Until the affected entity attacks or harms another creature, it cannot be target
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -60,12 +60,12 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric)
-- Class level 3: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) (Oath Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Cleric](../../classes/cleric.md)
+- Class level 3: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) (Oath Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 ## Notes
 

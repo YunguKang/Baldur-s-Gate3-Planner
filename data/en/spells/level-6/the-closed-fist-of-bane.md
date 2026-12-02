@@ -25,19 +25,19 @@ properties:
 
 # The Closed Fist of Bane
 
-**The Closed Fist of Bane** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). It allows [Gortash](https://bg3.wiki/wiki/Enver_Gortash) to conjure a giant fist that falls to the ground, punching for a great deal of Force damage. It cannot be learned by party members.
+**The Closed Fist of Bane** is a [level 6 conjuration spell](../spells.md). It allows [Gortash](../../creatures/enver-gortash.md) to conjure a giant fist that falls to the ground, punching for a great deal of Force damage. It cannot be learned by party members.
 
 ## Description
 
-Conjure the divine aspect of Bane the Accursed - a fist that hangs in the air until the end of the round before falling, crushing anyone under it for 12d10 [Force](https://bg3.wiki/wiki/Force) damage.
+Conjure the divine aspect of Bane the Accursed - a fist that hangs in the air until the end of the round before falling, crushing anyone under it for 12d10 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 12~120**: 12d10 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 12~120**: 12d10 [Force](../../core-rules/damage-types/force.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -55,8 +55,8 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 ## How to learn
 
-Used by creatures: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+Used by creatures: [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- As of Patch 6, the damage became [Force](https://bg3.wiki/wiki/Force) instead of [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- As of Patch 6, the damage became [Force](../../core-rules/damage-types/force.md) instead of [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).

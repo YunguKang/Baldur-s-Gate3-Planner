@@ -30,28 +30,28 @@ properties:
 
 # Heat Metal
 
-**Heat Metal** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heat up a metal weapon or armour on the targeted creature, forcing them to let go or receive damage or suffer various penalties.
+**Heat Metal** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to heat up a metal weapon or armour on the targeted creature, forcing them to let go or receive damage or suffer various penalties.
 
 ## Description
 
-Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 If the creature is only wearing metal armour, it always receives Disadvantage.
 
-If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) and force the creature to let go or receive Disadvantage.
+If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](../../core-rules/damage-types/fire.md) and force the creature to let go or receive Disadvantage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Target takes full damage, but suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls instead of being disarmed)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Target takes full damage, but suffers [Disadvantage](../../core-rules/advantage.md) on attack rolls instead of being disarmed)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Fire](../../core-rules/damage-types/fire.md) damage for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -65,13 +65,13 @@ Spell flags
 
 ## Grants:
 
-- [Heat Metal: Reapply Damage](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage)
+- [Heat Metal: Reapply Damage](heat-metal-reapply-damage.md)
 
 ## Condition: Weapon Dropped!
 
 **[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - An enemy has made you drop your weapon to the ground.
 
@@ -81,7 +81,7 @@ Spell flags
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check) until the start of the caster's next Turn.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md) until the start of the caster's next Turn.
 
 ## Condition: Heat Metal
 
@@ -90,28 +90,28 @@ Duration: 1 turn
 Duration: 10 turns
 
 - Heats up a metal weapon or armour on a creature with no save (weapon is automatically prioritized).
-- Metal weapons are dropped if the creature holding it fails their initial [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- If the creature is touching the heated metal item, they receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
-- Each subsequent turn, if the creature is still touching the metal, the spellcaster can use [Reapply Heat Metal](https://bg3.wiki/wiki/Reapply_Heat_Metal) to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage, forcing the creature to pass a Saving Throw again or drop the item (if it is a metal weapon).
+- Metal weapons are dropped if the creature holding it fails their initial [Saving Throw](../../core-rules/saving-throws.md).
+- If the creature is touching the heated metal item, they receive [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
+- Each subsequent turn, if the creature is still touching the metal, the spellcaster can use [Reapply Heat Metal](heat-metal-reapply-damage.md) to deal another 2d8 [Fire](../../core-rules/damage-types/fire.md) damage, forcing the creature to pass a Saving Throw again or drop the item (if it is a metal weapon).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard) and [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 3: [Bard](../../classes/bard.md) and [Druid](../../classes/druid.md)
 
-Used by creatures: [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit)
+Used by creatures: [Magma Mephit](../../creatures/magma-mephit.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Heat Metal](https://bg3.wiki/wiki/Scroll_of_Heat_Metal) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Heat Metal](https://bg3.wiki/wiki/Scroll_of_Heat_Metal) has been entirely removed from the game.
 
 ## Notes
 
 - The bonus action cast provided by the [Heat Metal](https://bg3.wiki/wiki/Heat_Metal_(condition)) condition receives the same upcasting damage bonus as the main cast.
 - The bonus action recast is not available until the caster's next turn.
 - Having resistance or immunity to fire does not prevent the weapon disarm effect.
-- [Reapply Heat Metal](https://bg3.wiki/wiki/Reapply_Heat_Metal) is a "granted" spell, or one that can be recast. *Granted spells* are issued to the caster after casting the original, and can be cast again without spending another spell slot as long as [Concentration](https://bg3.wiki/wiki/Concentration) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Reapply Heat Metal](https://bg3.wiki/wiki/Reapply_Heat_Metal)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Heat Metal. In this case, it may result in an unexpectedly low spell save DC.
+- [Reapply Heat Metal](heat-metal-reapply-damage.md) is a "granted" spell, or one that can be recast. *Granted spells* are issued to the caster after casting the original, and can be cast again without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Reapply Heat Metal](heat-metal-reapply-damage.md)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Heat Metal. In this case, it may result in an unexpectedly low spell save DC.
 
 ## Bugs
 
@@ -119,7 +119,7 @@ Other ways to learn:
   - This particular bug only affects the level 2 version of this spell.
 - Due to a coding error, the condition which provides Disadvantage to the target is *not* automatically removed if the Heat Metal spell is ended early.
   - This particular bug affects all levels of this spell.
-- Heat Metal cast at level 4 deals only 2d8 [Fire](https://bg3.wiki/wiki/Fire), and its tooltip does not display the damage which Reapply Heat Metal deals.
+- Heat Metal cast at level 4 deals only 2d8 [Fire](../../core-rules/damage-types/fire.md), and its tooltip does not display the damage which Reapply Heat Metal deals.
   - It additionally lacks several other functors found in other levels of this spell.
-  - Reapply Heat Metal cast at level 4 correctly deals 4d8 [Fire](https://bg3.wiki/wiki/Fire).
+  - Reapply Heat Metal cast at level 4 correctly deals 4d8 [Fire](../../core-rules/damage-types/fire.md).
 - Reapply Heat Metal cast at levels 5 and 6 incorrectly displays its tooltip damage as the level 3 version.

@@ -25,24 +25,24 @@ properties:
 
 # Heroism
 
-**Heroism** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to instill courage in themselves or an ally; the affected creature cannot be frightened and gains temporary hit points.
+**Heroism** is a [level 1 enchantment spell](../spells.md). It allows spellcasters to instill courage in themselves or an ally; the affected creature cannot be frightened and gains temporary hit points.
 
 ## Description
 
-Make yourself or a target immune to [Frightened](https://bg3.wiki/wiki/Frightened) and gain 5 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) each turn.
+Make yourself or a target immune to [Frightened](../../conditions/frightened.md) and gain 5 [Temporary Hit Points](../../core-rules/hit-points.md) each turn.
 
 Can only have Temporary Hit Points from one source.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -60,18 +60,18 @@ Spell flags
 
 Duration: 10 turns
 
-- Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
-- Receive 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) per turn.
+- Can't be [Frightened](../../conditions/technical/frightened-status-group.md).
+- Receive 5 [temporary hit points](../../core-rules/hit-points.md) per turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Bard](../../classes/bard.md)
+- Class level 2: [Paladin](../../classes/paladin.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
 
 Granted by items:
 
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute%27s_Warboard) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) (Recharge: [Long rest](../../core-rules/resting.md))

@@ -27,7 +27,7 @@ properties:
 
 # Otiluke's Freezing Sphere
 
-**Otiluke's Freezing Sphere** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells).
+**Otiluke's Freezing Sphere** is a [level 6 evocation spell](../spells.md).
 
 ## Description
 
@@ -35,10 +35,10 @@ Create a ball of churning ice that can be launched instantly to generate a frost
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~60**: 10d6 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 10~60**: 10d6 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -57,15 +57,15 @@ Spell flags
 
 ## Variants
 
-- [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere_(Launch))
-- [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Conveniently_Portable_Freezing_Sphere)
+- [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere_(Launch))
+- [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke's_Conveniently_Portable_Freezing_Sphere)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke%27s_Freezing_Sphere) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Freezing_Sphere) to their spellbooks.

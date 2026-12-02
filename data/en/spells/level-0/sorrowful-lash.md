@@ -29,7 +29,7 @@ properties:
 
 # Sorrowful Lash
 
-**Sorrowful Lash** is a [cantrip (Transmutation)](https://bg3.wiki/wiki/Spells). It deals damage to a target and pulls it closer to the caster. It is essentially equivalent to the [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) cantrip, except it uses a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), and base damage does not scale with level.
+**Sorrowful Lash** is a [cantrip (Transmutation)](../spells.md). It deals damage to a target and pulls it closer to the caster. It is essentially equivalent to the [Thorn Whip](thorn-whip.md) cantrip, except it uses a [Bonus Action](../../core-rules/resources.md), and base damage does not scale with level.
 
 ## Description
 
@@ -39,10 +39,10 @@ The target cannot be pulled if it is Huge in size.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](../spells.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
   - Pulls: 3 m (10 ft)
   - Recharge: Per turn
@@ -61,11 +61,11 @@ Spell flags
 
 Granted by items:
 
-- [Sorrow](https://bg3.wiki/wiki/Sorrow)
+- [Sorrow](../../equipment/weapons/sorrow.md)
 
 ## Notes
 
-- Sorrowful Lash is a [cantrip](https://bg3.wiki/wiki/Cantrip), rather than a [weapon action](https://bg3.wiki/wiki/Weapon_action), so its attack roll and damage rely on a character's [item spellcasting ability](https://bg3.wiki/wiki/Item_spellcasting_ability), rather than Strength. This also means that it is usable by a character without [proficiency](https://bg3.wiki/wiki/Proficiency) with [glaives](https://bg3.wiki/wiki/Glaives).
-- This is the only cantrip in the game whose damage includes the caster's *spellcasting ability modifier*. Usually, this is only possible through additional passives such as [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) or [Gregarious Caster](https://bg3.wiki/wiki/Gregarious_Caster).
-- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer [Disadvantage](https://bg3.wiki/wiki/Disadvantage) when [attacking at close range](https://bg3.wiki/wiki/Target_is_too_close) or [Threatened](https://bg3.wiki/wiki/Threatened). It can also trigger features that activate on melee attacks, both from the caster (e.g., [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death)) and the enemy (e.g., [Shield Blow](https://bg3.wiki/wiki/Shield_Blow)).
-- The incantation for Sorrowful Lash is the same as for [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip): *Fragilo*, Latin for "brittle" or "frail".
+- Sorrowful Lash is a [cantrip](../lists/list-of-cantrips.md), rather than a [weapon action](https://bg3.wiki/wiki/Weapon_action), so its attack roll and damage rely on a character's [item spellcasting ability](https://bg3.wiki/wiki/Item_spellcasting_ability), rather than Strength. This also means that it is usable by a character without [proficiency](../../core-rules/proficiency.md) with [glaives](../../equipment/other/glaives.md).
+- This is the only cantrip in the game whose damage includes the caster's *spellcasting ability modifier*. Usually, this is only possible through additional passives such as [Agonising Blast](../../features/passive/agonising-blast.md) or [Gregarious Caster](../../features/passive/gregarious-caster.md).
+- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer [Disadvantage](../../core-rules/advantage.md) when [attacking at close range](https://bg3.wiki/wiki/Target_is_too_close) or [Threatened](../../conditions/threatened.md). It can also trigger features that activate on melee attacks, both from the caster (e.g., [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death)) and the enemy (e.g., [Shield Blow](https://bg3.wiki/wiki/Shield_Blow)).
+- The incantation for Sorrowful Lash is the same as for [Thorn Whip](thorn-whip.md): *Fragilo*, Latin for "brittle" or "frail".

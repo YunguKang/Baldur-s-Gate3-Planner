@@ -26,7 +26,7 @@ properties:
 
 # Find Familiar: Scratch
 
-**Find Familiar: Scratch** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a special version of [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons the [dog](https://bg3.wiki/wiki/Dog) named [Scratch](https://bg3.wiki/wiki/Scratch). Cannot be used within the campsite.
+**Find Familiar: Scratch** is a [level 1 conjuration spell](../spells.md). This spell is a special version of [Find Familiar](find-familiar.md) that summons the [dog](../../creatures/dog.md) named [Scratch](../../creatures/scratch.md). Cannot be used within the campsite.
 
 ## Description
 
@@ -34,11 +34,11 @@ Summon the best boy. Scratch's keen nose can discover many things hidden around 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -56,17 +56,17 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Scratch
 
-| [STR](https://bg3.wiki/wiki/Strength) **11** | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **13** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **11** | [DEX](../../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **13** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 11 | 11 | 11 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
 
 - **[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)**: Bite a target.
 
-- **[Help](https://bg3.wiki/wiki/Help) (Action)**: Help up [Downed](https://bg3.wiki/wiki/Downed_(Condition)) characters, or remove Burning, Ensnared, Entangled, Enwebbed, Prone, and Sleeping.
+- **[Help](../../features/actions/help.md) (Action)**: Help up [Downed](https://bg3.wiki/wiki/Downed_(Condition)) characters, or remove Burning, Ensnared, Entangled, Enwebbed, Prone, and Sleeping.
 
 ## How to learn
 
 Granted by items:
 
-- [Scratch's Ball](https://bg3.wiki/wiki/Scratch%27s_Ball)
+- [Scratch's Ball](../../items/other/scratchs-ball.md)

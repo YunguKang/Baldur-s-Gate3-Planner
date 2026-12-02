@@ -27,23 +27,23 @@ properties:
 
 # Moonmote
 
-**Moonmote** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It is granted by the [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night). This ability decreases enemy movement around you and gives you and your allies extra [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+**Moonmote** is a [cantrip (Evocation)](../spells.md). It is granted by the [Selûne's Spear of Night](../../equipment/weapons/selunes-spear-of-night.md). This ability decreases enemy movement around you and gives you and your allies extra [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Description
 
 Illuminate the area around you with wisps of moonish light that make movement difficult for enemies and bolster your allies' damage.
 
-At the start of their turn, each hostile creature within the light must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or they must treat the lighted area as [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain). Each ally within the light deals an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage on a hit with melee attacks.
+At the start of their turn, each hostile creature within the light must succeed a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or they must treat the lighted area as [Difficult Terrain](../../conditions/difficult-terrain.md). Each ally within the light deals an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage on a hit with melee attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
   - Creates Area: Dancing Lights
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -57,27 +57,27 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 ## Condition: Selune's Blessing: Lunar Brand
 
-**[Selune's Blessing: Lunar Brand](https://bg3.wiki/wiki/Selune%27s_Blessing:_Lunar_Brand)**
+**[Selune's Blessing: Lunar Brand](https://bg3.wiki/wiki/Selune's_Blessing:_Lunar_Brand)**
 
-- Your attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Your attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Condition: Selune's Blessing: Moonsnare
 
-**[Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune%27s_Blessing:_Moonsnare)**
+**[Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune's_Blessing:_Moonsnare)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) halved.
+- [Movement speed](../../core-rules/resources.md) halved.
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night)
+- [Selûne's Spear of Night](../../equipment/weapons/selunes-spear-of-night.md)
 
 ## Notes
 

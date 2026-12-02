@@ -27,22 +27,22 @@ properties:
 
 # Selûne's Dream
 
-**Selûne's Dream** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It heals an ally, but may also put them to sleep. **Selûne's Dream** is in game only as a once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) action granted by the [Amulet of Selûne's Chosen](https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen).
+**Selûne's Dream** is a [cantrip (Evocation)](../spells.md). It heals an ally, but may also put them to sleep. **Selûne's Dream** is in game only as a once per [Long Rest](../../core-rules/resting.md) action granted by the [Amulet of Selûne's Chosen](../../equipment/amulets/amulet-of-selunes-chosen.md).
 
 ## Description
 
-An ally you touch regains 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points), but possibly falls [asleep](https://bg3.wiki/wiki/Sleeping).
+An ally you touch regains 1d8 [Hit Points](../../core-rules/hit-points.md), but possibly falls [asleep](../../conditions/sleeping.md).
 
 No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 1~8**: 1d8 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 1~8**: 1d8 [Healing](../../core-rules/healing.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -56,19 +56,19 @@ Spell flags
 
 ## Condition: Sleeping
 
-**[Sleeping](https://bg3.wiki/wiki/Sleeping)**
+**[Sleeping](../../conditions/sleeping.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), and any attack that hits the creature is a [critical hit](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 1.5 m (5 ft) of the creature.
-- Removed by taking damage, becoming [Wet](https://bg3.wiki/wiki/Wet), receiving [Help](https://bg3.wiki/wiki/Help) or being [Shoved](https://bg3.wiki/wiki/Shove).
+- Moreover, the creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
+- Removed by taking damage, becoming [Wet](../../conditions/wet.md), receiving [Help](../../features/actions/help.md) or being [Shoved](../../features/actions/shove.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Amulet of Selûne's Chosen](https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen)
+- [Amulet of Selûne's Chosen](../../equipment/amulets/amulet-of-selunes-chosen.md)

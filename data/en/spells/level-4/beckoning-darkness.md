@@ -28,18 +28,18 @@ properties:
 
 > See also: [Overwhelming Grief](https://bg3.wiki/wiki/Overwhelming_Grief)
 
-**Beckoning Darkness** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). It curses a creature to take [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a [Lightly](https://bg3.wiki/wiki/Lightly_Obscured) or [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) area.
+**Beckoning Darkness** is a [level 4 necromancy spell](../spells.md). It curses a creature to take [Necrotic](../../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a [Lightly](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md) area.
 
 ## Description
 
-Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Per turn)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) (Per turn)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Range: 4 m (13 ft)
 
 ## At higher levels
@@ -62,10 +62,10 @@ Spell flags
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
 - Haunted by darkness.
-- Affected entity takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+- Affected entity takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
 ## How to learn
 

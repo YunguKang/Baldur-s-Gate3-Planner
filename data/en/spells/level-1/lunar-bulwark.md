@@ -25,20 +25,20 @@ properties:
 
 # Lunar Bulwark
 
-**Lunar Bulwark** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It is granted by the [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe), which allows the wearer cast the functional equivalent of [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) on themselves once per long rest.*[See: Bugs]*
+**Lunar Bulwark** is a [level 1 abjuration spell](../spells.md). It is granted by the [Moon Devotion Robe](../../equipment/armour/moon-devotion-robe.md), which allows the wearer cast the functional equivalent of [Mage Armour](mage-armour.md) on themselves once per long rest.*[See: Bugs]*
 
 ## Description
 
-Bathe yourself in the shielding magic of [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) watchful gaze.
+Bathe yourself in the shielding magic of [Selûne's](../../creatures/selune.md) watchful gaze.
 
-The target can't be wearing [Armour](https://bg3.wiki/wiki/Armour).
+The target can't be wearing [Armour](../../equipment/armour/armour.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -56,22 +56,22 @@ Spell flags
 
 ## Condition: Mage Armour
 
-**[Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition))**
+**[Mage Armour](../../conditions/mage-armour-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
+- Base [Armour Class](../../core-rules/armour-class.md) is 13.
 
 ## How to learn
 
 Granted by items:
 
-- [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe)
+- [Moon Devotion Robe](../../equipment/armour/moon-devotion-robe.md)
 
 ## Notes
 
-- For more information, see [Mage Armour](https://bg3.wiki/wiki/Mage_Armour).
+- For more information, see [Mage Armour](mage-armour.md).
 
 ## Bugs
 
-- [Selûne's Protection](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Protection) is not activated by Lunar Bulwark, despite both being granted by the [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe). The wearer must instead have the regular version of [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) cast on them for the passive's Radiant damage to function.
+- [Selûne's Protection](../../features/passive/selunes-protection.md) is not activated by Lunar Bulwark, despite both being granted by the [Moon Devotion Robe](../../equipment/armour/moon-devotion-robe.md). The wearer must instead have the regular version of [Mage Armour](mage-armour.md) cast on them for the passive's Radiant damage to function.

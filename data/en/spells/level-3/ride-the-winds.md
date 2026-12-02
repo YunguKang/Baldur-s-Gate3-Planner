@@ -27,24 +27,24 @@ properties:
 
 # Ride the Winds
 
-> Not to be confused with [Ride the Wind](https://bg3.wiki/wiki/Ride_the_Wind)
+> Not to be confused with [Ride the Wind](../../features/actions/ride-the-wind.md)
 
-**Ride the Winds** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It can be cast when wearing the [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider) and transforms the wearer into a small cloud of mist. It is equivalent to [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) except it only affects the caster.
+**Ride the Winds** is a [level 3 transmutation spell](../spells.md). It can be cast when wearing the [Amulet of Windrider](../../equipment/amulets/amulet-of-windrider.md) and transforms the wearer into a small cloud of mist. It is equivalent to [Gaseous Form](gaseous-form.md) except it only affects the caster.
 
 ## Description
 
-Transform into a cloud, becoming [Resistant](https://bg3.wiki/wiki/Resistant) to all damage, gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), and becomes Tiny in size.
+Transform into a cloud, becoming [Resistant](../../core-rules/resistances.md) to all damage, gains [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md), and becomes Tiny in size.
 
 While transformed, the target won't be able to attack, cast spells, or talk.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -62,36 +62,36 @@ Spell flags
 
 ## Condition: Gaseous Form
 
-**[Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition))**
+**[Gaseous Form](../../conditions/gaseous-form-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Transformed into a cloud of mist.
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Resistant](../../core-rules/damage.md) to all non-magical damage.
+- Has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.
 - Cannot attack, cast spells, or speak.
 - The target's Strength and Dexterity scores are set to 10 while in this form.
-- Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding).
+- Immune to [Bleeding](../../conditions/bleeding.md).
 
 ### Creature: Gaseous Form (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
 - **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../../features/actions/shove.md), [Thrown](../../features/actions/throw.md), or used as an [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider)
+- [Amulet of Windrider](../../equipment/amulets/amulet-of-windrider.md)
 
 ## Notes
 
@@ -100,4 +100,4 @@ Granted by items:
 
 ## Bugs
 
-- This spell uses [Enlarge (duergar)](https://bg3.wiki/wiki/Enlarge_(duergar)) as a parent, and incorrectly inherits the extra description from that spell which states, "You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Strength, and weapon attacks deal an additional 1d4 damage.", though none of this actually applies to Gaseous Form.
+- This spell uses [Enlarge (duergar)](../level-0/enlarge-duergar.md) as a parent, and incorrectly inherits the extra description from that spell which states, "You gain [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using Strength, and weapon attacks deal an additional 1d4 damage.", though none of this actually applies to Gaseous Form.

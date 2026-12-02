@@ -21,15 +21,15 @@ properties:
 
 # Lesser Restoration
 
-**Lesser Restoration** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to cure an adjacent creature.
+**Lesser Restoration** is a [level 2 abjuration spell](../spells.md). It allows the spellcaster to cure an adjacent creature.
 
 ## Description
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralysis](../../conditions/paralysed.md), or [Blinded](../../conditions/technical/blinded-status-group.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -50,19 +50,19 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
-- Class level 5: [Paladin](https://bg3.wiki/wiki/Paladin), [Ranger](https://bg3.wiki/wiki/Ranger), and [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) (Oath Spell)
+- Class level 3: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
+- Class level 5: [Paladin](../../classes/paladin.md), [Ranger](../../classes/ranger.md), and [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) (Oath Spell)
 
 Granted by items:
 
-- [Amulet of Silvanus](https://bg3.wiki/wiki/Amulet_of_Silvanus) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Amulet of Silvanus](../../equipment/amulets/amulet-of-silvanus.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Lesser Restoration](https://bg3.wiki/wiki/Scroll_of_Lesser_Restoration) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Lesser Restoration](https://bg3.wiki/wiki/Scroll_of_Lesser_Restoration) has been entirely removed from the game.
 
 ## Notes
 
 - Although not mentioned in the in-game description, this also cures [Bloodless](https://bg3.wiki/wiki/Bloodless).
-- [Drunk](https://bg3.wiki/wiki/Drunk) is not cured by this spell.
+- [Drunk](../../conditions/drunk.md) is not cured by this spell.
 - The incantation for Lesser Restoration is **Vincerē et Viverē**, Latin for *"to conquer and to live."*

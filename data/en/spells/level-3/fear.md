@@ -27,22 +27,22 @@ properties:
 
 # Fear
 
-**Fear** is a [level 3 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to terrify targets by projecting phantasmal images, forcing enemies to flee.
+**Fear** is a [level 3 illusion spell](../spells.md). It allows spellcasters to terrify targets by projecting phantasmal images, forcing enemies to flee.
 
 ## Description
 
-Hostile targets drop everything and become [Fearful](https://bg3.wiki/wiki/Fearful): they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Hostile targets drop everything and become [Fearful](../../conditions/fearful.md): they have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
-If the target ends their turn where they can't see you, they can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off their fear.
+If the target ends their turn where they can't see you, they can make another [Saving Throw](../../core-rules/saving-throws.md) to shake off their fear.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: Self
   - AoE: 9 m (30 ft) Cone
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,15 +60,15 @@ Spell flags
 
 ## Condition: Fearful
 
-**[Fearful](https://bg3.wiki/wiki/Fearful)**
+**[Fearful](../../conditions/fearful.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - It must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## Condition: Weapon Dropped!
 
@@ -76,7 +76,7 @@ Duration: 2 turns
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - An enemy has made you drop your weapon to the ground.
 
@@ -84,19 +84,19 @@ Duration: 1 turn
 
 Classes:
 
-- Class level 5: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
-- Class level 9: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 5: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
+- Class level 9: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)
 
 Granted by items:
 
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Fear](https://bg3.wiki/wiki/Scroll_of_Fear) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fear](https://bg3.wiki/wiki/Scroll_of_Fear) to their spellbooks.
 
 ## Notes
 
 - This spell does not target allies who are included in the area of effect.
-- This spell is the only ability in the game that applies Fearful (or a variation of) but is affected by effects providing advantage or disadvantage on saving throws against being [Frightened](https://bg3.wiki/wiki/Frightened), such as [Countercharm](https://bg3.wiki/wiki/Countercharm) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This spell is the only ability in the game that applies Fearful (or a variation of) but is affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
   - While the initial saving throw to apply Fearful is affected by these effects, the saving throw that occurs each turn to remove Fearful is not.

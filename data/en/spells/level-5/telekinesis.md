@@ -29,21 +29,21 @@ properties:
 
 # Telekinesis
 
-**Telekinesis** is a [level 5 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to throw creatures and objects around with only their mind.
+**Telekinesis** is a [level 5 transmutation spell](../spells.md). It allows spellcasters to throw creatures and objects around with only their mind.
 
 ## Description
 
-Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expending a [Spell Slot](../spells.md).
 
 Heavier items deal more damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -67,33 +67,33 @@ AbortOnSecondarySpellRollFail, AbortOnSpellRollFail, [AddFallDamageOnLand](https
 
 Duration: 10 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Once per turn, the affected entity can telekinetically throw a creature or object again without expending a [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)
+- Once per turn, the affected entity can telekinetically throw a creature or object again without expending a [Spell Slot](../spells.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain), and [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 9: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Knowledge Domain](../../classes/subclasses/knowledge-domain.md), and [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
 Granted by items:
 
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr%27a%27cknir_Bracers) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Tressym Collar](https://bg3.wiki/wiki/Tressym_Collar) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Tressym Collar](../../equipment/amulets/tressym-collar.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Telekinesis](https://bg3.wiki/wiki/Scroll_of_Telekinesis) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Telekinesis](https://bg3.wiki/wiki/Scroll_of_Telekinesis) to their spellbooks.
 
 ## Notes
 
 - Bodies or objects that cannot be looted or picked up because they have landed in chasms can sometimes be retrieved using telekinesis.
 - If the target is a creature who succeeds their initial save, the caster does not get the [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition)) condition and thus, cannot recast this spell. This can be avoided by targeting an item with the initial cast, guaranteeing the Telekinesis condition and recast spell, and then targeting a creature on subsequent casts with the recast spell.
   - Creatures succeeding a saving throw against the recast spell do not prematurely end the Telekinesis condition.
-- [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition)) is considered a "granted" condition not unlike that of a "granted" spell. *Granted* spells are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](https://bg3.wiki/wiki/Concentration) is not broken. This condition is not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (or, in this case, a granted condition) is used when multiclassing, subsequent re-uses (in this case, [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition))) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Telekinesis. In the case of this condition, it may result in an unexpectedly low spell save DC.
+- [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition)) is considered a "granted" condition not unlike that of a "granted" spell. *Granted* spells are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. This condition is not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (or, in this case, a granted condition) is used when multiclassing, subsequent re-uses (in this case, [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition))) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Telekinesis. In the case of this condition, it may result in an unexpectedly low spell save DC.
 
 ## Bugs
 
-- Using Telekinesis to throw a [Burning](https://bg3.wiki/wiki/Burning) object at a target sets the caster on fire. This does not occur if the thrown object impacts only the ground.
+- Using Telekinesis to throw a [Burning](../../conditions/burning.md) object at a target sets the caster on fire. This does not occur if the thrown object impacts only the ground.
 - The limit to once per turn is not applied.

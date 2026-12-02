@@ -23,18 +23,18 @@ properties:
 
 # Celestial Haste
 
-**Celestial Haste** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). Provided by equipping [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael), it allows the wielder to Hasten themselves for 5 turns without suffering the [Lethargic](https://bg3.wiki/wiki/Lethargic) condition when it ends.
+**Celestial Haste** is a [level 3 transmutation spell](../spells.md). Provided by equipping [Gontr Mael](../../equipment/weapons/gontr-mael.md), it allows the wielder to Hasten themselves for 5 turns without suffering the [Lethargic](../../conditions/lethargic.md) condition when it ends.
 
 ## Description
 
-Gain [Hastened](https://bg3.wiki/wiki/Celestial_Haste_(condition)).
+Gain [Hastened](../../conditions/celestial-haste-condition.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -52,14 +52,14 @@ Spell flags
 
 ## Condition: Celestial Haste
 
-**[Celestial Haste](https://bg3.wiki/wiki/Celestial_Haste_(condition))**
+**[Celestial Haste](../../conditions/celestial-haste-condition.md)**
 
 Duration: 5 turns
 
-- Affected entity has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Celestial_Haste_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
+- Affected entity has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/celestial-haste-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
 
 ## How to learn
 
 Granted by items:
 
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Gontr Mael](../../equipment/weapons/gontr-mael.md) (Recharge: [Long rest](../../core-rules/resting.md))

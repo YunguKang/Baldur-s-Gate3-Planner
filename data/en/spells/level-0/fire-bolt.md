@@ -28,7 +28,7 @@ properties:
 
 # Fire Bolt
 
-**Fire Bolt** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It allows the caster to hurl a bolt of fire at an enemy.
+**Fire Bolt** is a [cantrip (Evocation)](../spells.md). It allows the caster to hurl a bolt of fire at an enemy.
 
 ## Description
 
@@ -36,16 +36,16 @@ Hurl a mote of fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10**: 1d10 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10**: 1d10 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d10 [Fire](https://bg3.wiki/wiki/Fire).
-- At character level 10, the damage increases to 3d10 [Fire](https://bg3.wiki/wiki/Fire).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d10 [Fire](../../core-rules/damage-types/fire.md).
+- At character level 10, the damage increases to 3d10 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Technical details
 
@@ -61,34 +61,34 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
-- [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
+- [Spell Sniper](../../features/passive/spell-sniper.md)
 
 Granted by items:
 
-- [Gold Wyrmling Staff](https://bg3.wiki/wiki/Gold_Wyrmling_Staff)
-- [Incandescent Staff](https://bg3.wiki/wiki/Incandescent_Staff)
+- [Gold Wyrmling Staff](../../equipment/weapons/gold-wyrmling-staff.md)
+- [Incandescent Staff](../../equipment/weapons/incandescent-staff.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Fire Bolt](https://bg3.wiki/wiki/Scroll_of_Fire_Bolt) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fire Bolt](https://bg3.wiki/wiki/Scroll_of_Fire_Bolt) to their spellbooks.
 
 ## Notes
 
-- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](https://bg3.wiki/wiki/Wizard) spell list and use [Intelligence](https://bg3.wiki/wiki/Intelligence) as the spellcasting ability, regardless of the character's class.
+- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](../../classes/wizard.md) spell list and use [Intelligence](../../core-rules/abilities/intelligence.md) as the spellcasting ability, regardless of the character's class.
 - Objects such as torches, campfires, and braziers ignite when taking fire damage; this spell provides an easy way to ignite them from a distance.
 - The incantation for Fire Bolt is **Ignis**, Latin for *"fire."*

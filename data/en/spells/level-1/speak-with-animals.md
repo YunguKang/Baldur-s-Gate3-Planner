@@ -27,7 +27,7 @@ properties:
 
 > This article is about the spell. For the condition, see [Speak with Animals (condition)](https://bg3.wiki/wiki/Speak_with_Animals_(condition)). For Wild Magic feature, see [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
 
-**Speak with Animals** is a [level 1 divination spell](../spells.md). It allows spellcasters to understand and talk to [beasts](../../creatures/beast.md) until they [long rest](https://bg3.wiki/wiki/Long_rest).
+**Speak with Animals** is a [level 1 divination spell](../spells.md). It allows spellcasters to understand and talk to [beasts](../../creatures/beast.md) until they [long rest](../../core-rules/resting.md).
 
 ## Description
 
@@ -58,7 +58,7 @@ Spell flags
 
 **[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can comprehend and communicate with [beasts](../../creatures/beast.md).
 
@@ -66,9 +66,9 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), and [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell)
+- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), and [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell)
 - Class level 2: [Ranger](../../classes/ranger.md)
-- Class level 3: [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) (Oath Spell) and [Wildheart](../../classes/subclasses/wildheart.md)
+- Class level 3: [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) (Oath Spell) and [Wildheart](../../classes/subclasses/wildheart.md)
 - Class level 6: [Knowledge Domain](../../classes/subclasses/knowledge-domain.md)
 
 Races:
@@ -77,21 +77,21 @@ Races:
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid), and [Ritual Caster: Free Spells](https://bg3.wiki/wiki/Ritual_Caster:_Free_Spells)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md), and [Ritual Caster: Free Spells](../../features/passive/ritual-caster-free-spells.md)
 
 Granted by items:
 
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
+- [Potion of Animal Speaking](../../items/consumables/potion-of-animal-speaking.md)
 
 Other ways to learn:
 
-- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Beast Speech](https://bg3.wiki/wiki/Beast_Speech) at level 2+. This version of the spell does not expend [Spell Slots](../spells.md).
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Beast Speech](../../features/passive/beast-speech.md) at level 2+. This version of the spell does not expend [Spell Slots](../spells.md).
 
 ## Notes
 
-- [Wildheart](../../classes/subclasses/wildheart.md) Barbarians can cast this spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
-- [Forest Gnomes](../../races/gnome.md) can cast this spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
-- [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics cast this spell using a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) instead of a spell slot.
+- [Wildheart](../../classes/subclasses/wildheart.md) Barbarians can cast this spell once per [Long Rest](../../core-rules/resting.md).
+- [Forest Gnomes](../../races/gnome.md) can cast this spell once per [Long Rest](../../core-rules/resting.md).
+- [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics cast this spell using a [Channel Divinity Charge](../../features/other/channel-divinity-charge.md) instead of a spell slot.
 - [Druids](../../classes/druid.md) must keep this spell [prepared](../spells.md), or the effect will be lost.
 - The incantations for Speak with Animals are **Amicus Animales** (*"Friend of animals"*) and **Loque Sentibi Plus** (*"Speak! I will feel more."*) 'Sentibi' does not represent a Latin grammatical form.
 - Speak with Animals does not work on shapechangers when they are in animal form.

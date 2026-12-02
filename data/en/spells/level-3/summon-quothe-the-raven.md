@@ -27,20 +27,20 @@ properties:
 
 > See also [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven)
 
-**Summon Quothe the Raven** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). It summons the raven Quothe.
+**Summon Quothe the Raven** is a [level 3 conjuration spell](../spells.md). It summons the raven Quothe.
 
 ## Description
 
 Summon a raven familiar that can Blind enemies with its beak.
 
-When a hostile creature kills the raven familiar, they must succeed a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Ensnared](https://bg3.wiki/wiki/Ensnared).
+When a hostile creature kills the raven familiar, they must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or become [Ensnared](https://bg3.wiki/wiki/Ensnared).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,7 +58,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Quothe
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | Permanent | Permanent | Permanent |
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
@@ -67,9 +67,9 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 - **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Raven_Familiar)) (Action)**: Peck at a target.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) (Action)**: Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) it.
+- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## How to learn
 
@@ -81,11 +81,11 @@ Granted by items:
 
 - The raven is unsummoned if the Raven Gloves are unequipped.
 - This spell counts as a level 3 [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven), which means:
-  - The wearer cannot use this at the same time as an any variant of [Find Familiar](https://bg3.wiki/wiki/Find_Familiar).
+  - The wearer cannot use this at the same time as an any variant of [Find Familiar](../level-1/find-familiar.md).
   - The summoned raven has 1 HP and 12 AC like the level 1 version.
 - The raven's name is a [cultural reference](https://bg3.wiki/wiki/Cultural_references#Edgar_Allan_Poe) to the famous refrain: "Quoth the Raven, 'Nevermore.'" from Edgar Allen Poe's poem "The Raven". It may also be a reference to the raven named Quoth in the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) novels of Terry Pratchett, himself a reference to Poe's poem.
 
 ## Bugs
 
 - Due to a coding error, a hostile creature can never become ensnared from killing the summoned raven.
-- The summoned raven innately has [Deepened Pact: Extra Attack](https://bg3.wiki/wiki/Deepened_Pact:_Extra_Attack) (as if it was summoned by a warlock with [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain)), but due to a coding error it only lasts for the raven's first turn.
+- The summoned raven innately has [Deepened Pact: Extra Attack](https://bg3.wiki/wiki/Deepened_Pact:_Extra_Attack) (as if it was summoned by a warlock with [Pact of the Chain](../../features/passive/pact-of-the-chain.md)), but due to a coding error it only lasts for the raven's first turn.

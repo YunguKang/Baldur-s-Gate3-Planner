@@ -23,16 +23,16 @@ properties:
 
 # Absolute's Talisman: Aid
 
-**Absolute's Talisman: Aid** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows the [Absolute's Talisman](https://bg3.wiki/wiki/Absolute%27s_Talisman)'s wearer to heal themselves for 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) and increase their hit points for the same amount.
+**Absolute's Talisman: Aid** is a [level 2 abjuration spell](../spells.md). This spell allows the [Absolute's Talisman](../../equipment/amulets/absolutes-talisman.md)'s wearer to heal themselves for 5 [Hit Points](../../core-rules/hit-points.md) and increase their hit points for the same amount.
 
 ## Description
 
-Heal yourself and increase your hit point maximum by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Heal yourself and increase your hit point maximum by 5 [Hit Points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 5**: 5 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 5**: 5 [Healing](../../core-rules/healing.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -51,15 +51,15 @@ Spell flags
 
 ## Condition: Aid
 
-**[Aid](https://bg3.wiki/wiki/Aid_(condition))**
+**[Aid](../../conditions/aid-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Hit point maximum increased by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Hit point maximum increases by a further 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) for every [Spell Slot Level](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels) above 2 used.
+- Hit point maximum increased by 5 [Hit Points](../../core-rules/hit-points.md).
+- Hit point maximum increases by a further 5 [Hit Points](../../core-rules/hit-points.md) for every [Spell Slot Level](../spells.md) above 2 used.
 
 ## How to learn
 
 Granted by items:
 
-- [Absolute's Talisman](https://bg3.wiki/wiki/Absolute%27s_Talisman) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Absolute's Talisman](../../equipment/amulets/absolutes-talisman.md) (Recharge: [Long rest](../../core-rules/resting.md))

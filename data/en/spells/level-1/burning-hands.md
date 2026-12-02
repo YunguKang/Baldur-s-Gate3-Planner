@@ -29,26 +29,26 @@ properties:
 
 # Burning Hands
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Sweeping Cinder Strike](https://bg3.wiki/wiki/Sweeping_Cinder_Strike). For the racial version granted to Mephistopheles tieflings, see [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Sweeping Cinder Strike](../../features/actions/sweeping-cinder-strike.md). For the racial version granted to Mephistopheles tieflings, see [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands).
 
-**Burning Hands** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to shoot a flaming cone from their fingertips and deal [Fire](https://bg3.wiki/wiki/Fire) damage to enemies.
+**Burning Hands** is a [level 1 evocation spell](../spells.md). It allows spellcasters to shoot a flaming cone from their fingertips and deal [Fire](../../core-rules/damage-types/fire.md) damage to enemies.
 
 ## Description
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~18**: 3d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~18**: 3d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) per level.
+[Upcasting](../../core-rules/upcasting.md): Deals an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) per level.
 
 ## Technical details
 
@@ -64,25 +64,25 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Fiend](https://bg3.wiki/wiki/The_Fiend), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Red/Fire)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Fiend](../../classes/subclasses/the-fiend.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Red/Fire)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Races:
 
-- Character level 3: [Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling)
+- Character level 3: [Mephistopheles Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands) to their spellbooks.
 
 ## Notes
 
 - The incantation for Burning Hands is **Ardē**, the Latin command *"burn/blaze!"*
-- [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) receive a unique variant [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands), which they can cast at level 2 once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not cost a spell slot.
+- [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) receive a unique variant [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands), which they can cast at level 2 once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.

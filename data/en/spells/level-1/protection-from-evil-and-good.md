@@ -25,20 +25,20 @@ properties:
 
 # Protection from Evil and Good
 
-**Protection from Evil and Good** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to surround themselves with magical protection against Aberrations, Celestials, Elementals, Fey, Fiends, and Undead.
+**Protection from Evil and Good** is a [level 1 abjuration spell](../spells.md). It allows spellcasters to surround themselves with magical protection against Aberrations, Celestials, Elementals, Fey, Fiends, and Undead.
 
 ## Description
 
-Protect an ally against the attacks and powers of [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](https://bg3.wiki/wiki/Celestials), [elementals](https://bg3.wiki/wiki/Elementals), [fey](https://bg3.wiki/wiki/Fey), [fiends](https://bg3.wiki/wiki/Fiends), and [undead](https://bg3.wiki/wiki/Undead).
+Protect an ally against the attacks and powers of [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](../../races/celestial.md), [elementals](https://bg3.wiki/wiki/Elementals), [fey](../../creatures/fey.md), [fiends](../../races/fiend.md), and [undead](../../races/undead.md).
 
-The targets can't be [Charmed](https://bg3.wiki/wiki/Charmed),*[See: Bugs]* [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)), or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)) by them, and when these creatures attack it, they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+The targets can't be [Charmed](../../conditions/charmed.md),*[See: Bugs]* [Frightened](../../conditions/technical/frightened-status-group.md), or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)) by them, and when these creatures attack it, they have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -58,40 +58,40 @@ Spell flags
 
 **[Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The target is protected against [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](https://bg3.wiki/wiki/Celestials), [elementals](https://bg3.wiki/wiki/Elementals), [fey](https://bg3.wiki/wiki/Fey), [fiends](https://bg3.wiki/wiki/Fiends), and [undead](https://bg3.wiki/wiki/Undead). These creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the target.
-- Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)).
+- The target is protected against [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](../../races/celestial.md), [elementals](https://bg3.wiki/wiki/Elementals), [fey](../../creatures/fey.md), [fiends](../../races/fiend.md), and [undead](../../races/undead.md). These creatures have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the target.
+- Can't be [Frightened](../../conditions/technical/frightened-status-group.md) or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 3: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) (Oath Spell), [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster), and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Cleric](../../classes/cleric.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 2: [Paladin](../../classes/paladin.md)
+- Class level 3: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) (Oath Spell), [Arcane Trickster](../../classes/subclasses/arcane-trickster.md), and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
-- [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
+- [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [The Ever-Seeing Eye](https://bg3.wiki/wiki/The_Ever-Seeing_Eye) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [The Ever-Seeing Eye](../../equipment/amulets/the-ever-seeing-eye.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- Granted to [Rangers](https://bg3.wiki/wiki/Ranger) who pick [Keeper of the Veil](https://bg3.wiki/wiki/Keeper_of_the_Veil) as their Favoured Enemy at level 1, 6, or 10. Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Protection from Evil and Good](https://bg3.wiki/wiki/Scroll_of_Protection_from_Evil_and_Good) to their spellbooks.
+- Granted to [Rangers](../../classes/ranger.md) who pick [Keeper of the Veil](../../features/passive/keeper-of-the-veil.md) as their Favoured Enemy at level 1, 6, or 10. Recharge: [Long rest](../../core-rules/resting.md)
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Evil and Good](https://bg3.wiki/wiki/Scroll_of_Protection_from_Evil_and_Good) to their spellbooks.
 
 ## Notes
 
-- This spell both negates existing [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) conditions *and* prevents its recipient from becoming Frightened.
-- This spell prevents the negative effects of the [Part of the Flock](https://bg3.wiki/wiki/Part_of_the_Flock) debuff inflicted by the [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask).
+- This spell both negates existing [Frightened](../../conditions/technical/frightened-status-group.md) conditions *and* prevents its recipient from becoming Frightened.
+- This spell prevents the negative effects of the [Part of the Flock](../../features/passive/part-of-the-flock.md) debuff inflicted by the [Whispering Mask](../../equipment/headwear/whispering-mask.md).
 
 ## Bugs
 
-- Immunity is not provided against being [Charmed](https://bg3.wiki/wiki/Charmed).
+- Immunity is not provided against being [Charmed](../../conditions/charmed.md).
 - The immunity to being Frightened and Possessed is against any source, not just the listed creature types.

@@ -21,15 +21,15 @@ properties:
 
 # Blade Ward
 
-**Blade Ward** is a [cantrip (Abjuration)](https://bg3.wiki/wiki/Spells). It allows spellcasters to become more resilient against physical damage.
+**Blade Ward** is a [cantrip (Abjuration)](../spells.md). It allows spellcasters to become more resilient against physical damage.
 
 ## Description
 
-Take only half the damage from [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) attacks.
+Take only half the damage from [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -44,30 +44,30 @@ Spell flags
 
 ## Condition: Blade Ward
 
-**[Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition))**
+**[Blade Ward](../../conditions/blade-ward-condition.md)**
 
 Duration: 2 turns
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) against [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Has [Resistance](../../core-rules/damage.md) against [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
+- Class level 1: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Blade Ward](https://bg3.wiki/wiki/Scroll_of_Blade_Ward) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Blade Ward](https://bg3.wiki/wiki/Scroll_of_Blade_Ward) has been entirely removed from the game.
 
 ## Notes
 

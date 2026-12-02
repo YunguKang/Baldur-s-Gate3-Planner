@@ -26,7 +26,7 @@ properties:
 
 # Find Familiar: Cheeky Quasit
 
-**Find Familiar: Cheeky Quasit** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It is a special version of [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) that summons the [quasit](https://bg3.wiki/wiki/Quasit) named [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)).
+**Find Familiar: Cheeky Quasit** is a [level 1 conjuration spell](../spells.md). It is a special version of [Find Familiar: Quasit](find-familiar-quasit.md) that summons the [quasit](../../creatures/quasit.md) named [Shovel](../../creatures/shovel-familiar.md).
 
 ## Description
 
@@ -36,8 +36,8 @@ Summon a familiar with the form of a quasit that can turn Invisible and [Scare](
 
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -55,7 +55,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Shovel (familiar)
 
-| [STR](https://bg3.wiki/wiki/Strength) **5** (-3) | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **7** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **5** (-3) | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **7** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 7 | 7 | 7 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
@@ -65,11 +65,11 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 - **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Quasit)) (Action)**: Become Invisible.
 
-- **[Scare](https://bg3.wiki/wiki/Scare) (Action)**: Lash at a creature to [Frighten](https://bg3.wiki/wiki/Frightened) it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Scare](https://bg3.wiki/wiki/Scare) (Action)**: Lash at a creature to [Frighten](../../conditions/frightened.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## How to learn
 
 Other ways to learn:
 
-- Can be permanently acquired by sorcerers, warlocks, and wizards by selecting the appropriate dialogue choices when speaking with [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)). See [Summoning and permanently acquiring Shovel](https://bg3.wiki/wiki/Shovel_(familiar)#Summoning_and_permanently_acquiring_Shovel) for details.
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Summon Quasit](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit) to their spellbooks.
+- Can be permanently acquired by sorcerers, warlocks, and wizards by selecting the appropriate dialogue choices when speaking with [Shovel](../../creatures/shovel-familiar.md). See [Summoning and permanently acquiring Shovel](../../creatures/shovel-familiar.md) for details.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Summon Quasit](../../items/consumables/scroll-of-summon-quasit.md) to their spellbooks.

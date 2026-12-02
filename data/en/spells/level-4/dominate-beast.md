@@ -25,19 +25,19 @@ properties:
 
 # Dominate Beast
 
-**Dominate Beast** is a [level 4 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily charm a Beast into fighting alongside the caster, rather than against them.
+**Dominate Beast** is a [level 4 enchantment spell](../spells.md). It allows spellcasters to temporarily charm a Beast into fighting alongside the caster, rather than against them.
 
 ## Description
 
-Make a [beast](https://bg3.wiki/wiki/Beast) fight alongside you. Every time the Beast takes damage, it makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Make a [beast](../../creatures/beast.md) fight alongside you. Every time the Beast takes damage, it makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) against your domination.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,18 +59,18 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Affected entity will follow and fight alongside the caster of this spell.
-- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), [The Archfey](https://bg3.wiki/wiki/The_Archfey), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), [The Hexblade](https://bg3.wiki/wiki/The_Hexblade), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Mountain or Underdark)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 7: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), [The Archfey](../../classes/subclasses/the-archfey.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), [The Hexblade](../../classes/subclasses/the-hexblade.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Mountain or Underdark)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Keepsake Ring](https://bg3.wiki/wiki/Keepsake_Ring) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Keepsake Ring](../../equipment/rings/keepsake-ring.md) (Recharge: [Long rest](../../core-rules/resting.md))

@@ -25,15 +25,15 @@ properties:
 
 > This article is about the spell. For other uses, see [Guardian of Faith (disambiguation)](https://bg3.wiki/wiki/Guardian_of_Faith_(disambiguation)).
 
-**Guardian of Faith** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to summon a divine guardian which sacrifices its Hit Points to damage enemies.
+**Guardian of Faith** is a [level 4 conjuration spell](../spells.md). It allows spellcasters to summon a divine guardian which sacrifices its Hit Points to damage enemies.
 
 ## Description
 
-Call forth a [divine guardian](https://bg3.wiki/wiki/Guardian_of_Faith_(creature)) that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Call forth a [divine guardian](../../creatures/guardian-of-faith-creature.md) that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of [Hit Points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## At higher levels
@@ -52,7 +52,7 @@ CannotTargetCharacter, CannotTargetItems, [HasVerbalComponent](https://bg3.wiki/
 
 ## Creature: Guardian of Faith (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 60 | 60 | 60 |
@@ -67,8 +67,8 @@ CannotTargetCharacter, CannotTargetItems, [HasVerbalComponent](https://bg3.wiki/
 
 Classes:
 
-- Class level 7: [Cleric](https://bg3.wiki/wiki/Cleric), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 7: [Cleric](../../classes/cleric.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 ## Notes
 
@@ -76,9 +76,9 @@ Classes:
 
 ## Bugs
 
-- Code exists for each Guardian to display the heraldry of the summoner's [deity](https://bg3.wiki/wiki/Deity) on its shield, but due to an incorrect context check it fails to display.
+- Code exists for each Guardian to display the heraldry of the summoner's [deity](../../lore/deities.md) on its shield, but due to an incorrect context check it fails to display.
 - The Guardian of Faith does not have any assigned movement resource, but is not prevented from movement. As such, movement-granting abilities (such as [Soul Branding](https://bg3.wiki/wiki/Soul_Branding)) cast on the Guardian of Faith allow it to move during its turn.
 
 **Spoiler warning! This section reveals details about the story of *Baldur's Gate 3*.**
 
-Due to a scripting error, [Shadowheart](https://bg3.wiki/wiki/Shadowheart) summons two Guardians of Faith when using this spell if she both killed [Aylin](https://bg3.wiki/wiki/Aylin) *and* rescued her parents.
+Due to a scripting error, [Shadowheart](../../creatures/shadowheart.md) summons two Guardians of Faith when using this spell if she both killed [Aylin](../../creatures/aylin.md) *and* rescued her parents.

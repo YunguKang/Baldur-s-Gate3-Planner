@@ -25,15 +25,15 @@ properties:
 
 # Create Water
 
-**Create Water** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water) that allows spellcasters to conjure an area of water that rain from thin air and forms a water surface. Creatures standing in the area when the spell is cast will become [Wet](https://bg3.wiki/wiki/Wet).
+**Create Water** is a [level 1 transmutation spell](../spells.md). This spell is a variant of [Create or Destroy Water](create-or-destroy-water.md) that allows spellcasters to conjure an area of water that rain from thin air and forms a water surface. Creatures standing in the area when the spell is cast will become [Wet](../../conditions/wet.md).
 
 ## Description
 
-Call forth rain. It extinguishes exposed flames and forms a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+Call forth rain. It extinguishes exposed flames and forms a [Water](../../core-rules/surfaces/water-surface.md) surface.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
@@ -41,7 +41,7 @@ Call forth rain. It extinguishes exposed flames and forms a [Water](https://bg3.
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When the spell is cast a 2nd Level or higher, the area that you can create water increases by 2 m (7 ft) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): When the spell is cast a 2nd Level or higher, the area that you can create water increases by 2 m (7 ft) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -55,21 +55,21 @@ Spell flags
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**AoE: 4 m (13 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**AoE: 4 m (13 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water)
+This spell is a variation of:<br>[Create or Destroy Water](create-or-destroy-water.md)
 
 ## Notes
 

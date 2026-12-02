@@ -30,25 +30,25 @@ properties:
 
 # Searing Smite
 
-**Searing Smite** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It causes the spellcaster's melee weapon to flare with white-hot intensity, searing their targets on hit.
+**Searing Smite** is a [level 1 evocation spell](../spells.md). It causes the spellcaster's melee weapon to flare with white-hot intensity, searing their targets on hit.
 
 ## Description
 
-Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition)).
+Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](../../conditions/searing-smite-condition.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: Normal weapon damage+ 1d6 [Fire](https://bg3.wiki/wiki/Fire)+ 1d6 [Fire](https://bg3.wiki/wiki/Fire) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~12**: Normal weapon damage+ 1d6 [Fire](../../core-rules/damage-types/fire.md)+ 1d6 [Fire](../../core-rules/damage-types/fire.md) (Per turn)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) initial damage for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d6 [Fire](../../core-rules/damage-types/fire.md) initial damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -62,33 +62,33 @@ Spell flags
 
 ## Condition: Searing Smite
 
-**[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition))**
+**[Searing Smite](../../conditions/searing-smite-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
-- The condition ends if target succeeds a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 1d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
+- The condition ends if target succeeds a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 2: [Paladin](../../classes/paladin.md)
 
 Races:
 
-- Character level 3: [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
+- Character level 3: [Zariel Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by items:
 
-- [Skybreaker](https://bg3.wiki/wiki/Skybreaker) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Skybreaker](../../equipment/weapons/skybreaker.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
-- [Zariel tieflings](https://bg3.wiki/wiki/Zariel_tiefling) receive a unique variant, [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite), which they can cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not cost a spell slot.
-- See [Smite](https://bg3.wiki/wiki/Smite) for additional functionality information.
+- [Zariel tieflings](../../races/tiefling.md) receive a unique variant, [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
+- See [Smite](../other/smite.md) for additional functionality information.
 - The incantation for Searing Smite is **Ardē**, the Latin command *"Burn/blaze!"*

@@ -25,20 +25,20 @@ properties:
 
 # Shar's Darkness
 
-**Shar's Darkness** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). It creates a dark cloud that heavily obscures and blinds all creatures inside.
+**Shar's Darkness** is a [level 2 evocation spell](../spells.md). It creates a dark cloud that heavily obscures and blinds all creatures inside.
 
 ## Description
 
-Create a dark shroud that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured_(condition)) and [Blinds](https://bg3.wiki/wiki/Blinded_(condition)) creatures within. Creatures cannot make ranged attacks into or out of it.
+Create a dark shroud that [Heavily Obscures](../../conditions/heavily-obscured.md) and [Blinds](../../conditions/blinded.md) creatures within. Creatures cannot make ranged attacks into or out of it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Darkness
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -56,10 +56,10 @@ Spell flags
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Darkness](../../core-rules/surfaces/darkness-cloud.md)**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+- [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md)

@@ -26,19 +26,19 @@ properties:
 
 # Grease
 
-> "Grease" redirects here. For the surface, see [Grease (surface)](https://bg3.wiki/wiki/Grease_(surface)).
+> "Grease" redirects here. For the surface, see [Grease (surface)](../../core-rules/surfaces/grease-surface.md).
 
-**Grease** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to conjure flammable [Grease](https://bg3.wiki/wiki/Grease_(surface)) on the ground within range and turn it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+**Grease** is a [level 1 conjuration spell](../spells.md). It allows spellcasters to conjure flammable [Grease](../../core-rules/surfaces/grease-surface.md) on the ground within range and turn it into [Difficult Terrain](../../conditions/difficult-terrain.md).
 
 ## Description
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../../conditions/difficult-terrain.md) and creatures within can fall [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Creates Area: Grease
 
@@ -58,22 +58,22 @@ Spell flags
 
 ## Area: Grease
 
-**[Grease](https://bg3.wiki/wiki/Grease_(surface))**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Grease](../../core-rules/surfaces/grease-surface.md)**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard) and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Black/Acid Ancestry)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Wizard](../../classes/wizard.md) and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Black/Acid Ancestry)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease) to their spellbooks.
 
 ## Notes
 

@@ -29,26 +29,26 @@ properties:
 
 # Ray of Frost
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Chill of the Mountain](https://bg3.wiki/wiki/Chill_of_the_Mountain).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Chill of the Mountain](../../features/actions/chill-of-the-mountain.md).
 
-**Ray of Frost** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It deals [Cold](https://bg3.wiki/wiki/Cold) damage to the target and slows it down.
+**Ray of Frost** is a [cantrip (Evocation)](../spells.md). It deals [Cold](../../core-rules/damage-types/cold.md) damage to the target and slows it down.
 
 ## Description
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../../core-rules/resources.md) by 3 m (10 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: 1d8 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: 1d8 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d8 [Cold](https://bg3.wiki/wiki/Cold).
-- At character level 10, the damage increases to 3d8 [Cold](https://bg3.wiki/wiki/Cold).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d8 [Cold](../../core-rules/damage-types/cold.md).
+- At character level 10, the damage increases to 3d8 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Technical details
 
@@ -66,41 +66,41 @@ Spell flags
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- [Movement Speed](../../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
-- [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
+- [Spell Sniper](../../features/passive/spell-sniper.md)
 
 Granted by items:
 
-- [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost)
+- [Mourning Frost](../../equipment/weapons/mourning-frost.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Ray of Frost](https://bg3.wiki/wiki/Scroll_of_Ray_of_Frost) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Ray of Frost](https://bg3.wiki/wiki/Scroll_of_Ray_of_Frost) to their spellbooks.
 
 ## Notes
 
-- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](https://bg3.wiki/wiki/Wizard) spell list and use [Intelligence](https://bg3.wiki/wiki/Intelligence) as the spellcasting ability, regardless of the character's class.
-- Casting this spell at a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface extinguishes it. It also extinguishes other fire objects such as torches, braziers, campfires, etc.
-- Directly hitting a liquid (water or blood) surface or someone standing on such a surface causes the liquid surface to freeze, immediately forcing all standing on it to roll a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Prone](https://bg3.wiki/wiki/Prone).
-- Casting this spell on a [Wet](https://bg3.wiki/wiki/Wet) target causes double damage due to [Vulnerability](https://bg3.wiki/wiki/Vulnerability).
+- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](../../classes/wizard.md) spell list and use [Intelligence](../../core-rules/abilities/intelligence.md) as the spellcasting ability, regardless of the character's class.
+- Casting this spell at a [Fire](../../core-rules/surfaces/fire-surface.md) surface extinguishes it. It also extinguishes other fire objects such as torches, braziers, campfires, etc.
+- Directly hitting a liquid (water or blood) surface or someone standing on such a surface causes the liquid surface to freeze, immediately forcing all standing on it to roll a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Prone](../../conditions/prone.md).
+- Casting this spell on a [Wet](../../conditions/wet.md) target causes double damage due to [Vulnerability](../../core-rules/resistances.md).
 - The incantation for Ray of Frost is **Glacies**, Latin for *"ice."*

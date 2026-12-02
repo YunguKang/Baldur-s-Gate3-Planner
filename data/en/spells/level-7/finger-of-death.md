@@ -27,7 +27,7 @@ properties:
 
 # Finger of Death
 
-**Finger of Death** is a [level 7 necromancy spell](https://bg3.wiki/wiki/Spells). It is only available to [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) after it consumes a [Necromite](https://bg3.wiki/wiki/Necromite) and has the condition [Reaper's Rewards](https://bg3.wiki/wiki/Reaper%27s_Rewards). It cannot be learned by party members.
+**Finger of Death** is a [level 7 necromancy spell](../spells.md). It is only available to [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) after it consumes a [Necromite](https://bg3.wiki/wiki/Necromite) and has the condition [Reaper's Rewards](https://bg3.wiki/wiki/Reaper's_Rewards). It cannot be learned by party members.
 
 ## Description
 
@@ -35,10 +35,10 @@ Point at a foe to cause searing pain.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 37~86**: 7d8 + 30 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 37~86**: 7d8 + 30 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 30 m (100 ft)
   - Recharge: Per turn
 

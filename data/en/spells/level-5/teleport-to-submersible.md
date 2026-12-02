@@ -21,7 +21,7 @@ properties:
 
 # Teleport to Submersible
 
-**Teleport to Submersible** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). [Omeluum](https://bg3.wiki/wiki/Omeluum) can use it to teleport to the Submersible. It cannot be learned by party members.
+**Teleport to Submersible** is a [level 5 conjuration spell](../spells.md). [Omeluum](../../creatures/omeluum.md) can use it to teleport to the Submersible. It cannot be learned by party members.
 
 ## Description
 
@@ -29,7 +29,7 @@ Teleport yourself and up to one ally back to the Submersible.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -48,4 +48,4 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Omeluum](https://bg3.wiki/wiki/Omeluum)
+Used by creatures: [Omeluum](../../creatures/omeluum.md)

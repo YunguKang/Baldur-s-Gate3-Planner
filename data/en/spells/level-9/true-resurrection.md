@@ -25,15 +25,15 @@ properties:
 
 > This article is about the spell. For for the scroll, see [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection).
 
-**True Resurrection** is a [level 9 necromancy spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to bring a [Companion](https://bg3.wiki/wiki/Companion) with 0 hit points back to life.
+**True Resurrection** is a [level 9 necromancy spell](../spells.md). It allows the spellcaster to bring a [Companion](../../characters/companions.md) with 0 hit points back to life.
 
 ## Description
 
-Resurrect a companion. They return to life with all their [hit points](https://bg3.wiki/wiki/Hit_Points).
+Resurrect a companion. They return to life with all their [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
   - AoE: 9 m (30 ft) Radius
@@ -54,12 +54,12 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 ## How to learn
 
-Used by creatures: [Withers](https://bg3.wiki/wiki/Withers)
+Used by creatures: [Withers](../../creatures/withers.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) *cannot* [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) to their spellbooks.
 
 ## Notes
 
-- In D&D, True Resurrection is an incredibility powerful spell that regrows any body parts a corpse may be missing, and even recreates an entirely destroyed body. If cast on a deceased undead, it restores them to their prior form. If implemented faithfully, this could resolve [Astarion's](https://bg3.wiki/wiki/Astarion) status as a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn), give [Karlach](https://bg3.wiki/wiki/Karlach) a new [Tiefling](https://bg3.wiki/wiki/Tiefling) heart, bring back [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) fully alive, and grow the character it was cast on a parasite free brain (should their current brain be destroyed).
+- In D&D, True Resurrection is an incredibility powerful spell that regrows any body parts a corpse may be missing, and even recreates an entirely destroyed body. If cast on a deceased undead, it restores them to their prior form. If implemented faithfully, this could resolve [Astarion's](../../creatures/astarion.md) status as a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn), give [Karlach](../../creatures/karlach.md) a new [Tiefling](../../races/tiefling.md) heart, bring back [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) fully alive, and grow the character it was cast on a parasite free brain (should their current brain be destroyed).

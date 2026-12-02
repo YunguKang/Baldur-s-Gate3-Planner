@@ -21,15 +21,15 @@ properties:
 
 # Greater Restoration
 
-**Greater Restoration** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to removes any kind of charm, petrification, stun, or curse effect from a creature.
+**Greater Restoration** is a [level 5 abjuration spell](../spells.md). It allows spellcasters to removes any kind of charm, petrification, stun, or curse effect from a creature.
 
 ## Description
 
-Touch a creature and negate any [Charm](https://bg3.wiki/wiki/Charmed_(status_group)), [Petrification](https://bg3.wiki/wiki/Petrified_(status_group)), [Stun](https://bg3.wiki/wiki/Stunned_(status_group)), or [Curse](https://bg3.wiki/wiki/Cursed_(status_group)).
+Touch a creature and negate any [Charm](../../conditions/technical/charmed-status-group.md), [Petrification](../../conditions/technical/petrified-status-group.md), [Stun](../../conditions/technical/stunned-status-group.md), or [Curse](../../conditions/technical/cursed-status-group.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -50,4 +50,4 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Coast or Grassland)
+- Class level 9: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Coast or Grassland)

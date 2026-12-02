@@ -28,7 +28,7 @@ properties:
 
 > This article is about the level 4 conjuration spell. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
 
-**Conjure Minor Elemental** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It conjures 2 Mud Mephits, 2 Ice Mephits, or an Azer to fight for you.
+**Conjure Minor Elemental** is a [level 4 conjuration spell](../spells.md). It conjures 2 Mud Mephits, 2 Ice Mephits, or an Azer to fight for you.
 
 ## Description
 
@@ -36,7 +36,7 @@ Conjure a minor elemental to fight alongside you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -63,13 +63,13 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 Classes:
 
-- Class level 7: [Wizard](https://bg3.wiki/wiki/Wizard), [Druid](https://bg3.wiki/wiki/Druid), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Arctic and Forest)
+- Class level 7: [Wizard](../../classes/wizard.md), [Druid](../../classes/druid.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Arctic and Forest)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Conjure Minor Elemental](https://bg3.wiki/wiki/Scroll_of_Conjure_Minor_Elemental) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Conjure Minor Elemental](https://bg3.wiki/wiki/Scroll_of_Conjure_Minor_Elemental) to their spellbooks.
 
 ## Notes
 
 - Each caster is only able to have one instance of this active at a time, no matter which version is chosen. Casting it a second time despawns the current elemental(s), and activates their Death Burst.
-- This spell is considered independent of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental); each caster can have one instance of Elemental and Minor Elemental active simultaneously.
+- This spell is considered independent of [Conjure Elemental](../level-5/conjure-elemental.md); each caster can have one instance of Elemental and Minor Elemental active simultaneously.

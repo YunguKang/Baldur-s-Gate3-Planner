@@ -27,21 +27,21 @@ properties:
 
 # Arabella's Shadow Entangle
 
-**Arabella's Shadow Entangle** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It allows a character to entangle [Undead](https://bg3.wiki/wiki/Undead) and [shadow](https://bg3.wiki/wiki/Shadow) creatures.
+**Arabella's Shadow Entangle** is a [level 1 conjuration spell](../spells.md). It allows a character to entangle [Undead](../../races/undead.md) and [shadow](../../races/shadow.md) creatures.
 
 ## Description
 
-Cast this upon shadow and undead creatures to [Entangle](https://bg3.wiki/wiki/Entangled) them.
+Cast this upon shadow and undead creatures to [Entangle](../../conditions/entangled.md) them.
 
 The entangling surface can affect any creatures who move through it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - Targets: [Shadow](https://bg3.wiki/wiki/Shadow) or [Undead](https://bg3.wiki/wiki/Undead) creatures
+  - Targets: [Shadow](../../races/shadow.md) or [Undead](../../races/undead.md) creatures
   - Creates Area: Twisting Vines
 
 ## At higher levels
@@ -60,15 +60,15 @@ Spell flags
 
 ## Area: Twisting Vines
 
-**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Entangled **[Entangled](https://bg3.wiki/wiki/Entangled)**Duration: 1 turn[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Cannot move.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - movement speed is halved and creatures may become Entangled. Entangled creatures cannot move. Type: [Surface](../../core-rules/areas.md) Condition: Entangled **[Entangled](../../conditions/entangled.md)**Duration: 1 turn[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Other ways to learn:
 
-- Save [Arabella](https://bg3.wiki/wiki/Arabella) and the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_Refugees), then after meeting her in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), agree to shelter her in the camp and tell her about her parents' fate during the quest [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents).
+- Save [Arabella](../../creatures/arabella.md) and the [tiefling refugees](../../lore/tiefling-refugees.md), then after meeting her in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md), agree to shelter her in the camp and tell her about her parents' fate during the quest [Find Arabella's Parents](../../quests/find-arabellas-parents.md).
 - The spell is granted to the party member who triggers the corresponding cutscene with Arabella and Withers.
 
 ## Bugs
 
-- Although this spell's tooltip states it applies [Weavebound Vines](https://bg3.wiki/wiki/Weavebound_Vines) until long rest, it behaves identically to [Entangle](https://bg3.wiki/wiki/Entangle).
+- Although this spell's tooltip states it applies [Weavebound Vines](https://bg3.wiki/wiki/Weavebound_Vines) until long rest, it behaves identically to [Entangle](entangle.md).

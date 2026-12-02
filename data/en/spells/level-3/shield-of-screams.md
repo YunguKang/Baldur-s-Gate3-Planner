@@ -24,18 +24,18 @@ properties:
 
 # Shield of Screams
 
-**Shield of Screams** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It is unique to [Nere](https://bg3.wiki/wiki/Nere), increasing his [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3 and allowing him to retaliate with 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage against melee attackers. It cannot be learned by party members.
+**Shield of Screams** is a [level 3 abjuration spell](../spells.md). It is unique to [Nere](../../creatures/nere.md), increasing his [Armour Class](../../core-rules/armour-class.md) by 3 and allowing him to retaliate with 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage against melee attackers. It cannot be learned by party members.
 
 ## Description
 
 Recall the voices of all who scorned you - and how they screamed in the end. They form a shield around you.
 
-Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases by 3, and anyone who hits you with a melee attack takes 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Your [Armour Class](../../core-rules/armour-class.md) increases by 3, and anyone who hits you with a melee attack takes 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) (Conditional)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~12**: 2d6 [Psychic](../../core-rules/damage-types/psychic.md) (Conditional)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -59,12 +59,12 @@ Spell flags
 Duration: 2 turns
 
 - Protected by the screams of his enemies.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3, and attackers take 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage when they hit [Nere](https://bg3.wiki/wiki/Nere) with a melee attack.
+- [Armour Class](../../core-rules/armour-class.md) increased by 3, and attackers take 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage when they hit [Nere](../../creatures/nere.md) with a melee attack.
 
 ## How to learn
 
-Used by creatures: [Nere](https://bg3.wiki/wiki/Nere)
+Used by creatures: [Nere](../../creatures/nere.md)
 
 ## Notes
 
-- Despite being a level 3 spell, it is marked as using a [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) in the game files.
+- Despite being a level 3 spell, it is marked as using a [Level 1 Spell Slot](../spells.md) in the game files.

@@ -30,23 +30,23 @@ properties:
 
 > This article is about the spell. For other uses, see [Web (disambiguation)](https://bg3.wiki/wiki/Web_(disambiguation)).
 
-**Web** is a [level 2 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to conjure a mass of sticky and flammable web at an area within range. Creatures moving or entering this area have their speed halved and can become caught in the web.
+**Web** is a [level 2 conjuration spell](../spells.md). It allows spellcasters to conjure a mass of sticky and flammable web at an area within range. Creatures moving or entering this area have their speed halved and can become caught in the web.
 
 ## Description
 
-Cover an area in thick, flammable webbing that can [Enweb](https://bg3.wiki/wiki/Enwebbed) creatures within.
+Cover an area in thick, flammable webbing that can [Enweb](../../conditions/enwebbed.md) creatures within.
 
-An ally can use its [Help](https://bg3.wiki/wiki/Help) action to try and tear away the webs.
+An ally can use its [Help](../../features/actions/help.md) action to try and tear away the webs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
   - Creates Area: Web
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -64,24 +64,24 @@ Spell flags
 
 ## Area: Web
 
-**[Web](https://bg3.wiki/wiki/Web_(surface))**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Enwebbed **[Enwebbed](https://bg3.wiki/wiki/Enwebbed)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Cannot move.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Web](../../core-rules/surfaces/web-surface.md)**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [Movement Speed](../../core-rules/resources.md) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Enwebbed **[Enwebbed](../../conditions/enwebbed.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are rolled with [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Underdark)
-- Class level 5: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Underdark)
+- Class level 5: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Web](https://bg3.wiki/wiki/Scroll_of_Web) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Web](https://bg3.wiki/wiki/Scroll_of_Web) to their spellbooks.
 
 ## Notes
 
-- A similar ability is also accessible to [Beast Master](https://bg3.wiki/wiki/Beast_Master) [Rangers](https://bg3.wiki/wiki/Ranger) through [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion), and all [Druids](https://bg3.wiki/wiki/Druid) through [Wild Shape: Spider](https://bg3.wiki/wiki/Wild_Shape:_Spider).
-- Jumping into a web negates a portion of any [falling damage](https://bg3.wiki/wiki/Fall_damage) and, possibly, the [Prone](https://bg3.wiki/wiki/Prone) effect from falling from a height of 8 m (27 ft) or higher.
+- A similar ability is also accessible to [Beast Master](../../classes/subclasses/beast-master.md) [Rangers](../../classes/ranger.md) through [Wolf Spider Companion](../../features/actions/wolf-spider-companion.md), and all [Druids](../../classes/druid.md) through [Wild Shape: Spider](../../features/actions/wild-shape-spider.md).
+- Jumping into a web negates a portion of any [falling damage](https://bg3.wiki/wiki/Fall_damage) and, possibly, the [Prone](../../conditions/prone.md) effect from falling from a height of 8 m (27 ft) or higher.
 - The incantation for Web is **Voco Araniae**, Latin for *"I call/summon cobwebs"*.

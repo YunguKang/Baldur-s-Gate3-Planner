@@ -21,15 +21,15 @@ properties:
 
 # Thaumaturgy
 
-**Thaumaturgy** is a [cantrip (Transmutation)](https://bg3.wiki/wiki/Spells). It temporarily improves the caster's Intimidation and Performance checks.
+**Thaumaturgy** is a [cantrip (Transmutation)](../spells.md). It temporarily improves the caster's Intimidation and Performance checks.
 
 ## Description
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Performance](https://bg3.wiki/wiki/Performance) [Checks](https://bg3.wiki/wiki/Skill_Check).
+Gain [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Performance](../../core-rules/skills/performance.md) [Checks](https://bg3.wiki/wiki/Skill_Check).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -48,26 +48,26 @@ Spell flags
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Performance](https://bg3.wiki/wiki/Performance) [Skill Checks](https://bg3.wiki/wiki/Ability_Check#Skill_Check).
+- Has [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Performance](../../core-rules/skills/performance.md) [Skill Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric)
-- Class level 3: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 1: [Cleric](../../classes/cleric.md)
+- Class level 3: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 Races:
 
-- Character level 1: [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
+- Character level 1: [Zariel Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 

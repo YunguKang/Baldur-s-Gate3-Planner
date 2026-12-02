@@ -24,24 +24,24 @@ properties:
 
 # Gaseous Form
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Mist Stance](https://bg3.wiki/wiki/Mist_Stance).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Mist Stance](../../features/actions/mist-stance.md).
 
-**Gaseous Form** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to transform themselves or an ally into a cloud of mist to avoid attacks, reduce size, and gain Advantage on some Saving Throws.
+**Gaseous Form** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to transform themselves or an ally into a cloud of mist to avoid attacks, reduce size, and gain Advantage on some Saving Throws.
 
 ## Description
 
 Transform yourself or an ally into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage.
 
-The cloud has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The cloud has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 While transformed, the target won't be able to attack, cast spells, or talk.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,45 +59,45 @@ Spell flags
 
 ## Condition: Gaseous Form
 
-**[Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition))**
+**[Gaseous Form](../../conditions/gaseous-form-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Transformed into a cloud of mist.
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Resistant](../../core-rules/damage.md) to all non-magical damage.
+- Has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.
 - Cannot attack, cast spells, or speak.
 - The target's Strength and Dexterity scores are set to 10 while in this form.
-- Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding).
+- Immune to [Bleeding](../../conditions/bleeding.md).
 
 ### Creature: Gaseous Form (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
 - **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../../features/actions/shove.md), [Thrown](../../features/actions/throw.md), or used as an [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) (Circle Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Underdark)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) (Circle Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Underdark)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Gaseous Form](https://bg3.wiki/wiki/Scroll_of_Gaseous_Form) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Gaseous Form](https://bg3.wiki/wiki/Scroll_of_Gaseous_Form) to their spellbooks.
 
 ## Notes
 
 - The description "fits through small openings" includes traveling to different regions by going through small openings (pipes, animal burrows, cat holes, etc.), but also includes moving through 'walls' with openings in them like prison bars and gates.
-- While in [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition)), the user can [fly](https://bg3.wiki/wiki/Fly).
+- While in [Gaseous Form](../../conditions/gaseous-form-condition.md), the user can [fly](../../disambiguation/fly.md).

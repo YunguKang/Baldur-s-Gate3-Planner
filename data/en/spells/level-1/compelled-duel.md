@@ -25,19 +25,19 @@ properties:
 
 # Compelled Duel
 
-**Compelled Duel** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to compel an enemy to ignore other targets and attack only the spellcaster.
+**Compelled Duel** is a [level 1 enchantment spell](../spells.md). It allows spellcasters to compel an enemy to ignore other targets and attack only the spellcaster.
 
 ## Description
 
-Force an enemy to attack only you, giving it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against other targets.
+Force an enemy to attack only you, giving it [Disadvantage](../../core-rules/advantage.md) against other targets.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,14 +59,14 @@ Spell flags
 
 Duration: 3 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 3: [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) (Oath Spell)
+- Class level 2: [Paladin](../../classes/paladin.md)
+- Class level 3: [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) (Oath Spell)
 
 ## Notes
 

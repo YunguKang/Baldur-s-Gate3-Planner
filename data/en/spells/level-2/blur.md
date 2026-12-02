@@ -24,20 +24,20 @@ properties:
 
 # Blur
 
-**Blur** is a [level 2 illusion spell](https://bg3.wiki/wiki/Spells). It blurs the spellcaster's body, making them harder to hit.
+**Blur** is a [level 2 illusion spell](../spells.md). It blurs the spellcaster's body, making them harder to hit.
 
 ## Description
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,25 +59,25 @@ Spell flags
 
 Duration: 10 turns
 
-- Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature, unless they do not rely on sight or can see through illusions.
+- Attackers have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature, unless they do not rely on sight or can see through illusions.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Hexblade](https://bg3.wiki/wiki/The_Hexblade), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Desert)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) ([Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 7: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 8: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Hexblade](../../classes/subclasses/the-hexblade.md), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Desert)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) ([Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 7: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 8: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Shifting Corpus Ring](https://bg3.wiki/wiki/Shifting_Corpus_Ring) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Shifting Corpus Ring](../../equipment/rings/shifting-corpus-ring.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur) to their spellbooks.
 
 ## Notes
 

@@ -28,20 +28,20 @@ properties:
 
 > For the Rays of Fire spell used by enemies and Cambion (Planar Ally) see [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire)
 
-**Rays of Fire** is a [cantrip](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to hurl 3 rays of fire at targets within range. The rays can all target the same creature, or they can be dispersed to different targets.
+**Rays of Fire** is a [cantrip](../spells.md). This spell allows spellcasters to hurl 3 rays of fire at targets within range. The rays can all target the same creature, or they can be dispersed to different targets.
 
 ## Description
 
-Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 9~54**: 3d6 [Fire](https://bg3.wiki/wiki/Fire)+ 3d6 [Fire](https://bg3.wiki/wiki/Fire)+ 3d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 9~54**: 3d6 [Fire](../../core-rules/damage-types/fire.md)+ 3d6 [Fire](../../core-rules/damage-types/fire.md)+ 3d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -57,4 +57,4 @@ Spell flags
 
 Granted by items:
 
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md) (Recharge: [Short rest](../../core-rules/resting.md))

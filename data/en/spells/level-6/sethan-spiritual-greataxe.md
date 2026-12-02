@@ -26,21 +26,21 @@ properties:
 
 # Sethan: Spiritual Greataxe
 
-**Sethan: Spiritual Greataxe** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This is a unique item spell allows the wielder of [Sethan](https://bg3.wiki/wiki/Sethan) to summon an [ethereal greataxe](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe)) that can attack enemies.
+**Sethan: Spiritual Greataxe** is a [level 6 evocation spell](../spells.md). This is a unique item spell allows the wielder of [Sethan](../../equipment/weapons/sethan.md) to summon an [ethereal greataxe](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe)) that can attack enemies.
 
-This is equivalent to the [Cleric](https://bg3.wiki/wiki/Cleric) spell [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe) cast at level 6.
+This is equivalent to the [Cleric](../../classes/cleric.md) spell [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe) cast at level 6.
 
 ## Description
 
-Summon a spiritual twin of Sethan in a point you can see, dealing 3d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force) damage on a hit.
+Summon a spiritual twin of Sethan in a point you can see, dealing 3d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) damage on a hit.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 4~25 + modifiers**: 3d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 4~25 + modifiers**: 3d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,7 +58,7 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Creature: Spiritual Weapon (greataxe)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns turns | 10 turns turns | 10 turns turns |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
@@ -68,7 +68,7 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 - **[Greataxe Slash](https://bg3.wiki/wiki/Greataxe_Slash) (Bonus Action)**: Cleave into a target with your mighty head.
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate_(Spiritual_Weapon)) (Bonus Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](https://bg3.wiki/wiki/Lacerate_(Spiritual_Weapon)) (Bonus Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 - **[Fly](https://bg3.wiki/wiki/Fly_(Spiritual_Weapon)) (Movement Speed)**: Fly to a target position
 
@@ -76,8 +76,8 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 Granted by items:
 
-- [Sethan](https://bg3.wiki/wiki/Sethan) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Sethan](../../equipment/weapons/sethan.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
-- Like the normal version of [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon), the summoned weapon uses the caster's spellcasting modifier for attack rolls and damage.
+- Like the normal version of [Spiritual Weapon](../level-2/spiritual-weapon.md), the summoned weapon uses the caster's spellcasting modifier for attack rolls and damage.

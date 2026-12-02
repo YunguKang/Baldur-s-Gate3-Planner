@@ -29,7 +29,7 @@ properties:
 
 > For the passive feature/reaction that triggers this class action, see [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort_(passive_feature)).
 
-**Elemental Retort** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). It is unique to [Lorroakan](https://bg3.wiki/wiki/Lorroakan), allowing him to retaliate with elemental damage siphoned from his myrmidons when attacked. Each of Lorroakan's myrmidons adds 3d8 damage to to this spell and an additional [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to cast it with. It cannot be learned by party members.
+**Elemental Retort** is a [level 5 evocation spell](../spells.md). It is unique to [Lorroakan](../../creatures/lorroakan.md), allowing him to retaliate with elemental damage siphoned from his myrmidons when attacked. Each of Lorroakan's myrmidons adds 3d8 damage to to this spell and an additional [Reaction](../../core-rules/resources.md) to cast it with. It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ When you take damage, you can retaliate, blasting your attacker with the element
 
 ## Properties
 
-Damage: 12~963d8 [Lightning](https://bg3.wiki/wiki/Lightning) (If Air Myrmidon is alive)+ 3d8 [Poison](https://bg3.wiki/wiki/Poison) (If Earth Myrmidon is alive)+ 3d8 [Fire](https://bg3.wiki/wiki/Fire) (If Fire Myrmidon is alive)+ 3d8 [Cold](https://bg3.wiki/wiki/Cold) (If Water Myrmidon is alive)
+Damage: 12~963d8 [Lightning](../../core-rules/damage-types/lightning.md) (If Air Myrmidon is alive)+ 3d8 [Poison](../../core-rules/damage-types/poison.md) (If Earth Myrmidon is alive)+ 3d8 [Fire](../../core-rules/damage-types/fire.md) (If Fire Myrmidon is alive)+ 3d8 [Cold](../../core-rules/damage-types/cold.md) (If Water Myrmidon is alive)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -59,17 +59,17 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+Used by creatures: [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 
-- At full power, this spell can be devastating as it deals 12d8 damage and can be used up to 5 times per round. It even penetrates resistances on [Tactician](https://bg3.wiki/wiki/Tactician) because of Lorroakan's [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept) feats.
-- Killing a myrmidon will remove 3d8 damage and one [Reaction](https://bg3.wiki/wiki/Resources#Reaction).
+- At full power, this spell can be devastating as it deals 12d8 damage and can be used up to 5 times per round. It even penetrates resistances on [Tactician](../../core-rules/difficulty.md) because of Lorroakan's [Elemental Adept](../../feats/feats.md) feats.
+- Killing a myrmidon will remove 3d8 damage and one [Reaction](../../core-rules/resources.md).
 - Killing all four myrmidons will completely negate the spell.
-- Aside from killing the myrmidons, this spell can be blocked by any of the normal [reaction blocking conditions](https://bg3.wiki/wiki/Actions#Preventing_reactions).
+- Aside from killing the myrmidons, this spell can be blocked by any of the normal [reaction blocking conditions](../../core-rules/actions.md).
   - Actions that successfully inflict a reaction blocking condition don't necessarily trigger elemental retort themselves.[*verify*]
 
 ## Bugs
 
-- [Silence](https://bg3.wiki/wiki/Silenced) does not prevent Lorroakan from casting this spell despite technically requiring a verbal component.
+- [Silence](../../conditions/silenced.md) does not prevent Lorroakan from casting this spell despite technically requiring a verbal component.
 - This reaction can trigger off any action that targets Lorroakan, not just ones that damage him as the tooltip claims.

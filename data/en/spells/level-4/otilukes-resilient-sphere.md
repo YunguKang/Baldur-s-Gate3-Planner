@@ -23,22 +23,22 @@ properties:
 
 # Otiluke's Resilient Sphere
 
-**Otiluke's Resilient Sphere** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It surrounds a target in an impenetrable protective sphere which blocks everything from coming in or out of the sphere. The encased creature is rendered completely invulnerable to outside attacks or spells, but conversely is blocked from attacking or targeting anything outside the sphere.
+**Otiluke's Resilient Sphere** is a [level 4 evocation spell](../spells.md). It surrounds a target in an impenetrable protective sphere which blocks everything from coming in or out of the sphere. The encased creature is rendered completely invulnerable to outside attacks or spells, but conversely is blocked from attacking or targeting anything outside the sphere.
 
 ## Description
 
 Enclose a target in a sphere of shimmering force, reducing its movement speed by half, and blocking all incoming and spell effects.
 
-The sphere reduces the target's [movement speed](https://bg3.wiki/wiki/Movement_speed) by half, and also prevents it from casting spells or dealing damage.
+The sphere reduces the target's [movement speed](../../core-rules/resources.md) by half, and also prevents it from casting spells or dealing damage.
 
 The target can't be Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -56,23 +56,23 @@ Spell flags
 
 ## Condition: Otiluke's Resilient Sphere
 
-**[Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere_(condition))**
+**[Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere_(condition))**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](../../core-rules/resources.md) is halved.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Wizard](https://bg3.wiki/wiki/Wizard) and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) (Domain Spell)
+- Class level 7: [Wizard](../../classes/wizard.md) and [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) (Domain Spell)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke%27s_Resilient_Sphere) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Resilient_Sphere) is unobtainable without third party tools.
 
 ## Notes
 

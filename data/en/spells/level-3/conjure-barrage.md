@@ -28,7 +28,7 @@ properties:
 
 # Conjure Barrage
 
-**Conjure Barrage** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). It allows rangers to use one of their weapons to strike everyone within a wide cone with a barrage of magical blades.
+**Conjure Barrage** is a [level 3 conjuration spell](../spells.md). It allows rangers to use one of their weapons to strike everyone within a wide cone with a barrage of magical blades.
 
 ## Description
 
@@ -36,10 +36,10 @@ Channel your weapon's essence into a destructive, widespread volley.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: Normal weapon damage+ 2d8 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 2~16**: Normal weapon damage+ 2d8 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 9 m (30 ft) Cone
 
@@ -66,7 +66,7 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 9: [Ranger](../../classes/ranger.md)
 
 ## Bugs
 

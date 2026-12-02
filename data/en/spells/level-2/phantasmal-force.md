@@ -25,19 +25,19 @@ properties:
 
 # Phantasmal Force
 
-**Phantasmal Force** is a [level 2 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to flood a target creature's mind with an illusion of the last thing that attacked it, dealing 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn, changing to the last type of damage inflicted upon the target.
+**Phantasmal Force** is a [level 2 illusion spell](../spells.md). It allows spellcasters to flood a target creature's mind with an illusion of the last thing that attacked it, dealing 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage per turn, changing to the last type of damage inflicted upon the target.
 
 ## Description
 
-Deal damage to a creature each turn. At the start of its turn, it takes [Psychic](https://bg3.wiki/wiki/Psychic) damage. Each subsequent time it takes damage, the damage type of Phantasmal Force changes to match that damage type.
+Deal damage to a creature each turn. At the start of its turn, it takes [Psychic](../../core-rules/damage-types/psychic.md) damage. Each subsequent time it takes damage, the damage type of Phantasmal Force changes to match that damage type.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,28 +59,28 @@ Spell flags
 
 Duration: 10 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 Haunted by an echo of the last thing that attacked them.
 
-- Takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage each turn.
+- Takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage each turn.
 - When the target takes damage from another source, Phantasmal Force changes to that damage type.
-- At the end of each turn, the target makes an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a success, the condition ends.
+- At the end of each turn, the target makes an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md). On a success, the condition ends.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), and [The Archfey](https://bg3.wiki/wiki/The_Archfey)
-- Class level 7: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 8: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), and [The Archfey](../../classes/subclasses/the-archfey.md)
+- Class level 7: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 8: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Phantasmal Force](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Phantasmal Force](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force) is unobtainable without third party tools.
 
 ## Notes
 
 - The individual Phantasmal Force damage conditions all share the same `StackID` with each other, meaning only one may be active on a character at a time. Due to the way the passive is written, this causes a priority effect where the conditions follow this order of priority (with the earlier conditions taking priority over later conditions):
   - Slashing > Piercing > Bludgeoning > Acid > Thunder > Necrotic > Fire > Lightning > Cold > Psychic > Poison > Radiant > Force
-    - For example, if a character casts [Ice Knife](https://bg3.wiki/wiki/Ice_Knife), which deals both Piercing and Cold damage, on a target that is affected by Phantasmal Force, the enemy will be left with Phantasmal Force: Piercing.
+    - For example, if a character casts [Ice Knife](../level-1/ice-knife.md), which deals both Piercing and Cold damage, on a target that is affected by Phantasmal Force, the enemy will be left with Phantasmal Force: Piercing.

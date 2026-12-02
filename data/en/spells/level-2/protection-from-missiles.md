@@ -25,19 +25,19 @@ properties:
 
 # Protection from Missiles
 
-**Protection from Missiles** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). It protects the caster against ranged weapon attacks for up to 10 turns.
+**Protection from Missiles** is a [level 2 abjuration spell](../spells.md). It protects the caster against ranged weapon attacks for up to 10 turns.
 
 ## Description
 
-Amplify your reflexes to better contend with incoming missiles. [Ranged weapon attacks](https://bg3.wiki/wiki/Ranged_Attack) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage), and their damage is halved.
+Amplify your reflexes to better contend with incoming missiles. [Ranged weapon attacks](../../features/actions/ranged-attack.md) against you have [Disadvantage](../../core-rules/advantage.md), and their damage is halved.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,20 +59,20 @@ Spell flags
 
 Duration: 10 turns
 
-- [Ranged weapon attacks](https://bg3.wiki/wiki/Ranged_Attack) targeting this entity have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) and their damage is halved.
+- [Ranged weapon attacks](../../features/actions/ranged-attack.md) targeting this entity have [Disadvantage](../../core-rules/advantage.md) and their damage is halved.
 
 ## How to learn
 
 Granted by items:
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Cindersnap Gloves](https://bg3.wiki/wiki/Cindersnap_Gloves) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel's_Trusted_Shield) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Cindersnap Gloves](https://bg3.wiki/wiki/Cindersnap_Gloves) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- The damage reduction is distinct from [Resistance](https://bg3.wiki/wiki/Resistance) and stacks in a manner where multiple instances are applied sequentially (multiplicatively); each effect modifies the result of the previous one with it. For example, with Protection from Missiles and [Piercing](https://bg3.wiki/wiki/Piercing) resistance, arrows will deal one quarter damage. Usually such damage reduction is impossible since resistances cannot stack with each other.
+- The damage reduction is distinct from [Resistance](../../core-rules/resistances.md) and stacks in a manner where multiple instances are applied sequentially (multiplicatively); each effect modifies the result of the previous one with it. For example, with Protection from Missiles and [Piercing](../../core-rules/damage-types/piercing.md) resistance, arrows will deal one quarter damage. Usually such damage reduction is impossible since resistances cannot stack with each other.
 
 ## Bugs
 
 - The in-game tooltip on [Cindersnap Reflexes](https://bg3.wiki/wiki/Cindersnap_Reflexes) incorrectly says the target is only protected against the next ranged attack. They will be protected by all ranged attacks while the spell is active.
-  - Attacks from off-hand [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) are *not* affected by Protection from Missiles.
+  - Attacks from off-hand [Hand Crossbows](../../equipment/other/hand-crossbows.md) are *not* affected by Protection from Missiles.

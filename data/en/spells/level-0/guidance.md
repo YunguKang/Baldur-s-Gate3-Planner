@@ -59,14 +59,14 @@ Duration: 10 turns
 Classes:
 
 - Class level 1: [Cleric](../../classes/cleric.md) and [Druid](../../classes/druid.md)
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
-- Class level 3: [Warlock](../../classes/warlock.md) (via [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome)) and [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
+- Class level 3: [Warlock](../../classes/warlock.md) (via [Pact of the Tome](../../features/passive/pact-of-the-tome.md)) and [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md) and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Granted by items:
 
-- [Silver Pendant](https://bg3.wiki/wiki/Silver_Pendant)
+- [Silver Pendant](../../equipment/amulets/silver-pendant.md)
 
 Other ways to learn:
 
@@ -75,5 +75,5 @@ Other ways to learn:
 ## Notes
 
 - This is a staple cantrip, and can be used as often as needed to buff the recipient's odds of success with almost any skill.
-  - Those who cannot cast this cantrip natively (e.g., [Rogues](https://bg3.wiki/wiki/Rogues)) may consider using the [Silver Pendant](https://bg3.wiki/wiki/Silver_Pendant) to do so.
+  - Those who cannot cast this cantrip natively (e.g., [Rogues](https://bg3.wiki/wiki/Rogues)) may consider using the [Silver Pendant](../../equipment/amulets/silver-pendant.md) to do so.
 - The incantation for Guidance is **Maior et Fortior**, Latin for *"bigger and stronger".*

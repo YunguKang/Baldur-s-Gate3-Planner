@@ -28,21 +28,21 @@ properties:
 
 # Ensnaring Strands
 
-**Ensnaring Strands** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It is an item spell similar to [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) which can be cast while wielding [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting).
+**Ensnaring Strands** is a [level 1 conjuration spell](../spells.md). It is an item spell similar to [Ensnaring Strike](ensnaring-strike.md) which can be cast while wielding [Cruel Sting](../../equipment/weapons/cruel-sting.md).
 
 ## Description
 
-Your attack conjures thick sticky webbing that possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed) your target(s).
+Your attack conjures thick sticky webbing that possibly [Enwebs](../../conditions/enwebbed.md) your target(s).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10 + modifiers**: 1d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10 + modifiers**: 1d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -60,17 +60,17 @@ Spell flags
 
 ## Condition: Enwebbed
 
-**[Enwebbed](https://bg3.wiki/wiki/Enwebbed)**
+**[Enwebbed](../../conditions/enwebbed.md)**
 
 Duration: 10 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are rolled with [Disadvantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting)
+- [Cruel Sting](../../equipment/weapons/cruel-sting.md)

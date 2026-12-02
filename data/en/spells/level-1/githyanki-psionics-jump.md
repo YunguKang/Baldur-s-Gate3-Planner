@@ -26,21 +26,21 @@ properties:
 
 # Githyanki Psionics: Jump
 
-> This article is about the githyanki class action. For the regular spell, see [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap).
+> This article is about the githyanki class action. For the regular spell, see [Enhance Leap](enhance-leap.md).
 
-**Githyanki Psionics: Jump** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to increase a creature's Jumping distance.
+**Githyanki Psionics: Jump** is a [level 1 transmutation spell](../spells.md). It allows spellcasters to increase a creature's Jumping distance.
 
 ## Description
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../../features/actions/jump.md) distance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -62,20 +62,20 @@ Spell flags
 
 Duration: 10 turns
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+- [Jump](../../features/actions/jump.md) distance is tripled.
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Githyanki](https://bg3.wiki/wiki/Githyanki)
+- Character level 3: [Githyanki](../../races/githyanki.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Bugs
 
-- This spell has a Ritual tag on the tooltip despite being usable only once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- This spell has a Ritual tag on the tooltip despite being usable only once per [Long Rest](../../core-rules/resting.md).

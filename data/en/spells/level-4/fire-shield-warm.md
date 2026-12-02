@@ -23,16 +23,16 @@ properties:
 
 # Fire Shield: Warm
 
-**Fire Shield: Warm** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). This spell shields the spellcaster with scorching flames. It is a variant of [Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
+**Fire Shield: Warm** is a [level 4 evocation spell](../spells.md). This spell shields the spellcaster with scorching flames. It is a variant of [Fire Shield](fire-shield.md)
 
 ## Description
 
-Scorching flames shed light in a 3 m (10 ft) radius. You take only [half the damage](https://bg3.wiki/wiki/Resistance) of all [Cold](https://bg3.wiki/wiki/Cold) damage, and deal 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage to anyone who hits you with a melee attack.
+Scorching flames shed light in a 3 m (10 ft) radius. You take only [half the damage](../../core-rules/resistances.md) of all [Cold](../../core-rules/damage-types/cold.md) damage, and deal 2d8 [Fire](../../core-rules/damage-types/fire.md) damage to anyone who hits you with a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Fire](https://bg3.wiki/wiki/Fire) (Against melee attackers)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Fire](../../core-rules/damage-types/fire.md) (Against melee attackers)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -57,19 +57,19 @@ Duration: 10 turns
 
 - Wreathed in scorching flames.
 - Sheds light in a 3 m (10 ft) radius.
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
-- Deals 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage to anyone who hits with a melee attack.
+- Has [Resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
+- Deals 2d8 [Fire](../../core-rules/damage-types/fire.md) damage to anyone who hits with a melee attack.
 
 ## How to learn
 
 Granted by items:
 
-- [Flame Enamelled Armour](https://bg3.wiki/wiki/Flame_Enamelled_Armour) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Infernal Robe](https://bg3.wiki/wiki/Infernal_Robe) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Flame Enamelled Armour](../../equipment/armour/flame-enamelled-armour.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Infernal Robe](../../equipment/armour/infernal-robe.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Emblazoned Plate of the Marshal](../../equipment/armour/emblazoned-plate-of-the-marshal.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-This spell is a variation of:<br>[Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
+This spell is a variation of:<br>[Fire Shield](fire-shield.md)
 
 ## Notes
 
-- If the attacker scores a critical hit, the damage from Fire Shield: Warm is doubled to 4d8 [Fire](https://bg3.wiki/wiki/Fire).
+- If the attacker scores a critical hit, the damage from Fire Shield: Warm is doubled to 4d8 [Fire](../../core-rules/damage-types/fire.md).

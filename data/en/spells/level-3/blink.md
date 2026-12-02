@@ -23,7 +23,7 @@ properties:
 
 # Blink
 
-**Blink** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to travel to the Ethereal Plane, unassailable and unseen until they return.
+**Blink** is a [level 3 transmutation spell](../spells.md). It allows the spellcaster to travel to the Ethereal Plane, unassailable and unseen until they return.
 
 ## Description
 
@@ -35,7 +35,7 @@ Available only in combat.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -76,17 +76,17 @@ Duration: Until end of combat
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Archfey](https://bg3.wiki/wiki/The_Archfey), and [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Archfey](../../classes/subclasses/the-archfey.md), and [The Hexblade](../../classes/subclasses/the-hexblade.md)
 
 Granted by items:
 
-- [Ring of Blink](https://bg3.wiki/wiki/Ring_of_Blink) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Ring of Blink](../../equipment/rings/ring-of-blink.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Blink](https://bg3.wiki/wiki/Scroll_of_Blink) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blink](https://bg3.wiki/wiki/Scroll_of_Blink) to their spellbooks.
 
 ## Bugs
 
-- Despite purposely ignoring the functor which breaks [Concentration](https://bg3.wiki/wiki/Concentration), a StatusGroup error still breaks Concentration when vanishing.
-- When vanishing into the Ethereal Plane, equipped items are temporarily disabled. This causes item technical statuses that include `OnRemoveFunctors` (such as those used by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir)) to trigger, removing any effects provided by those items.
+- Despite purposely ignoring the functor which breaks [Concentration](../../core-rules/concentration.md), a StatusGroup error still breaks Concentration when vanishing.
+- When vanishing into the Ethereal Plane, equipped items are temporarily disabled. This causes item technical statuses that include `OnRemoveFunctors` (such as those used by [Markoheshkir](../../equipment/weapons/markoheshkir.md)) to trigger, removing any effects provided by those items.

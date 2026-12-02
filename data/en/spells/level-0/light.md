@@ -24,9 +24,9 @@ properties:
 
 # Light
 
-> For the weapon property, see [Light (weapon property)](https://bg3.wiki/wiki/Light_(weapon_property)).
+> For the weapon property, see [Light (weapon property)](../../equipment/weapon-properties/light-weapon-property.md).
 
-**Light** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It makes an object shed light in a small area.
+**Light** is a [cantrip (Evocation)](../spells.md). It makes an object shed light in a small area.
 
 ## Description
 
@@ -36,7 +36,7 @@ Only affects one target at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,9 +51,9 @@ Spell flags
 
 ## Condition: Light
 
-**[Light](https://bg3.wiki/wiki/Light_(condition))**
+**[Light](../../conditions/light-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - This object has an aura of light with a radius of 7.5 m (25 ft).
 
@@ -61,33 +61,33 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer), [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster), and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md), [Arcane Trickster](../../classes/subclasses/arcane-trickster.md), and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric), [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer), and [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md), [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md), and [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Guiding Light](https://bg3.wiki/wiki/Guiding_Light)
+- [Guiding Light](../../equipment/rings/guiding-light.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- When cast on a non-ally creature, a [Dexterity](https://bg3.wiki/wiki/Dexterity) saving throw with a DC equal to the caster's [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) is rolled and the [Light](https://bg3.wiki/wiki/Light_(condition)) condition is applied if the creature fails this saving throw.
+- When cast on a non-ally creature, a [Dexterity](../../core-rules/abilities/dexterity.md) saving throw with a DC equal to the caster's [spell save DC](../../core-rules/dice-rolls.md) is rolled and the [Light](../../conditions/light-condition.md) condition is applied if the creature fails this saving throw.
 - This spell grants the full Until Long Rest condition duration only when cast on a character. Objects like scenery or items lit up while on the ground receive a 20 turn condition duration instead.
   - When cast on a character, it applies the effect to their *active weapon*.
 - Characters whose Armour Set Visibility setting is set to "Camp" only shed light if they are actively making an attack (since in this mode, the active weapon is not visible when stowed). However, the spell is still active and switching the setting back to Default causes the light to appear again.
 - Light has two incantations: **Fiat Lux**, Latin for *"let there be light"*, and **Sol Invictus**, Latin for *"unconquered sun"*.
-- Light cannot penetrate [Darkness](https://bg3.wiki/wiki/Darkness).
+- Light cannot penetrate [Darkness](../level-2/darkness.md).
 
 ## Bugs
 

@@ -27,23 +27,23 @@ properties:
 
 # Flesh to Stone
 
-> See also: [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold)
+> See also: [Flesh to Gold](flesh-to-gold.md)
 
-**Flesh to Stone** is a [level 6 transmutation spell](https://bg3.wiki/wiki/Spells). It allows the caster to Atrophy a foe, [Restraining](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_1) them until they temporarily turn to stone.
+**Flesh to Stone** is a [level 6 transmutation spell](../spells.md). It allows the caster to Atrophy a foe, [Restraining](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_1) them until they temporarily turn to stone.
 
 ## Description
 
 Atrophy a foe, [Restraining](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_1) them until they temporarily turn to stone.
 
-The target will [Petrify](https://bg3.wiki/wiki/Petrified) if it does not succeed its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) within 3 turns.*[See Notes]*
+The target will [Petrify](../../conditions/petrified.md) if it does not succeed its [Saving Throw](../../core-rules/saving-throws.md) within 3 turns.*[See Notes]*
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -65,31 +65,31 @@ Spell flags
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Affected entity cannot move as its body begins to petrify over the course of 3 turns.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Wizard](https://bg3.wiki/wiki/Wizard) and [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 11: [Wizard](../../classes/wizard.md) and [Warlock](../../classes/warlock.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Flesh to Stone](https://bg3.wiki/wiki/Scroll_of_Flesh_to_Stone) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Flesh to Stone](https://bg3.wiki/wiki/Scroll_of_Flesh_to_Stone) to their spellbooks.
 
 ## Notes
 
-- The target must fail *four* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) in total in order to turn to stone. Each turn the target fails a saving throw, it progresses to a new stage of the **Flesh to Stone** debuff, all of which are identical in effect to [Restrained](https://bg3.wiki/wiki/Restrained):
+- The target must fail *four* [Saving Throws](../../core-rules/saving-throws.md) in total in order to turn to stone. Each turn the target fails a saving throw, it progresses to a new stage of the **Flesh to Stone** debuff, all of which are identical in effect to [Restrained](../../conditions/restrained.md):
   - **[Flesh to Stone: Restrained Stage 1](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_1):** Affected entity cannot move as its body begins to petrify over the course of 3 turns.
   - **[Flesh to Stone: Restrained Stage 2](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_2):** Affected entity cannot move as its body progresses toward petrification.
   - **[Flesh to Stone: Restrained Stage 3](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_3):** Affected entity cannot move as its body enters the final bone-stiffening stages of petrification.
-  - On the fourth turn, the target becomes [Petrified](https://bg3.wiki/wiki/Petrified).
+  - On the fourth turn, the target becomes [Petrified](../../conditions/petrified.md).
 - This spell can be cast on a creature without provoking hostilities during the four petrification saving throws. However, once the creature has turned to stone or succeeded a saving throw, its nearby allies turn hostile and / or a guard response is provoked.
 
 ## Bugs
 
-- Despite the description stating the effect is 'temporary,' petrification from this spell is indeed permanent until the target is cured by [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil) or a spell such as [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration).
-- Through use of a `khn` function named `HasFleshToSToneCheck()`, **Flesh to Stone** and [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold) should not be castable on a target which is already afflicted with either of these two spells. However, this function only includes checks for the Flesh to Stone conditions, and as such Flesh to Stone can be cast on a creature already afflicted with Flesh to Gold.
+- Despite the description stating the effect is 'temporary,' petrification from this spell is indeed permanent until the target is cured by [Basilisk Oil](../../items/consumables/basilisk-oil.md) or a spell such as [Greater Restoration](../level-5/greater-restoration.md).
+- Through use of a `khn` function named `HasFleshToSToneCheck()`, **Flesh to Stone** and [Flesh to Gold](flesh-to-gold.md) should not be castable on a target which is already afflicted with either of these two spells. However, this function only includes checks for the Flesh to Stone conditions, and as such Flesh to Stone can be cast on a creature already afflicted with Flesh to Gold.

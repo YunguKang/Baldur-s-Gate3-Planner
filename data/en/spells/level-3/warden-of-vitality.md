@@ -23,15 +23,15 @@ properties:
 
 # Warden of Vitality
 
-**Warden of Vitality** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heal allies repeatedly with [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) using only bonus actions for 10 turns.
+**Warden of Vitality** is a [level 3 evocation spell](../spells.md). It allows spellcasters to heal allies repeatedly with [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) using only bonus actions for 10 turns.
 
 ## Description
 
-While this aura lasts, you can cast [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to heal yourself or nearby allies by 2d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+While this aura lasts, you can cast [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) as a [Bonus Action](../../core-rules/resources.md) to heal yourself or nearby allies by 2d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -64,9 +64,9 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Paladin](../../classes/paladin.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 ## Notes
 

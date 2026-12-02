@@ -25,7 +25,7 @@ properties:
 
 # Summon Gilded Hellsboar
 
-**Summon Gilded Hellsboar** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It is unique to [Helsik](https://bg3.wiki/wiki/Helsik), and summons a level 3 Gilded Hellsboar from a corpse. It cannot be learned by party members.
+**Summon Gilded Hellsboar** is a [level 1 conjuration spell](../spells.md). It is unique to [Helsik](../../creatures/helsik.md), and summons a level 3 Gilded Hellsboar from a corpse. It cannot be learned by party members.
 
 ## Description
 
@@ -33,7 +33,7 @@ Summon a boar, its tusks and tapered body agleam with gold, to fight alongside y
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per combat
@@ -54,7 +54,7 @@ Spell flags
 
 ## Creature: Gilded Hellsboar
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **11** | [CON](https://bg3.wiki/wiki/Constitution) **20** (+5) | [INT](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **8** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **11** | [CON](../../core-rules/abilities/constitution.md) **20** (+5) | [INT](../../core-rules/abilities/intelligence.md) **6** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **8** (-1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 85 | 85 | 85 |
 | Armour Class | Armour Class | Armour Class | 15 | 15 | 15 |
@@ -66,4 +66,4 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Helsik](https://bg3.wiki/wiki/Helsik)
+Used by creatures: [Helsik](../../creatures/helsik.md)

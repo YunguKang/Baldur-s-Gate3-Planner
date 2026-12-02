@@ -23,7 +23,7 @@ properties:
 
 # Planar Ally: Cambion
 
-**Planar Ally: Cambion** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 6 Conjuration Spell, [Planar Ally](https://bg3.wiki/wiki/Planar_Ally). It allows spellcasters to summon a Fiend for aid.
+**Planar Ally: Cambion** is a [level 6 conjuration spell](../spells.md). This spell is a variant of the Level 6 Conjuration Spell, [Planar Ally](planar-ally.md). It allows spellcasters to summon a Fiend for aid.
 
 ## Description
 
@@ -31,7 +31,7 @@ Conjure a [Cambion](https://bg3.wiki/wiki/Cambion_(Planar_Ally)) to fight alongs
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -50,28 +50,28 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 ## Creature: Cambion (Planar Ally)
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **14** (+2) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **16** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **14** (+2) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **16** (+3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 82 | 82 | 82 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
-- **[Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) (Action)**: [Charm](https://bg3.wiki/wiki/Charmed_(Condition)) a humanoid to prevent it from attacking you. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on Charisma [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- **[Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) (Action)**: [Charm](../../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on Charisma [Ability Checks](../../core-rules/abilities.md) in dialogue.
 
-- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Draining Kiss](https://bg3.wiki/wiki/Draining_Kiss) (Action)**: Lay a deadly kiss upon a foe [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)) by your [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm).
+- **[Draining Kiss](https://bg3.wiki/wiki/Draining_Kiss) (Action)**: Lay a deadly kiss upon a foe [Charmed](../../conditions/charmed.md) by your [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm).
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
 Granted by items:
 
-- [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Infernal Rapier](../../equipment/weapons/infernal-rapier.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-This spell is a variation of:<br>[Planar Ally](https://bg3.wiki/wiki/Planar_Ally)
+This spell is a variation of:<br>[Planar Ally](planar-ally.md)
 
 ## Notes
 
-- The summoned cambion can benefit from [Mage Armour](https://bg3.wiki/wiki/Mage_Armour), increasing its Armour Class to 17.
+- The summoned cambion can benefit from [Mage Armour](../level-1/mage-armour.md), increasing its Armour Class to 17.

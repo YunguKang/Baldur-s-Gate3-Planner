@@ -28,19 +28,19 @@ properties:
 
 > This article is about the ability granted by The Spectator's Eye. For the version used by spectator NPCs, see [Fear Ray](https://bg3.wiki/wiki/Fear_Ray).
 
-**Ray of Fear** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It is a unique spell which frightens its target and can be used by equipping the amulet [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes).
+**Ray of Fear** is a [level 3 necromancy spell](../spells.md). It is a unique spell which frightens its target and can be used by equipping the amulet [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md).
 
 ## Description
 
-[Frightens](https://bg3.wiki/wiki/Frightened) your target.
+[Frightens](../../conditions/frightened.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,16 +58,16 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by items:
 
-- [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md) (Recharge: [Long rest](../../core-rules/resting.md))

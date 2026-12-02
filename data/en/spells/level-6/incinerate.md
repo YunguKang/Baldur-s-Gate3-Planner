@@ -28,7 +28,7 @@ properties:
 
 # Incinerate
 
-**Incinerate** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It can be cast by [Raphael](https://bg3.wiki/wiki/Raphael) for two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges), dealing 8d8 [Fire](https://bg3.wiki/wiki/Fire) damage in an area. It cannot be learned by party members.
+**Incinerate** is a [level 6 evocation spell](../spells.md). It can be cast by [Raphael](https://bg3.wiki/wiki/Raphael) for two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges), dealing 8d8 [Fire](../../core-rules/damage-types/fire.md) damage in an area. It cannot be learned by party members.
 
 ## Description
 
@@ -36,10 +36,10 @@ Spend 2 [souls](https://bg3.wiki/wiki/Soul_Charges_(condition)) to wreath a targ
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~64**: 8d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~64**: 8d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Target still takes half damage.)
   - AoE: 3 m (10 ft) Radius
   - Creates Area: Fire
 
@@ -59,7 +59,7 @@ Spell flags
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 

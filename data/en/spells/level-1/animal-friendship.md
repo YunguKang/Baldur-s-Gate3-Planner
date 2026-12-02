@@ -25,24 +25,24 @@ properties:
 
 # Animal Friendship
 
-**Animal Friendship** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It charms a [beast](https://bg3.wiki/wiki/Beast), convincing it that the caster means no harm.
+**Animal Friendship** is a [level 1 enchantment spell](../spells.md). It charms a [beast](../../creatures/beast.md), convincing it that the caster means no harm.
 
 ## Description
 
 Convince a beast not to attack you.
 
-The creature must have an [Intelligence](https://bg3.wiki/wiki/Intelligence) of 3 or less.<br>Condition ends early if you or an ally hurts the target.<br>In higher difficulty modes, the target might become hostile when the spell ends.
+The creature must have an [Intelligence](../../core-rules/abilities/intelligence.md) of 3 or less.<br>Condition ends early if you or an ally hurts the target.<br>In higher difficulty modes, the target might become hostile when the spell ends.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -56,25 +56,25 @@ Spell flags
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 10 turns
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Druid](https://bg3.wiki/wiki/Druid), and [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell)
-- Class level 2: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), and [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell)
+- Class level 2: [Ranger](../../classes/ranger.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard) and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md) and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Granted by items:
 
-- [Beastmaster's Chain](https://bg3.wiki/wiki/Beastmaster%27s_Chain) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Beastmaster's Chain](../../equipment/amulets/beastmasters-chain.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) *cannot* [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship) to their spellbooks.

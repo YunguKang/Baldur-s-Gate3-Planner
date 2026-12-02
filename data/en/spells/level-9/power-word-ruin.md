@@ -25,16 +25,16 @@ properties:
 
 # Power Word: Ruin
 
-**Power Word: Ruin** is a [level 9 transmutation spell](https://bg3.wiki/wiki/Spells). It causes significant destruction with three magical beams.
+**Power Word: Ruin** is a [level 9 transmutation spell](../spells.md). It causes significant destruction with three magical beams.
 
 ## Description
 
-Speak a word of disaster into the Galerian Weave, calling forth three beams of pure destruction that each deal 10d6+40 [Force](https://bg3.wiki/wiki/Force) damage.
+Speak a word of disaster into the Galerian Weave, calling forth three beams of pure destruction that each deal 10d6+40 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 150~300**: 30d6 + 120 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 150~300**: 30d6 + 120 [Force](../../core-rules/damage-types/force.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Targets: 3

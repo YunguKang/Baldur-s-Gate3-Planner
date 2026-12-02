@@ -26,7 +26,7 @@ properties:
 
 > This article is about the common spell available to players. For other uses, see [Animate Dead (disambiguation)](https://bg3.wiki/wiki/Animate_Dead_(disambiguation)).
 
-**Animate Dead** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to animate a corpse to create an [undead](https://bg3.wiki/wiki/Undead) servant.
+**Animate Dead** is a [level 3 necromancy spell](../spells.md). It allows spellcasters to animate a corpse to create an [undead](../../races/undead.md) servant.
 
 ## Description
 
@@ -36,7 +36,7 @@ The target must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Range: 3 m (10 ft)
 
 ## At higher levels
@@ -70,25 +70,25 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric), [Wizard](https://bg3.wiki/wiki/Wizard), [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) (Circle Spell), [Warlock](https://bg3.wiki/wiki/Warlock) (via [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome) once per long rest), and [Death Domain](https://bg3.wiki/wiki/Death_Domain) (Domain Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets)) and [Necromancer](https://bg3.wiki/wiki/Necromancer) (via [Necromancy School](https://bg3.wiki/wiki/Necromancy_School))
-- Class level 9: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) (Oath Spell)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Cleric](../../classes/cleric.md), [Wizard](../../classes/wizard.md), [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) (Circle Spell), [Warlock](../../classes/warlock.md) (via [Pact of the Tome](../../features/passive/pact-of-the-tome.md) once per long rest), and [Death Domain](../../classes/subclasses/death-domain.md) (Domain Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md)) and [Necromancer](https://bg3.wiki/wiki/Necromancer) (via [Necromancy School](../../classes/subclasses/necromancy-school.md))
+- Class level 9: [Oathbreaker](../../classes/subclasses/oathbreaker.md) (Oath Spell)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Circle of Bones](https://bg3.wiki/wiki/Circle_of_Bones) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Circle of Bones](../../equipment/headwear/circle-of-bones.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Animate Dead](https://bg3.wiki/wiki/Scroll_of_Animate_Dead) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Animate Dead](https://bg3.wiki/wiki/Scroll_of_Animate_Dead) to their spellbooks.
 
 ## Notes
 
 - Each individual caster can only have one instance of this spell active at a time, no matter which version is used. Casting it again while an undead summons is already present dismisses the previous one.
 - Wizards with the Necromancy School subclass can raise an additional undead for each level and version of the spell.
-- None of these summoned undead have melee weapons, so they are not affected by [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate) from Oathbreaker Paladin.
-- A Sorcerer may apply [Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell) on a casting of Animate Dead from a Scroll, but only one creature is raised; the other is immediately destroyed as if the caster had cast two instances, wasting [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) in the process.
+- None of these summoned undead have melee weapons, so they are not affected by [Aura of Hate](../../features/actions/aura-of-hate.md) from Oathbreaker Paladin.
+- A Sorcerer may apply [Twinned Spell](../../features/passive/metamagic-twinned-spell.md) on a casting of Animate Dead from a Scroll, but only one creature is raised; the other is immediately destroyed as if the caster had cast two instances, wasting [Sorcery Points](../../core-rules/sorcery-point.md) in the process.
 - If the caster unprepares this spell, the summoned undead will remain.
 - A corpse can be reused multiple times for raising undead.
 

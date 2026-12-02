@@ -26,19 +26,19 @@ properties:
 
 # Ray of Enfeeblement
 
-**Ray of Enfeeblement** is a [level 2 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to make a ranged spell attack against a creature and sap their [Strength](https://bg3.wiki/wiki/Strength). A weakened creature deals half damage with weapon attacks that use Strength.
+**Ray of Enfeeblement** is a [level 2 necromancy spell](../spells.md). It allows spellcasters to make a ranged spell attack against a creature and sap their [Strength](../../core-rules/abilities/strength.md). A weakened creature deals half damage with weapon attacks that use Strength.
 
 ## Description
 
-Weaken a foe: they deal half damage with weapon attacks using [Strength](https://bg3.wiki/wiki/Strength).
+Weaken a foe: they deal half damage with weapon attacks using [Strength](../../core-rules/abilities/strength.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,20 +60,20 @@ Spell flags
 
 Duration: 10 turns
 
-- Deal only half damage with weapon attacks that use [Strength](https://bg3.wiki/wiki/Strength). At the end of each turn, the affected creature can make a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+- Deal only half damage with weapon attacks that use [Strength](../../core-rules/abilities/strength.md). At the end of each turn, the affected creature can make a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to end this condition.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Death Domain](https://bg3.wiki/wiki/Death_Domain) (Domain Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Death Domain](../../classes/subclasses/death-domain.md) (Domain Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Ray of Enfeeblement](https://bg3.wiki/wiki/Scroll_of_Ray_of_Enfeeblement) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Ray of Enfeeblement](https://bg3.wiki/wiki/Scroll_of_Ray_of_Enfeeblement) to their spellbooks.
 
 ## Notes
 

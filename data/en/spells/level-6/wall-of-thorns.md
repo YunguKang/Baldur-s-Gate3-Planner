@@ -29,23 +29,23 @@ properties:
 
 # Wall of Thorns
 
-**Wall of Thorns** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to conjure a wall of brambles, Entangling and damaging any creatures who are in the area, or trying to pass through.
+**Wall of Thorns** is a [level 6 conjuration spell](../spells.md). It allows spellcasters to conjure a wall of brambles, Entangling and damaging any creatures who are in the area, or trying to pass through.
 
 ## Description
 
-Create a wall of pliable, twisting thorns surrounded by [Entangling](https://bg3.wiki/wiki/Entangled) vines.
+Create a wall of pliable, twisting thorns surrounded by [Entangling](../../conditions/entangled.md) vines.
 
-Creatures can move through the wall, but take 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn, their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered.
+Creatures can move through the wall, but take 7d8 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn, their [Movement Speed](../../core-rules/resources.md) is quartered.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 7~56**: 7d8 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 7~56**: 7d8 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Creates Area: Wall of Thorns
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -63,15 +63,15 @@ Spell flags
 
 ## Area: Wall of Thorns
 
-**[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(area))**Duration: 60 turns Giant, twisted thorns have sprouted from the ground. They deal 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) per turn, and quarter the [movement speed](https://bg3.wiki/wiki/Movement_speed) of all creatures walking through it. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Wall of Thorns **[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(condition))**[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Walking through a wall of pliable, twisted thorns. • While within the wall, the affected entity's [movement speed](https://bg3.wiki/wiki/Movement_Speed) is quartered, and it takes 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)** • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(area))**Duration: 60 turns Giant, twisted thorns have sprouted from the ground. They deal 7d8 [Piercing](../../core-rules/damage-types/piercing.md) per turn, and quarter the [movement speed](../../core-rules/resources.md) of all creatures walking through it. Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Thorns **[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Walking through a wall of pliable, twisted thorns. • While within the wall, the affected entity's [movement speed](../../core-rules/resources.md) is quartered, and it takes 7d8 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)** • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 11: [Druid](../../classes/druid.md)
 
-Used by creatures: [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance))
+Used by creatures: [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))
 
 ## Notes
 
@@ -79,6 +79,6 @@ Used by creatures: [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wi
 
 ## Bugs
 
-- The in-game tooltip says the duration is 1 turn, but this is incorrect: it can last until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The in-game tooltip says the duration is 1 turn, but this is incorrect: it can last until [Long Rest](../../core-rules/resting.md).
 - Spell save DC for Wall of Thorns is fixed at 3, and Entangling vines is at 12.
 - Movement speed is halved instead of quartered.

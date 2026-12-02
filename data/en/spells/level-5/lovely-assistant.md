@@ -23,7 +23,7 @@ properties:
 
 # Lovely Assistant
 
-**Lovely Assistant** is a [level 5 necromancy spell](https://bg3.wiki/wiki/Spells). When [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)'s assistants are dead, he uses this spell to reanimate them. It cannot be learned by party members.
+**Lovely Assistant** is a [level 5 necromancy spell](../spells.md). When [Malus Thorm](../../creatures/malus-thorm.md)'s assistants are dead, he uses this spell to reanimate them. It cannot be learned by party members.
 
 ## Description
 
@@ -33,7 +33,7 @@ The target must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 8 m (27 ft)
   - Recharge: Per turn
@@ -54,7 +54,7 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+Used by creatures: [Malus Thorm](../../creatures/malus-thorm.md)
 
 ## Notes
 

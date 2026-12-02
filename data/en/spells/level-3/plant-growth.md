@@ -25,15 +25,15 @@ properties:
 
 > See also: [Plant Growth (surface)](https://bg3.wiki/wiki/Plant_Growth_(surface))
 
-**Plant Growth** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to cause an area to expel weeds from the ground, quartering the movement speed of all creatures travelling through the area.
+**Plant Growth** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to cause an area to expel weeds from the ground, quartering the movement speed of all creatures travelling through the area.
 
 ## Description
 
-Make weeds burst from the ground and smother the area. Creatures moving through the weeds have their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) quartered.
+Make weeds burst from the ground and smother the area. Creatures moving through the weeds have their [Movement Speed](../../core-rules/resources.md) quartered.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Plant Growth
@@ -54,21 +54,21 @@ Spell flags
 
 ## Area: Plant Growth
 
-**[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Covered by weeds. Quarters [movement speed](https://bg3.wiki/wiki/Movement_speed). Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Plant Growth **[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))**Duration: Whilst on surface • The ground is covered with plants and weeds. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered.
+**[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Covered by weeds. Quarters [movement speed](../../core-rules/resources.md). Type: [Surface](../../core-rules/areas.md) Condition: Plant Growth **[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))**Duration: Whilst on surface • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Bard](https://bg3.wiki/wiki/Bard), [Druid](https://bg3.wiki/wiki/Druid), [The Archfey](https://bg3.wiki/wiki/The_Archfey), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Forest)
-- Class level 9: [Ranger](https://bg3.wiki/wiki/Ranger) and [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) (Oath Spell)
+- Class level 5: [Bard](../../classes/bard.md), [Druid](../../classes/druid.md), [The Archfey](../../classes/subclasses/the-archfey.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Forest)
+- Class level 9: [Ranger](../../classes/ranger.md) and [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) (Oath Spell)
 
 Granted by items:
 
-- [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Armour of Landfall](../../equipment/armour/armour-of-landfall.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- There is no [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against this effect.
-- [Fire](https://bg3.wiki/wiki/Fire) damage burns away the surface, effectively ending the spell.
+- There is no [Saving Throw](../../core-rules/saving-throws.md) against this effect.
+- [Fire](../../core-rules/damage-types/fire.md) damage burns away the surface, effectively ending the spell.
 - [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch) removes a swath of the surface in the path of the attack.[*verify*]

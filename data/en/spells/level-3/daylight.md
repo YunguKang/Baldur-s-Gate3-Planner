@@ -24,7 +24,7 @@ properties:
 
 # Daylight
 
-**Daylight** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to dispel darkness by summoning a sphere of light or enchanting an item to shine like the sun.
+**Daylight** is a [level 3 evocation spell](../spells.md). It allows spellcasters to dispel darkness by summoning a sphere of light or enchanting an item to shine like the sun.
 
 ## Description
 
@@ -34,7 +34,7 @@ Items can only be enchanted with Daylight for 20 turns.*[See: Bugs]*
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -60,25 +60,25 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 **[Daylight](https://bg3.wiki/wiki/Daylight_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Shining with the light of the sun. Dispels [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)) within a radius of 15 m (50 ft).
-- The [Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item) version of this spell requires the target creature have a [Weapon](https://bg3.wiki/wiki/Weapons) in their main hand.
+- Shining with the light of the sun. Dispels [Darkness](../../core-rules/surfaces/darkness-cloud.md) within a radius of 15 m (50 ft).
+- The [Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item) version of this spell requires the target creature have a [Weapon](../../equipment/weapons/weapons.md) in their main hand.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Grassland)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Ranger](https://bg3.wiki/wiki/Ranger) and [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Grassland)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Ranger](../../classes/ranger.md) and [Paladin](../../classes/paladin.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 ## Notes
 
-- Daylight does not cause [Sussur Blooms](https://bg3.wiki/wiki/Sussur_Bloom) to wither while in the [Underdark](https://bg3.wiki/wiki/Underdark).
+- Daylight does not cause [Sussur Blooms](https://bg3.wiki/wiki/Sussur_Bloom) to wither while in the [Underdark](../../locations/underdark.md).
 
 ## Bugs
 
-- Although exposing [Duergar](https://bg3.wiki/wiki/Duergar), [Drow](https://bg3.wiki/wiki/Drow) and other NPCs to either variant of this spell does trigger [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](https://bg3.wiki/wiki/Disadvantage) being applied.
-- Although the in-game description of the enchant item variant lists a 20-turn limit, if applied to a character, the effect will be applied to their held main-hand weapon until [long rest](https://bg3.wiki/wiki/Long_rest) and will persist even if the caster is no longer in the active party.
+- Although exposing [Duergar](../../races/dwarf.md), [Drow](../../races/drow.md) and other NPCs to either variant of this spell does trigger [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](../../core-rules/advantage.md) being applied.
+- Although the in-game description of the enchant item variant lists a 20-turn limit, if applied to a character, the effect will be applied to their held main-hand weapon until [long rest](../../core-rules/resting.md) and will persist even if the caster is no longer in the active party.

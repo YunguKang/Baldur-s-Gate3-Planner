@@ -29,7 +29,7 @@ properties:
 
 # Flame Strike
 
-**Flame Strike** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). It allows the caster to make a pillar of divine flame at a chosen location dealing 5d6 [Fire](https://bg3.wiki/wiki/Fire) damage and 5d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+**Flame Strike** is a [level 5 evocation spell](../spells.md). It allows the caster to make a pillar of divine flame at a chosen location dealing 5d6 [Fire](../../core-rules/damage-types/fire.md) damage and 5d6 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Description
 
@@ -37,16 +37,16 @@ Make a pillar of divine fire roar down from the heavens like the wrath of affron
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~60**: 5d6 [Fire](https://bg3.wiki/wiki/Fire)+ 5d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
+- **Damage: 10~60**: 5d6 [Fire](../../core-rules/damage-types/fire.md)+ 5d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
 
 ## At higher levels
 
-Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage for each spell slot level above 5th.
+Deals an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage and 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage for each spell slot level above 5th.
 
 ## Technical details
 
@@ -62,13 +62,13 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Cleric](https://bg3.wiki/wiki/Cleric), [The Fiend](https://bg3.wiki/wiki/The_Fiend), [Light Domain](https://bg3.wiki/wiki/Light_Domain) (Domain Spell), and [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
+- Class level 9: [Cleric](../../classes/cleric.md), [The Fiend](../../classes/subclasses/the-fiend.md), [Light Domain](../../classes/subclasses/light-domain.md) (Domain Spell), and [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
 
 ## Notes
 
-- Flame Strike is often compared with the similar spell [Fireball](https://bg3.wiki/wiki/Fireball):
+- Flame Strike is often compared with the similar spell [Fireball](../level-3/fireball.md):
   - When cast with a level 5 spell slot, both deal 10d6 damage, though Flame Strike generally has a slight advantage here due to the mixed damage type it has: Fire damage is often resisted, while Radiant damage rarely is.
-  - Relatedly, Flame Strike imparts two separate instances of damage to the affected targets, one for each damage type. This has many mechanical benefits, such as forcing all targets who are concentrating to each roll two [saving throws to maintain concentration](https://bg3.wiki/wiki/Concentration#Taking_damage).
+  - Relatedly, Flame Strike imparts two separate instances of damage to the affected targets, one for each damage type. This has many mechanical benefits, such as forcing all targets who are concentrating to each roll two [saving throws to maintain concentration](../../core-rules/concentration.md).
   - Fireball requires a direct trajectory between the caster and the target for the Fireball to travel, while Flame Strike can be used within range so long as the caster has sight of the target location.
   - Fireball has a roughly 69% larger area of effect when compared to Flame Strike.
   - Fireball can be cast at 3rd or 4th level if the caster cannot or does not wish to use higher-level spell slots.

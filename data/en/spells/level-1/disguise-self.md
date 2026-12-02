@@ -27,7 +27,7 @@ properties:
 
 # Disguise Self
 
-> See also: [Seeming](https://bg3.wiki/wiki/Seeming), a more powerful version of this spell.
+> See also: [Seeming](../level-5/seeming.md), a more powerful version of this spell.
 
 **Disguise Self** is a [level 1 illusion spell](../spells.md). It allows spellcasters to temporarily change their appearance. While active, gain access to the action [Dispel Disguise](https://bg3.wiki/wiki/Dispel_Disguise) to end the effect.
 
@@ -93,9 +93,9 @@ Spell flags
 
 ## Condition: Disguise Self
 
-**[Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition))**
+**[Disguise Self](../../conditions/disguise-self-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
@@ -103,71 +103,71 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Gold/Fire Ancestry)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster), [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight), and [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Gold/Fire Ancestry)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md), [Eldritch Knight](../../classes/subclasses/eldritch-knight.md), and [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)
 
 Granted by features:
 
-- [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
-- [Ritual Caster: Free Spells](https://bg3.wiki/wiki/Ritual_Caster:_Free_Spells)
+- [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
+- [Ritual Caster: Free Spells](../../features/passive/ritual-caster-free-spells.md)
 
 Granted by items:
 
-- [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter)
+- [Mask of the Shapeshifter](../../equipment/headwear/mask-of-the-shapeshifter.md)
 
 Other ways to learn:
 
-- Granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mask of Many Faces](https://bg3.wiki/wiki/Mask_of_Many_Faces) at level 2+
+- Granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mask of Many Faces](../../features/passive/mask-of-many-faces.md) at level 2+
 - [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Disguise Self](https://bg3.wiki/wiki/Scroll_of_Disguise_Self) to their spellbooks.
 
 ## Notes
 
 - Given the spell's categorization as an illusion rather than a transmutation, and based on its original description and limitations in Dungeons & Dragons 5th Edition, one would expect this spell to behave primarily as illusion-based in Baldur's Gate 3, but this is not the case, as is evidenced further below.
-- While disguised as another race, a character does not gain any of the special feats or properties of that race, such as [movement speed](https://bg3.wiki/wiki/Movement_speed) adjustments, [Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry), [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck), [Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge), or race-specific actions like the [breath weapon](https://bg3.wiki/wiki/Breath_weapon) attacks of [dragonborn](../../races/dragonborn.md) races.
-- However, in many other respects, this spell *does* cause the game to treat the disguised character as fundamentally that of their new presence, including in some [race](https://bg3.wiki/wiki/Race) related distinctions. Known examples of this include:
+- While disguised as another race, a character does not gain any of the special feats or properties of that race, such as [movement speed](../../core-rules/resources.md) adjustments, [Fey Ancestry](../../features/passive/fey-ancestry.md), [Halfling Luck](../../features/passive/halfling-luck.md), [Astral Knowledge](../../features/actions/astral-knowledge.md), or race-specific actions like the [breath weapon](../../unsorted/breath-weapon.md) attacks of [dragonborn](../../races/dragonborn.md) races.
+- However, in many other respects, this spell *does* cause the game to treat the disguised character as fundamentally that of their new presence, including in some [race](../../races/races.md) related distinctions. Known examples of this include:
   - Assuming the actual size of the disguised form; if the selected form is a race with a different [creature size](../../core-rules/creature-size.md), it can be used to fit through some entrances with size requirements.
   - The racial descriptor at the top of the character sheet changes to the race the character is disguised into, and idle animations of that race are used.
-  - Being able to bypass related restrictions on items such as the [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) and [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower).
-  - Being able to use [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on creatures the caster has killed before changing disguises.
+  - Being able to bypass related restrictions on items such as the [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md) and [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md).
+  - Being able to use [Speak with Dead](../level-3/speak-with-dead.md) on creatures the caster has killed before changing disguises.
   - Being able to repeat certain dialogue options with companions and NPCs, though this does not allow for changes in [approval](../../core-rules/approval.md) which already occurred.
   - For Clerics and Paladins of [Selûne](../../unsorted/selune.md), being able to safely pray at the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar) and obtain her blessing, rather than her curse.
   - A separate [attitude](../../core-rules/attitude.md) score is used, and permanently maintained, for each separate disguise used with [merchants](../../core-rules/traders.md).
-  - Race specific dialogue options in both companion and NPC interactions (e.g., [Crèche Y'llek's Antechamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek#Entrance_hall_(antechamber))) often become available. In some cases, there are plot-specific dialogue options specifically related to disguising oneself as another race (e.g., pretending to be [githyanki](../../races/githyanki.md) in an attempt to bypass their patrols). In other cases, the dialogue makes no distinction between disguising oneself as a race and actually being a member of it.
+  - Race specific dialogue options in both companion and NPC interactions (e.g., [Crèche Y'llek's Antechamber](../../locations/creche-yllek.md)) often become available. In some cases, there are plot-specific dialogue options specifically related to disguising oneself as another race (e.g., pretending to be [githyanki](../../races/githyanki.md) in an attempt to bypass their patrols). In other cases, the dialogue makes no distinction between disguising oneself as a race and actually being a member of it.
   - Characters can use this spell to escape each prison once. By changing appearance after being jailed – either by donning or shedding a disguise – the [Fugitive](https://bg3.wiki/wiki/Fugitive) condition no longer triggers guard recognition. However, characters who revert to their "criminal" form before the condition expires will blow their cover, and guards will see through any subsequent attempts to use this trick in the same prison.
-- [Origin](https://bg3.wiki/wiki/Origin) characters and [companions](../../characters/companions.md) typically bypass unique and / or specific dialogue options available to them when disguised (e.g., [Astarion](../../creatures/astarion.md) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) with [Raphael](https://bg3.wiki/wiki/Raphael) and [The Dark Urge](../../characters/the-dark-urge-origin.md) with [Gortash](../../creatures/enver-gortash.md) in Wyrm's Rock Fortress).
-- The version granted by [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter) and [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mask of Many Faces](https://bg3.wiki/wiki/Mask_of_Many_Faces) is called [Shapeshift](https://bg3.wiki/wiki/Shapeshift) and does not consume any spell slots.
-- Disguised [companions](../../characters/companions.md) and [hirelings](https://bg3.wiki/wiki/Hirelings) revert to their normal form upon leaving the active party.
+- [Origin](../../character-creation/origins.md) characters and [companions](../../characters/companions.md) typically bypass unique and / or specific dialogue options available to them when disguised (e.g., [Astarion](../../creatures/astarion.md) at the [Last Light Inn](../../locations/last-light-inn.md) with [Raphael](https://bg3.wiki/wiki/Raphael) and [The Dark Urge](../../characters/the-dark-urge-origin.md) with [Gortash](../../creatures/enver-gortash.md) in Wyrm's Rock Fortress).
+- The version granted by [Mask of the Shapeshifter](../../equipment/headwear/mask-of-the-shapeshifter.md) and [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mask of Many Faces](../../features/passive/mask-of-many-faces.md) is called [Shapeshift](disguise-self.md) and does not consume any spell slots.
+- Disguised [companions](../../characters/companions.md) and [hirelings](../../core-rules/hirelings.md) revert to their normal form upon leaving the active party.
 - The appearance of the disguise is fixed and remains unchanged whenever this spell is cast. The selected subrace is likewise fixed; for instance, disguising a party member as a dwarf always produces a [gold dwarf](../../races/dwarf.md) disguise.
 
 ## Bugs
 
-- If a [companion](../../characters/companions.md) or [hireling](https://bg3.wiki/wiki/Hirelings) is disguised while at [camp](../../locations/campsite.md), they will remain where they were last placed when another companion or player character is selected, rather than automatically moving back to their tent, until they are moved again or a [long rest](https://bg3.wiki/wiki/Long_rest) is taken. This can be useful when seeking to apply [conditions](../../core-rules/conditions.md) or [spells](../spells.md) with a limited radius, such as [Aid](https://bg3.wiki/wiki/Aid), while not neccessarily using an upcast spell slot of an active party member.
-  - This bug does not apply to [Jaheira](https://bg3.wiki/wiki/Jaheira) if she herself is [bugged](https://bg3.wiki/wiki/Jaheira#Bugs) and recruited to the party.
+- If a [companion](../../characters/companions.md) or [hireling](../../core-rules/hirelings.md) is disguised while at [camp](../../locations/campsite.md), they will remain where they were last placed when another companion or player character is selected, rather than automatically moving back to their tent, until they are moved again or a [long rest](../../core-rules/resting.md) is taken. This can be useful when seeking to apply [conditions](../../core-rules/conditions.md) or [spells](../spells.md) with a limited radius, such as [Aid](../level-2/aid.md), while not neccessarily using an upcast spell slot of an active party member.
+  - This bug does not apply to [Jaheira](../../creatures/jaheira.md) if she herself is [bugged](../../creatures/jaheira.md) and recruited to the party.
 - Disguise Self disables effects which require the [Brand of the Absolute](../../features/passive/brand-of-the-absolute.md) to trigger, such as [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power).
-- As of Patch 5, Hotfix 17, it is possible to give the caster racial equipment bonuses for longer than intended by using the [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter), taking the mask off, and long resting without removing the disguise. On waking up, the disguise will be gone, but the racial bonuses on the equipment will still affect the character. This only works for racial equipment bonuses, not racial dialogue options.
-- If the player character is disguised as a [githyanki](../../races/githyanki.md) when talking to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for the first time on the beach at the start of [Act One](../../unsorted/act-one.md) they are awarded an extra 30 xp.
+- As of Patch 5, Hotfix 17, it is possible to give the caster racial equipment bonuses for longer than intended by using the [Mask of the Shapeshifter](../../equipment/headwear/mask-of-the-shapeshifter.md), taking the mask off, and long resting without removing the disguise. On waking up, the disguise will be gone, but the racial bonuses on the equipment will still affect the character. This only works for racial equipment bonuses, not racial dialogue options.
+- If the player character is disguised as a [githyanki](../../races/githyanki.md) when talking to [Shadowheart](../../creatures/shadowheart.md) for the first time on the beach at the start of [Act One](../../unsorted/act-one.md) they are awarded an extra 30 xp.
 - Dialogue options to kiss [romanced](../../world/romance.md) [companions](../../characters/companions.md) are unavailable while they are disguised.
-- While [hirelings](https://bg3.wiki/wiki/Hirelings) are disguised, they cannot be spoken with.
+- While [hirelings](../../core-rules/hirelings.md) are disguised, they cannot be spoken with.
 - Disguised companions are usually not visible during cutscenes; if they are slated to speak, they might not be seen or heard, though if they are not their lines can still be read on-screen.
 - Due to a coding error, some reactions that would normally be blocked when [Blinded](../../unsorted/blinded-status-group.md) are still usable while a character is in a disguise:
 
 - [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty)
-- [Charm](https://bg3.wiki/wiki/Charm)
-- [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles)
+- [Charm](../../features/passive/charm.md)
+- [Deflect Missiles: Redirect](../../features/passive/deflect-missiles.md)
 - [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation_(reaction))
-- [Giant Killer](https://bg3.wiki/wiki/Giant_Killer)
-- [Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter)
-- [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)
-- [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter)
-- [Misty Escape](https://bg3.wiki/wiki/Misty_Escape)
-- [Polearm Master: Opportunity Attack](https://bg3.wiki/wiki/Polearm_Master:_Opportunity_Attack)
-- [Riposte](https://bg3.wiki/wiki/Riposte_(passive_feature))
-- [Sentinel](https://bg3.wiki/wiki/Sentinel:_Vengeance)
+- [Giant Killer](../../features/passive/giant-killer.md)
+- [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md)
+- [Hellish Rebuke](hellish-rebuke.md)
+- [Kushigo Counter](../../features/passive/kushigo-counter.md)
+- [Misty Escape](../../features/passive/misty-escape.md)
+- [Polearm Master: Opportunity Attack](../../features/passive/polearm-master-opportunity-attack.md)
+- [Riposte](../../features/passive/riposte-passive-feature.md)
+- [Sentinel](../../features/passive/sentinel-vengeance.md)
 - [Shield Blow](https://bg3.wiki/wiki/Shield_Bash)
-- [Storm's Fury](https://bg3.wiki/wiki/Storm's_Fury_(passive_feature))
-- [True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte)
-- [War Caster: Opportunity Spell](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)
-- [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm)
-- [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm)
+- [Storm's Fury](../../features/passive/storms-fury-passive-feature.md)
+- [True Strike Riposte](../../features/passive/true-strike-riposte.md)
+- [War Caster: Opportunity Spell](../../features/passive/war-caster-opportunity-spell.md)
+- [Wrath of the Storm: Lightning](../../features/passive/wrath-of-the-storm.md)
+- [Wrath of the Storm: Thunder](../../features/passive/wrath-of-the-storm.md)

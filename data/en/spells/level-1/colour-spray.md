@@ -25,22 +25,22 @@ properties:
 
 # Colour Spray
 
-**Colour Spray** is a [level 1 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily blind enemies with flashing coloured light, making their attacks miss more often and shortening their attack range.
+**Colour Spray** is a [level 1 illusion spell](../spells.md). It allows spellcasters to temporarily blind enemies with flashing coloured light, making their attacks miss more often and shortening their attack range.
 
 ## Description
 
-[Blind](https://bg3.wiki/wiki/Blinded) creatures up to a combined **33 Hit Points**.
+[Blind](../../conditions/blinded.md) creatures up to a combined **33 Hit Points**.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
   - AoE: 5 m (17 ft) Cone
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level increases the combined [Hit Point](https://bg3.wiki/wiki/Hit_Points) total by 11 for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level increases the combined [Hit Point](../../core-rules/hit-points.md) total by 11 for each spell slot level above 1st.
 
 ## Technical details
 
@@ -58,29 +58,29 @@ Spell flags
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
 
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Ring of Colour Spray](https://bg3.wiki/wiki/Ring_of_Colour_Spray) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Ring of Colour Spray](../../equipment/rings/ring-of-colour-spray.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Colour Spray](https://bg3.wiki/wiki/Scroll_of_Colour_Spray) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Colour Spray](https://bg3.wiki/wiki/Scroll_of_Colour_Spray) to their spellbooks.
 
 ## Notes
 

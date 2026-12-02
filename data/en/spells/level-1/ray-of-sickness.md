@@ -30,24 +30,24 @@ properties:
 
 # Ray of Sickness
 
-**Ray of Sickness** is a [level 1 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to hit enemies with a ray of nauseating energy that deals [Poison](https://bg3.wiki/wiki/Poison) damage, and potentially Poisons them.
+**Ray of Sickness** is a [level 1 necromancy spell](../spells.md). It allows spellcasters to hit enemies with a ray of nauseating energy that deals [Poison](../../core-rules/damage-types/poison.md) damage, and potentially Poisons them.
 
 ## Description
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../../conditions/poisoned.md) the target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Poison](https://bg3.wiki/wiki/Poison) damage for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Poison](../../core-rules/damage-types/poison.md) damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -61,32 +61,32 @@ Spell flags
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Green/Poison), and [Death Domain](https://bg3.wiki/wiki/Death_Domain) (Domain Spell)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Green/Poison), and [Death Domain](../../classes/subclasses/death-domain.md) (Domain Spell)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Staff of Crones](https://bg3.wiki/wiki/Staff_of_Crones) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Staff of Crones](../../equipment/weapons/staff-of-crones.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- Granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Book of Ancient Secrets](https://bg3.wiki/wiki/Book_of_Ancient_Secrets) at level 7+. When gained in this way, the spell can be cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not expend [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots).
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Ray of Sickness](https://bg3.wiki/wiki/Scroll_of_Ray_of_Sickness) to their spellbooks.
+- Granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Book of Ancient Secrets](../../features/passive/book-of-ancient-secrets.md) at level 7+. When gained in this way, the spell can be cast once per [Long Rest](../../core-rules/resting.md) and does not expend [Spell Slots](../spells.md).
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Ray of Sickness](https://bg3.wiki/wiki/Scroll_of_Ray_of_Sickness) to their spellbooks.

@@ -23,9 +23,9 @@ properties:
 
 # Invisibility (duergar)
 
-> See also: [Invisibility (disambiguation)](https://bg3.wiki/wiki/Invisibility_(disambiguation))
+> See also: [Invisibility (disambiguation)](../../disambiguation/invisibility-disambiguation.md)
 
-**Invisibility** is a [cantrip](https://bg3.wiki/wiki/Spells). This spell allows users to turn themselves [Invisible](https://bg3.wiki/wiki/Invisible) to the naked eye.
+**Invisibility** is a [cantrip](../spells.md). This spell allows users to turn themselves [Invisible](../../conditions/invisible.md) to the naked eye.
 
 ## Description
 
@@ -33,11 +33,11 @@ Become Invisible.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Recharge: Per combat
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -47,11 +47,11 @@ UID
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -59,14 +59,14 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 Races:
 
-- Character level 5: [Duergar](https://bg3.wiki/wiki/Duergar)
+- Character level 5: [Duergar](../../races/dwarf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- This duergar racial spell counts as a cantrip, but does not fall under any school of magic. This means it interacts with some cantrip-related features like [War Magic](https://bg3.wiki/wiki/War_Magic), but not school-specific features like [Illusion Quickening](https://bg3.wiki/wiki/Illusion_Quickening).
+- This duergar racial spell counts as a cantrip, but does not fall under any school of magic. This means it interacts with some cantrip-related features like [War Magic](../../features/passive/war-magic.md), but not school-specific features like [Illusion Quickening](../../features/passive/illusion-quickening.md).
 - Although limited to one casting *in* combat, this version of invisibility can otherwise be cast as often as desired *outside* of combat.
-- Aside from duration, this racial version functions exactly like the Level 2 Invisibility spell. Refer to [Invisibility notes](https://bg3.wiki/wiki/Invisibility_(spell)#Notes) for details.
-- Given its recastability and unlimited duration, this cantrip version is arguably much more powerful than the standard [invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) spell. The only drawback of this version is that the caster may only apply it on themselves.
-- Only [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) offers any [stealth](https://bg3.wiki/wiki/Stealth) checks to maintain invisibility when it might otherwise break.
+- Aside from duration, this racial version functions exactly like the Level 2 Invisibility spell. Refer to [Invisibility notes](../level-2/invisibility-spell.md) for details.
+- Given its recastability and unlimited duration, this cantrip version is arguably much more powerful than the standard [invisibility](../level-2/invisibility-spell.md) spell. The only drawback of this version is that the caster may only apply it on themselves.
+- Only [Greater Invisibility](../level-4/greater-invisibility.md) offers any [stealth](../../core-rules/skills/stealth.md) checks to maintain invisibility when it might otherwise break.

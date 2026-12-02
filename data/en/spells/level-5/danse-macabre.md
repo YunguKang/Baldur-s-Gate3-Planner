@@ -26,7 +26,7 @@ properties:
 
 # Danse Macabre
 
-**Danse Macabre** is a [level 5 necromancy spell](https://bg3.wiki/wiki/Spells). It summons 4 uncontrollable [Ghouls](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre)) to fight for the caster.
+**Danse Macabre** is a [level 5 necromancy spell](../spells.md). It summons 4 uncontrollable [Ghouls](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre)) to fight for the caster.
 
 ## Description
 
@@ -34,10 +34,10 @@ Create 4 ghouls that fight alongside you.*[See Notes]*
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -55,39 +55,39 @@ Spell flags
 
 ## Creature: Ghoul (Danse Macabre)
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **11** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **11** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
 | Armour Class | Armour Class | Armour Class | 17 | 17 | 17 |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Danse_Macabre)) (Action)**: Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed_(Condition)) the target.
+- **[Claws](https://bg3.wiki/wiki/Claws_(Danse_Macabre)) (Action)**: Lash out with deadly claws and possibly [Paralyse](../../conditions/paralysed.md) the target.
 
-- **[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Ghoul))**: Explode and deal 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to all creatures within 3 m (10 ft).
+- **[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Ghoul))**: Explode and deal 6d6 [Necrotic](../../core-rules/damage-types/necrotic.md) to all creatures within 3 m (10 ft).
 
-- **[Devour](https://bg3.wiki/wiki/Devour_(Animate_Dead_Ghoul)) (Action)**: Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](https://bg3.wiki/wiki/Slashing) damage. Heal that many hit points.
+- **[Devour](https://bg3.wiki/wiki/Devour_(Animate_Dead_Ghoul)) (Action)**: Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](../../core-rules/damage-types/slashing.md) damage. Heal that many hit points.
 
 ## How to learn
 
 Granted by items:
 
-- [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay)
+- [Necromancy of Thay](../../items/books/necromancy-of-thay.md)
 
 ## Notes
 
-- This spell can only be acquired by completing the quest [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome), in [Act Three](https://bg3.wiki/wiki/Act_Three), which fully unlocks the secrets of the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay).
-- The [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) features [Undead Thralls: Additional Undead](https://bg3.wiki/wiki/Undead_Thralls:_Additional_Undead) and [Undead Thralls: Better Summons](https://bg3.wiki/wiki/Undead_Thralls:_Better_Summons) apply to Danse Macabre. With these features, it can summon up to 5 ghouls each with more hit points and damage.
+- This spell can only be acquired by completing the quest [Unlock the Ancient Tome](../../quests/unlock-the-ancient-tome.md), in [Act Three](../../quests/acts/act-three.md), which fully unlocks the secrets of the [Necromancy of Thay](../../items/books/necromancy-of-thay.md).
+- The [Necromancy School](../../classes/subclasses/necromancy-school.md) features [Undead Thralls: Additional Undead](../../features/passive/undead-thralls-additional-undead.md) and [Undead Thralls: Better Summons](../../features/passive/undead-thralls-better-summons.md) apply to Danse Macabre. With these features, it can summon up to 5 ghouls each with more hit points and damage.
 - Unlike [Animate Dead: Ghoul Pack](https://bg3.wiki/wiki/Animate_Dead:_Ghoul_Pack) (or other Animate Dead spells), this spell does not require corpses to cast.
 - [Ghouls](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre)) summoned by this spell:
-  - Explode with a [Death Burst](https://bg3.wiki/wiki/Death_Burst_(Ghoul)) when killed, dealing [Necrotic](https://bg3.wiki/wiki/Necrotic) area-of-effect damage. This can destroy other ghouls as a chain reaction and hurt nearby party members as well.
-  - Are immune to [Demonspirit Madness](https://bg3.wiki/wiki/Demonspirit_Madness). This prevents them from being driven mad due to a failed Wisdom saving throw when the summoner wears [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners).
+  - Explode with a [Death Burst](https://bg3.wiki/wiki/Death_Burst_(Ghoul)) when killed, dealing [Necrotic](../../core-rules/damage-types/necrotic.md) area-of-effect damage. This can destroy other ghouls as a chain reaction and hurt nearby party members as well.
+  - Are immune to [Demonspirit Madness](../../conditions/demonspirit-madness.md). This prevents them from being driven mad due to a failed Wisdom saving throw when the summoner wears [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners).
   - Cannot be controlled by the player. Each ghoul rolls initiative individually, meaning they can be split across different positions in the initiative order if their rolls differ or if other characters (both party members and enemies) land between them.
   - Act simultaneously only if their individual initiative rolls group them together contiguously without other turns intervening.
-  - Can insert themselves between party members in the initiative order. This prevents turn-swapping between party members positioned before and after the ghouls (e.g., Player character / Gale / Ghoul / Shadowheart prevents Shadowheart from casting [Create Water](https://bg3.wiki/wiki/Create_Water) before Gale). This is a potentially large downside to using Danse Macabre if the active party members do not typically go first (e.g., by means of high [dexterity](https://bg3.wiki/wiki/Dexterity) and / or the [Alert](https://bg3.wiki/wiki/Alert_(feat)) feat).
+  - Can insert themselves between party members in the initiative order. This prevents turn-swapping between party members positioned before and after the ghouls (e.g., Player character / Gale / Ghoul / Shadowheart prevents Shadowheart from casting [Create Water](../level-1/create-water.md) before Gale). This is a potentially large downside to using Danse Macabre if the active party members do not typically go first (e.g., by means of high [dexterity](../../core-rules/abilities/dexterity.md) and / or the [Alert](../../feats/feats.md) feat).
   - Extend total combat round duration by introducing up to 5 additional game-controlled entities to the battlefield, though speed is increased somewhat if all the summoned ghouls happen to be grouped side by side.
-  - Continue to attack a [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) target for 0 damage and do not switch targets so long as the target remains knocked out.
+  - Continue to attack a [Knocked Out](../../conditions/knocked-out.md) target for 0 damage and do not switch targets so long as the target remains knocked out.
 - The incantation for Danse Macabre is **Surgē**, the Latin command *"Rise!"*
 
 ## Bugs
 
-- The tooltip incorrectly states it costs a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- The tooltip incorrectly states it costs a [Level 5 Spell Slot](../spells.md).

@@ -25,22 +25,22 @@ properties:
 
 # Magic Weapon
 
-**Magic Weapon** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to infuse a weapon with arcane energy, making it magical.
+**Magic Weapon** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to infuse a weapon with arcane energy, making it magical.
 
 ## Description
 
-Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll).
+Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Damage Rolls](../../core-rules/damage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): The bonus increases by 1 for every two spell [slot levels](https://bg3.wiki/wiki/Spells#Spell_Slots) above 2nd (e.g., +2 at levels 4 and 5, and +3 at level 6).
+[Upcasting](../../core-rules/upcasting.md): The bonus increases by 1 for every two spell [slot levels](../spells.md) above 2nd (e.g., +2 at levels 4 and 5, and +3 at level 6).
 
 ## Technical details
 
@@ -56,22 +56,22 @@ Spell flags
 
 **[Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll).
+- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Damage Rolls](../../core-rules/damage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wizard](https://bg3.wiki/wiki/Wizard) and [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
-- Class level 5: [Paladin](https://bg3.wiki/wiki/Paladin)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Wizard](../../classes/wizard.md) and [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
+- Class level 5: [Paladin](../../classes/paladin.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Magic Weapon](https://bg3.wiki/wiki/Scroll_of_Magic_Weapon) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Magic Weapon](https://bg3.wiki/wiki/Scroll_of_Magic_Weapon) to their spellbooks.
 
 ## Notes
 
-- The bonus to attack and damage from Magic Weapon *does* stack with inherent enchantments on weapons, including when [upcasted](https://bg3.wiki/wiki/Upcasting).
+- The bonus to attack and damage from Magic Weapon *does* stack with inherent enchantments on weapons, including when [upcasted](../../core-rules/upcasting.md).

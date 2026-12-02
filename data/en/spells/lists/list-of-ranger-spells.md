@@ -13,48 +13,48 @@ wiki_categories:
 
 # List of Ranger spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• [6th level](list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• Ranger<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• [Paladin](list-of-paladin-spells.md)<br>• Ranger<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• [Warlock](list-of-warlock-spells.md)<br>• [Wizard](list-of-wizard-spells.md)<br>• [Arcane Trickster](list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• [Ritual spells](list-of-ritual-spells.md)<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-A list of spells available to be learned by the [Ranger](https://bg3.wiki/wiki/Ranger) class upon level up.
+A list of spells available to be learned by the [Ranger](../../classes/ranger.md) class upon level up.
 
 ## Overview
 
-The level column indicates spell level, not class level. Ranger spells are [Known spells](https://bg3.wiki/wiki/Known_spells) and cannot be changed after they are learned during through a level up.
+The level column indicates spell level, not class level. Ranger spells are [Known spells](../spells.md) and cannot be changed after they are learned during through a level up.
 
-Ranger spells will use the caster's [Wisdom](https://bg3.wiki/wiki/Wisdom) modifier for [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+Ranger spells will use the caster's [Wisdom](../../core-rules/abilities/wisdom.md) modifier for [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Ranger spell list
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | - | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d6 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 4.5 m (15 ft) Radius | - | - |
-| [Goodberry](https://bg3.wiki/wiki/Goodberry) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d10 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) |
-| [Longstrider](https://bg3.wiki/wiki/Longstrider) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Barkskin](https://bg3.wiki/wiki/Barkskin) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Darkvision (spell)](https://bg3.wiki/wiki/Darkvision_(spell)) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
-| [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Silence](https://bg3.wiki/wiki/Silence) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
-| [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Conjure Barrage](https://bg3.wiki/wiki/Conjure_Barrage) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>2d8 [Weapon](https://bg3.wiki/wiki/Weapon) |
-| [Daylight](https://bg3.wiki/wiki/Daylight) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 4d8 [Lightning](https://bg3.wiki/wiki/Lightning)<br>2d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Animal Friendship](../level-1/animal-friendship.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Cure Wounds](../level-1/cure-wounds.md) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
+| [Enhance Leap](../level-1/enhance-leap.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Ensnaring Strike](../level-1/ensnaring-strike.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | - | [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Fog Cloud](../level-1/fog-cloud.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 4.5 m (15 ft) Radius | - | - |
+| [Goodberry](../level-1/goodberry.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Hail of Thorns](../level-1/hail-of-thorns.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>1d10 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Hunter's Mark](../level-1/hunters-mark.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](../../equipment/weapons/weapons.md) |
+| [Longstrider](../level-1/longstrider.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Speak with Animals](../level-1/speak-with-animals.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Barkskin](../level-2/barkskin.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Darkvision (spell)](../level-2/darkvision-spell.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Lesser Restoration](../level-2/lesser-restoration.md) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Pass Without Trace](../level-2/pass-without-trace.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
+| [Protection from Poison](../level-2/protection-from-poison.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Silence](../level-2/silence.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
+| [Spike Growth](../level-2/spike-growth.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Conjure Barrage](../level-3/conjure-barrage.md) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d8 [Weapon](../../equipment/weapons/weapons.md) |
+| [Daylight](../level-3/daylight.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Lightning Arrow](../level-3/lightning-arrow.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 4d8 [Lightning](../../core-rules/damage-types/lightning.md)<br>2d8 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Plant Growth](../level-3/plant-growth.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Protection from Energy](../level-3/protection-from-energy.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |

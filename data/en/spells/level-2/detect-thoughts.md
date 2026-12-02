@@ -27,7 +27,7 @@ properties:
 
 # Detect Thoughts
 
-**Detect Thoughts** is a [level 2 divination spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to telepathically link to unprotected minds and hear the thoughts of targeted creatures while talking to them.
+**Detect Thoughts** is a [level 2 divination spell](../spells.md). It allows spellcasters to telepathically link to unprotected minds and hear the thoughts of targeted creatures while talking to them.
 
 ## Description
 
@@ -35,11 +35,11 @@ Focus your mind to read the thoughts of certain creatures while talking to them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Ritual](../spells.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,7 +59,7 @@ Spell flags
 
 **[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - The affected creature can read the thoughts of certain creatures while talking to them.
 
@@ -67,29 +67,29 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), and [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) (Circle Spell)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), and [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) (Circle Spell)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by items:
 
-- [Uncovered Mysteries](https://bg3.wiki/wiki/Uncovered_Mysteries) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Hammer of the Just](https://bg3.wiki/wiki/Hammer_of_the_Just) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Mask of Soul Perception](https://bg3.wiki/wiki/Mask_of_Soul_Perception) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading)
+- [Uncovered Mysteries](../../equipment/amulets/uncovered-mysteries.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Hammer of the Just](../../equipment/weapons/hammer-of-the-just.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Mask of Soul Perception](../../equipment/headwear/mask-of-soul-perception.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Potion of Mind Reading](../../items/consumables/potion-of-mind-reading.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Detect Thoughts](https://bg3.wiki/wiki/Scroll_of_Detect_Thoughts) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Detect Thoughts](https://bg3.wiki/wiki/Scroll_of_Detect_Thoughts) to their spellbooks.
 
 ## Notes
 
-- When attempting to use Detect Thoughts on an NPC, an [Intelligence](https://bg3.wiki/wiki/Intelligence) or [Wisdom](https://bg3.wiki/wiki/Wisdom) [Ability Check](https://bg3.wiki/wiki/Ability_Check) is rolled. On a failure, the NPC may become hostile.
-- [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) has a version of this spell called [Read Thoughts](https://bg3.wiki/wiki/Read_Thoughts) that is used by expending a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) instead of the [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) and the spell is not considered a [Ritual](https://bg3.wiki/wiki/Ritual).
+- When attempting to use Detect Thoughts on an NPC, an [Intelligence](../../core-rules/abilities/intelligence.md) or [Wisdom](../../core-rules/abilities/wisdom.md) [Ability Check](../../core-rules/abilities.md) is rolled. On a failure, the NPC may become hostile.
+- [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) has a version of this spell called [Read Thoughts](../../features/actions/read-thoughts.md) that is used by expending a [Channel Divinity Charge](../../features/other/channel-divinity-charge.md) instead of the [Spell Slot](../spells.md) and the spell is not considered a [Ritual](https://bg3.wiki/wiki/Ritual).
 - The incantation for Detect Thoughts is **Video Veritatem**, Latin for *"I see truth"*.
 
 ## Bugs
 
-- Despite the tooltip saying this spell uses either [Intelligence](https://bg3.wiki/wiki/Intelligence) or [Wisdom](https://bg3.wiki/wiki/Wisdom), only the creature’s Intelligence is used, even if its Wisdom is higher; this is likely an oversight.
+- Despite the tooltip saying this spell uses either [Intelligence](../../core-rules/abilities/intelligence.md) or [Wisdom](../../core-rules/abilities/wisdom.md), only the creature’s Intelligence is used, even if its Wisdom is higher; this is likely an oversight.
 
 ## Achievements
 

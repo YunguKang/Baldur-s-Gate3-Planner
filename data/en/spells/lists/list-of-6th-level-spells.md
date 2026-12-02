@@ -14,18 +14,18 @@ wiki_categories:
 
 # List of 6th level spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• 6th level
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• 6th level
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• [Paladin](list-of-paladin-spells.md)<br>• [Ranger](list-of-ranger-spells.md)<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• [Warlock](list-of-warlock-spells.md)<br>• [Wizard](list-of-wizard-spells.md)<br>• [Arcane Trickster](list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• [Ritual spells](list-of-ritual-spells.md)<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Spells) | [All spells](https://bg3.wiki/wiki/List_of_all_spells) | [Cantrips](https://bg3.wiki/wiki/List_of_cantrips) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | Level 6 |
+| [Overview](../spells.md) | [All spells](../list-of-all-spells.md) | [Cantrips](list-of-cantrips.md) | [Level 1](list-of-1st-level-spells.md) | [Level 2](list-of-2nd-level-spells.md) | [Level 3](list-of-3rd-level-spells.md) | [Level 4](list-of-4th-level-spells.md) | [Level 5](list-of-5th-level-spells.md) | Level 6 |
 |---|---|---|---|---|---|---|---|---|
 
 This is a list of all sixth level spells in Baldur's Gate 3.
@@ -36,69 +36,69 @@ This is a list of all sixth level spells in Baldur's Gate 3.
 |---|---|---|---|---|---|---|---|
 | [Animate Dead: Flying Ghoul Flock](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul_Flock) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
 | [Animate Dead: Ghoul Pack](https://bg3.wiki/wiki/Animate_Dead:_Ghoul_Pack) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
-| [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d10 [Slashing](https://bg3.wiki/wiki/Slashing) |
-| [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
+| [Arcane Gate](../level-6/arcane-gate.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Blade Barrier](../level-6/blade-barrier.md) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d10 [Slashing](../../core-rules/damage-types/slashing.md) |
+| [Chain Lightning](../level-6/chain-lightning.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 10d8 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Circle of Death](../level-6/circle-of-death.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 8d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
 | [Conjure Elemental: Air Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Conjure Elemental: Earth Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Conjure Elemental: Fire Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Create Undead](https://bg3.wiki/wiki/Create_Undead) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
-| [Disintegrate](https://bg3.wiki/wiki/Disintegrate) | 6 |  | Action + Level 6 Spell Slot | - | 9 m (30 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 + 40 [Force](https://bg3.wiki/wiki/Force) |
-| [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 3 m (10 ft)<br> 3 m (10 ft) Radius | - | - |
-| [Harm](https://bg3.wiki/wiki/Harm) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 14d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Heal](https://bg3.wiki/wiki/Heal) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | 70 [Healing](https://bg3.wiki/wiki/Healing) |
-| [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast) | 6 |  | Action + Level 6 Spell Slot | 10 turns | Self<br> 18 m (60 ft) Radius | - | - |
-| [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Conveniently_Portable_Freezing_Sphere) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 1.5 m (5 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere_(Launch)) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 9 m (30 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Create Undead](../level-6/create-undead.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
+| [Disintegrate](../level-6/disintegrate.md) | 6 |  | Action + Level 6 Spell Slot | - | 9 m (30 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 10d6 + 40 [Force](../../core-rules/damage-types/force.md) |
+| [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Flesh to Stone](../level-6/flesh-to-stone.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Globe of Invulnerability](../level-6/globe-of-invulnerability.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 3 m (10 ft)<br> 3 m (10 ft) Radius | - | - |
+| [Harm](../level-6/harm.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 14d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Heal](../level-6/heal.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | 70 [Healing](../../core-rules/healing.md) |
+| [Heroes' Feast](../level-6/heroes-feast.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | Self<br> 18 m (60 ft) Radius | - | - |
+| [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke's_Conveniently_Portable_Freezing_Sphere) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 1.5 m (5 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 10d6 [Cold](../../core-rules/damage-types/cold.md) |
+| [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere_(Launch)) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 10d6 [Cold](../../core-rules/damage-types/cold.md) |
+| [Otto's Irresistible Dance](../level-6/ottos-irresistible-dance.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 9 m (30 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Planar Ally: Cambion](../level-6/planar-ally-cambion.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Sunbeam](https://bg3.wiki/wiki/Sunbeam) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) Line | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d8 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 [Cold](https://bg3.wiki/wiki/Cold)<br>10d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Wind Walk](https://bg3.wiki/wiki/Wind_Walk) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Sunbeam](../level-6/sunbeam.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) Line | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 6d8 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Wall of Ice](../level-6/wall-of-ice.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 10d6 [Cold](../../core-rules/damage-types/cold.md)<br>10d6 [Cold](../../core-rules/damage-types/cold.md) |
+| [Wall of Thorns](../level-6/wall-of-thorns.md) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 7d8 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Wind Walk](../level-6/wind-walk.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
 
 ## Item spells
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) | 6 |  | Action | Until long rest | 3 m (10 ft) | - | - |
-| [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Sethan: Spiritual Greataxe](https://bg3.wiki/wiki/Sethan:_Spiritual_Greataxe) | 6 |  | Bonus Action | 10 turns turns | 18 m (60 ft) | - | 3d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force) |
+| [Conjure Shadow Lantern Wraith](../level-6/conjure-shadow-lantern-wraith.md) | 6 |  | Action | Until long rest | 3 m (10 ft) | - | - |
+| [Flesh to Gold](../level-6/flesh-to-gold.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Planar Ally: Cambion](../level-6/planar-ally-cambion.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Sethan: Spiritual Greataxe](../level-6/sethan-spiritual-greataxe.md) | 6 |  | Bonus Action | 10 turns turns | 18 m (60 ft) | - | 3d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
 
 ## Non-player character only
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Animate Dead (Balthazar)](https://bg3.wiki/wiki/Animate_Dead_(Balthazar)) | 6 |  | Action + Level 6 Spell Slot | - | 22 m (73 ft) | - | - |
-| [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke) | 6 |  | - | 2 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Diabolic Chains](https://bg3.wiki/wiki/Diabolic_Chains) | 6 |  | Action | 1 turn | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d6 [Fire](https://bg3.wiki/wiki/Fire)<br>6d6 [Fire](https://bg3.wiki/wiki/Fire)<br>6d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Flames of Avernus (spell)](https://bg3.wiki/wiki/Flames_of_Avernus_(spell)) | 6 |  | Action | - | Self<br> 5 m (17 ft) Cone | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d6 [Fire](https://bg3.wiki/wiki/Fire) |
+| [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke) | 6 |  | - | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Diabolic Chains](https://bg3.wiki/wiki/Diabolic_Chains) | 6 |  | Action | 1 turn | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d6 [Fire](../../core-rules/damage-types/fire.md)<br>6d6 [Fire](../../core-rules/damage-types/fire.md)<br>6d6 [Fire](../../core-rules/damage-types/fire.md) |
+| [Flames of Avernus (spell)](https://bg3.wiki/wiki/Flames_of_Avernus_(spell)) | 6 |  | Action | - | Self<br> 5 m (17 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Harvest Soul](https://bg3.wiki/wiki/Harvest_Soul) | 6 |  | Action | - | 18 m (60 ft) | - | - |
-| [Hellfire Orb](https://bg3.wiki/wiki/Hellfire_Orb) | 6 |  | Action | - | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 20d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Incinerate](https://bg3.wiki/wiki/Incinerate) | 6 |  | Action | 2 turns | 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Infernal Salve](https://bg3.wiki/wiki/Infernal_Salve) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 3d6 [Healing](https://bg3.wiki/wiki/Healing) |
+| [Hellfire Orb](../level-6/hellfire-orb.md) | 6 |  | Action | - | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 20d6 [Fire](../../core-rules/damage-types/fire.md) |
+| [Incinerate](../level-6/incinerate.md) | 6 |  | Action | 2 turns | 3 m (10 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 8d8 [Fire](../../core-rules/damage-types/fire.md) |
+| [Infernal Salve](https://bg3.wiki/wiki/Infernal_Salve) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 3d6 [Healing](../../core-rules/healing.md) |
 | [Invocation of Eternal Debt](https://bg3.wiki/wiki/Invocation_of_Eternal_Debt) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | - |
-| [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip) | 6 |  | Action | 1 turn | 60 m (200 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Force](https://bg3.wiki/wiki/Force) |
-| [Mapped Terror: Spiders](https://bg3.wiki/wiki/Mapped_Terror:_Spiders) | 6 |  | Action + Level 6 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
+| [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip) | 6 |  | Action | 1 turn | 60 m (200 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 8d8 [Force](../../core-rules/damage-types/force.md) |
+| [Mapped Terror: Spiders](https://bg3.wiki/wiki/Mapped_Terror:_Spiders) | 6 |  | Action + Level 6 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Mapped Terror: Wolves](https://bg3.wiki/wiki/Mapped_Terror:_Wolves) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Mystic Carrion's Vile Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Vile_Curse) | 6 |  | Action | 3 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
+| [Mystic Carrion's Vile Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Vile_Curse) | 6 |  | Action | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d10 [Necrotic](../../core-rules/damage-types/necrotic.md) |
 | [Planar Ally: Deva (Banite)](https://bg3.wiki/wiki/Planar_Ally:_Deva_(Banite)) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth) | 6 |  | Bonus Action | 2 turns | 18 m (60 ft) | - | - |
-| [Punish Divinity](https://bg3.wiki/wiki/Punish_Divinity) | 6 |  | Reaction | 4 turns | 30 m (100 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Ravaging Inferno](https://bg3.wiki/wiki/Ravaging_Inferno) | 6 |  | Action | 1 turn | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 20d6 [Fire](https://bg3.wiki/wiki/Fire) |
+| [Promise of Wealth](../level-6/promise-of-wealth.md) | 6 |  | Bonus Action | 2 turns | 18 m (60 ft) | - | - |
+| [Punish Divinity](https://bg3.wiki/wiki/Punish_Divinity) | 6 |  | Reaction | 4 turns | 30 m (100 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Ravaging Inferno](https://bg3.wiki/wiki/Ravaging_Inferno) | 6 |  | Action | 1 turn | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 20d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark) | 6 |  | Bonus Action | Until long rest | 18 m (60 ft) | - | - |
-| [Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension) | 6 |  | - | 2 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) | 6 |  | - | - | 18 m (60 ft) | - | 6d12 [Necrotic](https://bg3.wiki/wiki/Necrotic)<br>6d12 / 2 [Healing](https://bg3.wiki/wiki/Healing) |
+| [Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension) | 6 |  | - | 2 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d10 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) | 6 |  | - | - | 18 m (60 ft) | - | 6d12 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>6d12 / 2 [Healing](../../core-rules/healing.md) |
 | [Summon Eternal Debtor](https://bg3.wiki/wiki/Summon_Eternal_Debtor) | 6 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [The Closed Fist of Bane](https://bg3.wiki/wiki/The_Closed_Fist_of_Bane) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 12d10 [Force](https://bg3.wiki/wiki/Force) |
-| [Tyrant's Bindings](https://bg3.wiki/wiki/Tyrant%27s_Bindings) | 6 |  | Bonus Action | 1 turn | 12 m (40 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Force](https://bg3.wiki/wiki/Force) |
-| [Vampiric Swarm](https://bg3.wiki/wiki/Vampiric_Swarm) | 6 |  | - | 2 turns | 10 m (33 ft)<br> 5 m (17 ft) Line | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 12d12 [Piercing](https://bg3.wiki/wiki/Piercing) |
+| [The Closed Fist of Bane](../level-6/the-closed-fist-of-bane.md) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 12d10 [Force](../../core-rules/damage-types/force.md) |
+| [Tyrant's Bindings](../level-6/tyrants-bindings.md) | 6 |  | Bonus Action | 1 turn | 12 m (40 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 8d8 [Force](../../core-rules/damage-types/force.md) |
+| [Vampiric Swarm](https://bg3.wiki/wiki/Vampiric_Swarm) | 6 |  | - | 2 turns | 10 m (33 ft)<br> 5 m (17 ft) Line | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 12d12 [Piercing](../../core-rules/damage-types/piercing.md) |

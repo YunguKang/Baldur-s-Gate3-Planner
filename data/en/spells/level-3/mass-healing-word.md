@@ -26,7 +26,7 @@ properties:
 
 # Mass Healing Word
 
-**Mass Healing Word** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heal several allies that they can see within range.
+**Mass Healing Word** is a [level 3 evocation spell](../spells.md). It allows spellcasters to heal several allies that they can see within range.
 
 ## Description
 
@@ -36,15 +36,15 @@ No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Healing: 1~4 + modifiers**: 1d4 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
   - AoE: 18 m (60 ft) Radius
 
 ## At higher levels
 
-When this spell is cast using a 4th level slot or higher, targets heal an extra 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 3rd.
+When this spell is cast using a 4th level slot or higher, targets heal an extra 1d4 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -60,17 +60,17 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Cleric](../../classes/cleric.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Amulet of Restoration](https://bg3.wiki/wiki/Amulet_of_Restoration) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-Used by creatures: [Hope](https://bg3.wiki/wiki/Hope)
+Used by creatures: [Hope](../../creatures/hope.md)
 
 ## Notes
 
-- This spell is particularly effective if cast by someone wearing several of the buff-on-heal items such as [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride), [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) and [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort), allowing them to heal and buff the entire party in one move.
+- This spell is particularly effective if cast by someone wearing several of the buff-on-heal items such as [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.
 - Mass Healing Word has two incantations: **Corpora Sana**, Latin for *"Heal bodies!"*, and **Vos Curo**, Latin for *"I cure you all"*.

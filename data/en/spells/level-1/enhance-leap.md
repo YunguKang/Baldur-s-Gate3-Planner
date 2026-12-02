@@ -24,18 +24,18 @@ properties:
 
 # Enhance Leap
 
-**Enhance Leap** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to increase a creature's Jumping distance.
+**Enhance Leap** is a [level 1 transmutation spell](../spells.md). It allows spellcasters to increase a creature's Jumping distance.
 
 ## Description
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../../features/actions/jump.md) distance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -57,34 +57,34 @@ Spell flags
 
 Duration: 10 turns
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+- [Jump](../../features/actions/jump.md) distance is tripled.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Druid](https://bg3.wiki/wiki/Druid), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 2: [Ranger](https://bg3.wiki/wiki/Ranger)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
+- Class level 2: [Ranger](../../classes/ranger.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
-- [Ritual Caster: Free Spells](https://bg3.wiki/wiki/Ritual_Caster:_Free_Spells)
+- [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
+- [Ritual Caster: Free Spells](../../features/passive/ritual-caster-free-spells.md)
 
 Granted by items:
 
-- [Ring of Jumping](https://bg3.wiki/wiki/Ring_of_Jumping) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Ring of Jumping](../../equipment/rings/ring-of-jumping.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- Also granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Otherworldly Leap](https://bg3.wiki/wiki/Otherworldly_Leap) at level 9+ as a ritual spell.
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Jump](https://bg3.wiki/wiki/Scroll_of_Jump) is unobtainable without third party tools.
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Otherworldly Leap](../../features/passive/otherworldly-leap.md) at level 9+ as a ritual spell.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Jump](https://bg3.wiki/wiki/Scroll_of_Jump) is unobtainable without third party tools.
 
 ## Notes
 
-- This spell triples the base jump distance which is 4.5 m (15 ft) plus 1 m (3 ft) per 2 Strength above 10. Any additional modifiers such as [Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement) are added after this multiplier is applied.
-- [Githyanki](https://bg3.wiki/wiki/Githyanki) have a similar racial version called [Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump), it can only be cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not use a spell slot.
+- This spell triples the base jump distance which is 4.5 m (15 ft) plus 1 m (3 ft) per 2 Strength above 10. Any additional modifiers such as [Advanced Unarmoured Movement](../../features/passive/advanced-unarmoured-movement.md) are added after this multiplier is applied.
+- [Githyanki](../../races/githyanki.md) have a similar racial version called [Githyanki Psionics: Jump](githyanki-psionics-jump.md), it can only be cast once per [Long Rest](../../core-rules/resting.md) and does not use a spell slot.
 - The incantation for Enhance Leap is **Mactē Virtutē**, the Latin command *"honour with virtue!"*

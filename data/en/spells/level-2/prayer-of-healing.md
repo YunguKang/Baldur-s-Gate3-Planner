@@ -26,7 +26,7 @@ properties:
 
 # Prayer of Healing
 
-**Prayer of Healing** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). It allows clerics to heal all allies outside of combat.
+**Prayer of Healing** is a [level 2 evocation spell](../spells.md). It allows clerics to heal all allies outside of combat.
 
 ## Description
 
@@ -36,15 +36,15 @@ Can only be used outside of combat.<br>No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 2~16 + modifiers**: 2d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Healing: 2~16 + modifiers**: 2d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When the spell is cast at 3rd Level or higher, heal a target an extra 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When the spell is cast at 3rd Level or higher, heal a target an extra 1d8 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -60,8 +60,8 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 3: [Cleric](../../classes/cleric.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Prayer of Healing](https://bg3.wiki/wiki/Scroll_of_Prayer_of_Healing) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Prayer of Healing](https://bg3.wiki/wiki/Scroll_of_Prayer_of_Healing) has been entirely removed from the game.

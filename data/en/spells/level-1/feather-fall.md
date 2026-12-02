@@ -26,19 +26,19 @@ properties:
 
 # Feather Fall
 
-**Feather Fall** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to make themselves and their allies light as a feather, preventing damage when falling from extreme heights.
+**Feather Fall** is a [level 1 transmutation spell](../spells.md). It allows spellcasters to make themselves and their allies light as a feather, preventing damage when falling from extreme heights.
 
 ## Description
 
-You and nearby allies gain [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+You and nearby allies gain [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -56,34 +56,34 @@ Spell flags
 
 ## Condition: Feather Fall
 
-**[Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))**
+**[Feather Fall](../../conditions/feather-fall-condition.md)**
 
 Duration: 10 turns
 
-- Rate of falling is slowed, granting [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- Rate of falling is slowed, granting [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), and [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) (Silver/Cold Ancestry)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 1: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), and [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) (Silver/Cold Ancestry)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by features:
 
-- [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Mystra's Grace](https://bg3.wiki/wiki/Mystra%27s_Grace)
-- [Corvid Token](https://bg3.wiki/wiki/Corvid_Token)
+- [Mystra's Grace](../../equipment/footwear/mystras-grace.md)
+- [Corvid Token](../../equipment/amulets/corvid-token.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Feather Fall](https://bg3.wiki/wiki/Scroll_of_Feather_Fall) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Feather Fall](https://bg3.wiki/wiki/Scroll_of_Feather_Fall) to their spellbooks.
 
 ## Notes
 
-- This effect also prevents being knocked [Prone](https://bg3.wiki/wiki/Prone) when falling from heights of greater than 8 m (27 ft).
+- This effect also prevents being knocked [Prone](../../conditions/prone.md) when falling from heights of greater than 8 m (27 ft).

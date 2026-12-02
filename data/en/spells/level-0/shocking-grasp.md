@@ -28,26 +28,26 @@ properties:
 
 # Shocking Grasp
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Touch of the Storm](../../features/actions/touch-of-the-storm.md).
 
-**Shocking Grasp** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It makes a melee attack that inflicts [Lightning](https://bg3.wiki/wiki/Lightning) damage and prevents the target from taking a [Reaction](https://bg3.wiki/wiki/Resources#Reaction).
+**Shocking Grasp** is a [cantrip (Evocation)](../spells.md). It makes a melee attack that inflicts [Lightning](../../core-rules/damage-types/lightning.md) damage and prevents the target from taking a [Reaction](../../core-rules/resources.md).
 
 ## Description
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../../core-rules/resources.md). This spell has [Advantage](../../core-rules/advantage.md) on creatures with metal [Armour](../../equipment/armour/armour.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: 1d8 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 5, the damage increases to 2d8 [Lightning](https://bg3.wiki/wiki/Lightning).
-- At character level 10, the damage increases to 3d8 [Lightning](https://bg3.wiki/wiki/Lightning).
+- At [character level](../../core-rules/character-level.md) 5, the damage increases to 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
+- At character level 10, the damage increases to 3d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -61,37 +61,37 @@ Spell flags
 
 ## Condition: Shocking Grasp
 
-**[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition))**
+**[Shocking Grasp](../../conditions/shocking-grasp-condition.md)**
 
 Duration: 1 turn
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Reactions).
+- Cannot take [Reactions](../../core-rules/reactions.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 3: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
 
 Races:
 
-- Character level 1: [High Elf](https://bg3.wiki/wiki/High_Elf) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
+- Character level 1: [High Elf](../../races/elf.md) and [High Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
-- [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
+- [Spell Sniper](../../features/passive/spell-sniper.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Shocking Grasp](https://bg3.wiki/wiki/Scroll_of_Shocking_Grasp) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Shocking Grasp](https://bg3.wiki/wiki/Scroll_of_Shocking_Grasp) to their spellbooks.
 
 ## Notes
 
-- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](https://bg3.wiki/wiki/Wizard) spell list and use [Intelligence](https://bg3.wiki/wiki/Intelligence) as the spellcasting ability, regardless of the character's class.
-- Characters with the [War Caster](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell) feat can cast this cantrip on enemies moving out of their melee range as a reaction, even if they do not know this spell.
+- The High Elf and High Half-Elf racial versions of this cantrip are from the [Wizard](../../classes/wizard.md) spell list and use [Intelligence](../../core-rules/abilities/intelligence.md) as the spellcasting ability, regardless of the character's class.
+- Characters with the [War Caster](../../features/passive/war-caster-opportunity-spell.md) feat can cast this cantrip on enemies moving out of their melee range as a reaction, even if they do not know this spell.
 - The incantation for Shocking Grasp is **Fulgor**, Latin for *"lightning"* or *"flash."*

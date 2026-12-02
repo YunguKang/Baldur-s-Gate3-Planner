@@ -26,19 +26,19 @@ properties:
 
 # Possession
 
-**Possession** is a [level 5 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to possess a creature, forcing it to do their bidding and dealing [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every turn. It cannot be learned by party members.
+**Possession** is a [level 5 enchantment spell](../spells.md). It allows spellcasters to possess a creature, forcing it to do their bidding and dealing [Necrotic](../../core-rules/damage-types/necrotic.md) damage every turn. It cannot be learned by party members.
 
 ## Description
 
-Possess a creature, forcing it to act according to your will and dealing 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to it every turn.
+Possess a creature, forcing it to act according to your will and dealing 4d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to it every turn.
 
 While possessing another creature, you cannot be targeted by spells or attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -62,9 +62,9 @@ Spell flags
 
 Duration: 10 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- The affected entity acts according to the Possessing ghost's will and takes 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn until it dies or is [Turned](https://bg3.wiki/wiki/Turned).
+- The affected entity acts according to the Possessing ghost's will and takes 4d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage each turn until it dies or is [Turned](../../conditions/turned.md).
 
 ## Condition: Possessing
 
@@ -72,7 +72,7 @@ Duration: 10 turns
 
 Duration: 10 turns
 
-- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](https://bg3.wiki/wiki/Malefic_Possession) dies or is [Turned](https://bg3.wiki/wiki/Turned).
+- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](https://bg3.wiki/wiki/Malefic_Possession) dies or is [Turned](../../conditions/turned.md).
 
 ## How to learn
 

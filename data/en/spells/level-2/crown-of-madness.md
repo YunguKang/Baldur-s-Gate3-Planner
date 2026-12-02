@@ -27,22 +27,22 @@ properties:
 
 # Crown of Madness
 
-**Crown of Madness** is a [level 2 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily charm a humanoid creature and induce madness in their mind. The affected creature then makes a melee attack against any creature aside from the caster within its reach.
+**Crown of Madness** is a [level 2 enchantment spell](../spells.md). It allows spellcasters to temporarily charm a humanoid creature and induce madness in their mind. The affected creature then makes a melee attack against any creature aside from the caster within its reach.
 
 ## Description
 
-Instil madness in a [humanoid](https://bg3.wiki/wiki/Humanoid) enemy, making them attack the creature closest to them (other than you), even if it's allied.
+Instil madness in a [humanoid](../../races/humanoid.md) enemy, making them attack the creature closest to them (other than you), even if it's allied.
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) to end this condition.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - Targets: [Humanoid](https://bg3.wiki/wiki/Humanoid), non-[Undead](https://bg3.wiki/wiki/Undead) creature
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Targets: [Humanoid](../../races/humanoid.md), non-[Undead](../../races/undead.md) creature
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,11 +60,11 @@ Spell flags
 
 ## Condition: Crown of Madness
 
-**[Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(condition))**
+**[Crown of Madness](../../conditions/crown-of-madness-condition.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Instilled with magical madness. Will attack the nearest creature, other than the spellcaster.
 
@@ -72,14 +72,14 @@ Duration: 3 turns
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 5: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) (Oath Spell)
-- Class level 7: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 8: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 5: [Oathbreaker](../../classes/subclasses/oathbreaker.md) (Oath Spell)
+- Class level 7: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 8: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Crown of Madness](https://bg3.wiki/wiki/Scroll_of_Crown_of_Madness) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Crown of Madness](https://bg3.wiki/wiki/Scroll_of_Crown_of_Madness) to their spellbooks.
 
 ## Notes
 

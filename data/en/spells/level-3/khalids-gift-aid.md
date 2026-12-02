@@ -25,21 +25,21 @@ properties:
 
 # Khalid's Gift: Aid
 
-> This article is about the spell granted by Khalid's Gift. For the normal spell, see [Aid](https://bg3.wiki/wiki/Aid).
+> This article is about the spell granted by Khalid's Gift. For the normal spell, see [Aid](../level-2/aid.md).
 
-**Khalid's Gift: Aid** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows the wearer of [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift) to cast a version of [Aid](https://bg3.wiki/wiki/Aid) to increase their hit points by 10.
+**Khalid's Gift: Aid** is a [level 3 abjuration spell](../spells.md). It allows the wearer of [Khalid's Gift](../../equipment/amulets/khalids-gift.md) to cast a version of [Aid](../level-2/aid.md) to increase their hit points by 10.
 
 ## Description
 
-Heal yourself and increase your hit point maximum by 10 [hit points](https://bg3.wiki/wiki/Hit_points).
+Heal yourself and increase your hit point maximum by 10 [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 10**: 10 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 10**: 10 [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -57,15 +57,15 @@ Spell flags
 
 ## Condition: Aid
 
-**[Aid](https://bg3.wiki/wiki/Aid_(condition))**
+**[Aid](../../conditions/aid-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Hit point maximum increased by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Hit point maximum increases by a further 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) for every [Spell Slot Level](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels) above 2 used.
+- Hit point maximum increased by 5 [Hit Points](../../core-rules/hit-points.md).
+- Hit point maximum increases by a further 5 [Hit Points](../../core-rules/hit-points.md) for every [Spell Slot Level](../spells.md) above 2 used.
 
 ## How to learn
 
 Granted by items:
 
-- [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Khalid's Gift](../../equipment/amulets/khalids-gift.md) (Recharge: [Long rest](../../core-rules/resting.md))

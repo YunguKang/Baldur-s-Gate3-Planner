@@ -24,19 +24,19 @@ properties:
 
 # Contagion
 
-**Contagion** is a [level 5 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to infect their target with an affliction of their choosing, potentially resulting in the target contracting a disease.
+**Contagion** is a [level 5 necromancy spell](../spells.md). It allows spellcasters to infect their target with an affliction of their choosing, potentially resulting in the target contracting a disease.
 
 ## Description
 
 Poison a target and possibly afflict them with a disease of your choice.
 
-Once infected, the target will roll a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) each turn. If it accumulates 3 successes, it recovers. If it accumulates 3 failures, it contracts the disease chosen by the spellcaster.
+Once infected, the target will roll a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) each turn. If it accumulates 3 successes, it recovers. If it accumulates 3 failures, it contracts the disease chosen by the spellcaster.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -66,13 +66,13 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) (Circle Spell), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Arctic/Forest/Underdark), and [Death Domain](https://bg3.wiki/wiki/Death_Domain) (Domain Spell)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 9: [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) (Circle Spell), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Arctic/Forest/Underdark), and [Death Domain](../../classes/subclasses/death-domain.md) (Domain Spell)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 ## Notes
 
-- After this spell hits, the target is only affected by the less potent Contagion Poisoned condition until it fails 3 saving throws. Then the selected variant of disease sets in and persists after a long rest, essentially forever. To remove this, heal the target with [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) or a [similar effect](https://bg3.wiki/wiki/Diseased_(status_group)#Removal).
+- After this spell hits, the target is only affected by the less potent Contagion Poisoned condition until it fails 3 saving throws. Then the selected variant of disease sets in and persists after a long rest, essentially forever. To remove this, heal the target with [Lesser Restoration](../level-2/lesser-restoration.md) or a [similar effect](../../conditions/technical/diseased-status-group.md).
 - Casting Contagion outside of battle on any NPC is not considered an aggressive action.
   - However, missing the attack roll when casting the spell *is* considered aggressive and might turn NPCs hostile.
   - After contracting [Contagion: Mindfire](https://bg3.wiki/wiki/Contagion:_Mindfire), NPCs turn [Hostile](https://bg3.wiki/wiki/Hostile) to everyone permanently which may be undesirable for key quest NPCs.
-- The conditions inflicted by the different variants of the spell do not share [stack IDs](https://bg3.wiki/wiki/Stack_ID). This means a target can be affected by multiple distinct contagions at the same time.
+- The conditions inflicted by the different variants of the spell do not share [stack IDs](../../core-rules/conditions.md). This means a target can be affected by multiple distinct contagions at the same time.

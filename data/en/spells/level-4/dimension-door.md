@@ -25,7 +25,7 @@ properties:
 
 # Dimension Door
 
-**Dimension Door** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It teleports the caster and an ally.
+**Dimension Door** is a [level 4 conjuration spell](../spells.md). It teleports the caster and an ally.
 
 ## Description
 
@@ -33,10 +33,10 @@ Teleport yourself and up to one adjacent ally to a place you can see. The ally c
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 30 m (100 ft)
-  - Targets: 1 moveable ally, [Medium](https://bg3.wiki/wiki/Medium) or smaller
+  - Targets: 1 moveable ally, [Medium](../../core-rules/creature-size.md) or smaller
 
 ## At higher levels
 
@@ -56,19 +56,19 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 Classes:
 
-- Class level 7: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
+- Class level 7: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
 
 Granted by items:
 
-- [Spaceshunt Boots](https://bg3.wiki/wiki/Spaceshunt_Boots) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Spaceshunt Boots](../../equipment/footwear/spaceshunt-boots.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door) to their spellbooks.
 
 ## Notes
 
 - The allied creature must be within 2 m (7 ft) of the caster.
-- The caster can select themselves as the *allied creature*. This teleports them alone at the cost of an [Action](https://bg3.wiki/wiki/Resources#Action), equivalent to an [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition).
-- This spell cannot teleport allies who are immobile or immune to forced movement, such as from [Steadfast](https://bg3.wiki/wiki/Steadfast) from the [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots). Attempting to target such a character displays the message: "This character cannot be moved by force".
+- The caster can select themselves as the *allied creature*. This teleports them alone at the cost of an [Action](../../core-rules/resources.md), equivalent to an [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition).
+- This spell cannot teleport allies who are immobile or immune to forced movement, such as from [Steadfast](../../features/passive/steadfast.md) from the [Helldusk Boots](../../equipment/footwear/helldusk-boots.md). Attempting to target such a character displays the message: "This character cannot be moved by force".
   - In Explorer difficulty, non-party allies and summons receive a buff that makes them immune to being shoved. This consequently makes them impossible to target with Dimension Door as well.

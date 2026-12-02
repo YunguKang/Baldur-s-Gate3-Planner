@@ -24,22 +24,22 @@ properties:
 
 # Enlarge
 
-> See also: [Enlarge (duergar)](https://bg3.wiki/wiki/Enlarge_(duergar))
+> See also: [Enlarge (duergar)](../level-0/enlarge-duergar.md)
 
-**Enlarge** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to increase a creature's body size. Affected creatures deal more damage with their weapons and gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Enlarge** is a [level 2 transmutation spell](../spells.md). This spell allows spellcasters to increase a creature's body size. Affected creatures deal more damage with their weapons and gain [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
 Make a creature larger.
 
-Its weapons deal an extra **1d4** damage. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Its weapons deal an extra **1d4** damage. It has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -61,22 +61,22 @@ Spell flags
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Size](https://bg3.wiki/wiki/Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../../core-rules/creature-size.md) is increased.
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Enlarge/Reduce](https://bg3.wiki/wiki/Enlarge/Reduce)
+This spell is a variation of:<br>[Enlarge/Reduce](enlarge-reduce.md)
 
 ## Notes
 
-- The [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) only applies when the spell is cast on a non-party member.
-- When [duergar](https://bg3.wiki/wiki/Duergar) cast this spell as a racial ability, it can only be cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) but notably does not require [Concentration](https://bg3.wiki/wiki/Concentration) as of [Patch 3](https://bg3.wiki/wiki/Patch_Notes).
-- Enlarge increases the target creature's [size](https://bg3.wiki/wiki/Creature_Size) to the next higher category. For example, a [Medium](https://bg3.wiki/wiki/Medium) creature becomes [Large](https://bg3.wiki/wiki/Large). This also increases the scale of the creature's model by 33%.
-- Enlarged creatures can [Shove](https://bg3.wiki/wiki/Shove) significantly heavier objects. Refer to [max shove weight](https://bg3.wiki/wiki/Shove#Max_weight) for details.
-- On the other hand, Enlarge does not affect the weight of objects that can be [Thrown](https://bg3.wiki/wiki/Throw) or wielded as a [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon).
+- The [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) only applies when the spell is cast on a non-party member.
+- When [duergar](../../races/dwarf.md) cast this spell as a racial ability, it can only be cast once per [Long Rest](../../core-rules/resting.md) but notably does not require [Concentration](../../core-rules/concentration.md) as of [Patch 3](../../meta/patch-notes.md).
+- Enlarge increases the target creature's [size](https://bg3.wiki/wiki/Creature_Size) to the next higher category. For example, a [Medium](../../core-rules/creature-size.md) creature becomes [Large](https://bg3.wiki/wiki/Large). This also increases the scale of the creature's model by 33%.
+- Enlarged creatures can [Shove](../../features/actions/shove.md) significantly heavier objects. Refer to [max shove weight](../../features/actions/shove.md) for details.
+- On the other hand, Enlarge does not affect the weight of objects that can be [Thrown](../../features/actions/throw.md) or wielded as a [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md).
 - Enlarge also increases the weight of the target creature to 2.35 × original weight. If the new weight is below the minimum weight of the new size category (e.g. 200 kg if increased to [Large](https://bg3.wiki/wiki/Large)), the weight is set to the minimum value for that category. See [Creature Size](https://bg3.wiki/wiki/Creature_Size) for more information.
 - The incantations for Enlarge are *Gigans* ("Giant") and *Extende* ("Extend").
 

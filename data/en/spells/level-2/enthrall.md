@@ -24,7 +24,7 @@ properties:
 
 # Enthrall
 
-**Enthrall** is a [level 2 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to capture the attention of a creature, forcing it to focus on them.
+**Enthrall** is a [level 2 enchantment spell](../spells.md). It allows spellcasters to capture the attention of a creature, forcing it to focus on them.
 
 ## Description
 
@@ -32,9 +32,9 @@ Reduce a creature's peripheral vision and make it look at you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 6 m (20 ft)
 
 ## At higher levels
@@ -57,7 +57,7 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Peripheral vision reduced. Will keep looking at the spellcaster.
 
@@ -65,7 +65,7 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard) and [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 3: [Bard](../../classes/bard.md) and [Warlock](../../classes/warlock.md)
 
 ## Notes
 
@@ -74,4 +74,4 @@ Classes:
   - If pickpocketing, ensure the target is Enthralled when they notice something is missing. As long as they have 3 remaining turns of Enthrall after succeeding on a pickpocket attempt, safety is likely. It is recommended the pickpocketer not be the caster of the spell.
   - Additionally, since no investigation is done, the pickpocketer is not marked as suspicious, and the NPC in question will not stare at the criminal, making successive pickpocket attempts easier to set up.
   - Stealing items which belong to an NPC that are out in the open, not on their person, is trickier and requires timing; they must be Enthralled *after* they shout that they have been robbed to interrupt the investigation, then ending it prematurely. Casting too late risks the investigation starting and getting caught in a conversation. In this case the culprit can be the one who casts the spell.
-- Unlike other spells, such as [Mage Armour](https://bg3.wiki/wiki/Mage_Armour), which had their American English spellings changed to British English, Enthrall kept its original spelling from D&D 5e. By contrast, the game's English subtitles use the British English *enthral*.
+- Unlike other spells, such as [Mage Armour](../level-1/mage-armour.md), which had their American English spellings changed to British English, Enthrall kept its original spelling from D&D 5e. By contrast, the game's English subtitles use the British English *enthral*.

@@ -43,20 +43,20 @@ properties:
 
 # Ice Knife
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Blade of Rime](https://bg3.wiki/wiki/Blade_of_Rime).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Blade of Rime](../../features/actions/blade-of-rime.md).
 
 **Ice Knife** is a [level 1 conjuration spell](../spells.md). It allows the caster to throw a shard of ice, which explodes and leaves behind an icy surface.
 
 ## Description
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](../../unsorted/cold.md) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../../unsorted/cold.md) damage to anyone nearby. It leaves an [Ice](../../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
 This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
-- **Damage: 3~22**: 1d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 2d6 [Cold](../../unsorted/cold.md)
+- **Damage: 3~22**: 1d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 2d6 [Cold](../../unsorted/cold.md)
 - **Details**
   - [Attack Roll](../../core-rules/attacks.md) (On Miss: The shard of ice still explodes.)
   - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: The damage from the explosion is negated)
@@ -118,27 +118,27 @@ Spell flags
 
 ## Area: Ice
 
-**[Ice](https://bg3.wiki/wiki/Ice)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Ice](../../core-rules/surfaces/ice.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
 - Class level 1: [Druid](../../classes/druid.md), [Sorcerer](../../classes/sorcerer.md), and [Wizard](../../classes/wizard.md)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by features:
 
-- [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Granted by items:
 
-- [Frost Prince](https://bg3.wiki/wiki/Frost_Prince) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
-- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Frost Prince](../../equipment/amulets/frost-prince.md) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
@@ -146,4 +146,4 @@ Other ways to learn:
 
 ## Notes
 
-- Creatures on [Ice](https://bg3.wiki/wiki/Ice) fall [Prone](../../conditions/prone.md) if they fail a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Creatures on [Ice](../../core-rules/surfaces/ice.md) fall [Prone](../../conditions/prone.md) if they fail a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).

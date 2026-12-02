@@ -24,20 +24,20 @@ properties:
 
 # Brand the Weak
 
-**Brand the Weak** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It imposes [vulnerability](https://bg3.wiki/wiki/Vulnerable) on an enemy to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), or [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Brand the Weak** is a [level 1 transmutation spell](../spells.md). It imposes [vulnerability](../../core-rules/resistances.md) on an enemy to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Slashing](../../core-rules/damage-types/slashing.md), or [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
-Expose the weak points of an enemy. They become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), or [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Expose the weak points of an enemy. They become [Vulnerable](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Slashing](../../core-rules/damage-types/slashing.md), or [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 This effect lasts 3 turns, or until the target takes damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -63,7 +63,7 @@ Spell flags
 
 Granted by items:
 
-- [Amulet of Branding](https://bg3.wiki/wiki/Amulet_of_Branding) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Amulet of Branding](../../equipment/amulets/amulet-of-branding.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Bugs
 

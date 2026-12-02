@@ -32,7 +32,7 @@ properties:
 
 # Glyph of Warding
 
-**Glyph of Warding** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to inscribe a ward that can trigger various magical effects when stepped on by an enemy.
+**Glyph of Warding** is a [level 3 abjuration spell](../spells.md). It allows spellcasters to inscribe a ward that can trigger various magical effects when stepped on by an enemy.
 
 ## Description
 
@@ -42,9 +42,9 @@ Only one glyph can be active at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage; for sleep and detonation variants, nothing happens)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage; for sleep and detonation variants, nothing happens)
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
 
@@ -76,15 +76,15 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 Classes:
 
-- Class level 5: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 5: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Glyph of Warding](https://bg3.wiki/wiki/Scroll_of_Glyph_of_Warding) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Glyph of Warding](https://bg3.wiki/wiki/Scroll_of_Glyph_of_Warding) to their spellbooks.
 
 ## Notes
 
-- The glyph lasts until it is triggered, the spell is cast again, the caster is dismissed from the party, or a [long rest](https://bg3.wiki/wiki/Long_rest) is taken.
+- The glyph lasts until it is triggered, the spell is cast again, the caster is dismissed from the party, or a [long rest](../../core-rules/resting.md) is taken.
 - Only those considered an enemy can trigger the glyph. When the glyph is triggered, everyone within the area is affected, regardless of faction.
   - Enemies are indicated via a red circle beneath the creature, red outlines when highlighted, and a red dot on the minimap. Neutral, friendly, and allied creatures (highlighted yellow, green, and blue, respectively) can safely traverse the glyph.
   - If the glyph is cast in an area where hostile creatures are already present, it triggers immediately.

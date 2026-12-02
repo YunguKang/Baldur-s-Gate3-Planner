@@ -32,26 +32,26 @@ properties:
 
 # Chromatic Orb
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Sphere of Elemental Balance](../../features/actions/sphere-of-elemental-balance.md).
 
-**Chromatic Orb** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to fire a ball of energy and deal the chosen damage type to enemies.
+**Chromatic Orb** is a [level 1 evocation spell](../spells.md). It allows spellcasters to fire a ball of energy and deal the chosen damage type to enemies.
 
 ## Description
 
 Hurl a sphere of energy.
 
-It deals 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage, or **2d8** [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning) or [Poison](https://bg3.wiki/wiki/Poison) damage and creates a [surface](https://bg3.wiki/wiki/Surfaces).
+It deals 3d8 [Thunder](../../core-rules/damage-types/thunder.md) damage, or **2d8** [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md) or [Poison](../../core-rules/damage-types/poison.md) damage and creates a [surface](../../core-rules/surfaces/surfaces.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra **1d8** damage of the chosen type for each spell slot level above 1st.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra **1d8** damage of the chosen type for each spell slot level above 1st.
 
 ## Technical details
 
@@ -76,17 +76,17 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 3: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) and [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 1: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
+- Class level 3: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) and [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by features:
 
-- [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer)
-- [Magic Initiate: Wizard](https://bg3.wiki/wiki/Magic_Initiate:_Wizard)
+- [Magic Initiate: Sorcerer](../../features/passive/magic-initiate-sorcerer.md)
+- [Magic Initiate: Wizard](../../features/passive/magic-initiate-wizard.md)
 
 Other ways to learn:
 
-- Also granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Book of Ancient Secrets](https://bg3.wiki/wiki/Book_of_Ancient_Secrets) at level 7+. When gained in this way, the spell can be cast once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and does not expend [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots).
-- [Wizards](https://bg3.wiki/wiki/Wizard) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Chromatic Orb](https://bg3.wiki/wiki/Scroll_of_Chromatic_Orb) to their spellbooks.
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Book of Ancient Secrets](../../features/passive/book-of-ancient-secrets.md) at level 7+. When gained in this way, the spell can be cast once per [Long Rest](../../core-rules/resting.md) and does not expend [Spell Slots](../spells.md).
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chromatic Orb](https://bg3.wiki/wiki/Scroll_of_Chromatic_Orb) to their spellbooks.

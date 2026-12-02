@@ -22,15 +22,15 @@ properties:
 
 # Remove Curse
 
-**Remove Curse** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to remove all curses afflicting a target by touch.
+**Remove Curse** is a [level 3 abjuration spell](../spells.md). It allows spellcasters to remove all curses afflicting a target by touch.
 
 ## Description
 
-Touch a creature or object to remove all [Curses](https://bg3.wiki/wiki/Cursed_(status_group)) and Hexes affecting it.
+Touch a creature or object to remove all [Curses](../../conditions/technical/cursed-status-group.md) and Hexes affecting it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -51,13 +51,13 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin) and [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) (Oath Spell)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Cleric](../../classes/cleric.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 9: [Paladin](../../classes/paladin.md) and [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) (Oath Spell)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
-Used by creatures: [Hope](https://bg3.wiki/wiki/Hope)
+Used by creatures: [Hope](../../creatures/hope.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Remove Curse](https://bg3.wiki/wiki/Scroll_of_Remove_Curse) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Remove Curse](https://bg3.wiki/wiki/Scroll_of_Remove_Curse) to their spellbooks.

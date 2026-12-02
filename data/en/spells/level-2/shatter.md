@@ -29,28 +29,28 @@ properties:
 
 # Shatter
 
-> For the equivalent [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk spell, see [Gong of the Summit](https://bg3.wiki/wiki/Gong_of_the_Summit).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Gong of the Summit](../../features/actions/gong-of-the-summit.md).
 
-**Shatter** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). It allows the spellcaster to generate a deafening noise explosion that can damage multiple creatures and objects. This spell is especially potent against inorganic targets, which must make their Saving Throw at Disadvantage.
+**Shatter** is a [level 2 evocation spell](../spells.md). It allows the spellcaster to generate a deafening noise explosion that can damage multiple creatures and objects. This spell is especially potent against inorganic targets, which must make their Saving Throw at Disadvantage.
 
 ## Description
 
 Damages all nearby creatures and objects.
 
-Creatures made of inorganic material such as stone have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Creatures made of inorganic material such as stone have [Disadvantage](../../core-rules/advantage.md) on their [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: 3d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 3~24**: 3d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Thunder](../../core-rules/damage-types/thunder.md) damage for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -66,23 +66,23 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [Warlock](https://bg3.wiki/wiki/Warlock), and [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) (Domain Spell)
-- Class level 7: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
+- Class level 3: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [Warlock](../../classes/warlock.md), and [Tempest Domain](../../classes/subclasses/tempest-domain.md) (Domain Spell)
+- Class level 7: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Sentient Amulet (Very Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Very_Rare)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Sentient Amulet (Rare)](../../equipment/amulets/sentient-amulet-rare.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Sentient Amulet (Very Rare)](../../equipment/amulets/sentient-amulet-very-rare.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Shatter](https://bg3.wiki/wiki/Scroll_of_Shatter) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Shatter](https://bg3.wiki/wiki/Scroll_of_Shatter) to their spellbooks.
 
 ## Notes
 
-- Shatter has the same incantation as [Thunderwave](https://bg3.wiki/wiki/Thunderwave): **Dētonō**, which is Latin for *"To expend one's thunder"* or *"To roar out"*.[1]
+- Shatter has the same incantation as [Thunderwave](../level-1/thunderwave.md): **Dētonō**, which is Latin for *"To expend one's thunder"* or *"To roar out"*.[1]
 
 ## Notes and references
 

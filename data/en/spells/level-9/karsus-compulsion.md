@@ -22,19 +22,19 @@ properties:
 
 # Karsus' Compulsion
 
-**Karsus' Compulsion** is a [level 9 enchantment spell](https://bg3.wiki/wiki/Spells). It is granted by the [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone) and is usable only by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) to control the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus).
+**Karsus' Compulsion** is a [level 9 enchantment spell](../spells.md). It is granted by the [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone) and is usable only by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) to control the [Crown of Karsus](../../items/other/crown-of-karsus.md).
 
 ## Description
 
-Channel the stones' magic to control the Crown of Karsus and dominate the [Netherbrain](https://bg3.wiki/wiki/Netherbrain).
+Channel the stones' magic to control the Crown of Karsus and dominate the [Netherbrain](../../creatures/the-netherbrain.md).
 
-The caster must [channel](https://bg3.wiki/wiki/Channelling_Karsus%27_Compulsion) this spell until their next turn for it to take effect.
+The caster must [channel](https://bg3.wiki/wiki/Channelling_Karsus'_Compulsion) this spell until their next turn for it to take effect.
 
-Ends if caster is [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), [Stunned](https://bg3.wiki/wiki/Stunned), [Polymorphed](https://bg3.wiki/wiki/Polymorphed), or [Knocked Out](https://bg3.wiki/wiki/Knocked_Out).
+Ends if caster is [Incapacitated](../../conditions/incapacitated-condition.md), [Stunned](../../conditions/stunned.md), [Polymorphed](../../conditions/polymorphed.md), or [Knocked Out](../../conditions/knocked-out.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 6 m (20 ft)
 
 ## At higher levels
@@ -53,12 +53,12 @@ Spell flags
 
 ## Condition: Channelling Karsus' Compulsion
 
-**[Channelling Karsus' Compulsion](https://bg3.wiki/wiki/Channelling_Karsus%27_Compulsion)**
+**[Channelling Karsus' Compulsion](https://bg3.wiki/wiki/Channelling_Karsus'_Compulsion)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Affected entity is focussing all their magic and effort on casting Karsus' Compulsion until their next turn.
-- Becoming [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), [Stunned](https://bg3.wiki/wiki/Stunned), [Polymorphed](https://bg3.wiki/wiki/Polymorphed), or [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) ends the spell.
+- Becoming [Incapacitated](../../conditions/incapacitated-condition.md), [Stunned](../../conditions/stunned.md), [Polymorphed](../../conditions/polymorphed.md), or [Knocked Out](../../conditions/knocked-out.md) ends the spell.
 
 ## Condition: Chains of Karsus
 
@@ -78,7 +78,7 @@ Granted by items:
 
 - Granted by holding the [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone). This spell may only be cast by a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)).
 - This is one of only four 9th Level spells featured in Baldur's Gate 3. The other three are:
-  - **Wish**, cast by [Vlaakith](https://bg3.wiki/wiki/Vlaakith) at the end of [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) if the party doubts her power.
-  - [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill), learned by the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) after slaying Orin and accepting [Bhaal's](https://bg3.wiki/wiki/Bhaal) gift. A special variant is cast by [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins).
-  - [True Resurrection](https://bg3.wiki/wiki/Withers#Services) cast by [Withers](https://bg3.wiki/wiki/Withers) when requesting the return of a fallen companion or via the [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection).
+  - **Wish**, cast by [Vlaakith](../../creatures/vlaakith.md) at the end of [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) if the party doubts her power.
+  - [Power Word Kill](power-word-kill.md), learned by the [Dark Urge](../../creatures/the-dark-urge-origin.md) after slaying Orin and accepting [Bhaal's](../../creatures/bhaal.md) gift. A special variant is cast by [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins).
+  - [True Resurrection](../../creatures/withers.md) cast by [Withers](../../creatures/withers.md) when requesting the return of a fallen companion or via the [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection).
 - Unlike **Wish**, Power Word Kill, and True Resurrection, **Karsus' Compulsion** was created specifically for Baldur's Gate 3.

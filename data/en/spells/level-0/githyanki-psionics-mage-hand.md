@@ -24,9 +24,9 @@ properties:
 
 # Githyanki Psionics: Mage Hand
 
-> This article is about the githyanki class action. For the regular cantrip, see [Mage Hand](https://bg3.wiki/wiki/Mage_Hand).
+> This article is about the githyanki class action. For the regular cantrip, see [Mage Hand](mage-hand.md).
 
-**Githyanki Psionics: Mage Hand** is a [cantrip (Conjuration)](https://bg3.wiki/wiki/Spells). It conjures an invisible spectral hand that can interact with objects.
+**Githyanki Psionics: Mage Hand** is a [cantrip (Conjuration)](../spells.md). It conjures an invisible spectral hand that can interact with objects.
 
 ## Description
 
@@ -34,10 +34,10 @@ Create an invisible spectral hand that can manipulate and interact with objects.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,29 +51,29 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## Creature: Mage Hand (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **3** (-4) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **1** (-5) | [CHA](https://bg3.wiki/wiki/Charisma) **1** (-5) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **3** (-4) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **1** (-5) | [CHA](../../core-rules/abilities/charisma.md) **1** (-5) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 3 | 3 | 3 |
 | Armour Class | Armour Class | Armour Class | 5 | 5 | 5 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Shove](https://bg3.wiki/wiki/Shove) (Bonus Action)**: Try to push your target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+- **[Shove](../../features/actions/shove.md) (Bonus Action)**: Try to push your target away. Your chances depend on your [Athletics](../../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-- **[Throw](https://bg3.wiki/wiki/Throw) (Action)**: Throw a character or item from the world or your inventory.
+- **[Throw](../../features/actions/throw.md) (Action)**: Throw a character or item from the world or your inventory.
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Githyanki](https://bg3.wiki/wiki/Githyanki)
+- Character level 1: [Githyanki](../../races/githyanki.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- Unlike the normal [Mage Hand](https://bg3.wiki/wiki/Mage_Hand), the githyanki version does not benefit from the infinite duration of [Mage Hand Legerdemain](https://bg3.wiki/wiki/Mage_Hand_Legerdemain) and is already invisible.
+- Unlike the normal [Mage Hand](mage-hand.md), the githyanki version does not benefit from the infinite duration of [Mage Hand Legerdemain](../../features/passive/mage-hand-legerdemain.md) and is already invisible.

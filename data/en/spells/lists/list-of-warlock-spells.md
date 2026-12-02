@@ -13,74 +13,74 @@ wiki_categories:
 
 # List of Warlock spells
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../list-of-all-spells.md)<br>• [Cantrips](list-of-cantrips.md)<br>• [1st level](list-of-1st-level-spells.md)<br>• [2nd level](list-of-2nd-level-spells.md)<br>• [3rd level](list-of-3rd-level-spells.md)<br>• [4th level](list-of-4th-level-spells.md)<br>• [5th level](list-of-5th-level-spells.md)<br>• [6th level](list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](../../lists/illusion.md)<br>• [Necromancy](../../lists/necromancy.md)<br>• [Transmutation](../../lists/transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• Warlock<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](list-of-bard-spells.md)<br>• [Cleric](list-of-cleric-spells.md)<br>• [Druid](list-of-druid-spells.md)<br>• [Paladin](list-of-paladin-spells.md)<br>• [Ranger](list-of-ranger-spells.md)<br>• [Sorcerer](list-of-sorcerer-spells.md)<br>• Warlock<br>• [Wizard](list-of-wizard-spells.md)<br>• [Arcane Trickster](list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../../core-rules/upcasting.md)<br>• [Healing spells](list-of-healing-spells.md)<br>• [NPC spells](../../lists/list-of-npc-spells.md)<br>• [Ritual spells](list-of-ritual-spells.md)<br>• [Scrolls](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-A list of spells available to be learned by the [Warlock](https://bg3.wiki/wiki/Warlock) class upon level up.
+A list of spells available to be learned by the [Warlock](../../classes/warlock.md) class upon level up.
 
 ## Overview
 
 The level column indicates minimum Warlock level needed.
 
-Warlock spells are [Known spells](https://bg3.wiki/wiki/Known_spells) and cannot be changed after they are learned through a level up.
+Warlock spells are [Known spells](../spells.md) and cannot be changed after they are learned through a level up.
 
-Warlock spells will use the caster's [Charisma](https://bg3.wiki/wiki/Charisma) modifier for [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+Warlock spells will use the caster's [Charisma](../../core-rules/abilities/charisma.md) modifier for [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Warlock spell list
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) | C |  | Action | 2 turns | Self | - | - |
-| [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Force](https://bg3.wiki/wiki/Force) |
-| [Friends](https://bg3.wiki/wiki/Friends) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
-| [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Poison Spray](https://bg3.wiki/wiki/Poison_Spray) | C |  | Action | - | 3 m (10 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Poison](https://bg3.wiki/wiki/Poison) |
-| [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead) | C |  | Action | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [True Strike](https://bg3.wiki/wiki/True_Strike) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
-| [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 3 m (10 ft) Radius | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Charm Person](https://bg3.wiki/wiki/Charm_Person) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke) | 1 |  | Reaction + Level 1 Spell Slot | - | - | - | 2d10 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Hex](https://bg3.wiki/wiki/Hex) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) |
-| [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Darkness](https://bg3.wiki/wiki/Darkness) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Enthrall](https://bg3.wiki/wiki/Enthrall) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 6 m (20 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Hold Person](https://bg3.wiki/wiki/Hold_Person) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Invisibility (spell)](https://bg3.wiki/wiki/Invisibility_(spell)) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Misty Step](https://bg3.wiki/wiki/Misty_Step) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade) | 2 |  | Bonus Action + Level 2 Spell Slot | Until long rest | Self | - | 2d8 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Shatter](https://bg3.wiki/wiki/Shatter) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Counterspell](https://bg3.wiki/wiki/Counterspell) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
-| [Fear](https://bg3.wiki/wiki/Fear) | 3 |  | Action + Level 3 Spell Slot | 2 turns | Self<br> 9 m (30 ft) Cone | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d6 [Cold](https://bg3.wiki/wiki/Cold)<br>2d6 [Acid](https://bg3.wiki/wiki/Acid) |
-| [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Banishment](https://bg3.wiki/wiki/Banishment) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Blight](https://bg3.wiki/wiki/Blight) | 4 |  | Action + Level 4 Spell Slot | - | 9 m (30 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) | 4 |  | Action + Level 4 Spell Slot | - | 30 m (100 ft) | - | - |
-| [Hold Monster](https://bg3.wiki/wiki/Hold_Monster) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Create Undead](https://bg3.wiki/wiki/Create_Undead) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
-| [Eyebite](https://bg3.wiki/wiki/Eyebite) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
+| [Blade Ward](../level-0/blade-ward.md) | C |  | Action | 2 turns | Self | - | - |
+| [Bone Chill](../level-0/bone-chill.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Booming Blade](../level-0/booming-blade.md) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](../../core-rules/damage-types/thunder.md) |
+| [Eldritch Blast](../level-0/eldritch-blast.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Force](../../core-rules/damage-types/force.md) |
+| [Friends](../level-0/friends.md) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
+| [Mage Hand](../level-0/mage-hand.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Minor Illusion](../level-0/minor-illusion.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Poison Spray](../level-0/poison-spray.md) | C |  | Action | - | 3 m (10 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Poison](../../core-rules/damage-types/poison.md) |
+| [Toll the Dead](../level-0/toll-the-dead.md) | C |  | Action | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [True Strike](../level-0/true-strike.md) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
+| [Armour of Agathys](../level-1/armour-of-agathys.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](../../core-rules/damage-types/cold.md) |
+| [Arms of Hadar](../level-1/arms-of-hadar.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 3 m (10 ft) Radius | [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Charm Person](../level-1/charm-person.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Expeditious Retreat](../level-1/expeditious-retreat.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Hellish Rebuke](../level-1/hellish-rebuke.md) | 1 |  | Reaction + Level 1 Spell Slot | - | - | - | 2d10 [Fire](../../core-rules/damage-types/fire.md) |
+| [Hex](../level-1/hex.md) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Protection from Evil and Good](../level-1/protection-from-evil-and-good.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Witch Bolt](../level-1/witch-bolt.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d12 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Cloud of Daggers](../level-2/cloud-of-daggers.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 4d4 [Slashing](../../core-rules/damage-types/slashing.md) |
+| [Crown of Madness](../level-2/crown-of-madness.md) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Darkness](../level-2/darkness.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Enthrall](../level-2/enthrall.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 6 m (20 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Hold Person](../level-2/hold-person.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Invisibility (spell)](../level-2/invisibility-spell.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Mirror Image](../level-2/mirror-image.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Misty Step](../level-2/misty-step.md) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Ray of Enfeeblement](../level-2/ray-of-enfeeblement.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Shadow Blade](../level-2/shadow-blade.md) | 2 |  | Bonus Action + Level 2 Spell Slot | Until long rest | Self | - | 2d8 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Shatter](../level-2/shatter.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Thunder](../../core-rules/damage-types/thunder.md) |
+| [Counterspell](../level-3/counterspell.md) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
+| [Fear](../level-3/fear.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | Self<br> 9 m (30 ft) Cone | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Gaseous Form](../level-3/gaseous-form.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Grant Flight](../level-3/grant-flight.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Hunger of Hadar](../level-3/hunger-of-hadar.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 2d6 [Cold](../../core-rules/damage-types/cold.md)<br>2d6 [Acid](../../core-rules/damage-types/acid.md) |
+| [Hypnotic Pattern](../level-3/hypnotic-pattern.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Remove Curse](../level-3/remove-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Vampiric Touch](../level-3/vampiric-touch.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Banishment](../level-4/banishment.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Blight](../level-4/blight.md) | 4 |  | Action + Level 4 Spell Slot | - | 9 m (30 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 8d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Dimension Door](../level-4/dimension-door.md) | 4 |  | Action + Level 4 Spell Slot | - | 30 m (100 ft) | - | - |
+| [Hold Monster](../level-5/hold-monster.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Arcane Gate](../level-6/arcane-gate.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Circle of Death](../level-6/circle-of-death.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 8d6 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Create Undead](../level-6/create-undead.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
+| [Eyebite](../level-6/eyebite.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Flesh to Stone](../level-6/flesh-to-stone.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |

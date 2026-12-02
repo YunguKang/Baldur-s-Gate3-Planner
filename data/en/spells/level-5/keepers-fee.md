@@ -26,7 +26,7 @@ properties:
 
 # Keeper's Fee
 
-**Keeper's Fee** is a [level 5 spell](https://bg3.wiki/wiki/Spells). It is unique to [Helsik](https://bg3.wiki/wiki/Helsik) in [Tactician](https://bg3.wiki/wiki/Tactician) difficulty, and disarms a target. It cannot be learned by party members.
+**Keeper's Fee** is a [level 5 spell](../spells.md). It is unique to [Helsik](../../creatures/helsik.md) in [Tactician](../../core-rules/difficulty.md) difficulty, and disarms a target. It cannot be learned by party members.
 
 ## Description
 
@@ -34,11 +34,11 @@ Magically snatch a weapon from the target's hand.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -56,7 +56,7 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Helsik](https://bg3.wiki/wiki/Helsik)
+Used by creatures: [Helsik](../../creatures/helsik.md)
 
 ## Notes
 

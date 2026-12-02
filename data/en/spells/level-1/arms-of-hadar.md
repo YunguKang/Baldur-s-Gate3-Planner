@@ -28,7 +28,7 @@ properties:
 
 # Arms of Hadar
 
-**Arms of Hadar** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). It allows the caster to summon dark tendrils and deal [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to creatures in an area centered on the caster, preventing them from taking [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+**Arms of Hadar** is a [level 1 conjuration spell](../spells.md). It allows the caster to summon dark tendrils and deal [Necrotic](../../core-rules/damage-types/necrotic.md) damage to creatures in an area centered on the caster, preventing them from taking [Reactions](../../core-rules/resources.md).
 
 ## Description
 
@@ -36,16 +36,16 @@ Prevent targets from using reactions.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~12**: 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage but are able to use [Reactions](https://bg3.wiki/wiki/Resources#Reaction).)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage but are able to use [Reactions](../../core-rules/resources.md).)
   - Range: Self
   - AoE: 3 m (10 ft) Radius
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per level.
+[Upcasting](../../core-rules/upcasting.md): Deals an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per level.
 
 ## Technical details
 
@@ -63,21 +63,21 @@ Spell flags
 
 Duration: 1 turn
 
-- Can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Can't take [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 1: [Warlock](../../classes/warlock.md)
 
-Granted by feats: [Magic Initiate: Warlock](https://bg3.wiki/wiki/Magic_Initiate:_Warlock)
+Granted by feats: [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md)
 
 Granted by items:
 
-- [Hollow's Staff](https://bg3.wiki/wiki/Hollow%27s_Staff) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Hollow's Staff](../../equipment/weapons/hollows-staff.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
 - The incantation for Arms of Hadar is *Morē*, the Latin command *"die!"*
-- This spell does not prevent the target from taking reactions that do not require a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) point (for example, a Paladin's [Divine Smite](https://bg3.wiki/wiki/Divine_Smite_(reaction)) or a boss' [legendary action](https://bg3.wiki/wiki/Legendary_action)).
+- This spell does not prevent the target from taking reactions that do not require a [Reaction](../../core-rules/resources.md) point (for example, a Paladin's [Divine Smite](../../features/actions/divine-smite-reaction.md) or a boss' [legendary action](../../unsorted/legendary-actions.md)).

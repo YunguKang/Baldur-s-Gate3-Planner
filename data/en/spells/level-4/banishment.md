@@ -28,23 +28,23 @@ properties:
 
 # Banishment
 
-**Banishment** is a [level 4 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to temporarily send a target to another plane of existence.
+**Banishment** is a [level 4 abjuration spell](../spells.md). It allows spellcasters to temporarily send a target to another plane of existence.
 
 ## Description
 
-Temporarily [Banish](https://bg3.wiki/wiki/Banished) your target to another plane of existence.
+Temporarily [Banish](../../conditions/banished.md) your target to another plane of existence.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affect an additional target per level.
+[Upcasting](../../core-rules/upcasting.md): Affect an additional target per level.
 
 ## Technical details
 
@@ -58,26 +58,26 @@ Spell flags
 
 ## Condition: Banished
 
-**[Banished](https://bg3.wiki/wiki/Banished)**
+**[Banished](../../conditions/banished.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Banished from this plane of existence.
 - Can't be targeted.
-- Can't move or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction)
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Cleric](https://bg3.wiki/wiki/Cleric), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 7: [Cleric](../../classes/cleric.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Banishment](https://bg3.wiki/wiki/Scroll_of_Banishment) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Banishment](https://bg3.wiki/wiki/Scroll_of_Banishment) to their spellbooks.
 
 ## Notes
 

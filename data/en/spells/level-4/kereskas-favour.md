@@ -30,7 +30,7 @@ properties:
 
 # Kereska's Favour
 
-**Kereska's Favour** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). Granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir), it allows its caster to imbue themselves with an element, thereby unlocking resistances and spells associated with it.
+**Kereska's Favour** is a [level 4 evocation spell](../spells.md). Granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md), it allows its caster to imbue themselves with an element, thereby unlocking resistances and spells associated with it.
 
 ## Description
 
@@ -38,10 +38,10 @@ Imbue yourself with elemental energy sourced from the draconic goddess, Kereska.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -70,53 +70,53 @@ Spell flags
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- There is an associated variant of this spell for each elemental damage type. They boost their respective elemental damage by the wielder's [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) and grant two spells that can be cast once per short rest and do not use spell slots. The different variants are summarized below.
+- There is an associated variant of this spell for each elemental damage type. They boost their respective elemental damage by the wielder's [proficiency bonus](../../core-rules/proficiency.md) and grant two spells that can be cast once per short rest and do not use spell slots. The different variants are summarized below.
 
 [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
 
-- Boosts [Lightning](https://bg3.wiki/wiki/Lightning) damage
-- Spells generate [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
-- Grants [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (as level 3 spell)
-- Grants [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) (as level 6 spell)
+- Boosts [Lightning](../../core-rules/damage-types/lightning.md) damage
+- Spells generate [Lightning Charges](../../conditions/lightning-charges.md)
+- Grants [Lightning Bolt](../level-3/lightning-bolt.md) (as level 3 spell)
+- Grants [Chain Lightning](../level-6/chain-lightning.md) (as level 6 spell)
 
 [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
 
-- Boosts [Thunder](https://bg3.wiki/wiki/Thunder) damage
-- Spells inflict [Reverberation](https://bg3.wiki/wiki/Reverberation)
-- Grants [Shatter](https://bg3.wiki/wiki/Shatter) (as level 5 spell)
-- Grants [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave) (as level 5 spell)
+- Boosts [Thunder](../../core-rules/damage-types/thunder.md) damage
+- Spells inflict [Reverberation](../../conditions/reverberation.md)
+- Grants [Shatter](../level-2/shatter.md) (as level 5 spell)
+- Grants [Destructive Wave](../level-5/destructive-wave.md) (as level 5 spell)
 
 [Deadlier than Arsenic](https://bg3.wiki/wiki/Deadlier_than_Arsenic)
 
-- Boosts [Poison](https://bg3.wiki/wiki/Poison) damage
-- Spells inflict [Poisoned](https://bg3.wiki/wiki/Poisoned)
-- Grants [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (as level 1 spell)
-- Grants [Cloudkill](https://bg3.wiki/wiki/Cloudkill) (as level 5 spell)
+- Boosts [Poison](../../core-rules/damage-types/poison.md) damage
+- Spells inflict [Poisoned](../../conditions/poisoned.md)
+- Grants [Ray of Sickness](../level-1/ray-of-sickness.md) (as level 1 spell)
+- Grants [Cloudkill](../level-5/cloudkill.md) (as level 5 spell)
 
 [Flame of Wrath](https://bg3.wiki/wiki/Flame_of_Wrath)
 
-- Boosts [Fire](https://bg3.wiki/wiki/Fire) damage
-- Spells generate [Heat](https://bg3.wiki/wiki/Heat)
-- Grants [Fireball](https://bg3.wiki/wiki/Fireball) (as level 3 spell)
-- Grants [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) (as level 4 spell)
+- Boosts [Fire](../../core-rules/damage-types/fire.md) damage
+- Spells generate [Heat](../../conditions/heat.md)
+- Grants [Fireball](../level-3/fireball.md) (as level 3 spell)
+- Grants [Wall of Fire](wall-of-fire.md) (as level 4 spell)
 
 [Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter)
 
-- Boosts [Cold](https://bg3.wiki/wiki/Cold) damage
-- Spells inflict [Frost](https://bg3.wiki/wiki/Encrusted_with_Frost)
-- Grants [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (as level 4 spell)
-- Grants [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) (as level 5 spell)
+- Boosts [Cold](../../core-rules/damage-types/cold.md) damage
+- Spells inflict [Frost](../../conditions/encrusted-with-frost.md)
+- Grants [Ice Storm](ice-storm.md) (as level 4 spell)
+- Grants [Cone of Cold](../level-5/cone-of-cold.md) (as level 5 spell)
 
 [Sizzling Cataclysm](https://bg3.wiki/wiki/Sizzling_Cataclysm)
 
-- Boosts [Acid](https://bg3.wiki/wiki/Acid) damage
+- Boosts [Acid](../../core-rules/damage-types/acid.md) damage
 - Spells inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition))
-- Grants [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (as level 2 spell)
-- Grants [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) (as level 5 spell)[1]
+- Grants [Melf's Acid Arrow](../level-2/melfs-acid-arrow.md) (as level 2 spell)
+- Grants [Hunger of Hadar](../level-3/hunger-of-hadar.md) (as level 5 spell)[1]
 
 - The conditions granted by these spells do not stack; after taking a short rest and casting a new variant, the old condition is replaced.
-- The user must keep Markoheshkir equipped to keep the spell effects. Unequipping the staff also removes any active Kereska's Favour effect; this includes, for example, temporarily unequipping items when using [Shapechanger](https://bg3.wiki/wiki/Shapechanger).
+- The user must keep Markoheshkir equipped to keep the spell effects. Unequipping the staff also removes any active Kereska's Favour effect; this includes, for example, temporarily unequipping items when using [Shapechanger](../../features/actions/shapechanger.md).

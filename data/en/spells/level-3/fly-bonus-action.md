@@ -23,20 +23,20 @@ properties:
 
 # Fly (bonus action)
 
-> This article is about a spell granted by Helldusk Armour. For the normal spell, see [Grant Flight](https://bg3.wiki/wiki/Grant_Flight). For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
+> This article is about a spell granted by Helldusk Armour. For the normal spell, see [Grant Flight](grant-flight.md). For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
 
-**Fly** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). This bonus action allows you fly through the air using your movement speed.
+**Fly** is a [level 3 transmutation spell](../spells.md). This bonus action allows you fly through the air using your movement speed.
 
 ## Description
 
-Bestow the ability to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) upon yourself.
+Bestow the ability to [Fly](../../features/actions/fly-class-action.md) upon yourself.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,10 +58,10 @@ Spell flags
 
 Duration: 10 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md)

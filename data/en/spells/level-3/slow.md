@@ -28,7 +28,7 @@ properties:
 
 # Slow
 
-**Slow** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to reduce movement speed, Armour Class, and Dexterity Saving Throws, and also limit actions.
+**Slow** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to reduce movement speed, Armour Class, and Dexterity Saving Throws, and also limit actions.
 
 ## Description
 
@@ -36,12 +36,12 @@ Alter time around up to 6 enemies to Slow them. They won't get far, they can't d
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Targets: 6 creatures
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,35 +59,35 @@ Spell flags
 
 ## Condition: Slowed
 
-**[Slowed](https://bg3.wiki/wiki/Slowed)**
+**[Slowed](../../conditions/slowed.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity's [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) is halved, and its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
-- The entity can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction)*[[See Notes](https://bg3.wiki/wiki/Slowed#Notes)]* or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]* and can only take either an [Action](https://bg3.wiki/wiki/Resources#Action) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
-- Spells cast might be delayed for 1 turn.*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]*
+- Affected entity's [Movement Speed](../../core-rules/resources.md) is halved, and its [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
+- The entity can't take [Reactions](../../core-rules/resources.md)*[[See Notes](../../conditions/slowed.md)]* or make more than 1 attack per turn,*[[See: Bugs](../../conditions/slowed.md)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
+- Spells cast might be delayed for 1 turn.*[[See: Bugs](../../conditions/slowed.md)]*
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) (Domain Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), and [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) (Domain Spell)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- Also granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Mire the Mind](https://bg3.wiki/wiki/Mire_the_Mind) at level 5+.
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Slow](https://bg3.wiki/wiki/Scroll_of_Slow) to their spellbooks.
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mire the Mind](../../features/passive/mire-the-mind.md) at level 5+.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Slow](https://bg3.wiki/wiki/Scroll_of_Slow) to their spellbooks.
 
 ## Notes
 
-- Each affected creature repeats the [Wisdom](https://bg3.wiki/wiki/Wisdom) Saving Throw at the end of their turn, ending the effect if successful.
+- Each affected creature repeats the [Wisdom](../../core-rules/abilities/wisdom.md) Saving Throw at the end of their turn, ending the effect if successful.
 
 ## Bugs
 
 - Normally, the targets of Slow must be distinct, but when upcast to level 4, *and only level 4*, targets can be selected multiple times. For example, two enemies can be targeted three times each forcing them to make three separate saving throws to avoid being slowed. This is due to the level 4 upcasted version lacking the [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)) flag.
 - When cast via scroll, Slow *requires* 6 targets; as enemies cannot be selected twice, and allies are not targetable, this scroll might be difficult to use after the first round.
-- See [Slowed (condition)#Bugs](https://bg3.wiki/wiki/Slowed_(condition)#Bugs).
+- See [Slowed (condition)#Bugs](../../conditions/slowed.md).

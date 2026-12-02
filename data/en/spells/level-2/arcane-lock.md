@@ -22,15 +22,15 @@ properties:
 
 # Arcane Lock
 
-**Arcane Lock** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to magically lock a container.
+**Arcane Lock** is a [level 2 abjuration spell](../spells.md). It allows spellcasters to magically lock a container.
 
 ## Description
 
-Close a door or container with a magical lock. It can no longer be lockpicked or opened with [Knock](https://bg3.wiki/wiki/Knock).
+Close a door or container with a magical lock. It can no longer be lockpicked or opened with [Knock](knock.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -57,21 +57,21 @@ CannotTargetCharacter, CannotTargetTerrain, [HasSomaticComponent](https://bg3.wi
 
 Duration: 10 turns
 
-- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](https://bg3.wiki/wiki/Knock).
+- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](knock.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 7: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
-- Class level 8: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Wizard](../../classes/wizard.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 7: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
+- Class level 8: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Arcane Lock](https://bg3.wiki/wiki/Scroll_of_Arcane_Lock) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Arcane Lock](https://bg3.wiki/wiki/Scroll_of_Arcane_Lock) to their spellbooks.
 
 ## Notes
 

@@ -25,15 +25,15 @@ properties:
 
 # Heroes' Feast
 
-**Heroes' Feast** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to summon a bountiful smorgasbord to bolster themselves and their allies and strengthen their resolve.
+**Heroes' Feast** is a [level 6 conjuration spell](../spells.md). It allows spellcasters to summon a bountiful smorgasbord to bolster themselves and their allies and strengthen their resolve.
 
 ## Description
 
-You and everyone around can't be [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), or [Frightened (status group)](https://bg3.wiki/wiki/Frightened_(status_group)). Everyone's maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points) increases by 12, and they make [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+You and everyone around can't be [Poisoned](../../conditions/technical/poisoned-status-group.md), [Diseased](../../conditions/technical/diseased-status-group.md), or [Frightened (status group)](../../conditions/technical/frightened-status-group.md). Everyone's maximum [Hit Points](../../core-rules/hit-points.md) increases by 12, and they make [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
   - AoE: 18 m (60 ft) Radius
@@ -58,31 +58,31 @@ Spell flags
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 22 gp
 - Weight: 2.5 kg (5 lb)
 
 ## Condition: Thoroughly Stuffed
 
-**[Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed)**
+**[Thoroughly Stuffed](../../conditions/thoroughly-stuffed.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Immune to [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), and [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- All [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are made with [Advantage](https://bg3.wiki/wiki/Advantage)
-- Maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points) are increased by 12
+- Immune to [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), and [Frightened](../../conditions/technical/frightened-status-group.md)
+- All [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) are made with [Advantage](../../core-rules/advantage.md)
+- Maximum [Hit Points](../../core-rules/hit-points.md) are increased by 12
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Cleric](https://bg3.wiki/wiki/Cleric) and [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 11: [Cleric](../../classes/cleric.md) and [Druid](../../classes/druid.md)
 
 ## Notes
 
-- Creates a temporary *Feast Supplies* container for 10 turns that contains 46-58 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) and 1 bottle of [Water](https://bg3.wiki/wiki/Water) from the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes%27_Feast_Table). These items drop on the floor when the container expires.
+- Creates a temporary *Feast Supplies* container for 10 turns that contains 46-58 [Camp Supplies](../../items/consumables/camp-supplies.md) and 1 bottle of [Water](https://bg3.wiki/wiki/Water) from the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes'_Feast_Table). These items drop on the floor when the container expires.
 - The buff from this spell disappears if the caster unprepares the spell.
 - Heroes' Feast buffs all party members within range and line of sight, including familiars and summons, meaning that Heroes' Feast should generally be cast after any summons.
-- The 12 HP from Heroes' Feast stacks with other separate bonuses to maximum hit points, such as [Aid](https://bg3.wiki/wiki/Aid).
-- While this spell does not make affected creatures immune to [Poison](https://bg3.wiki/wiki/Poison) damage in general, [Cloudkill](https://bg3.wiki/wiki/Cloudkill) deals its damage through the [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition)) condition which falls under the [poisoned condition type](https://bg3.wiki/wiki/Poisoned_(status_group)). Heroes' Feast *does* make creatures immune to this condition, and thus Cloudkill as a whole.
+- The 12 HP from Heroes' Feast stacks with other separate bonuses to maximum hit points, such as [Aid](../level-2/aid.md).
+- While this spell does not make affected creatures immune to [Poison](../../core-rules/damage-types/poison.md) damage in general, [Cloudkill](../level-5/cloudkill.md) deals its damage through the [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition)) condition which falls under the [poisoned condition type](../../conditions/technical/poisoned-status-group.md). Heroes' Feast *does* make creatures immune to this condition, and thus Cloudkill as a whole.
 - The incantation for Heroes' Feast is **Maior Et Fortior**, Latin for *"Bigger and stronger"*.

@@ -23,18 +23,18 @@ properties:
 
 # Resistance (cantrip)
 
-**Resistance** is a [cantrip (Abjuration)](https://bg3.wiki/wiki/Spells). It grants a temporary bonus to a creature's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Resistance** is a [cantrip (Abjuration)](../spells.md). It grants a temporary bonus to a creature's [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
-Make a target more resistant to spell effects and conditions: it receives a **+1d4** bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Make a target more resistant to spell effects and conditions: it receives a **+1d4** bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -48,27 +48,27 @@ Spell flags
 
 ## Condition: Resistance
 
-**[Resistance](https://bg3.wiki/wiki/Resistance_(condition))**
+**[Resistance](../../conditions/resistance-condition.md)**
 
 Duration: 10 turns
 
-- Gains a **+1d4** bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric) and [Druid](https://bg3.wiki/wiki/Druid)
-- Class level 2: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 1: [Cleric](../../classes/cleric.md) and [Druid](../../classes/druid.md)
+- Class level 2: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
 
-Granted by feats: [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md) and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Resistance](https://bg3.wiki/wiki/Scroll_of_Resistance) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Resistance](https://bg3.wiki/wiki/Scroll_of_Resistance) has been entirely removed from the game.
 
 ## Notes
 
 - The incantation for Resistance is **Resisto**, Latin for *"I resist"*.
-- Can be pre-cast right before combat for a free saving throw boost, as the [Concentration](https://bg3.wiki/wiki/Concentration) is maintained entering combat.
-- Despite having the same bonus roll, it can stack with [Bless](https://bg3.wiki/wiki/Bless_(condition)) (as long as the character does not need to concentrate on both).
+- Can be pre-cast right before combat for a free saving throw boost, as the [Concentration](../../core-rules/concentration.md) is maintained entering combat.
+- Despite having the same bonus roll, it can stack with [Bless](../../conditions/bless-condition.md) (as long as the character does not need to concentrate on both).

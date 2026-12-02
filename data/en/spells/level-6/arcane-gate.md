@@ -25,7 +25,7 @@ properties:
 
 # Arcane Gate
 
-**Arcane Gate** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). It creates two connected portals which allow creatures to freely teleport between them.
+**Arcane Gate** is a [level 6 conjuration spell](../spells.md). It creates two connected portals which allow creatures to freely teleport between them.
 
 ## Description
 
@@ -33,11 +33,11 @@ Create two linked teleportation portals within range. All creatures, including e
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 2 points within range of the caster
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -57,11 +57,11 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 Classes:
 
-- Class level 11: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 

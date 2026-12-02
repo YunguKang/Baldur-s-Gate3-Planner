@@ -21,7 +21,7 @@ properties:
 
 # Formsculpt: Tressym
 
-**Formsculpt Tressym** is a [level 9 transmutation spell](https://bg3.wiki/wiki/Spells). It transforms a creature into a [Tressym](https://forgottenrealms.fandom.com/wiki/Tressym).
+**Formsculpt Tressym** is a [level 9 transmutation spell](../spells.md). It transforms a creature into a [Tressym](https://forgottenrealms.fandom.com/wiki/Tressym).
 
 ## Description
 
@@ -31,7 +31,7 @@ If the tressym's hit points drop to 0, the target reverts to its original form w
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels

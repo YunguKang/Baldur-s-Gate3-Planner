@@ -24,19 +24,19 @@ properties:
 
 # Beacon of Hope
 
-**Beacon of Hope** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to bolster their allies with hope and vitality.
+**Beacon of Hope** is a [level 3 abjuration spell](../spells.md). It allows spellcasters to bolster their allies with hope and vitality.
 
 ## Description
 
-Your allies will regain the maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points) possible when healed. They also gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+Your allies will regain the maximum [Hit Points](../../core-rules/hit-points.md) possible when healed. They also gain [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Death Saving Throws](../../core-rules/death-saving-throw.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -58,19 +58,19 @@ Spell flags
 
 Duration: 10 turns
 
-- Has Advantage on [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Death](https://bg3.wiki/wiki/Death_Saving_Throw) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Regains the maximum possible [Hit Points](https://bg3.wiki/wiki/Hit_Points) when healed.
+- Has Advantage on [Wisdom](../../core-rules/abilities/wisdom.md) and [Death](../../core-rules/death-saving-throw.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Regains the maximum possible [Hit Points](../../core-rules/hit-points.md) when healed.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric) and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
-- Class level 9: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) (Oath Spell)
+- Class level 5: [Cleric](../../classes/cleric.md) and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
+- Class level 9: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) (Oath Spell)
 
 Granted by items:
 
-- [Till Death Do Us Part](https://bg3.wiki/wiki/Till_Death_Do_Us_Part) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Till Death Do Us Part](../../equipment/rings/till-death-do-us-part.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 

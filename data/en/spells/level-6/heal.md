@@ -23,18 +23,18 @@ properties:
 
 # Heal
 
-**Heal** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to substantially heal a target by recovering Hit Points and removing [Blindness](https://bg3.wiki/wiki/Blinded) and [Diseases](https://bg3.wiki/wiki/Diseased_(status_group)).
+**Heal** is a [level 6 evocation spell](../spells.md). It allows spellcasters to substantially heal a target by recovering Hit Points and removing [Blindness](../../conditions/blinded.md) and [Diseases](../../conditions/technical/diseased-status-group.md).
 
 ## Description
 
 Heals a target's wounds and remove Blindness and any diseases.
 
-No effect on [undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs).
+No effect on [undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 70**: 70 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Healing: 70**: 70 [Healing](../../core-rules/healing.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -55,9 +55,9 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Cleric](https://bg3.wiki/wiki/Cleric) and [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 11: [Cleric](../../classes/cleric.md) and [Druid](../../classes/druid.md)
 
 ## Notes
 
 - Range of spell changed from 1.5 m (5 ft) to 18 m (60 ft), similar to DnD 5e, as of Patch 5
-- If this spell is cast on [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) while they are in the [Lower City](https://bg3.wiki/wiki/Lower_City), [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), or the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](https://bg3.wiki/wiki/Orin), while one of two other variations triggers after her defeat, depending on whether the Urge accepts or rejects [Bhaal](https://bg3.wiki/wiki/Bhaal). This flashback can only be experienced once per playthrough; unlocking the childhood memory prior to the duel prevents the Urge from obtaining either choice-dependent variation afterward.
+- If this spell is cast on [The Dark Urge](../../creatures/the-dark-urge-origin.md) while they are in the [Lower City](../../locations/lower-city.md), [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), or the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](../../creatures/orin.md), while one of two other variations triggers after her defeat, depending on whether the Urge accepts or rejects [Bhaal](../../creatures/bhaal.md). This flashback can only be experienced once per playthrough; unlocking the childhood memory prior to the duel prevents the Urge from obtaining either choice-dependent variation afterward.

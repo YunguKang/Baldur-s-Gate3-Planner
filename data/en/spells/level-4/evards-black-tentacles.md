@@ -30,22 +30,22 @@ properties:
 
 # Evard's Black Tentacles
 
-**Evard's Black Tentacles** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It summons tentacles in an area that make it difficult to move and harm creatures.
+**Evard's Black Tentacles** is a [level 4 conjuration spell](../spells.md). It summons tentacles in an area that make it difficult to move and harm creatures.
 
 ## Description
 
-Tentacles sprout from the ground, turning the area into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), attacking and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) creatures within.
+Tentacles sprout from the ground, turning the area into [Difficult Terrain](../../conditions/difficult-terrain.md), attacking and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) creatures within.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~18**: 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) ([Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
+- **Damage: 3~18**: 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) ([Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
   - Creates Area: Black Tentacles
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -63,21 +63,21 @@ Spell flags
 
 ## Area: Black Tentacles
 
-**[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)), and dealing 3~18 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage to all creatures entering it and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) them. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Black Tentacles **[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition))**Duration: Whilst on surface[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn. • [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](../../conditions/difficult-terrain.md), and dealing 3~18 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to all creatures entering it and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) them. Type: [Surface](../../core-rules/areas.md) Condition: Black Tentacles **[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition))**Duration: Whilst on surface[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn. • [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md) Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Wizard](https://bg3.wiki/wiki/Wizard) and [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 7: [Wizard](../../classes/wizard.md) and [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
 Granted by items:
 
-- [Strange Tendril Amulet](https://bg3.wiki/wiki/Strange_Tendril_Amulet) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Strange Tendril Amulet](../../equipment/amulets/strange-tendril-amulet.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Evard's Black Tentacles](https://bg3.wiki/wiki/Scroll_of_Evard%27s_Black_Tentacles) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Evard's Black Tentacles](https://bg3.wiki/wiki/Scroll_of_Evard's_Black_Tentacles) to their spellbooks.
 
 ## Notes
 
@@ -87,5 +87,5 @@ Other ways to learn:
   - at the beginning of a character's turn
   - when re-entering the area.
 - Damage is dealt only at the beginning of the turn when a character fails the save *and* also had the condition before the turn.
-- An affected character seems to lose all movement speed, but actually the duration of this condition is only applied *whilst on its surface*; this means that movement speed is returned if the character escapes the surface, for example by using [Misty Step](https://bg3.wiki/wiki/Misty_Step). As a comparison, [Enwebbed](https://bg3.wiki/wiki/Enwebbed) has duration of 1, so escaping the webbed surface does not return the movement speed.
+- An affected character seems to lose all movement speed, but actually the duration of this condition is only applied *whilst on its surface*; this means that movement speed is returned if the character escapes the surface, for example by using [Misty Step](../level-2/misty-step.md). As a comparison, [Enwebbed](../../conditions/enwebbed.md) has duration of 1, so escaping the webbed surface does not return the movement speed.
 - If a character is dealt damage by a weapon (at least, spells and fists do not appear to have this effect) earlier in the same round, it is not affected when the spell is cast. However, if later in the same turn such a character moves in the affected surface, they will need to make the saving throw.

@@ -27,22 +27,22 @@ properties:
 
 # Spike Growth
 
-**Spike Growth** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to transform an area of land into a hazardous spiky terrain. Creatures walking through the area have their speed halved and take Piercing damage.
+**Spike Growth** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to transform an area of land into a hazardous spiky terrain. Creatures walking through the area have their speed halved and take Piercing damage.
 
 ## Description
 
-Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage for every 1.5 m (5 ft) it moves.
+Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) damage for every 1.5 m (5 ft) it moves.
 
-The spikes are [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), halving a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+The spikes are [Difficult Terrain](../../conditions/difficult-terrain.md), halving a creature's [Movement Speed](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~8**: 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) (Per 1.5 m (5 ft) moved)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~8**: 2d4 [Piercing](../../core-rules/damage-types/piercing.md) (Per 1.5 m (5 ft) moved)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Spikes
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -60,26 +60,26 @@ Spell flags
 
 ## Area: Spikes
 
-**[Spikes](https://bg3.wiki/wiki/Spikes)**Duration: 100 turnsAoE: 6 m (20 ft) Radius Deals 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage every time a creature moves on top of the spikes. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Spike Growth **[Spike Growth](https://bg3.wiki/wiki/Spike_Growth_(condition))**Duration: Whilst on surface • Take 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) moved on the spikes. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Spikes](https://bg3.wiki/wiki/Spikes)**Duration: 100 turnsAoE: 6 m (20 ft) Radius Deals 2d4 [Piercing](../../core-rules/damage-types/piercing.md) damage every time a creature moves on top of the spikes. Type: [Surface](../../core-rules/areas.md) Condition: Spike Growth **[Spike Growth](https://bg3.wiki/wiki/Spike_Growth_(condition))**Duration: Whilst on surface • Take 2d4 [Piercing](../../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) moved on the spikes. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Druid](https://bg3.wiki/wiki/Druid), [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Arctic or Mountain)
-- Class level 5: [Ranger](https://bg3.wiki/wiki/Ranger)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Druid](../../classes/druid.md), [Nature Domain](../../classes/subclasses/nature-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Arctic or Mountain)
+- Class level 5: [Ranger](../../classes/ranger.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Spike Growth](https://bg3.wiki/wiki/Scroll_of_Spike_Growth) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Spike Growth](https://bg3.wiki/wiki/Scroll_of_Spike_Growth) has been entirely removed from the game.
 
 ## Notes
 
-- This spell requires [Concentration](https://bg3.wiki/wiki/Concentration); casting other [concentration spell](https://bg3.wiki/wiki/Concentration#Concentration_Spells) like [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) will remove the surface.
-- Damage from this spell is negated by [Land's Stride: Plants](https://bg3.wiki/wiki/Land%27s_Stride:_Plants). Circle of the Land druids, Wildheart barbarians, and rangers are able to navigate Spike Growth completely unimpeded once they acquire this hidden feature at levels 6 and 8 respectively.
-  - Other forms of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) immunity such as [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), while allowing full movement, do not prevent damage while traversing this spell's area.
+- This spell requires [Concentration](../../core-rules/concentration.md); casting other [concentration spell](../../core-rules/concentration.md) like [Hunter's Mark](../level-1/hunters-mark.md) will remove the surface.
+- Damage from this spell is negated by [Land's Stride: Plants](../../features/passive/lands-stride-plants.md). Circle of the Land druids, Wildheart barbarians, and rangers are able to navigate Spike Growth completely unimpeded once they acquire this hidden feature at levels 6 and 8 respectively.
+  - Other forms of [Difficult Terrain](../../conditions/difficult-terrain.md) immunity such as [Freedom of Movement](../level-4/freedom-of-movement.md), while allowing full movement, do not prevent damage while traversing this spell's area.
 
 ## Bugs
 

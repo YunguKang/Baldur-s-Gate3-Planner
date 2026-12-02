@@ -28,7 +28,7 @@ properties:
 
 # Create Undead
 
-**Create Undead** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to animate a corpse, creating an undead servant.
+**Create Undead** is a [level 6 necromancy spell](../spells.md). It allows spellcasters to animate a corpse, creating an undead servant.
 
 ## Description
 
@@ -38,7 +38,7 @@ The target must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
   - Range: 3 m (10 ft)
   - Targets: Small or Medium corpse
@@ -59,15 +59,15 @@ Spell flags
 
 ## Creature: Mummy (Create Undead)
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **12** (+1) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **6** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **12** (+1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 93 | 93 | 93 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 
-- **[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)**: Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened_(condition)) it. (Recharge: Per turn.)
+- **[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)**: Affix a target with your baleful gaze to [Frighten](../../conditions/frightened.md) it. (Recharge: Per turn.)
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)**: Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened_(Condition)). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. (Recharge: Per turn.)
+- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)**: Aim multiple attacks at a target that is [Frightened](../../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. (Recharge: Per turn.)
 
 - **[Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)**: Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot_(Condition)).
 
@@ -75,15 +75,15 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Cleric](https://bg3.wiki/wiki/Cleric), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Cleric](../../classes/cleric.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
 
 Granted by items:
 
-- [Crypt Lord Ring](https://bg3.wiki/wiki/Crypt_Lord_Ring) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Crypt Lord Ring](../../equipment/rings/crypt-lord-ring.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 

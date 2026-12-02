@@ -29,7 +29,7 @@ properties:
 
 # Chain Lightning
 
-**Chain Lightning** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It allows casters to create a bolt of lightning which strikes a target and chains to nearby enemies.
+**Chain Lightning** is a [level 6 evocation spell](../spells.md). It allows casters to create a bolt of lightning which strikes a target and chains to nearby enemies.
 
 ## Description
 
@@ -37,10 +37,10 @@ Strike an enemy with lightning. Three more bolts will leap from the target, elec
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~80**: 10d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 10~80**: 10d8 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Targets: 1 primary target and 3 enemies within 18 m (60 ft) of the primary target
 
@@ -62,20 +62,20 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Sorcerer](https://bg3.wiki/wiki/Sorcerer) and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Sorcerer](../../classes/sorcerer.md) and [Wizard](../../classes/wizard.md)
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Chain Lightning](https://bg3.wiki/wiki/Scroll_of_Chain_Lightning) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chain Lightning](https://bg3.wiki/wiki/Scroll_of_Chain_Lightning) to their spellbooks.
 
 ## Notes
 
-- Since Patch 6, Chain Lightning cannot be used with [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell). However, this restriction does not apply to the version of Chain Lightning granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir).
-- Characters under the effects of an [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust) can use this spell to gain an additional action point by targeting the spell at an object. When the object "dies" and a living creature is then hit by the same effect, the game gives the caster an additional action for killing an enemy, as per the Elixir. This also works with [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets).
+- Since Patch 6, Chain Lightning cannot be used with [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md). However, this restriction does not apply to the version of Chain Lightning granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md).
+- Characters under the effects of an [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md) can use this spell to gain an additional action point by targeting the spell at an object. When the object "dies" and a living creature is then hit by the same effect, the game gives the caster an additional action for killing an enemy, as per the Elixir. This also works with [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets).
 - The DC of the saving throw to reduce damage from the lightning chains uses the spellcasting modifier of the most recently acquired spellcasting class, rather than the spellcasting modifier that was used for the initial casting of Chain Lightning.
 
 ## Bugs

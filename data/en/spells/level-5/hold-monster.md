@@ -28,25 +28,25 @@ properties:
 
 # Hold Monster
 
-**Hold Monster** is a [level 5 enchantment spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to Paralyse a creature, preventing them from acting and making them vulnerable to attacks.
+**Hold Monster** is a [level 5 enchantment spell](../spells.md). It allows spellcasters to Paralyse a creature, preventing them from acting and making them vulnerable to attacks.
 
 ## Description
 
-[Paralyse](https://bg3.wiki/wiki/Hold_Monster_(condition)) a creature. It can't [move](https://bg3.wiki/wiki/Movement_Speed), [act](https://bg3.wiki/wiki/Action), or [react](https://bg3.wiki/wiki/Reactions). Attacks from within 3 m (10 ft) are always [critical hits](https://bg3.wiki/wiki/Critical_hit).
+[Paralyse](https://bg3.wiki/wiki/Hold_Monster_(condition)) a creature. It can't [move](../../core-rules/resources.md), [act](../../core-rules/resources.md), or [react](../../core-rules/reactions.md). Attacks from within 3 m (10 ft) are always [critical hits](../../core-rules/critical-hit.md).
 
 No effect on undead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 5th.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 5th.
 
 ## Technical details
 
@@ -64,23 +64,23 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Attacks against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Attacks against the entity are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) if the attacker is within 3 m (10 ft).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- At the end of each turn, the affected entity makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed.
+- Affected entity can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity have [Advantage](../../core-rules/advantage.md).
+- Attacks against the entity are always [Critical Hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- At the end of each turn, the affected entity makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). On a successful save, the condition is removed.
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), and [War Domain](https://bg3.wiki/wiki/War_Domain) (Domain Spell)
+- Class level 9: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), and [War Domain](../../classes/subclasses/war-domain.md) (Domain Spell)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster) to their spellbooks.
 
 ## Bugs
 

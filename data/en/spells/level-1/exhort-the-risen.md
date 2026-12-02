@@ -24,17 +24,17 @@ properties:
 
 # Exhort the Risen
 
-**Exhort the Risen** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It allows the caster to command the undead, similar to the spell [Command](https://bg3.wiki/wiki/Command).
+**Exhort the Risen** is a [level 1 enchantment spell](../spells.md). It allows the caster to command the undead, similar to the spell [Command](command.md).
 
 ## Description
 
-Subjugate the [undead](https://bg3.wiki/wiki/Undead) with your commands.
+Subjugate the [undead](../../races/undead.md) with your commands.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -63,4 +63,4 @@ Spell flags
 
 Granted by items:
 
-- [Ring of Exalted Marrow](https://bg3.wiki/wiki/Ring_of_Exalted_Marrow) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Ring of Exalted Marrow](../../equipment/rings/ring-of-exalted-marrow.md) (Recharge: [Long rest](../../core-rules/resting.md))

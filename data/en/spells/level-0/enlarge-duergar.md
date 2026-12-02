@@ -23,22 +23,22 @@ properties:
 
 # Enlarge (duergar)
 
-> See also: [Enlarge](https://bg3.wiki/wiki/Enlarge)
+> See also: [Enlarge](../level-2/enlarge.md)
 
-**Enlarge** is a [cantrip](https://bg3.wiki/wiki/Spells). This racial spell allows duergar to increase their body size. Affected creature deals more damage with their weapons and gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Enlarge** is a [cantrip](../spells.md). This racial spell allows duergar to increase their body size. Affected creature deals more damage with their weapons and gain [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Strength](../../core-rules/abilities/strength.md), and weapon attacks deal an additional 1d4 damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,25 +52,25 @@ Spell flags
 
 ## Condition: Enlarged (duergar)
 
-**[Enlarged](https://bg3.wiki/wiki/Enlarged_(duergar))**
+**[Enlarged](../../conditions/enlarged-duergar.md)**
 
 Duration: 10 turns
 
 - [Size](https://bg3.wiki/wiki/Creature_Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Duergar](https://bg3.wiki/wiki/Duergar)
+- Character level 3: [Duergar](../../races/dwarf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- The Duegar version of Enlarge uniquely does not require [Concentration](https://bg3.wiki/wiki/Concentration).
-- See [Enlarge](https://bg3.wiki/wiki/Enlarge) for additional information.
+- The Duegar version of Enlarge uniquely does not require [Concentration](../../core-rules/concentration.md).
+- See [Enlarge](../level-2/enlarge.md) for additional information.
 
 ## Bugs
 

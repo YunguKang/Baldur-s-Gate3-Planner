@@ -23,20 +23,20 @@ properties:
 
 # Whossa Large Fellow?
 
-**Whossa Large Fellow?** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It is granted by [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy%27s_Chew_Toy), and allows the wielder to enlarge themselves in a manner similar to [Enlarge](https://bg3.wiki/wiki/Enlarge).
+**Whossa Large Fellow?** is a [level 2 transmutation spell](../spells.md). It is granted by [Bigboy's Chew Toy](../../equipment/weapons/bigboys-chew-toy.md), and allows the wielder to enlarge themselves in a manner similar to [Enlarge](enlarge.md).
 
 ## Description
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Strength, and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using Strength, and weapon attacks deal an additional 1d4 damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,16 +58,16 @@ Spell flags
 
 Duration: 10 turns
 
-- [Size](https://bg3.wiki/wiki/Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../../core-rules/creature-size.md) is increased.
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy%27s_Chew_Toy)
+- [Bigboy's Chew Toy](../../equipment/weapons/bigboys-chew-toy.md)
 
 ## Notes
 
-- Compared to the normal version of [Enlarge](https://bg3.wiki/wiki/Enlarge), this spell does not require [concentration](https://bg3.wiki/wiki/Concentration), but cannot be cast on others.
+- Compared to the normal version of [Enlarge](enlarge.md), this spell does not require [concentration](../../core-rules/concentration.md), but cannot be cast on others.
   - The effect is lost upon unequipping Bigboy's Chew Toy.

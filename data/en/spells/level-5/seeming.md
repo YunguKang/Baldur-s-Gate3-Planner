@@ -26,7 +26,7 @@ properties:
 
 # Seeming
 
-**Seeming** is a [level 5 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to disguise their allies.
+**Seeming** is a [level 5 illusion spell](../spells.md). It allows spellcasters to disguise their allies.
 
 ## Description
 
@@ -34,7 +34,7 @@ Disguise up to 4 members of your adventuring party.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 4 party members
@@ -62,7 +62,7 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 **[Seeming](https://bg3.wiki/wiki/Seeming_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
@@ -70,41 +70,41 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Wizard](https://bg3.wiki/wiki/Wizard), [The Archfey](https://bg3.wiki/wiki/The_Archfey), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
+- Class level 9: [Bard](../../classes/bard.md), [Sorcerer](../../classes/sorcerer.md), [Wizard](../../classes/wizard.md), [The Archfey](../../classes/subclasses/the-archfey.md), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Seeming](https://bg3.wiki/wiki/Scroll_of_Seeming) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Seeming](https://bg3.wiki/wiki/Scroll_of_Seeming) to their spellbooks.
 
 ## Notes
 
 - Initial disguises are chosen at random.
-- Each affected party member may then choose a new disguise a single time as an [Action](https://bg3.wiki/wiki/Resources#Action).
+- Each affected party member may then choose a new disguise a single time as an [Action](../../core-rules/resources.md).
 - Disguises last until dispelled as an Action using [Dispel Disguise](https://bg3.wiki/wiki/Dispel_Disguise).
 - The disguise can be changed by using [Adjust Seeming](https://bg3.wiki/wiki/Adjust_Seeming).
-- A separate [Attitude](https://bg3.wiki/wiki/Attitude) score is used (and permanently maintained) with [merchants](https://bg3.wiki/wiki/Traders) while disguised.
+- A separate [Attitude](../../core-rules/attitude.md) score is used (and permanently maintained) with [merchants](../../core-rules/traders.md) while disguised.
 - This spell may select the same creature multiple times for no additional effect.
 
 ## Bugs
 
 - Due to a coding error, if Masc Githyanki or Masc Dwarf are randomly chosen it will cause the spell to fail.
-- Due to a coding error, some reactions that would normally be blocked when [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) are still usable while a character is in a disguise:
+- Due to a coding error, some reactions that would normally be blocked when [Blinded](../../conditions/technical/blinded-status-group.md) are still usable while a character is in a disguise:
 
 - [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty)
-- [Charm](https://bg3.wiki/wiki/Charm)
-- [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles)
+- [Charm](../../features/passive/charm.md)
+- [Deflect Missiles: Redirect](../../features/passive/deflect-missiles.md)
 - [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation_(reaction))
-- [Giant Killer](https://bg3.wiki/wiki/Giant_Killer)
-- [Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter)
-- [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)
-- [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter)
-- [Misty Escape](https://bg3.wiki/wiki/Misty_Escape)
-- [Polearm Master: Opportunity Attack](https://bg3.wiki/wiki/Polearm_Master:_Opportunity_Attack)
-- [Riposte](https://bg3.wiki/wiki/Riposte_(passive_feature))
-- [Sentinel](https://bg3.wiki/wiki/Sentinel:_Vengeance)
+- [Giant Killer](../../features/passive/giant-killer.md)
+- [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md)
+- [Hellish Rebuke](../level-1/hellish-rebuke.md)
+- [Kushigo Counter](../../features/passive/kushigo-counter.md)
+- [Misty Escape](../../features/passive/misty-escape.md)
+- [Polearm Master: Opportunity Attack](../../features/passive/polearm-master-opportunity-attack.md)
+- [Riposte](../../features/passive/riposte-passive-feature.md)
+- [Sentinel](../../features/passive/sentinel-vengeance.md)
 - [Shield Blow](https://bg3.wiki/wiki/Shield_Bash)
-- [Storm's Fury](https://bg3.wiki/wiki/Storm%27s_Fury_(passive_feature))
-- [True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte)
-- [War Caster: Opportunity Spell](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)
-- [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm)
-- [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm)
+- [Storm's Fury](../../features/passive/storms-fury-passive-feature.md)
+- [True Strike Riposte](../../features/passive/true-strike-riposte.md)
+- [War Caster: Opportunity Spell](../../features/passive/war-caster-opportunity-spell.md)
+- [Wrath of the Storm: Lightning](../../features/passive/wrath-of-the-storm.md)
+- [Wrath of the Storm: Thunder](../../features/passive/wrath-of-the-storm.md)

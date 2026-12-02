@@ -32,26 +32,26 @@ properties:
 
 # Hunger of Hadar
 
-**Hunger of Hadar** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). It creates an area that deals damage and inflicts conditions to creatures in it, including reduced movement speed.
+**Hunger of Hadar** is a [level 3 conjuration spell](../spells.md). It creates an area that deals damage and inflicts conditions to creatures in it, including reduced movement speed.
 
 ## Description
 
-Creatures within this black sphere are [Blinded](https://bg3.wiki/wiki/Blinded) and take damage at the end of their turn and the start of their turn.
+Creatures within this black sphere are [Blinded](../../conditions/blinded.md) and take damage at the end of their turn and the start of their turn.
 
-Creatures starting their turn in the area take 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
+Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md) damage.
 
-The area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+The area is [Difficult Terrain](../../conditions/difficult-terrain.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 4~24**: 2d6 [Cold](https://bg3.wiki/wiki/Cold)+ 2d6 [Acid](https://bg3.wiki/wiki/Acid) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 4~24**: 2d6 [Cold](../../core-rules/damage-types/cold.md)+ 2d6 [Acid](../../core-rules/damage-types/acid.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
   - Creates Area: Hunger of Hadar
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 10 turns
 
 ## At higher levels
@@ -70,26 +70,26 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 ## Area: Hunger of Hadar
 
-**[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))**Duration: 10 turnsAoE: 6 m (20 ft) Radius A sphere of cold blackness, teeming with unknown horrors. Creatures starting their turn in the area take 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.The area is Difficult Terrain and creatures within are [Blinded](https://bg3.wiki/wiki/Blinded_(condition)). Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Hunger of Hadar (aura) **[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(aura))** • A sphere of cold blackness, teeming with unknown horrors.<br>• Creatures starting their turn in the area take 2d6 [Cold](https://bg3.wiki/wiki/Cold). Creatures ending their turn in the area possibly take 2d6 [Acid](https://bg3.wiki/wiki/Acid).<br>• The area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and creatures within are [Blinded](https://bg3.wiki/wiki/Blinded).
+**[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))**Duration: 10 turnsAoE: 6 m (20 ft) Radius A sphere of cold blackness, teeming with unknown horrors. Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md) damage.The area is Difficult Terrain and creatures within are [Blinded](../../conditions/blinded.md). Type: [Summoned](../../core-rules/areas.md) Condition: Hunger of Hadar (aura) **[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(aura))** • A sphere of cold blackness, teeming with unknown horrors.<br>• Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md). Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md).<br>• The area is [Difficult Terrain](../../conditions/difficult-terrain.md), and creatures within are [Blinded](../../conditions/blinded.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Warlock](https://bg3.wiki/wiki/Warlock)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 5: [Warlock](../../classes/warlock.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- The spell's cold damage appears to be not dealt by the caster, but the created environment instead. As a result, it does not trigger [Winter's Clutches'](https://bg3.wiki/wiki/Winter%27s_Clutches) [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost) effect.
+- The spell's cold damage appears to be not dealt by the caster, but the created environment instead. As a result, it does not trigger [Winter's Clutches'](https://bg3.wiki/wiki/Winter's_Clutches) [Encrusted with Frost](../../conditions/encrusted-with-frost.md) effect.
 - The incantation for Hunger of Hadar is **Ira Et Dolor**, Latin for *"Anger and pain"*.
 
 ## Bugs
 
-- The spell mistakenly uses a fixed DC 12 Spell Save instead of the caster's, although this only affects the 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage, as the rest of the spell's effects do not require a saving throw.
-- When upcast to [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots), no sound effect plays when cast upon an enemy.
+- The spell mistakenly uses a fixed DC 12 Spell Save instead of the caster's, although this only affects the 2d6 [Acid](../../core-rules/damage-types/acid.md) damage, as the rest of the spell's effects do not require a saving throw.
+- When upcast to [Level 4 Spell Slot](../spells.md), no sound effect plays when cast upon an enemy.

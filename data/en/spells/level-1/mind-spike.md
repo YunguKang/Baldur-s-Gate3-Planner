@@ -27,18 +27,18 @@ properties:
 
 # Mind Spike
 
-**Mind Spike** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It cannot be learned by party members.
+**Mind Spike** is a [level 1 enchantment spell](../spells.md). It cannot be learned by party members.
 
 ## Description
 
-Reach into an enemy's mind and impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind and impose [Disadvantage](../../core-rules/advantage.md) on Wisdom [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes full damage.*[See: Bugs]*)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes full damage.*[See: Bugs]*)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -61,7 +61,7 @@ Spell flags
 
 Duration: 3 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has [Disadvantage](../../core-rules/advantage.md) on Wisdom [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
@@ -69,4 +69,4 @@ Used by creatures: [Mind Master Fonmara](https://bg3.wiki/wiki/Mind_Master_Fonma
 
 ## Bugs
 
-- Targets take 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage on a successful saving throw.
+- Targets take 1d8 [Psychic](../../core-rules/damage-types/psychic.md) damage on a successful saving throw.

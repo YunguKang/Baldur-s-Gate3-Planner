@@ -27,25 +27,25 @@ properties:
 
 # Bestow Curse
 
-**Bestow Curse** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to curse a target with their touch.
+**Bestow Curse** is a [level 3 necromancy spell](../spells.md). It allows spellcasters to curse a target with their touch.
 
 ## Description
 
-Curse a creature with your touch. The curse either bestows [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), lets you deal additional damage to the target, or robs it of its [Actions](https://bg3.wiki/wiki/Action).
+Curse a creature with your touch. The curse either bestows [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md), [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md), lets you deal additional damage to the target, or robs it of its [Actions](../../core-rules/resources.md).
 
 The effect of the curse is based on the variant selected and lasts for 10 turns.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
+[Upcasting](../../core-rules/upcasting.md): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
 
 ## Technical details
 
@@ -73,13 +73,13 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Wizard](https://bg3.wiki/wiki/Wizard), [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One), and [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell)
-- Class level 9: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) (Oath Spell)
+- Class level 5: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Wizard](../../classes/wizard.md), [The Great Old One](../../classes/subclasses/the-great-old-one.md), and [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell)
+- Class level 9: [Oathbreaker](../../classes/subclasses/oathbreaker.md) (Oath Spell)
 
 Other ways to learn:
 
-- Also granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Sign of Ill Omen](https://bg3.wiki/wiki/Sign_of_Ill_Omen) at level 5+
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Bestow Curse](https://bg3.wiki/wiki/Scroll_of_Bestow_Curse) to their spellbooks.
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Sign of Ill Omen](../../features/passive/sign-of-ill-omen.md) at level 5+
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Bestow Curse](https://bg3.wiki/wiki/Scroll_of_Bestow_Curse) to their spellbooks.
 
 ## Notes
 

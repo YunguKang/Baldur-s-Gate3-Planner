@@ -29,23 +29,23 @@ properties:
 
 # Wall of Ice
 
-**Wall of Ice** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It creates a wall of ice that deals strong Cold damage to anyone nearby.
+**Wall of Ice** is a [level 6 evocation spell](../spells.md). It creates a wall of ice that deals strong Cold damage to anyone nearby.
 
 ## Description
 
-Raise a wall of solid ice that deals 10d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone standing in its way.
+Raise a wall of solid ice that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) damage to anyone standing in its way.
 
-When the ice is broken, it leaves behind a [cloud of frigid air](https://bg3.wiki/wiki/Ice_Cloud) that deals 10d6 [Cold](https://bg3.wiki/wiki/Cold) per turn to creatures within.
+When the ice is broken, it leaves behind a [cloud of frigid air](https://bg3.wiki/wiki/Ice_Cloud) that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 20~120**: 10d6 [Cold](https://bg3.wiki/wiki/Cold)+ 10d6 [Cold](https://bg3.wiki/wiki/Cold) (When the wall breaks)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 20~120**: 10d6 [Cold](../../core-rules/damage-types/cold.md)+ 10d6 [Cold](../../core-rules/damage-types/cold.md) (When the wall breaks)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Creates Area: Wall of Ice
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -63,17 +63,17 @@ Spell flags
 
 ## Area: Wall of Ice
 
-**[Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Line A pillar made of solid ice. When the ice is broken, it leaves behind a cloud of frigid air that deals 10d6 [Cold](https://bg3.wiki/wiki/Cold) per turn to creatures within. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+**[Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Line A pillar made of solid ice. When the ice is broken, it leaves behind a cloud of frigid air that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Wall of Ice](https://bg3.wiki/wiki/Scroll_of_Wall_of_Ice) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Ice](https://bg3.wiki/wiki/Scroll_of_Wall_of_Ice) to their spellbooks.
 
 ## Notes
 

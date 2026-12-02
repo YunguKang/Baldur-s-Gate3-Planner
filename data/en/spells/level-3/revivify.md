@@ -30,7 +30,7 @@ properties:
 
 ## Description
 
-Revive a companion. They return to life with 1 [hit point](https://bg3.wiki/wiki/Hit_Points).
+Revive a companion. They return to life with 1 [hit point](../../core-rules/hit-points.md).
 
 ## Properties
 
@@ -58,13 +58,13 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 Classes:
 
 - Class level 5: [Cleric](../../classes/cleric.md) and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 - Class level 9: [Paladin](../../classes/paladin.md)
-- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) (Recharge: [Long rest](../../core-rules/resting.md))
 - [Scroll of Revivify](../../items/consumables/scroll-of-revivify.md)
 
 Other ways to learn:

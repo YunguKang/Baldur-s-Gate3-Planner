@@ -22,17 +22,17 @@ properties:
 
 # Mirror Image
 
-**Mirror Image** is a [level 2 illusion spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to create 3 illusory duplicates of themselves to distract attackers.
+**Mirror Image** is a [level 2 illusion spell](../spells.md). It allows spellcasters to create 3 illusory duplicates of themselves to distract attackers.
 
 ## Description
 
-Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3.
+Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](../../core-rules/armour-class.md) by 3.
 
 Whenever you successfully evade an attack, one of the duplicates disappears.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -55,7 +55,7 @@ Spell flags
 
 Duration: 10 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Condition: Second Mirror Image
 
@@ -63,7 +63,7 @@ Duration: 10 turns
 
 Duration: 10 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Condition: Third Mirror Image
 
@@ -71,20 +71,20 @@ Duration: 10 turns
 
 Duration: 10 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), [Wizard](https://bg3.wiki/wiki/Wizard), [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Coast and Mountain)
-- Class level 7: [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)
-- Class level 8: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 3: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), [Wizard](../../classes/wizard.md), [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Coast and Mountain)
+- Class level 7: [Arcane Trickster](../../classes/subclasses/arcane-trickster.md)
+- Class level 8: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 Granted by items:
 
-- [Shelter of Athkatla](https://bg3.wiki/wiki/Shelter_of_Athkatla)
+- [Shelter of Athkatla](../../equipment/armour/shelter-of-athkatla.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Mirror Image](https://bg3.wiki/wiki/Scroll_of_Mirror_Image) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Mirror Image](https://bg3.wiki/wiki/Scroll_of_Mirror_Image) to their spellbooks.

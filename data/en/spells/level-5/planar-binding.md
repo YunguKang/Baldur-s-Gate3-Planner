@@ -27,7 +27,7 @@ properties:
 
 # Planar Binding
 
-**Planar Binding** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to take control of a [Celestial](https://bg3.wiki/wiki/Celestial), [Elemental](https://bg3.wiki/wiki/Elemental), [Fey](https://bg3.wiki/wiki/Fey), or [Fiend](https://bg3.wiki/wiki/Fiend).
+**Planar Binding** is a [level 5 abjuration spell](../spells.md). It allows spellcasters to take control of a [Celestial](../../races/celestial.md), [Elemental](../../races/elemental.md), [Fey](../../creatures/fey.md), or [Fiend](../../races/fiend.md).
 
 ## Description
 
@@ -37,12 +37,12 @@ Target must be a Celestial, Elemental, Fey, or a Fiend.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Targets: 1 celestial, elemental, fey, or fiendish creature
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -64,17 +64,17 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Affected entity follows and fights for the one who has bound it.
-- Every time it takes damage, it may break the caster's control over it with a successful [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Every time it takes damage, it may break the caster's control over it with a successful [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 9: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Planar Binding](https://bg3.wiki/wiki/Scroll_of_Planar_Binding) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Planar Binding](https://bg3.wiki/wiki/Scroll_of_Planar_Binding) to their spellbooks.

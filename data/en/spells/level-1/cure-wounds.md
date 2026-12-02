@@ -24,7 +24,7 @@ properties:
 
 # Cure Wounds
 
-**Cure Wounds** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heal allies with divine magic through touch.
+**Cure Wounds** is a [level 1 evocation spell](../spells.md). It allows spellcasters to heal allies with divine magic through touch.
 
 ## Description
 
@@ -34,13 +34,13 @@ No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 1~8 + modifiers**: 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Healing: 1~8 + modifiers**: 1d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Heals an additional 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Heals an additional 1d8 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -56,14 +56,14 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
-- Class level 2: [Paladin](https://bg3.wiki/wiki/Paladin) and [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
+- Class level 2: [Paladin](../../classes/paladin.md) and [Ranger](../../classes/ranger.md)
 
-Granted by feats: [Magic Initiate: Bard](https://bg3.wiki/wiki/Magic_Initiate:_Bard), [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric), and [Magic Initiate: Druid](https://bg3.wiki/wiki/Magic_Initiate:_Druid)
+Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-bard.md), [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md), and [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Cure Wounds](https://bg3.wiki/wiki/Scroll_of_Cure_Wounds) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Cure Wounds](https://bg3.wiki/wiki/Scroll_of_Cure_Wounds) has been entirely removed from the game.
 
 ## Notes
 

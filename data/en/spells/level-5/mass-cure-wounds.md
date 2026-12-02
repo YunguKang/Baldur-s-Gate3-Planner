@@ -26,7 +26,7 @@ properties:
 
 # Mass Cure Wounds
 
-**Mass Cure Wounds** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to heal several of their allies.
+**Mass Cure Wounds** is a [level 5 evocation spell](../spells.md). It allows spellcasters to heal several of their allies.
 
 ## Description
 
@@ -36,15 +36,15 @@ No effect on Undead and Constructs
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 3~24 + modifiers**: 3d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
+- **Healing: 3~24 + modifiers**: 3d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 6 allies
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level heals an extra 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 5th.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level heals an extra 1d8 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 5th.
 
 ## Technical details
 
@@ -60,10 +60,10 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Bard](https://bg3.wiki/wiki/Bard), [Cleric](https://bg3.wiki/wiki/Cleric), [Druid](https://bg3.wiki/wiki/Druid), [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Forest), and [Life Domain](https://bg3.wiki/wiki/Life_Domain) (Domain Spell)
+- Class level 9: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Forest), and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
 
-Used by creatures: [Aelis (Fist Recruit)](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Bakshi](https://bg3.wiki/wiki/Bakshi), [Creekrider](https://bg3.wiki/wiki/Creekrider), [Dain](https://bg3.wiki/wiki/Dain), [Darbonna](https://bg3.wiki/wiki/Darbonna), [Duranga](https://bg3.wiki/wiki/Duranga), [Edenosa](https://bg3.wiki/wiki/Edenosa), [Edwynna](https://bg3.wiki/wiki/Edwynna), [Hope](https://bg3.wiki/wiki/Hope), [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), [Madstene](https://bg3.wiki/wiki/Madstene), [Pagnola](https://bg3.wiki/wiki/Pagnola), [Phanellis](https://bg3.wiki/wiki/Phanellis), [Syllving](https://bg3.wiki/wiki/Syllving), [Thunder (Flaming Fist)](https://bg3.wiki/wiki/Thunder_(Flaming_Fist)), and [Ulinn](https://bg3.wiki/wiki/Ulinn)
+Used by creatures: [Aelis (Fist Recruit)](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Bakshi](https://bg3.wiki/wiki/Bakshi), [Creekrider](https://bg3.wiki/wiki/Creekrider), [Dain](https://bg3.wiki/wiki/Dain), [Darbonna](../../creatures/darbonna.md), [Duranga](https://bg3.wiki/wiki/Duranga), [Edenosa](../../creatures/edenosa.md), [Edwynna](https://bg3.wiki/wiki/Edwynna), [Hope](../../creatures/hope.md), [J'ehlar](https://bg3.wiki/wiki/J'ehlar), [Madstene](https://bg3.wiki/wiki/Madstene), [Pagnola](https://bg3.wiki/wiki/Pagnola), [Phanellis](https://bg3.wiki/wiki/Phanellis), [Syllving](https://bg3.wiki/wiki/Syllving), [Thunder (Flaming Fist)](https://bg3.wiki/wiki/Thunder_(Flaming_Fist)), and [Ulinn](https://bg3.wiki/wiki/Ulinn)
 
 ## Notes
 
-- This spell particularly effective if cast by someone wearing several of the buff-on-heal items like [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride), [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) and [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort), allowing them to heal and buff the entire party in one move.
+- This spell particularly effective if cast by someone wearing several of the buff-on-heal items like [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.

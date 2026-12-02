@@ -29,7 +29,7 @@ properties:
 
 # Circle of Death
 
-**Circle of Death** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It devastates all creatures within a large radius with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy.
+**Circle of Death** is a [level 6 necromancy spell](../spells.md). It devastates all creatures within a large radius with [Necrotic](../../core-rules/damage-types/necrotic.md) energy.
 
 ## Description
 
@@ -37,10 +37,10 @@ Sculpt a massive sphere of entropic energy around a creature. Devastate the targ
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 8~48**: 8d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 8~48**: 8d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
   - Targets: All creatures in AoE centred around target creature
@@ -63,12 +63,12 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Sorcerer](../../classes/sorcerer.md), [Warlock](../../classes/warlock.md), and [Wizard](../../classes/wizard.md)
 
 Other ways to learn:
 
-- [Wizards](https://bg3.wiki/wiki/Wizard) with a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) can [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) a [Scroll of Circle of Death](https://bg3.wiki/wiki/Scroll_of_Circle_of_Death) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Circle of Death](https://bg3.wiki/wiki/Scroll_of_Circle_of_Death) to their spellbooks.
 
 ## Notes
 
-- Unlike other area spells such as [Fireball](https://bg3.wiki/wiki/Fireball) which can target the ground, Circle of Death must specifically target a creature. This can make positioning the area of effect to avoid friendly fire much more difficult.
+- Unlike other area spells such as [Fireball](../level-3/fireball.md) which can target the ground, Circle of Death must specifically target a creature. This can make positioning the area of effect to avoid friendly fire much more difficult.

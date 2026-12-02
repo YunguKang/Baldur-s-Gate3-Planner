@@ -24,21 +24,21 @@ properties:
 
 # Pass Without Trace
 
-> For the equivalent [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) Monk action, see [Shadow Arts: Pass Without Trace](https://bg3.wiki/wiki/Shadow_Arts:_Pass_Without_Trace).
+> For the equivalent [Way of Shadow](../../classes/subclasses/way-of-shadow.md) Monk action, see [Shadow Arts: Pass Without Trace](../../features/actions/shadow-arts-pass-without-trace.md).
 
-**Pass Without Trace** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to grant themselves and nearby allies a bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_Check).
+**Pass Without Trace** is a [level 2 abjuration spell](../spells.md). It allows spellcasters to grant themselves and nearby allies a bonus to [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md).
 
 ## Description
 
-Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_check).
+Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -58,31 +58,31 @@ Spell flags
 
 **[Pass Without Trace Aura](https://bg3.wiki/wiki/Pass_Without_Trace_Aura)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- This entity and nearby allies have a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_check).
+- This entity and nearby allies have a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Druid](https://bg3.wiki/wiki/Druid), [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) (Domain Spell), and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) (Grassland)
-- Class level 5: [Ranger](https://bg3.wiki/wiki/Ranger)
-- Class level 6: [College of Lore](https://bg3.wiki/wiki/College_of_Lore) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard) (via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets))
+- Class level 3: [Druid](../../classes/druid.md), [Trickery Domain](../../classes/subclasses/trickery-domain.md) (Domain Spell), and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Grassland)
+- Class level 5: [Ranger](../../classes/ranger.md)
+- Class level 6: [College of Lore](../../classes/subclasses/college-of-lore.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
+- Class level 10: [Bard](../../classes/bard.md) (via [Magical Secrets](../../features/other/magical-secrets.md))
 
 Granted by items:
 
-- [Ring of Shadows](https://bg3.wiki/wiki/Ring_of_Shadows) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Ring of Shadows](../../equipment/rings/ring-of-shadows.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks.
 
 ## Notes
 
-- This spell, especially in conjunction with [Cat's Grace](https://bg3.wiki/wiki/Cat%27s_Grace), is arguably one of the most useful available to characters focused on stealth. Until the [Ring of Shadows](https://bg3.wiki/wiki/Ring_of_Shadows) becomes available, it may be advantageous for rogues and rogue-focused characters wanting to "go solo" to multi-class for the ability to cast this spell, since it:
-  - Gives *the single highest bonus to stealth available in the game*, bolstering its user's ability to skulk about for various purposes (e.g., moving with [stealth](https://bg3.wiki/wiki/Hide), [sneak attacking](https://bg3.wiki/wiki/Sneak_Attack), and [stealing](https://bg3.wiki/wiki/Sleight_of_Hand) from other creatures undetected)
-  - Is available early in [Act One](https://bg3.wiki/wiki/Act_One), at [character level](https://bg3.wiki/wiki/Character_level) three (four, for multi-classed rogues)
-  - Remains in effect as long as the caster's [concentration](https://bg3.wiki/wiki/Concentration) is unbroken
+- This spell, especially in conjunction with [Cat's Grace](cats-grace.md), is arguably one of the most useful available to characters focused on stealth. Until the [Ring of Shadows](../../equipment/rings/ring-of-shadows.md) becomes available, it may be advantageous for rogues and rogue-focused characters wanting to "go solo" to multi-class for the ability to cast this spell, since it:
+  - Gives *the single highest bonus to stealth available in the game*, bolstering its user's ability to skulk about for various purposes (e.g., moving with [stealth](../../features/actions/hide.md), [sneak attacking](../../disambiguation/sneak-attack-disambiguation.md), and [stealing](../../core-rules/skills/sleight-of-hand.md) from other creatures undetected)
+  - Is available early in [Act One](../../quests/acts/act-one.md), at [character level](../../core-rules/character-level.md) three (four, for multi-classed rogues)
+  - Remains in effect as long as the caster's [concentration](../../core-rules/concentration.md) is unbroken
 - The incantation for Pass Without Trace is **Evanesco**, Latin for *"I disappear/vanish"*.
