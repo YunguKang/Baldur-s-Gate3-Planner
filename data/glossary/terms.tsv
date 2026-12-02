@@ -115,6 +115,7 @@ Act Three	3막	draft	medium	other
 Act Two	2막	draft	medium	other
 action	행동	draft	high	rule
 action economy	행동 경제	draft	low	rule
+action point	행동 포인트	draft	low	rule
 Action Surge	행동 연쇄	draft	medium	feature
 Actions	행동	draft	high	rule
 Activate Call Lightning	번개 소환 발동	draft	low	spell
@@ -240,6 +241,7 @@ Appearance	외모	draft	medium	rule
 Approval	호감도	draft	medium	rule
 Arabella	아라벨라	draft	high	character
 Arabella's Shadow Entangle	아라벨라의 그림자 얽힘	draft	low	feature
+Arachnid Jump	거미류 도약	draft	low	feature
 Aradin	아라딘	draft	medium	character
 Araj	아라즈	draft	low	character
 Araj Oblodra	아라즈 오블로드라	draft	medium	character
@@ -319,6 +321,7 @@ Arrow of Humanoid Slaying	인간형 처단의 화살	draft	low	item
 Arrow of Ice	얼음 화살	draft	medium	item
 Arrow of Ilmater	일메이터의 화살	draft	low	item
 Arrow of Lightning	번개 화살	draft	medium	item; collides with Lightning Arrow (spell) 번개 화살
+Arrow of Many Targets	다중 표적 화살	draft	low	item
 Arrow of Roaring Thunder	포효하는 천둥의 화살	draft	low	item
 Arrow of Transposition	위치 전환의 화살	draft	low	item
 Arrow of Undead Slaying	언데드 처치의 화살	draft	low	item
@@ -1403,6 +1406,7 @@ Devil's Sight	악마의 시야	draft	medium	feature; eldritch invocation
 Devilfoil Mask	악마 저지 가면	draft	low	item
 Devotee's Mace	신봉자의 철퇴	draft	low	item
 Devour	포식	draft	low	feature
+Devour (Animate Dead Ghoul)	포식 (망자 조종 구울)	draft	low	feature
 Devour (Ghoul)	포식 (구울)	draft	low	feature
 Devour Intellect	지능 포식	draft	low	feature
 Devour Soul	영혼 포식	draft	low	action
@@ -1456,6 +1460,7 @@ Disconcerting Visage (Tactician)	당혹스러운 형상 (전술가)	draft	medium
 Discover the Artefact's Secrets	유물의 비밀 밝히기	draft	low	quest
 Discover the truth	진실 밝혀내기	draft	low	quest
 disease	질병	draft	medium	condition
+Diseased	질병	draft	medium	condition
 Disengage	퇴각	draft	medium	rule
 Disguise Self	변장	draft	medium	spell
 Disguise Self: Femme Dragonborn	변장: 여성형 드래곤본	draft	low	spell
@@ -1618,6 +1623,7 @@ Drunken Master	취권의 길	draft	low	class
 Drunken Performance	취중 공연	draft	low	feature
 Drunken Technique	취권 기술	draft	low	feature
 dryad	드라이어드	draft	medium	race
+Dryad (Conjure Woodland Being)	드라이어드 (숲의 존재 소환)	draft	low	creature
 Dual Wielder	쌍수 전문가	draft	low	feature
 Dual Wielder: Bonus Armour Class	쌍수 전문가: 방어력 보너스	draft	low	feature
 dual wielding	쌍수 무기 사용	draft	low	rule
@@ -1716,6 +1722,7 @@ Elfsong Tavern	엘프송 주점	draft	medium	location
 Elifer	엘리퍼	draft	low	character
 Elin	엘린	draft	low	character
 elite illithid powers	정예 일리시드 능력	draft	low	feature
+Elixir of Bloodlust	피의 갈망 영약	draft	medium	item
 Elixir of Cloud Giant Strength	구름 거인의 힘 영약	draft	medium	item
 Elixir of Darkvision	암시야의 영약	draft	medium	item
 Elixir of Dragonborn Prowess	드래곤본의 기량 영약	draft	low	family base (align)
@@ -1892,6 +1899,7 @@ Faldorn's Canticle	팔도른의 성가	draft	low	item
 Fallen Champion	타락한 챔피언	draft	low	creature
 Fallen Fighter	타락한 파이터	draft	low	creature
 Fallen Gur Hunter	타락한 거르 사냥꾼	draft	low	creature
+Fallen Lover	쓰러진 연인	draft	low	feature
 Fallen Ranger	타락한 레인저	draft	low	creature
 Fallen Wizard	타락한 위저드	draft	low	creature
 Falling damage	낙하 피해	draft	medium	rule
@@ -1923,6 +1931,7 @@ Fear Aura	공포 오라	draft	low	feature
 Fear of Wolves	늑대 공포증	draft	low	feature
 Fear Ray	공포 광선	draft	low	action
 Fearful	겁에 질림	draft	low	condition
+Feast Supplies	연회 물자	draft	low	item
 feat	재주	draft	high	rule
 Feat changes	재주 변경점	draft	medium	rule
 Feather Fall	깃털 낙하	draft	medium	spell
@@ -1941,6 +1950,7 @@ Felogyr's Fireworks	펠로기어의 폭죽 가게	draft	low	location
 Feral Instinct	야성의 본능	draft	medium	feature
 Festering Cove	곪아 터진 후미	draft	low	location
 Fetcher's Favour	페처의 호의	draft	low	condition
+Fetish of Callarduran Smoothhands	칼라두란 스무스핸즈의 주물	draft	low	item
 fey	요정	draft	high	rule
 Fey Ancestry	요정 혈통	draft	medium	feature
 Fey Presence	요정의 존재감	draft	low	feature
@@ -2127,6 +2137,7 @@ Friends	친구	draft	medium	spell
 Friends in Low Places	낮은 곳의 친구들	draft	low	background goal
 Frighten	공포 유발	draft	low	feature
 Frightened	공포	draft	medium	condition
+Frightened (status group)	공포 (상태 그룹)	draft	medium	condition
 Frightened Ox	공포에 질린 황소	draft	low	character
 Frigid Blade	혹한의 칼날	draft	low	action
 Frog	개구리	draft	medium	creature
@@ -2493,6 +2504,7 @@ Heart of the Storm: Lightning	폭풍의 심장: 번개	draft	low	feature
 Heart of the Storm: Resistance	폭풍의 심장: 저항	draft	low	feature
 Heart of the Storm: Thunder	폭풍의 심장: 천둥	draft	low	feature
 Heartform Mapped	심장 형상 파악	draft	low	condition
+Heartform Terror: Spider	심장형체 공포: 거미	draft	low	condition
 Heartwrench	심장 비틀기	draft	low	feature
 Heat	열기	draft	medium	condition
 Heat Metal	금속 가열	draft	medium	spell
@@ -2560,6 +2572,7 @@ Heretic	이단자	draft	low	feature
 Hermit	은둔자	draft	medium	background
 Hero for Hire	고용된 영웅	draft	low	feature
 Heroes' Feast	영웅들의 연회	draft	medium	spell
+Heroes' Feast Table	영웅들의 연회 식탁	draft	low	item
 Heroism	영웅심	draft	medium	spell
 Heterochromia	오드아이	draft	low	rule
 Hex	주술	draft	high	spell
@@ -3069,6 +3082,7 @@ Lifedrinker	생명 흡수자	draft	low	feature
 Light	가벼움 [무기 속성] | 빛 [소마법 Light]	draft	medium	homonym
 Light (weapon property)	가벼움 (무기 속성)	draft	high	rule
 Light Armour	경갑	draft	high	item
+Light cleric	빛 클레릭	draft	medium	class
 Light Crossbows	라이트 크로스보우	draft	low	item
 Light Domain	빛 권역	draft	medium	subclass
 Light Hammers	가벼운 망치	draft	low	item
@@ -3237,6 +3251,7 @@ Maglubiyet	마글루비예트	draft	low	character
 Magma Mephit	마그마 메핏	draft	medium	creature
 Mahkloompah	마클룸파	draft	low	other
 Maim	불구	draft	low	condition
+Maimed	불구	draft	low	condition
 Main article	주 문서	draft	medium	rule
 Main brine pool	주 염수 웅덩이	draft	low	location
 main hand	주 무기 손	draft	medium	other
@@ -3267,6 +3282,7 @@ Mantle of Inspiration	고양감의 망토	draft	medium	Inspiration family unifie
 Mantle of Majesty: Command	위엄의 망토: 명령	draft	low	feature
 Manus	마누스	draft	low	character
 Mapped Terror	지도화된 공포	draft	low	spell
+Mapped Terror: Betrayal	지도화된 공포: 배신	draft	low	spell
 Mapped Terror: Spiders	지도화된 공포: 거미	draft	low	spell
 Mapped Terror: Wolves	지도화된 공포: 늑대	draft	low	spell
 Mapping of the Heart	심장의 지도 그리기	draft	low	quest
@@ -3395,6 +3411,7 @@ Mirkon	머콘	draft	low	character
 Mirror Image	거울 분신	draft	medium	spell
 Mirror Master	거울의 달인	draft	low	background goal
 Mirror of Loss	상실의 거울	draft	low	other
+Miscellaneous	기타	draft	medium	item
 Misha	미샤	draft	low	character
 Missile Snaring	투사체 낚아채기	draft	low	feature
 Mist Stance	안개 자세	draft	low	feature
@@ -3605,6 +3622,7 @@ Nine-Fingers Keene	아홉 손가락 킨	draft	medium	character
 No Cursed Stone Left Unturned	저주받은 돌 하나도 남김없이	draft	low	feature
 No One Left Behind	한 명도 남겨 두지 않는다	draft	low	feature
 No Peeking!	엿보기 금지!	draft	low	feature
+No Penny Required	동전은 필요 없어	draft	low	achievement
 No Rest for the Wicked	악인에게 안식은 없다	draft	low	inspiration
 No Strings to Hold Them Back	그들을 붙잡을 줄은 없다	draft	low	inspiration
 Noble	귀족	draft	high	background
@@ -3781,6 +3799,7 @@ Pale Oak	창백한 참나무	draft	low	item
 Panache	위풍당당	draft	low	feature
 Panache: Disadvantage	위풍당당: 불리점	draft	low	condition
 Pandirna	판디르나	draft	low	character
+Panicked	공황	draft	low	condition
 Panoply of Agony	고통의 총집합	draft	low	background goal
 Paralysed	마비	draft	medium	condition
 Paralysing Critical	마비 치명타	draft	low	feature
@@ -3791,6 +3810,7 @@ Paramidious	파라미디어스	draft	low	character
 parasite	기생충	draft	medium	lore
 Parry	받아넘기기	draft	low	feature
 Part of Life	삶의 일부	draft	low	feature
+Part of the Flock	무리의 일부	draft	low	feature
 Part the Flesh	살점 가르기	draft	low	action
 Partaking in Local Customs	지역 풍습에 참여하기	draft	low	inspiration
 Partial Ceremorphosis	부분 세레모포시스	draft	medium	feature
@@ -3807,6 +3827,7 @@ Passive Perception	수동 포착	draft	medium	rule
 passive Perception check	수동 포착 판정	draft	medium	rule
 passive skill score	수동 기술 수치	draft	low	rule
 Patch 3	패치 3	draft	medium	other
+Patch 4	패치 4	draft	medium	rule
 Patch 5	패치 5	draft	medium	other
 Patch 6	패치 6	draft	medium	rule
 Patch 7	패치 7	draft	medium	other
@@ -3940,6 +3961,7 @@ Potion of Feather Fall	깃털 낙하 물약	draft	medium	item
 Potion of Greater Healing	상급 치유 물약	draft	medium	item
 Potion of Healing	치유 물약	draft	high	item
 Potion of Invisibility	투명 물약	draft	medium	item
+Potion of Mind Reading	독심술 물약	draft	low	item
 Potion of Speed	신속의 물약	draft	medium	item
 Potion of Superior Healing	최상급 치유 물약	draft	medium	item
 Potion of Supreme Healing	궁극의 치유 물약	draft	low	item
@@ -3963,6 +3985,7 @@ Preserve Life	생명 보존	draft	medium	feature
 Press Release	보도 자료	draft	low	inspiration
 Prey's Scent	사냥감의 냄새	draft	low	feature
 Prey's Scent (Swarmkeeper)	사냥감의 냄새 (무리지기)	draft	low	feature
+Price	가격	draft	medium	rule
 Price of Freedom	자유의 값	draft	low	feature
 Priestess Gut	여사제 거트	draft	medium	character
 Primal Stampede	원초의 쇄도	draft	low	feature
@@ -4433,14 +4456,17 @@ Scroll of Bestial Communion	야수와의 교감 두루마리	draft	low	item
 Scroll of Blight	황폐 두루마리	draft	medium	item
 Scroll of Blink	점멸 두루마리	draft	medium	item
 Scroll of Blur	흐려짐 두루마리	draft	medium	item
+Scroll of Chain Lightning	연쇄 번개 두루마리	draft	medium	item
 Scroll of Cloudkill	죽음의 구름 두루마리	draft	medium	item
 Scroll of Confusion	혼란 두루마리	draft	medium	item
 Scroll of Counterspell	주문 반격 주문서	draft	medium	item
 Scroll of Darkness	어둠 두루마리	draft	medium	item
+Scroll of Detect Thoughts	생각 탐지 두루마리	draft	medium	item
 Scroll of Disguise Self	변장 두루마리	draft	high	item
 Scroll of Dispel Magic	마법 무효화 주문서	draft	low	item
 Scroll of Enlarge	확대 두루마리	draft	medium	item
 Scroll of Evard's Black Tentacles	에바드의 검은 촉수 두루마리	draft	medium	item
+Scroll of Eyebite	눈길 물기 두루마리	draft	low	item
 Scroll of Fear	공포 두루마리	draft	medium	item
 Scroll of Feather Fall	깃털 낙하 주문서	draft	medium	item
 Scroll of Feign Death	죽음 가장 두루마리	draft	low	item
@@ -4451,10 +4477,15 @@ Scroll of Flaming Sphere	화염 구체 두루마리	draft	medium	item
 Scroll of Flesh to Stone	살점을 돌로 두루마리	draft	low	item
 Scroll of Fog Cloud	안개구름 두루마리	draft	medium	item
 Scroll of Gaseous Form	기체 형상 두루마리	draft	medium	item
+Scroll of Glyph of Warding	수호의 문양 두루마리	draft	medium	item
 Scroll of Goodberry	마법 열매 주문서	draft	medium	item
+Scroll of Greater Invisibility	상급 투명 두루마리	draft	medium	item
 Scroll of Haste	가속 두루마리	draft	medium	item
 Scroll of Heat Metal	금속 가열 두루마리	draft	medium	item
+Scroll of Hold Person	인간형 포박 두루마리	draft	medium	item
 Scroll of Ice Knife	얼음 칼 두루마리	draft	medium	item
+Scroll of Ice Storm	얼음 폭풍 두루마리	draft	medium	item
+Scroll of Invisibility	투명 두루마리	draft	medium	item
 Scroll of Jump	도약 주문서	draft	medium	item
 Scroll of Longstrider	성큼걸음 주문서	draft	medium	item
 Scroll of Mage Armour	마법사의 갑옷 주문서	draft	medium	item
@@ -4464,9 +4495,11 @@ Scroll of Moonbeam	달빛 광선 주문서	draft	medium	item
 Scroll of Otiluke's Resilient Sphere	오틸루크의 탄력 구체 주문서	draft	medium	item
 Scroll of Otto's Irresistible Dance	오토의 참을 수 없는 춤 두루마리	draft	low	item
 Scroll of Phantasmal Force	환영의 힘 주문서	draft	medium	item
+Scroll of Protection from Evil and Good	선악으로부터의 보호 두루마리	draft	medium	item
 Scroll of Ray of Frost	서리 광선 두루마리	draft	medium	item
 Scroll of Revivify	소생 주문서	draft	medium	item
 Scroll of Scorching Ray	작열 광선 두루마리	draft	low	item
+Scroll of Seeming	외견 변화 두루마리	draft	low	item
 Scroll of Shield	방패 두루마리	draft	medium	item
 Scroll of Sleet Storm	진눈깨비 폭풍 두루마리	draft	medium	item
 Scroll of Slow	감속 두루마리	draft	medium	item
@@ -4686,6 +4719,7 @@ Show Them How It's Done	이렇게 하는 거란다	draft	low	feature
 Shred Armour	갑옷 찢기	draft	low	feature
 Shriek	비명	draft	low	feature
 Shuffling the Board	판 뒤섞기	draft	low	background goal
+Sickened	메스꺼움	draft	low	condition
 Sickle of BOOOAL	부우알의 낫	draft	low	item
 Sickles	낫	draft	medium	item
 Siggy	시기	draft	low	character
@@ -4930,6 +4964,7 @@ Stack ID	중첩 ID	draft	low	rule
 Stacking the Deck	패 조작하기	draft	low	background goal
 Staff of Cherished Necromancy	소중한 사령술의 지팡이	draft	low	item
 Staff of Crones	노파의 지팡이	draft	medium	item
+Staff of Interruption	방해의 지팡이	draft	low	item
 Staff of the Ram	들이받기의 지팡이	draft	low	item
 stage	단계	draft	medium	condition
 Stage Fright	무대 공포증	draft	low	feature
@@ -4978,6 +5013,7 @@ Step of the Wind	바람의 걸음	draft	medium	feature
 Step of the Wind: Dash	바람의 걸음: 질주	draft	low	feature
 Step of the Wind: Disengage	바람의 걸음: 퇴각	draft	low	feature
 Sticky Fingers	끈적한 손가락	draft	low	feature
+Stillmaker	정지시키는 자	draft	low	item
 Stillness of Mind	정신의 고요	draft	medium	feature
 Stimk	스팀크	draft	low	character
 Sting	쏘기	draft	low	action
@@ -5163,6 +5199,7 @@ Teleport	순간이동	draft	medium	spell
 Teleport to Submersible	잠수정으로 순간이동	draft	low	spell
 Teleporting Trap	순간이동 함정	draft	low	other
 Tempest	폭풍	draft	medium	other
+Tempest cleric	폭풍 클레릭	draft	medium	class
 Tempest Domain	폭풍 권역	draft	medium	subclass
 Tempestuous Magic	폭풍 마법	draft	low	feature
 Tempestuous Magic: Flight	폭풍 마법: 비행	draft	low	feature
@@ -5487,6 +5524,7 @@ Uncanny Dodge	기이한 회피	draft	medium	feature
 Uncommon	고급	draft	high	other; 희귀도
 Uncommon Recognition	흔치 않은 인정	draft	low	inspiration
 Unconscious	의식 불명	draft	medium	condition
+Uncovered Mysteries	밝혀진 수수께끼	draft	low	item
 Undead	언데드	draft	high	creature
 Undead Dragon	언데드 드래곤	draft	low	creature
 Undead Fortitude	언데드의 인내	draft	medium	feature
