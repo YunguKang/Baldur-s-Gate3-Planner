@@ -1286,6 +1286,7 @@ Cunning Combo	교활한 연계	draft	low	feature
 Cup of Water	물 한 컵	draft	low	item
 Cure Wounds	상처 치료	draft	medium	spell
 Curriculum of Strategy: Artistry of War	전략 교과: 전쟁의 기예	draft	low	spell
+Curse	저주	draft	medium	condition
 Curse of Regret	후회의 저주	draft	low	spell
 Curse of Strahd	스트라드의 저주	draft	medium	rule
 Curse of Terror	공포의 저주	draft	low	spell
@@ -1602,6 +1603,7 @@ Divine Favour	신성한 은총	draft	medium	spell
 Divine Health	신성한 건강	draft	medium	feature
 Divine Intervention	신의 개입	draft	medium	feature
 Divine Intervention: Opulent Revival	신의 개입: 풍성한 부활	draft	low	feature
+Divine Performance	신성한 공연	draft	low	family base (align)
 Divine Performance: Ale of Balduran	신성한 공연: 발두란의 에일	draft	low	condition
 Divine Performance: Bard Dance	신성한 공연: 바드 춤	draft	low	condition
 Divine Performance: Endless Spring	신성한 공연: 끝없는 봄	draft	low	condition
@@ -2053,6 +2055,7 @@ Feinting Attack	속임수 공격	draft	low	feature
 Feline Fall	고양이의 낙법	draft	low	feature
 Feloguard Sigurd	펠로가드 시구르드	draft	low	character
 Felogyr's Fireworks	펠로기어의 폭죽 가게	draft	low	location
+Femme	여성형	draft	low	rule
 Feral Instinct	야성의 본능	draft	medium	feature
 Festering Cove	곪아 터진 후미	draft	low	location
 Festering Frenzy	곪아 터지는 광분	draft	low	condition
@@ -2296,6 +2299,7 @@ Fury of the Small	작은 자의 분노	draft	medium	feature
 Fyodor	표도르	draft	low	character
 Gale	게일	draft	high	character
 Gale's	게일의	draft	high	other
+Galerian Weave	게일의 위브	draft	low	rule
 Galvanic Currents	갈바닉 전류	draft	low	condition
 Galvanise	고무	draft	low	feature
 Gameplay mechanics	게임플레이 메커니즘	draft	low	rule
@@ -2650,6 +2654,7 @@ Heart of the Storm: Lightning	폭풍의 심장: 번개	draft	low	feature
 Heart of the Storm: Resistance	폭풍의 심장: 저항	draft	low	feature
 Heart of the Storm: Thunder	폭풍의 심장: 천둥	draft	low	feature
 Heartform Mapped	심장 형상 파악	draft	low	condition
+Heartform Terror	심장형체 공포	draft	low	family base (align)
 Heartform Terror: Ceremorphosis	심장형체 공포: 세레모포시스	draft	low	condition
 Heartform Terror: Spider	심장형체 공포: 거미	draft	low	condition
 Heartwrench	심장 비틀기	draft	low	feature
@@ -2736,6 +2741,7 @@ Hex (Wisdom)	주술 (지혜)	draft	medium	spell
 Hex Warrior	주술 전사	draft	low	feature
 Hexblade	헥스블레이드	draft	medium	class
 Hexblade's Curse	헥스블레이드의 저주	draft	low	feature
+Hexed	주술	draft	low	family base (align)
 Hexed Weapon	주술 무기	draft	low	condition
 Hexed: Charisma	주술: 매력	draft	medium	condition
 Hexed: Constitution	주술: 건강	draft	medium	condition
@@ -2801,6 +2807,7 @@ Honour Mode	명예 모드	draft	high	other; 난이도
 Hood of the Weave	위브의 두건	draft	medium	item
 Hook horror	후크 호러	draft	medium	creature
 Hoots Hooligan	후츠 훌리건	draft	low	character
+Hoots' Hooch	후츠의 밀주	draft	low	family base (align)
 Hoots' Hooch: Beast Tongue	후츠의 밀주: 야수의 언어	draft	low	condition
 Hoots' Hooch: Blackout	후츠의 밀주: 필름 끊김	draft	low	condition
 Hoots' Hooch: Stoned	후츠의 밀주: 몽롱함	draft	low	condition
@@ -2943,7 +2950,7 @@ Inescapable Destruction	피할 수 없는 파괴	draft	low	feature
 Inevitable Resolve	필연적인 결의	draft	low	condition
 Infected	감염	draft	low	condition
 Infectious Bite	감염성 물기	draft	low	feature
-Infectious Bite (Wolf Companion)	전염성 물기 (늑대 동료)	draft	low	spell
+Infectious Bite (Wolf Companion)	감염성 물기 (늑대 동료)	draft	low	spell
 Infectious Greed	전염성 탐욕	draft	low	spell
 Infectious Madness	전염성 광기	draft	low	feature
 Infernal Fury	지옥의 분노	draft	medium	condition
@@ -3430,6 +3437,7 @@ Mage Slayer: Attack Caster	마법사 살해자: 시전자 공격	draft	low	featu
 Mage Slayer: Break Concentration	마법사 살해자: 집중 방해	draft	low	feature
 Mage Slayer: Saving Throw Advantage	마법사 살해자: 내성 굴림 이점	draft	low	feature
 Mage's Friend	마법사의 친구	draft	low	feature; item passive
+Magic Allergy	마법 알레르기	draft	low	family base (align)
 Magic Allergy: Chaotic Offence	마법 알레르기: 혼돈의 공세	draft	low	condition
 Magic Allergy: Ice Bloom	마법 알레르기: 얼음 개화	draft	low	spell
 Magic Arrow	마법 화살	draft	low	feature
@@ -3515,9 +3523,11 @@ Martial Arts: Dextrous Attacks	무술: 날렵한 공격	draft	low	feature
 Martial Exertion	전투 발휘	draft	low	feature
 Martial Prodigy	무예 신동	draft	low	feature
 Martial Weapons	군용 무기	draft	high	item
+Masc	남성형	draft	low	rule
 Mask of Many Faces	여러 얼굴의 가면	draft	low	feature
 Mask of Regret	후회의 가면	draft	low	character
 Mask of Soul Perception	영혼 인지의 가면	draft	low	item
+Mask of Terror	공포의 가면	draft	low	creature
 Mask of the Shapeshifter	변신자의 가면	draft	low	item
 Mask of the Wild	야생의 가면	draft	medium	feature
 Mask of Vengeance	복수의 가면	draft	low	character
@@ -4129,6 +4139,7 @@ Personal Space	개인 공간	draft	low	feature
 Persuasion	설득	draft	high	skill
 Perturbing Visage	불안한 형상	draft	low	feature
 Petras	페트라스	draft	medium	character
+Petrification	석화	draft	medium	condition
 Petrified	석화	draft	medium	condition
 Petrified Battlefield	석화된 전장	draft	low	location
 Phalar Aluve	팔라 알루브	draft	low	item
@@ -5694,6 +5705,7 @@ The Right Oil for Any Situation	어떤 상황에나 맞는 기름칠	draft	low	i
 The Sacred Star	신성한 별	draft	low	item
 The Shattered Seldarine	산산조각 난 셀다린	draft	low	item
 The Sparkswall	스파크스월	draft	low	item
+The Spectator Eyes	스펙테이터의 눈	draft	low	item
 The Speedy Lightfeet	날랜 가벼운 발	draft	low	item
 The Spellsparkler	주문 불꽃 지팡이	draft	low	item
 The Spider's Gift	거미의 선물	draft	low	feature
@@ -6349,7 +6361,7 @@ Wrathful Spirits	분노한 영혼	draft	low	feature
 Writhing Current	꿈틀대는 전류	draft	low	condition
 Writhing Currents	꿈틀대는 전류	draft	low	feature
 Writhing Tide	꿈틀대는 조류	draft	low	feature
-Writhing Tide (condition)	꿈틀거리는 조류 (상태)	draft	low	condition
+Writhing Tide (condition)	꿈틀대는 조류 (상태)	draft	low	condition
 Written in Blood	피로 쓰인 약속	draft	low	background goal
 Wrongly Convicted	억울한 유죄 판결	draft	low	feature
 Wulbren	울브렌	draft	medium	character
