@@ -100,10 +100,10 @@ uids:
 
 # Act Two/Camp Events
 
-| [Overview](https://bg3.wiki/wiki/Act_Two) | [Approval](https://bg3.wiki/wiki/Act_Two/Approval) | [Inspiration](https://bg3.wiki/wiki/Act_Two/Inspiration) | Camp Events |
+| [Overview](../quests/acts/act-two.md) | [Approval](https://bg3.wiki/wiki/Act_Two/Approval) | [Inspiration](../quests/acts/act-two-inspiration.md) | Camp Events |
 |---|---|---|---|
 
-This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Two](https://bg3.wiki/wiki/Act_Two). Below is a list of camp events and their requirements.
+This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Two](../quests/acts/act-two.md). Below is a list of camp events and their requirements.
 
 ## General
 
@@ -187,7 +187,7 @@ The following events form chains:
 
 ## Dream Guardian shows vulnerability
 
-**Dream Guardian shows vulnerability** is a **general** camp night featuring [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian).
+**Dream Guardian shows vulnerability** is a **general** camp night featuring [Dream Guardian](../creatures/dream-guardian.md).
 
 ## Details
 
@@ -199,7 +199,7 @@ The following events form chains:
 
 **Cancelled by:**
 
-- Defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- Defeating [Ketheric Thorm](../creatures/ketheric-thorm.md)
 
 **Result:**
 
@@ -233,7 +233,7 @@ Dialogue:
 
 ## Ogres demand payment
 
-**Ogres demand payment** is a **general** camp night featuring [Lump](https://bg3.wiki/wiki/Lump).
+**Ogres demand payment** is a **general** camp night featuring [Lump](../creatures/lump.md).
 
 ## Details
 
@@ -242,7 +242,7 @@ Dialogue:
 **Requirements:**
 
 - Getting [Lump's War horn](https://bg3.wiki/wiki/Lump's_War_Horn)
-- Agreeing to pay the [Ogres](https://bg3.wiki/wiki/Ogre)
+- Agreeing to pay the [Ogres](../races/ogre.md)
 - Enter Act Two
 
 **Cancelled by:** None
@@ -295,7 +295,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion ponders the scars on his back. The player character can roll an [Investigation](../core-rules/skills/investigation.md) check to learn more. If successful, Astarion realizes the scars are written in Infernal, pointing him to look for Raphael. If the player character has not learned about his scars, the event plays automatically after the party leaves the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- Astarion ponders the scars on his back. The player character can roll an [Investigation](../core-rules/skills/investigation.md) check to learn more. If successful, Astarion realizes the scars are written in Infernal, pointing him to look for Raphael. If the player character has not learned about his scars, the event plays automatically after the party leaves the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
@@ -444,7 +444,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion discusses using the power given by the tadpoles. He wants to go to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), find whoever currently controls the tadpoles, and take control of them.
+- Astarion discusses using the power given by the tadpoles. He wants to go to [Moonrise Towers](../locations/moonrise-towers.md), find whoever currently controls the tadpoles, and take control of them.
 
 ## Technical details
 
@@ -488,7 +488,7 @@ Dialogue:
 
 **Result:**
 
-- [Raphael](https://bg3.wiki/wiki/Raphael) holds up his end of the bargain, explaining the meaning of Astarion's scars in exchange for the killing of [Yurgir](https://bg3.wiki/wiki/Yurgir). This event also plays automatically after the party leaves the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- [Raphael](https://bg3.wiki/wiki/Raphael) holds up his end of the bargain, explaining the meaning of Astarion's scars in exchange for the killing of [Yurgir](https://bg3.wiki/wiki/Yurgir). This event also plays automatically after the party leaves the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
@@ -527,7 +527,7 @@ Dialogue:
 **Requirements:**
 
 - No romantic relationship with Astarion
-- Speaking to [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) with Astarion in the party
+- Speaking to [Araj Oblodra](../creatures/araj-oblodra.md) with Astarion in the party
 
 **Cancelled by:**
 
@@ -576,7 +576,7 @@ Dialogue:
 **Requirements:**
 
 - Dating Astarion
-- Speaking to [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) with Astarion in the party
+- Speaking to [Araj Oblodra](../creatures/araj-oblodra.md) with Astarion in the party
 
 **Cancelled by:** None
 
@@ -640,7 +640,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)
+- Entering the [Mind Flayer Colony](../locations/mind-flayer-colony.md)
 
 **Result:**
 
@@ -843,7 +843,7 @@ Dialogue:
 **Requirements:**
 
 - Dating Karlach
-- Using a second piece of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) to fix Karlach's heart
+- Using a second piece of [Infernal Iron](../items/other/infernal-iron.md) to fix Karlach's heart
 
 **Cancelled by:** None
 
@@ -891,8 +891,8 @@ Pre-Dialogue:
 
 **Requirements:**
 
-- Leave [Act Two](https://bg3.wiki/wiki/Act_Two)
-- Karlach did not join the fight at the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony#Advance_to_Ketheric_Thorm)
+- Leave [Act Two](../quests/acts/act-two.md)
+- Karlach did not join the fight at the [Mind Flayer Colony](../locations/mind-flayer-colony.md)
 
 **Cancelled by:** None
 
@@ -928,7 +928,7 @@ Dialogue:
 
 ## Shadowheart is not affected by the Shadow Curse
 
-**Shadowheart is not affected by the Shadow Curse** is a **companion** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Shadowheart is not affected by the Shadow Curse** is a **companion** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -936,18 +936,18 @@ Dialogue:
 
 **Requirements:**
 
-- Enter [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Enter [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 - Do not have Shadowheart in the active party
 
 **Cancelled by:**
 
 - Either:
-  - Entering [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) or [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
+  - Entering [Last Light Inn](../locations/last-light-inn.md), [Moonrise Towers](../locations/moonrise-towers.md) or [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
   - Shadowheart knowing that she's immune to the curse
 
 **Result:**
 
-- Shadowheart will speak up at camp noticing she is not affected by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse). She thinks [Shar](../unsorted/shar.md) is protecting her and that she must be blessed.
+- Shadowheart will speak up at camp noticing she is not affected by the [Shadow Curse](../lore/shadow-curse.md). She thinks [Shar](../unsorted/shar.md) is protecting her and that she must be blessed.
 
 ## Technical details
 
@@ -977,7 +977,7 @@ Dialogue:
 
 ## Shadowheart recalls a dream of her past
 
-**Shadowheart recalls a dream of her past** is a **origin** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Shadowheart recalls a dream of her past** is a **origin** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -985,13 +985,13 @@ Dialogue:
 
 **Requirements:**
 
-- Long rest after entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Long rest after entering the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- Shadowheart feels lost in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), which makes her remember a dream she had about feeling lost in the woods, approached by a wolf. Lady Shar guards the rest of the dream.[1]
+- Shadowheart feels lost in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), which makes her remember a dream she had about feeling lost in the woods, approached by a wolf. Lady Shar guards the rest of the dream.[1]
 
 ## Technical details
 
@@ -1023,7 +1023,7 @@ Dialogue:
 
 > See also: [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
 
-**Shadowheart discovers her past** is a **companion** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Shadowheart discovers her past** is a **companion** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1032,19 +1032,19 @@ Dialogue:
 **Requirements:**
 
 - Sparing [Aylin](../creatures/aylin.md)
-- Defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- Defeating [Ketheric Thorm](../creatures/ketheric-thorm.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- Shadowheart learns the truth of her past from Aylin as well as her parents being alive in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) before being gifted with [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne's_Spear_of_Night). This event is also played automatically after the party leave the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- Shadowheart learns the truth of her past from Aylin as well as her parents being alive in the [House of Grief](../locations/house-of-grief.md) before being gifted with [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md). This event is also played automatically after the party leave the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
 Priority:
 
-5070 (6070 if playing as [Shadowheart](https://bg3.wiki/wiki/Shadowheart))
+5070 (6070 if playing as [Shadowheart](../creatures/shadowheart.md))
 
 UID:
 
@@ -1070,7 +1070,7 @@ Dialogue:
 
 > See also: [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
 
-**Rescuing Zariel's asset** is a **companion** camp night featuring [Wyll](https://bg3.wiki/wiki/Wyll).
+**Rescuing Zariel's asset** is a **companion** camp night featuring [Wyll](../creatures/wyll.md).
 
 ## Details
 
@@ -1084,13 +1084,13 @@ Dialogue:
 
 **Result:**
 
-- [Mizora](https://bg3.wiki/wiki/Mizora) appears to Wyll one night and demands he rescue Zariel's asset in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). This event is automatically triggered upon approaching the entrance of Moonrise Towers.
+- [Mizora](../creatures/mizora.md) appears to Wyll one night and demands he rescue Zariel's asset in [Moonrise Towers](../locations/moonrise-towers.md). This event is automatically triggered upon approaching the entrance of Moonrise Towers.
 
 ## Technical details
 
 Priority:
 
-5010 (6010 if playing as [Wyll](https://bg3.wiki/wiki/Wyll))
+5010 (6010 if playing as [Wyll](../creatures/wyll.md))
 
 UID:
 
@@ -1120,7 +1120,7 @@ Origin Dialogue:
 
 > See also: [Wyll/Romance](https://bg3.wiki/wiki/Wyll/Romance)
 
-**Wyll's courtship dance** is a **romance** camp night featuring [Wyll](https://bg3.wiki/wiki/Wyll).
+**Wyll's courtship dance** is a **romance** camp night featuring [Wyll](../creatures/wyll.md).
 
 ## Details
 
@@ -1130,7 +1130,7 @@ Origin Dialogue:
 
 - Have at least 20 Approval with Wyll
 - Dating Wyll
-- Visited the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) or [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Visited the [Last Light Inn](../locations/last-light-inn.md) or [Moonrise Towers](../locations/moonrise-towers.md)
 
 **Cancelled by:** None
 
@@ -1168,7 +1168,7 @@ Dialogue:
 
 ## Ordered to kill Isobel
 
-> See also: [The Urge](https://bg3.wiki/wiki/The_Urge)
+> See also: [The Urge](../quests/the-urge.md)
 
 **Ordered to kill Isobel** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
 
@@ -1182,7 +1182,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Killing [Isobel](https://bg3.wiki/wiki/Isobel)
+- Killing [Isobel](../creatures/isobel.md)
 - Letting her get kidnapped before Long Resting
 - Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
 
@@ -1218,7 +1218,7 @@ Dialogue:
 
 ## Granted the Slayer form
 
-> See also: [The Urge](https://bg3.wiki/wiki/The_Urge)
+> See also: [The Urge](../quests/the-urge.md)
 
 **Granted the Slayer form** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
 
@@ -1229,14 +1229,14 @@ Dialogue:
 **Requirements:**
 
 - Either:
-  - Killing [Isobel](https://bg3.wiki/wiki/Isobel)
+  - Killing [Isobel](../creatures/isobel.md)
   - Killing the player character's romantic interest or the companion with the highest approval
 
 **Cancelled by:** None
 
 **Result:**
 
-- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears before the Dark Urge and grants them the power to become the Slayer. This event is also played automatically after the party leave the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears before the Dark Urge and grants them the power to become the Slayer. This event is also played automatically after the party leave the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
@@ -1266,7 +1266,7 @@ Dialogue:
 
 ## Perils of resisting Bhaal
 
-> See also: [The Urge](https://bg3.wiki/wiki/The_Urge)
+> See also: [The Urge](../quests/the-urge.md)
 
 **Perils of resisting Bhaal** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
 
@@ -1277,24 +1277,24 @@ Dialogue:
 **Requirements:**
 
 - Either:
-  - [Isobel](https://bg3.wiki/wiki/Isobel) is abducted by Marcus
+  - [Isobel](../creatures/isobel.md) is abducted by Marcus
   - She survives until after freeing the [Nightsong](../creatures/aylin.md)
 
 **Cancelled by:**
 
-- Leaving the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Leaving the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Result:**
 
 - [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) explains to the player character that their insatiable Urge to kill is now being directed toward the person they care for most: their romantic interest or, if they have none, the companion with the highest approval rating. If the player character has multiple active romances, the companion with the higher approval is chosen. Minthara, Halsin, and Jaheira are always excluded as potential targets. Gale is also excluded until Elminster stabilises his orb.
 
-- After Sceleritas leaves, the player character can try to resist the Urge ([DC](../core-rules/dice-rolls.md) 14 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)) and wake the companion, or go to sleep, thereby surrendering to the Urge and killing them.
+- After Sceleritas leaves, the player character can try to resist the Urge ([DC](../core-rules/dice-rolls.md) 14 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md)) and wake the companion, or go to sleep, thereby surrendering to the Urge and killing them.
 
 - If the Dark Urge successfully wakes their companion, they can warn them before succumbing to possession by the Urge. Their companion restrains them and tries to calm them down. Afterwards, the Dark Urge can explain to their companion about their urges.
 
 - If they do not warn their companion, the Dark Urge kills them. The player character then must make a DC 25 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to convince their companions it was an accident. If they fail, the entire camp turns hostile to them.
 
-- If the party leaves the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), this event is not triggered and the game progresses as if the player character chose to spare both Isobel and their romantic interest or the companion with the most approval.
+- If the party leaves the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), this event is not triggered and the game progresses as if the player character chose to spare both Isobel and their romantic interest or the companion with the most approval.
 
 ## Technical details
 
@@ -1340,7 +1340,7 @@ Dialogue:
 
 **Result:**
 
-- Automatically starts after moving on to the road to [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate) and then long resting at [Wyrm's Lookout](../locations/campsite.md) before entering the Outer City. After ending the day, a portal opens and three Gish'ra warriors step through who then attack the party. The party has only three turns to make it to the Astral Portal, transporting them to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane).
+- Automatically starts after moving on to the road to [Baldur's Gate](../locations/baldurs-gate.md) and then long resting at [Wyrm's Lookout](../locations/campsite.md) before entering the Outer City. After ending the day, a portal opens and three Gish'ra warriors step through who then attack the party. The party has only three turns to make it to the Astral Portal, transporting them to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane).
 
 ## Technical details
 

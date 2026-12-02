@@ -17,9 +17,9 @@ wiki_categories:
 
 ## Overview
 
-Interacting with most characters opens a dialogue cutscene where the active party member can choose from a given set of questions, comments and responses. The game can be highly reactive to choices made during dialogue, in both short and long term repercussions. The speaker’s [class](../classes/classes.md) and [race](https://bg3.wiki/wiki/Race) often unlock new options, and additional choices can appear based on discoveries made in game[1].
+Interacting with most characters opens a dialogue cutscene where the active party member can choose from a given set of questions, comments and responses. The game can be highly reactive to choices made during dialogue, in both short and long term repercussions. The speaker’s [class](../classes/classes.md) and [race](../races/races.md) often unlock new options, and additional choices can appear based on discoveries made in game[1].
 
-Occasionally a conversation option may include [ability checks](../core-rules/abilities.md) such as [Dexterity](../core-rules/abilities/dexterity.md), [Strength](../core-rules/abilities/strength.md), or [Wisdom](../core-rules/abilities/wisdom.md). Sometimes the interacting party member may rely on skills, including [Intimidation](../core-rules/skills/intimidation.md), [History](../core-rules/skills/history.md), or [Persuasion](../core-rules/skills/persuasion.md). Certain spells can also be cast during dialogue, such as [Guidance](../spells/level-0/guidance.md). Other spells, like [Friends](https://bg3.wiki/wiki/Friends) or [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) might be frowned upon if discovered, especially in Tactician and Honour [mode](../core-rules/difficulty.md). Additionally, the spells [Speak with Animals](../spells/level-1/speak-with-animals.md) or [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) are required for certain dialogues.
+Occasionally a conversation option may include [ability checks](../core-rules/abilities.md) such as [Dexterity](../core-rules/abilities/dexterity.md), [Strength](../core-rules/abilities/strength.md), or [Wisdom](../core-rules/abilities/wisdom.md). Sometimes the interacting party member may rely on skills, including [Intimidation](../core-rules/skills/intimidation.md), [History](../core-rules/skills/history.md), or [Persuasion](../core-rules/skills/persuasion.md). Certain spells can also be cast during dialogue, such as [Guidance](../spells/level-0/guidance.md). Other spells, like [Friends](../spells/level-0/friends.md) or [Detect Thoughts](../spells/level-2/detect-thoughts.md) might be frowned upon if discovered, especially in Tactician and Honour [mode](../core-rules/difficulty.md). Additionally, the spells [Speak with Animals](../spells/level-1/speak-with-animals.md) or [Speak with Dead](../spells/level-3/speak-with-dead.md) are required for certain dialogues.
 
 Recent dialogue history is shown in the journal menu as a transcript of conversations by order of the time they occurred.
 
@@ -33,21 +33,21 @@ See below for pages detailing each companion's banter
 
 [Gale Banter](../unsorted/gale-banter.md)
 
-[Halsin Banter](https://bg3.wiki/wiki/Halsin/banter)
+[Halsin Banter](../characters/banter/halsin-banter.md)
 
-[Jaheira Banter](https://bg3.wiki/wiki/Jaheira/banter)
+[Jaheira Banter](../characters/banter/jaheira-banter.md)
 
-[Karlach Banter](https://bg3.wiki/wiki/Karlach/banter)
+[Karlach Banter](../characters/banter/karlach-banter.md)
 
-[Laezel Banter](https://bg3.wiki/wiki/Lae'zel/banter)
+[Laezel Banter](../characters/banter/laezel-banter.md)
 
-[Minsc Banter](https://bg3.wiki/wiki/Minsc/banter)
+[Minsc Banter](../characters/banter/minsc-banter.md)
 
-[Minthara Banter](https://bg3.wiki/wiki/Minthara/banter)
+[Minthara Banter](../characters/banter/minthara-banter.md)
 
-[Shadowheart Banter](https://bg3.wiki/wiki/Shadowheart/banter)
+[Shadowheart Banter](../characters/banter/shadowheart-banter.md)
 
-[Wyll Banter](https://bg3.wiki/wiki/Wyll/banter)
+[Wyll Banter](../characters/banter/wyll-banter.md)
 
 ## Location Remarks
 

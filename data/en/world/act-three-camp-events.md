@@ -133,10 +133,10 @@ uids:
 
 # Act Three/Camp Events
 
-| [Overview](https://bg3.wiki/wiki/Act_Three) | [Approval](https://bg3.wiki/wiki/Act_Three/Approval) | [Inspiration](https://bg3.wiki/wiki/Act_Three/Inspiration) | Camp Events |
+| [Overview](../quests/acts/act-three.md) | [Approval](https://bg3.wiki/wiki/Act_Three/Approval) | [Inspiration](../quests/acts/act-three-inspiration.md) | Camp Events |
 |---|---|---|---|
 
-This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Three](https://bg3.wiki/wiki/Act_Three). Below is a list of camp events and their requirements.
+This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Three](../quests/acts/act-three.md). Below is a list of camp events and their requirements.
 
 ## General
 
@@ -213,7 +213,7 @@ The following events form chains:
 
 ## Orin displays Zevlor's corpse
 
-**Orin displays Zevlor's corpse** is a **general** camp night featuring [Zevlor](https://bg3.wiki/wiki/Zevlor).
+**Orin displays Zevlor's corpse** is a **general** camp night featuring [Zevlor](../creatures/zevlor.md).
 
 ## Details
 
@@ -223,13 +223,13 @@ The following events form chains:
 
 - The tieflings must be saved in [Act One](../unsorted/act-one.md)
 - Zevlor survived
-- The party must find and interact with the pod containing Zevlor in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two), but choose to not free him.
+- The party must find and interact with the pod containing Zevlor in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md), but choose to not free him.
 
 **Cancelled by:** None
 
 **Result:**
 
-- If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](https://bg3.wiki/wiki/Orin) kills him instead and leaves his corpse along with a [Grand Infernal Painting](https://bg3.wiki/wiki/Grand_Infernal_Painting) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
+- If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](../creatures/orin.md) kills him instead and leaves his corpse along with a [Grand Infernal Painting](https://bg3.wiki/wiki/Grand_Infernal_Painting) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
 
 ## Technical details
 
@@ -261,7 +261,7 @@ Dialogue:
 
 > Main article: [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)
 
-**Orin impersonates her victim** is a **general** camp night featuring [Orin](https://bg3.wiki/wiki/Orin).
+**Orin impersonates her victim** is a **general** camp night featuring [Orin](../creatures/orin.md).
 
 ## Details
 
@@ -270,7 +270,7 @@ Dialogue:
 **Requirements:**
 
 - Either:
-  - Arriving in [Lower City](https://bg3.wiki/wiki/Lower_City), Gortash revealing the party has been infiltrated at his coronation
+  - Arriving in [Lower City](../locations/lower-city.md), Gortash revealing the party has been infiltrated at his coronation
   - Gortash being killed
 
 **Cancelled by:**
@@ -311,15 +311,15 @@ Dialogue:
 
 [CAMP_OrinAbduction_CFM_Gale](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Gale)
 
-[Halsin](https://bg3.wiki/wiki/Halsin):
+[Halsin](../creatures/halsin.md):
 
 [CAMP_OrinAbduction_CFM_Halsin](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Halsin)
 
-[Lae'zel](https://bg3.wiki/wiki/Lae'zel):
+[Lae'zel](../creatures/laezel.md):
 
 [CAMP_OrinAbduction_CFM_Laezel](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Laezel)
 
-[Minthara](https://bg3.wiki/wiki/Minthara):
+[Minthara](../creatures/minthara.md):
 
 [CAMP_OrinAbduction_CFM_Minthara](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Minthara)
 
@@ -338,11 +338,11 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- Entering the [House of Hope](../locations/house-of-hope.md).
 
 **Result:**
 
-- If the party helped him by breaking his initial contract with Raphael, Yurgir will visit the camp one night to inform them to seek out a [Diabolist](https://bg3.wiki/wiki/Helsik) in order to break-in to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- If the party helped him by breaking his initial contract with Raphael, Yurgir will visit the camp one night to inform them to seek out a [Diabolist](../creatures/helsik.md) in order to break-in to the [House of Hope](../locations/house-of-hope.md).
 
 ## Technical details
 
@@ -388,7 +388,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion's [siblings](https://bg3.wiki/wiki/Vampire_spawn) attack the party at camp. If Astarion is [downed](../conditions/downed.md) while at least one of the spawn is alive, on their next turn they teleport away, taking Astarion with them. He can then be found in the kennels of Szarr Palace.
+- Astarion's [siblings](../races/vampire-spawn.md) attack the party at camp. If Astarion is [downed](../conditions/downed.md) while at least one of the spawn is alive, on their next turn they teleport away, taking Astarion with them. He can then be found in the kennels of Szarr Palace.
 
 ## Technical details
 
@@ -430,7 +430,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion's [siblings](https://bg3.wiki/wiki/Vampire_spawn) attack the party at camp. If Astarion is [downed](../conditions/downed.md) while at least one of the spawn is alive, on their next turn they teleport away, taking Astarion with them. He can then be found in the kennels of Szarr Palace.[*verify*]
+- Astarion's [siblings](../races/vampire-spawn.md) attack the party at camp. If Astarion is [downed](../conditions/downed.md) while at least one of the spawn is alive, on their next turn they teleport away, taking Astarion with them. He can then be found in the kennels of Szarr Palace.[*verify*]
 
 ## Technical details
 
@@ -578,7 +578,7 @@ Dialogue:
 
 **Result:**
 
-- There are two different versions of the rowboat scene depending on when Gale speaks to Mystra at the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) and the outcome of their conversation. During the scene Gale can be encouraged to use the Crown of Karsus or hand it over to Mystra.
+- There are two different versions of the rowboat scene depending on when Gale speaks to Mystra at the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) and the outcome of their conversation. During the scene Gale can be encouraged to use the Crown of Karsus or hand it over to Mystra.
 
 ## Technical details
 
@@ -616,13 +616,13 @@ Dialogue:
 
 **Requirements:**
 
-- Conclude [Act Two](https://bg3.wiki/wiki/Act_Two)
+- Conclude [Act Two](../quests/acts/act-two.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- At camp, Gale ponders the Crown of Karsus after it was seen with the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain) in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+- At camp, Gale ponders the Crown of Karsus after it was seen with the [Elder Brain](../creatures/the-netherbrain.md) in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
 
 ## Technical details
 
@@ -663,7 +663,7 @@ Dialogue:
 **Requirements:**
 
 - Either:
-  - Gale saw the Crown on the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain) in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+  - Gale saw the Crown on the [Elder Brain](../creatures/the-netherbrain.md) in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
   - The party tells him about the Crown of Karsus
 
 **Cancelled by:** None
@@ -714,7 +714,7 @@ Dialogue:
 
 **Result:**
 
-- Once the party obtains the book in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), Gale becomes extremely interested in it. If somebody other than Gale interacts with it, Gale can actually interrupt and ask to read it himself. Reading it is a major turning point: he learns about Karsus's Crown and becomes convinced that he may succeed where Karsus failed.
+- Once the party obtains the book in [Sorcerous Sundries](../locations/sorcerous-sundries.md), Gale becomes extremely interested in it. If somebody other than Gale interacts with it, Gale can actually interrupt and ask to read it himself. Reading it is a major turning point: he learns about Karsus's Crown and becomes convinced that he may succeed where Karsus failed.
 
 ## Technical details
 
@@ -753,7 +753,7 @@ Dialogue:
 **Requirements:**
 
 - Not knowing about the Crown of Karsus
-- Learning that the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain) has the Crown from [Raphael](https://bg3.wiki/wiki/Raphael)
+- Learning that the [Elder Brain](../creatures/the-netherbrain.md) has the Crown from [Raphael](https://bg3.wiki/wiki/Raphael)
 
 **Cancelled by:** None
 
@@ -835,7 +835,7 @@ Dialogue:
 
 > See also: [Halsin/Romance](https://bg3.wiki/wiki/Halsin/Romance)
 
-**Halsin's romantic proposition** is a **romance** camp night featuring [Halsin](https://bg3.wiki/wiki/Halsin).
+**Halsin's romantic proposition** is a **romance** camp night featuring [Halsin](../creatures/halsin.md).
 
 ## Details
 
@@ -881,7 +881,7 @@ Dialogue:
 
 > See also: [Halsin/Romance](https://bg3.wiki/wiki/Halsin/Romance)
 
-**Halsin's romantic night** is a **romance** camp night featuring [Halsin](https://bg3.wiki/wiki/Halsin).
+**Halsin's romantic night** is a **romance** camp night featuring [Halsin](../creatures/halsin.md).
 
 ## Details
 
@@ -927,7 +927,7 @@ Dialogue:
 
 ## Jaheira's and Minsc's reunion
 
-**Jaheira's and Minsc's reunion** is a **companion** camp night featuring [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Minsc](https://bg3.wiki/wiki/Minsc).
+**Jaheira's and Minsc's reunion** is a **companion** camp night featuring [Jaheira](../creatures/jaheira.md) and [Minsc](../creatures/minsc.md).
 
 ## Details
 
@@ -935,14 +935,14 @@ Dialogue:
 
 **Requirements:**
 
-- Recruiting [Jaheira](https://bg3.wiki/wiki/Jaheira)
-- Recruiting [Minsc](https://bg3.wiki/wiki/Minsc)
+- Recruiting [Jaheira](../creatures/jaheira.md)
+- Recruiting [Minsc](../creatures/minsc.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- After Minsc is [rescued](https://bg3.wiki/wiki/Minsc#Recruitment) from the Absolute's domination, he and Jaheira have a brief confrontation at camp.
+- After Minsc is [rescued](../creatures/minsc.md) from the Absolute's domination, he and Jaheira have a brief confrontation at camp.
 
 ## Technical details
 
@@ -990,7 +990,7 @@ Dialogue:
 
 **Result:**
 
-- Romance scene with Karlach. Karlach and the player character go on a regular date at the [Singing Lute](https://bg3.wiki/wiki/Singing_Lute), followed with either them sleeping or having sex with each other.
+- Romance scene with Karlach. Karlach and the player character go on a regular date at the [Singing Lute](../locations/the-singing-lute.md), followed with either them sleeping or having sex with each other.
 
 **Achievement:**
 
@@ -1032,7 +1032,7 @@ Dialogue:
 
 **Requirements:**
 
-- Return from the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- Return from the [House of Hope](../locations/house-of-hope.md)
 
 **Cancelled by:** None
 
@@ -1076,7 +1076,7 @@ Dialogue:
 
 **Requirements:**
 
-- Return from the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- Return from the [House of Hope](../locations/house-of-hope.md)
 
 **Cancelled by:** None
 
@@ -1156,7 +1156,7 @@ Dialogue:
 
 ## Vlaakith visits camp
 
-**Vlaakith visits camp** is a **companion** camp night featuring [Lae'zel](https://bg3.wiki/wiki/Lae'zel).
+**Vlaakith visits camp** is a **companion** camp night featuring [Lae'zel](../creatures/laezel.md).
 
 ## Details
 
@@ -1172,13 +1172,13 @@ Dialogue:
 
 **Result:**
 
-- [Vlaakith](../creatures/vlaakith.md) offers a last chance for Lae'zel to do her bidding and kill [Orpheus](https://bg3.wiki/wiki/Orpheus), promising ascension. If Lae'zel is chosen as origin, then the player character can do an insight check, which reveals that Vlaakith is lying.
+- [Vlaakith](../creatures/vlaakith.md) offers a last chance for Lae'zel to do her bidding and kill [Orpheus](../creatures/orpheus.md), promising ascension. If Lae'zel is chosen as origin, then the player character can do an insight check, which reveals that Vlaakith is lying.
 
 ## Technical details
 
 Priority:
 
-5080 (6080 if playing as [Lae'zel](https://bg3.wiki/wiki/Lae'zel))
+5080 (6080 if playing as [Lae'zel](../creatures/laezel.md))
 
 UID:
 
@@ -1208,7 +1208,7 @@ Origin Dialogue:
 
 > See also: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
 
-**Lae'zel's sunrise date** is a **romance** camp night featuring [Lae'zel](https://bg3.wiki/wiki/Lae'zel).
+**Lae'zel's sunrise date** is a **romance** camp night featuring [Lae'zel](../creatures/laezel.md).
 
 ## Details
 
@@ -1218,7 +1218,7 @@ Origin Dialogue:
 
 - Romance Lae'zel
 - One night passing after Vlaakith's visit
-- Long resting in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Long resting in the [Lower City](../locations/lower-city.md)
 
 **Cancelled by:** None
 
@@ -1256,7 +1256,7 @@ Dialogue:
 
 > See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
 
-**Selûnite Shadowheart goes swimming** is a **romance** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Selûnite Shadowheart goes swimming** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1311,7 +1311,7 @@ Dialogue:
 
 > See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
 
-**Selûnite Shadowheart wants a shared future** is a **romance** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Selûnite Shadowheart wants a shared future** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1359,7 +1359,7 @@ Dialogue:
 
 > See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
 
-**Sharran Shadowheart puts deity before date** is a **romance** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Sharran Shadowheart puts deity before date** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1408,7 +1408,7 @@ Dialogue:
 
 > See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
 
-**Sharran Shadowheart's Nightfall Ritual** is a **romance** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Sharran Shadowheart's Nightfall Ritual** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1424,7 +1424,7 @@ Dialogue:
 
 **Result:**
 
-- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../unsorted/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](../creatures/aylin.md) blood onto a statue of [Selune](https://bg3.wiki/wiki/Selune). This is followed by Shadowheart and the player character having sex.
+- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../unsorted/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](../creatures/aylin.md) blood onto a statue of [Selune](../creatures/selune.md). This is followed by Shadowheart and the player character having sex.
 
 ## Technical details
 
@@ -1454,7 +1454,7 @@ Dialogue:
 
 ## Shadowheart reflects on leaving Shar
 
-**Shadowheart reflects on leaving Shar** is a **companion** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Shadowheart reflects on leaving Shar** is a **companion** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1470,7 +1470,7 @@ Dialogue:
 
 **Result:**
 
-- After dealing with [Viconia](https://bg3.wiki/wiki/Viconia) and turning away from [Shar](../unsorted/shar.md), Shadowheart stands near a statue of [Selûne](../unsorted/selune.md) and reflects on how she feels after permanently leaving Shar. After a brief dialogue, she breaks down crying. The player has an option to hug her. This scene changes based on whether or not she saved her parents.
+- After dealing with [Viconia](../creatures/viconia-devir.md) and turning away from [Shar](../unsorted/shar.md), Shadowheart stands near a statue of [Selûne](../unsorted/selune.md) and reflects on how she feels after permanently leaving Shar. After a brief dialogue, she breaks down crying. The player has an option to hug her. This scene changes based on whether or not she saved her parents.
 
 - If her parents are alive, Shadowheart proclaims she is not worthy of being called their daughter after all she has done in following Shar for so long. Her parents then appear and tell her that she is and will always be their daughter and that they are happy she is finally free from Shar. Shadowheart then asks whether they would call her Shadowheart rather than by her real name, Jenevelle, because she feels she can no longer be that girl after everything that has happened. Her parents agree and the reunited family hugs.
 
@@ -1480,7 +1480,7 @@ Dialogue:
 
 Priority:
 
-5250 (6250 if playing as [Shadowheart](https://bg3.wiki/wiki/Shadowheart))
+5250 (6250 if playing as [Shadowheart](../creatures/shadowheart.md))
 
 UID:
 
@@ -1504,7 +1504,7 @@ Dialogue:
 
 ## Shadowheart leaves after her parents are killed
 
-**Shadowheart leaves after her parents are killed** is a **companion** camp night featuring [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Shadowheart leaves after her parents are killed** is a **companion** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
 ## Details
 
@@ -1548,7 +1548,7 @@ Dialogue:
 
 ## Wyll's choice: father or freedom?
 
-**Wyll's choice: father or freedom?** is a **companion** camp night featuring [Wyll](https://bg3.wiki/wiki/Wyll).
+**Wyll's choice: father or freedom?** is a **companion** camp night featuring [Wyll](../creatures/wyll.md).
 
 ## Details
 
@@ -1557,13 +1557,13 @@ Dialogue:
 **Requirements:**
 
 - Recruiting Wyll
-- Talking with [Mizora](https://bg3.wiki/wiki/Mizora) on [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm's_Crossing) bridge to [Lower City](https://bg3.wiki/wiki/Lower_City) after [Enver Gortash](../creatures/enver-gortash.md)'s coronation.
+- Talking with [Mizora](../creatures/mizora.md) on [Wyrm's Crossing](../locations/wyrms-crossing.md) bridge to [Lower City](../locations/lower-city.md) after [Enver Gortash](../creatures/enver-gortash.md)'s coronation.
 
 **Cancelled by:** None
 
 **Result:**
 
-- Wyll must choose whether to maintain his pact with Mizora until the end of his life and save his father [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), or break the pact and thereby ensure his father's death. This is part of [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke) and [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers). If Ulder was instead killed, either by attacking Gortash during his coronation or rushing to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) without taking a Long Rest, Mizora's demand instead is changed to either resurrecting Ulder or allowing him to stay dead.
+- Wyll must choose whether to maintain his pact with Mizora until the end of his life and save his father [Ulder Ravengard](../creatures/ulder-ravengard.md), or break the pact and thereby ensure his father's death. This is part of [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke) and [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers). If Ulder was instead killed, either by attacking Gortash during his coronation or rushing to the [Iron Throne](../locations/iron-throne.md) without taking a Long Rest, Mizora's demand instead is changed to either resurrecting Ulder or allowing him to stay dead.
 
 **Achievement:**
 
@@ -1573,7 +1573,7 @@ Dialogue:
 
 Priority:
 
-5240 (6240 if playing as [Wyll](https://bg3.wiki/wiki/Wyll))
+5240 (6240 if playing as [Wyll](../creatures/wyll.md))
 
 UID:
 
@@ -1603,7 +1603,7 @@ Post-Dialogue:
 
 > See also: [Wyll/Romance](https://bg3.wiki/wiki/Wyll/Romance)
 
-**Wyll proposes at the Wilden Oak** is a **romance** camp night featuring [Wyll](https://bg3.wiki/wiki/Wyll).
+**Wyll proposes at the Wilden Oak** is a **romance** camp night featuring [Wyll](../creatures/wyll.md).
 
 ## Details
 
@@ -1648,9 +1648,9 @@ Dialogue:
 
 ## Mizora's romance night
 
-> See also: [Mizora/Romance](https://bg3.wiki/wiki/Mizora/Romance)
+> See also: [Mizora/Romance](../creatures/mizora.md)
 
-**Mizora's romance night** is a **romance** camp night featuring [Mizora](https://bg3.wiki/wiki/Mizora).
+**Mizora's romance night** is a **romance** camp night featuring [Mizora](../creatures/mizora.md).
 
 ## Details
 
@@ -1664,7 +1664,7 @@ Dialogue:
 
 **Result:**
 
-- There is an option to have a [sex scene with Mizora](https://bg3.wiki/wiki/Mizora#Romance), potentially ending a relationship with a companion, if already partnered. Shadowheart, Halsin and Astarion (if Ascended during [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)) do not object at all. An Astarion who refused Ascension confronts the player character: if the player character is honest, they stay in a relationship with them, but leave if the player character does not take them seriously. Similarly, Karlach issues an ultimatum on whether or not the player character chooses to stay in a relationship. Lae'zel, Minthara, Wyll and Gale leave no matter what dialogue options the player character chooses.
+- There is an option to have a [sex scene with Mizora](../creatures/mizora.md), potentially ending a relationship with a companion, if already partnered. Shadowheart, Halsin and Astarion (if Ascended during [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)) do not object at all. An Astarion who refused Ascension confronts the player character: if the player character is honest, they stay in a relationship with them, but leave if the player character does not take them seriously. Similarly, Karlach issues an ultimatum on whether or not the player character chooses to stay in a relationship. Lae'zel, Minthara, Wyll and Gale leave no matter what dialogue options the player character chooses.
 
 ## Technical details
 
@@ -1694,7 +1694,7 @@ Dialogue:
 
 ## Mizora offers to resurrect Ulder Ravengard
 
-**Mizora offers to resurrect Ulder Ravengard** is a **camp follower** camp night featuring [Mizora](https://bg3.wiki/wiki/Mizora).
+**Mizora offers to resurrect Ulder Ravengard** is a **camp follower** camp night featuring [Mizora](../creatures/mizora.md).
 
 ## Details
 
@@ -1702,7 +1702,7 @@ Dialogue:
 
 **Requirements:**
 
-- [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) is dead
+- [Ulder Ravengard](../creatures/ulder-ravengard.md) is dead
 
 **Cancelled by:** None
 
@@ -1749,12 +1749,12 @@ Dialogue:
 **Requirements:**
 
 - Either:
-  - Revealing the Nightsong's location to [Aradin](https://bg3.wiki/wiki/Aradin_Beno) while she's present in camp
+  - Revealing the Nightsong's location to [Aradin](../creatures/aradin-beno.md) while she's present in camp
   - Fail any of the rolls that prevent him from pursuing her
 
 **Cancelled by:**
 
-- Aylin leaving camp to confront [Lorroakan](https://bg3.wiki/wiki/Lorroakan).
+- Aylin leaving camp to confront [Lorroakan](../creatures/lorroakan.md).
 
 **Result:**
 
@@ -1796,7 +1796,7 @@ Dialogue:
 
 **Requirements:**
 
-- Learning about [Belynne Stelmane's](https://bg3.wiki/wiki/Belynne_Stelmane) murder.
+- Learning about [Belynne Stelmane's](../creatures/belynne-stelmane.md) murder.
 
 **Cancelled by:**
 
@@ -1804,7 +1804,7 @@ Dialogue:
 
 **Result:**
 
-- The Emperor is sitting on a bench watching [Orpheus](https://bg3.wiki/wiki/Orpheus) in chains. The player character can either comfort it or insist they find it a disgusting creature, after which it mentions the player character reminds him of Stelmane. Another option is wishing for a dreamless sleep, which ends the scene prematurely.
+- The Emperor is sitting on a bench watching [Orpheus](../creatures/orpheus.md) in chains. The player character can either comfort it or insist they find it a disgusting creature, after which it mentions the player character reminds him of Stelmane. Another option is wishing for a dreamless sleep, which ends the scene prematurely.
 
 ## Technical details
 
@@ -1834,7 +1834,7 @@ Dialogue:
 
 ## The Emperor's romance night
 
-> See also: [The Emperor/Romance](https://bg3.wiki/wiki/The_Emperor/Romance)
+> See also: [The Emperor/Romance](../creatures/the-emperor.md)
 
 **The Emperor's romance night** is a **romance, general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
@@ -1844,14 +1844,14 @@ Dialogue:
 
 **Requirements:**
 
-- Consume [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole)
+- Consume [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md)
 - Complete [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
 
 **Cancelled by:** None
 
 **Result:**
 
-- The player character wakes up next to a half-dressed Emperor. Depending on the player's choices and previous decisions, the Emperor may try to persuade the player character to become true allies. If angered, the Emperor shows how the relation with [Duke Stelmane](https://bg3.wiki/wiki/Stelmane) truly was, threatening the same fate. The Emperor commands the player character to take it to the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain). If a positive relation was built up to this point, a romance scene can be chosen.
+- The player character wakes up next to a half-dressed Emperor. Depending on the player's choices and previous decisions, the Emperor may try to persuade the player character to become true allies. If angered, the Emperor shows how the relation with [Duke Stelmane](../creatures/belynne-stelmane.md) truly was, threatening the same fate. The Emperor commands the player character to take it to the [Elder Brain](../creatures/the-netherbrain.md). If a positive relation was built up to this point, a romance scene can be chosen.
 
 **Achievement:**
 
@@ -1885,7 +1885,7 @@ Dialogue:
 
 ## Volo joins camp again
 
-**Volo joins camp again** is a **camp follower** camp night featuring [Volo](https://bg3.wiki/wiki/Volo).
+**Volo joins camp again** is a **camp follower** camp night featuring [Volo](../creatures/volo.md).
 
 ## Details
 
@@ -1898,7 +1898,7 @@ Dialogue:
 **Cancelled by:** Volo's death in the fight<br>**Result:**
 
 - Volo joins the camp as a permanent [Camp Follower](../characters/camp-followers.md).
-- Volo relates the player character of the [Slayer](https://bg3.wiki/wiki/Slayer) and gives them the book [Regarding the Slayer](https://bg3.wiki/wiki/Regarding_the_Slayer).
+- Volo relates the player character of the [Slayer](../creatures/slayer.md) and gives them the book [Regarding the Slayer](../items/books/regarding-the-slayer.md).
 
 ## Technical details
 
@@ -1918,11 +1918,11 @@ Dialogue:
 
 **Requirements:**
 
-- Long resting in [Rivington](https://bg3.wiki/wiki/Rivington) or [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm's_Crossing), without having entered [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress).
+- Long resting in [Rivington](../locations/rivington.md) or [Wyrm's Crossing](../locations/wyrms-crossing.md), without having entered [Wyrm's Rock](../locations/wyrms-rock-fortress.md).
 
 **Cancelled by:**
 
-- Entering [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress).
+- Entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md).
 
 **Result:**
 
@@ -1960,7 +1960,7 @@ Dialogue:
 
 ## Jaheira confronts the Dark Urge
 
-**Jaheira confronts the Dark Urge** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md), [Jaheira](https://bg3.wiki/wiki/Jaheira), and [Minsc](https://bg3.wiki/wiki/Minsc).
+**Jaheira confronts the Dark Urge** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md), [Jaheira](../creatures/jaheira.md), and [Minsc](../creatures/minsc.md).
 
 ## Details
 
@@ -1970,7 +1970,7 @@ Dialogue:
 
 - Having experienced the previous vision.
 - Jaheira must be in active party if said vision occurs during Long Rest.
-- If the Dark Urge experiences the vision in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress), this event triggers upon taking a Long Rest
+- If the Dark Urge experiences the vision in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), this event triggers upon taking a Long Rest
 
 **Cancelled by:**
 
@@ -2020,13 +2020,13 @@ Dialogue:
 
 **Requirements:**
 
-- [Orin](https://bg3.wiki/wiki/Orin) is defeated by the party without the Dark Urge present
+- [Orin](../creatures/orin.md) is defeated by the party without the Dark Urge present
 
 **Cancelled by:** None
 
 **Result:**
 
-- During the next long rest [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) wakes the Dark Urge and is furious that his master has failed [Bhaal](https://bg3.wiki/wiki/Bhaal).
+- During the next long rest [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) wakes the Dark Urge and is furious that his master has failed [Bhaal](../creatures/bhaal.md).
 
 ## Technical details
 

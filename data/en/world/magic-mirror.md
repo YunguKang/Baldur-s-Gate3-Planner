@@ -45,12 +45,12 @@ wiki_categories:
 
 `OBJ_GenericImmutableObject`
 
-The **Magic Mirror** is an environmental object in the [Campsite](../locations/campsite.md) which can be used to change the appearance of a [Custom](../character-creation/origins.md) or [Dark Urge](../characters/the-dark-urge-origin.md) player character, or a [hireling](https://bg3.wiki/wiki/Hirelings), but not other [origin characters](../character-creation/origins.md).
+The **Magic Mirror** is an environmental object in the [Campsite](../locations/campsite.md) which can be used to change the appearance of a [Custom](../character-creation/origins.md) or [Dark Urge](../characters/the-dark-urge-origin.md) player character, or a [hireling](../core-rules/hirelings.md), but not other [origin characters](../character-creation/origins.md).
 
 ## Involvement
 
 Interacting with the Magic Mirror brings up the "customize your appearance" section of the character creation interface.
 
-The mirror cannot change a character's race, subrace (if applicable), or body type, nor does it allow reverting the appearance changes caused by certain plot choices. For example, the colour of [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye) cannot be changed by this method, and the physical changes caused by using the [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole) cannot be undone. Hirelings also cannot change their voice.
+The mirror cannot change a character's race, subrace (if applicable), or body type, nor does it allow reverting the appearance changes caused by certain plot choices. For example, the colour of [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md) cannot be changed by this method, and the physical changes caused by using the [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) cannot be undone. Hirelings also cannot change their voice.
 
 Changing a character's appearance using the Magic Mirror updates their portrait icon immediately; this otherwise only occurs during [level-up](../core-rules/experience.md).

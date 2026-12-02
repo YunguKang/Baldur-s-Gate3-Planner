@@ -21,13 +21,13 @@ wiki_categories:
 
 ## Overview
 
-All romances are available to all player characters regardless of race, sex, or whether they are a [Custom](../character-creation/origins.md) or [Origin](https://bg3.wiki/wiki/Origin) character.[1] All origin companions, Halsin, and Minthara can be romanced; Jaheira and Minsc can not. Romance is available in multiplayer, but player characters cannot start a romance with each other.
+All romances are available to all player characters regardless of race, sex, or whether they are a [Custom](../character-creation/origins.md) or [Origin](../character-creation/origins.md) character.[1] All origin companions, Halsin, and Minthara can be romanced; Jaheira and Minsc can not. Romance is available in multiplayer, but player characters cannot start a romance with each other.
 
 Some relationships can find their peak in sexual scenes, while others follow different paths. More significant relationships occur only with [Companions](../characters/companions.md). If a romance progresses sufficiently, kissing animations may become available.[2]
 
 While the player character is in a relationship with one or more companions and is travelling (or has just left camp) they may hear other party members comment or banter on the relationship in some way, if the romanced companion is present. The content of these conversations vary depending on the makeup of the party, the events that have transpired and the companion being romanced. Also, while in camp, conversations with other companions may adjust if the player character is in a relationship, and as it progresses.
 
-As stated earlier above, there are also some sexual encounters the player character can initiate with characters who are not companions. Unlike companions, they have no romance progression, but [engaging in them](https://bg3.wiki/wiki/Mizora#Romance) may impact ongoing companion romances.
+As stated earlier above, there are also some sexual encounters the player character can initiate with characters who are not companions. Unlike companions, they have no romance progression, but [engaging in them](../creatures/mizora.md) may impact ongoing companion romances.
 
 ## Polyarmory
 
@@ -41,7 +41,7 @@ A player character can initiate romance with up to two origin[*verify*] companio
 The following scenes are only available if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as origin character.
 
 - It is possible to snap Minthara's neck after having sex with her in Act One.
-- If [Isobel](https://bg3.wiki/wiki/Isobel_Thorm) is not killed, [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) eventually tries to force the player character to kill the companion closest to them, usually their love interest.[10] If that companion is not woken up, they will be dead in the morning, presumably killed in a manner not unlike that of [Alfira](../creatures/alfira.md) or [Quil Grootslang](https://bg3.wiki/wiki/Quil_Grootslang).
+- If [Isobel](../creatures/isobel.md) is not killed, [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) eventually tries to force the player character to kill the companion closest to them, usually their love interest.[10] If that companion is not woken up, they will be dead in the morning, presumably killed in a manner not unlike that of [Alfira](../creatures/alfira.md) or [Quil Grootslang](../creatures/quil-grootslang.md).
 
 ## Achievements
 
@@ -54,7 +54,7 @@ The following scenes are only available if the [Dark Urge](../characters/the-dar
 1. ↑ Some origin player characters have unique dialogue options during romance.
 2. ↑ During actual kissing animations, worn headgear is not displayed.
 3. ↑ After dealing with the Goblin-Druid Grove conflict in Act One, if the player character does not spend the night with Lae'zel she says she may do so with another: Astarion, Gale, Shadowheart or Wyll (provided they are recruited), though she speaks of such an event only on the next morning, and her possible partner does not at all.
-4. ↑ Haarlep is under the employ of [Raphael](https://bg3.wiki/wiki/Raphael). Both are in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) during Act Three. Having sex with Haarlep has consequences beyond those present in most other romances.
+4. ↑ Haarlep is under the employ of [Raphael](https://bg3.wiki/wiki/Raphael). Both are in the [House of Hope](../locations/house-of-hope.md) during Act Three. Having sex with Haarlep has consequences beyond those present in most other romances.
 5. ↑ Player characters can engage in a one-night stand with Mizora during Act Three, but only if Wyll is in the party.
 6. ↑ Naoise is a courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), a brothel just outside Baldur's Gate. She is on the third floor in her room, Nymph's Grotto.
 7. ↑ 7.0 7.1 Nym and Sorn Orlith are twins and courtesans working at Sharess' Caress. The player character can pay for their services, or earn them as a reward in the quest [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion).
