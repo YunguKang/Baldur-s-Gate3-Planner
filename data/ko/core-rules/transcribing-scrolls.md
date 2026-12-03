@@ -104,7 +104,7 @@ wiki_categories:
 - [주문 반격 두루마리](https://bg3.wiki/wiki/Scroll_of_Counterspell)
 - [마법 무효화 두루마리](https://bg3.wiki/wiki/Scroll_of_Dispel_Magic)
 - [패밀리어 찾기 두루마리](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)
-- [화염 방패: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)
+- [화염 방패 두루마리: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)
 - [도약 두루마리](https://bg3.wiki/wiki/Scroll_of_Jump)
 - [성큼걸음 두루마리](https://bg3.wiki/wiki/Scroll_of_Longstrider)
 - [오틸루크의 탄력 구체 두루마리](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Resilient_Sphere)

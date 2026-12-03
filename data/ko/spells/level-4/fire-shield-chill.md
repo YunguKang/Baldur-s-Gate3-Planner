@@ -72,7 +72,7 @@ UID
 
 그 밖의 습득 방법:
 
-- [위저드](https://bg3.wiki/wiki/Wizard)가 주문책에 [필사](https://bg3.wiki/wiki/Transcribing_scrolls)할 수 있는 두루마리는 없다. [화염 방패: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)는 서드파티 도구 없이는 얻을 수 없다.
+- [위저드](https://bg3.wiki/wiki/Wizard)가 주문책에 [필사](https://bg3.wiki/wiki/Transcribing_scrolls)할 수 있는 두루마리는 없다. [화염 방패 두루마리: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)는 서드파티 도구 없이는 얻을 수 없다.
 
 ## 비고
 
