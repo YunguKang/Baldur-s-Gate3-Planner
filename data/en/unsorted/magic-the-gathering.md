@@ -15,4 +15,4 @@ wiki_categories:
 
 ## Overview
 
-Several characters from [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) have appeared on cards for *Magic: The Gathering*. This page lists these *Magic: The Gathering* cards which mostly feature characters from the game.
+Several characters from [Baldur's Gate 3](../meta/baldurs-gate-3.md) have appeared on cards for *Magic: The Gathering*. This page lists these *Magic: The Gathering* cards which mostly feature characters from the game.

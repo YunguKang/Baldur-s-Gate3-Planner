@@ -53,7 +53,7 @@ In particular, the changes are:
 
 Several items have had their rarities changed for Honour mode. These are:
 
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves): Rarity: Rare / Very rareHHonour
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md): Rarity: Rare / Very rareHHonour
 - [Caustic Band](../equipment/rings/caustic-band.md): Rarity: Uncommon / Very rareHHonour
 - [Returning Pike](../equipment/weapons/returning-pike.md): Rarity: Uncommon / RareHHonour
 - [Ring of Flinging](../equipment/rings/ring-of-flinging.md): Rarity: Uncommon / RareHHonour
@@ -115,6 +115,6 @@ The following are changes that apply to all difficulties and modes.
 
 ### Minor changes
 
-- [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell) now requires an action to use and no longer counts as a "dash" for the purposes of activating items like [Boots of Arcane Bolstering](../equipment/footwear/boots-of-arcane-bolstering.md). Previously, it functioned as a completely free way of activating on-dash items.
-- [Eternal Carafe of Wine (Or Sometimes Acid)](https://bg3.wiki/wiki/Eternal_Carafe_of_Wine_(Or_Sometimes_Acid)) now costs a [Bonus Action](../core-rules/resources.md) to use. Previously, it was a completely free source of [Alcohol](../conditions/alcohol-condition.md) (or sometimes [Acid](../conditions/acid-condition.md)).
+- [Summon Golem Bell](../items/other/summon-golem-bell.md) now requires an action to use and no longer counts as a "dash" for the purposes of activating items like [Boots of Arcane Bolstering](../equipment/footwear/boots-of-arcane-bolstering.md). Previously, it functioned as a completely free way of activating on-dash items.
+- [Eternal Carafe of Wine (Or Sometimes Acid)](../items/consumables/eternal-carafe-of-wine-or-sometimes-acid.md) now costs a [Bonus Action](../core-rules/resources.md) to use. Previously, it was a completely free source of [Alcohol](../conditions/alcohol-condition.md) (or sometimes [Acid](../conditions/acid-condition.md)).
 - [Knowledge of the Ages: Wisdom](../features/actions/knowledge-of-the-ages.md) now gives [proficiency](../core-rules/proficiency.md) in [Animal Handling](../core-rules/skills/animal-handling.md), [Insight](../core-rules/skills/insight.md), [Perception](../core-rules/skills/perception.md), [Medicine](../core-rules/skills/medicine.md), and [Survival](../core-rules/skills/survival.md). It used to give proficiency in [Animal Handling](../core-rules/skills/animal-handling.md), [History](../core-rules/skills/history.md), [Investigation](../core-rules/skills/investigation.md), [Nature](../core-rules/skills/nature.md), and [Religion](../core-rules/skills/religion.md).

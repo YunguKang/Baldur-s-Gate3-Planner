@@ -33,7 +33,7 @@ August 3, 2023
 
 [YouTube playlist](https://www.youtube.com/playlist?list=PLi1CK-rsvz1Nfz83RMBp_9YaIgBWd0l9x)
 
-**Baldur's Gate 3 - Original Soundtrack** is a music album collecting the tracks heard in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. It is obtainable in digital form by purchasing the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade) for the game and in physical form by purchasing the Deluxe Edition. It is also available for separate purchase on a number of digital music platforms. The album was also released on vinyl in summer 2024.[1]
+**Baldur's Gate 3 - Original Soundtrack** is a music album collecting the tracks heard in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. It is obtainable in digital form by purchasing the [Digital Deluxe Upgrade](../meta/digital-deluxe-upgrade.md) for the game and in physical form by purchasing the Deluxe Edition. It is also available for separate purchase on a number of digital music platforms. The album was also released on vinyl in summer 2024.[1]
 
 ## Tracks
 

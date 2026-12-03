@@ -38,6 +38,16 @@ TITLE_OVERRIDES = {
     "Items": "items",
     "Equipment": "equipment",
     **{c: "classes" for c in CLASSES},
+    # uncategorised pages
+    "Crime": "core-rules",
+    "Time-sensitive_activities": "quests",
+    "Dread_Hollow": "locations",
+    "Ebonlake_Grotto": "locations",
+    "Upper_City_Gate_Checkpoint": "locations",
+    "Credits": "meta",
+    "Community_Creator_Corner": "meta",
+    "Options": "meta",
+    "Patch_5_Undocumented_Changes": "meta",
 }
 
 # (section, list of category regexes) — first rule with any matching category wins.
@@ -103,6 +113,23 @@ RULES: list[tuple[str, list[str]]] = [
     ("disambiguation", [r"^Disambiguation pages$"]),
     ("world", [r"^Environmental objects$", r"^Containers$", r"^Dialogue$",
                r"^Party interactions$", r"^Approval system$", r"^Camp Events"]),
+    # Leftovers. Checked last, so pages already sorted above never move.
+    ("characters/subpages", [r"^(Approval|Disapproval|Romance|Location Remarks|Cinematics) subpages$"]),
+    ("characters", [r"^Mentioned characters$", r"^Authors$"]),
+    ("spells/areas", [r"^Summoned areas$", r"^Areas$"]),
+    ("features/honour-mode", [r"^Honour mode$"]),
+    ("features/tables", [r"^Wild Shape tables$", r"^Attribute tables$"]),
+    ("features/other", [r"^Feature pages with unknown type$"]),
+    ("spells/technical", [r"^Spell flags$"]),
+    ("items/dyes", [r"^Dyes$"]),
+    ("items/tables", [r"[Dd]rop tables$", r"^Vendor tables$", r"^Subtables$", r"supply tables$",
+                      r"^Valuables tables$", r"^Ingame Item Categories$"]),
+    ("equipment/other", [r"^Musical Instruments$"]),
+    ("items/other", [r"^(Rare|Uncommon|Very rare|Legendary) items$", r"^Misc items$",
+                     r"^Item pages with galleries$"]),
+    ("locations", [r"^Combat subpages$"]),
+    ("lore", [r"^Nonexistence$", r"^Easter Eggs$", r"^Divinity references$"]),
+    ("meta", [r"^Subpages$"]),
 ]
 
 _COMPILED = [(sec, [re.compile(p) for p in pats]) for sec, pats in RULES]

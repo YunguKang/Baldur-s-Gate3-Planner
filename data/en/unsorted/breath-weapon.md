@@ -42,4 +42,4 @@ Outside of the differences listed in the table, all breath weapons are the same:
 
 ## Notes
 
-- Although similar in name, visuals, and mechanics, [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath) is noticably *not* a dragonborn breath weapon, but a [Circle of Stars](https://bg3.wiki/wiki/Circle_of_Stars) subclass feature.
+- Although similar in name, visuals, and mechanics, [Dazzling Breath](../features/actions/dazzling-breath.md) is noticably *not* a dragonborn breath weapon, but a [Circle of Stars](https://bg3.wiki/wiki/Circle_of_Stars) subclass feature.
