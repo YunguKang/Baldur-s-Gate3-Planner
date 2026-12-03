@@ -12,9 +12,9 @@ wiki_categories: []
 
 # List of features that work in Slayer Form
 
-> This page is about the features that do or do not work in Slayer Form. For details on the stats and abilities of the Slayer, see [Slayer](https://bg3.wiki/wiki/Slayer).
+> This page is about the features that do or do not work in Slayer Form. For details on the stats and abilities of the Slayer, see [Slayer](../creatures/slayer.md).
 
-Most equipment, many feats, and some class passives do not work while transformed into the [Slayer](https://bg3.wiki/wiki/Slayer). This list clarifies what works and what does not work.
+Most equipment, many feats, and some class passives do not work while transformed into the [Slayer](../creatures/slayer.md). This list clarifies what works and what does not work.
 
 ## General Information
 
@@ -27,38 +27,38 @@ Most equipment, many feats, and some class passives do not work while transforme
 
 ### Class Features
 
-- [Defence](https://bg3.wiki/wiki/Defence) [Fighting Style](https://bg3.wiki/wiki/Fighting_Style) (if you were wearing armour before transforming).
-- [Barbarians's](https://bg3.wiki/wiki/Barbarian) [Rage](https://bg3.wiki/wiki/Rage) (must be activated before transforming).
-  - [Berserker's](https://bg3.wiki/wiki/Berserker) [Frenzy](https://bg3.wiki/wiki/Frenzy) (must be activated before transforming).
-  - [Wildheart's](https://bg3.wiki/wiki/Wildheart) [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart) (must be activated before transforming).
-- [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) [Druid's](https://bg3.wiki/wiki/Druid), [Wildheart](https://bg3.wiki/wiki/Wildheart) [Barbarian's](https://bg3.wiki/wiki/Barbarian), and [Ranger's](https://bg3.wiki/wiki/Ranger) [Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain) and [Land's Stride: Plants](https://bg3.wiki/wiki/Land%27s_Stride:_Plants)
-- [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) [Druid's](https://bg3.wiki/wiki/Druid) and [Wildheart](https://bg3.wiki/wiki/Wildheart) [Barbarian's](https://bg3.wiki/wiki/Barbarian) [Land's Stride: Advantage](https://bg3.wiki/wiki/Land%27s_Stride:_Advantage).
-- [Death Domain](https://bg3.wiki/wiki/Death_Domain) [Cleric's](https://bg3.wiki/wiki/Cleric) [Channel Divinity: Touch of Death](https://bg3.wiki/wiki/Channel_Divinity:_Touch_of_Death)
-- [Fighter's](https://bg3.wiki/wiki/Fighter) [Action Surge](https://bg3.wiki/wiki/Action_Surge) (must be activated before transforming).
-- [Ranger's](https://bg3.wiki/wiki/Ranger) [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold), [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire), and [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison)
-- [The Fiend](https://bg3.wiki/wiki/The_Fiend) [Warlock's](https://bg3.wiki/wiki/Warlock) [Dark One's Blessing](https://bg3.wiki/wiki/Dark_One%27s_Blessing)
-- [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One) [Warlock's](https://bg3.wiki/wiki/Warlock) [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder)
-- [Thief's](https://bg3.wiki/wiki/Thief) [Fast Hands](https://bg3.wiki/wiki/Fast_Hands)
-- [Thief's](https://bg3.wiki/wiki/Thief) [Second-Story Work: Falling](https://bg3.wiki/wiki/Second-Story_Work:_Falling)
-- [War Domain](https://bg3.wiki/wiki/War_Domain) [Cleric's](https://bg3.wiki/wiki/Cleric) [War Priest](https://bg3.wiki/wiki/War_Priest)
+- [Defence](../features/passive/defence.md) [Fighting Style](../features/other/fighting-style.md) (if you were wearing armour before transforming).
+- [Barbarians's](../classes/barbarian.md) [Rage](../features/actions/rage.md) (must be activated before transforming).
+  - [Berserker's](../classes/subclasses/berserker.md) [Frenzy](../features/actions/frenzy.md) (must be activated before transforming).
+  - [Wildheart's](../classes/subclasses/wildheart.md) [Rage: Bear Heart](../features/actions/rage-bear-heart.md) (must be activated before transforming).
+- [Circle of the Land](../classes/subclasses/circle-of-the-land.md) [Druid's](../classes/druid.md), [Wildheart](../classes/subclasses/wildheart.md) [Barbarian's](../classes/barbarian.md), and [Ranger's](../classes/ranger.md) [Land's Stride: Difficult Terrain](../features/passive/lands-stride-difficult-terrain.md) and [Land's Stride: Plants](../features/passive/lands-stride-plants.md)
+- [Circle of the Land](../classes/subclasses/circle-of-the-land.md) [Druid's](../classes/druid.md) and [Wildheart](../classes/subclasses/wildheart.md) [Barbarian's](../classes/barbarian.md) [Land's Stride: Advantage](../features/passive/lands-stride-advantage.md).
+- [Death Domain](../classes/subclasses/death-domain.md) [Cleric's](../classes/cleric.md) [Channel Divinity: Touch of Death](../features/passive/channel-divinity-touch-of-death.md)
+- [Fighter's](../classes/fighter.md) [Action Surge](../features/actions/action-surge.md) (must be activated before transforming).
+- [Ranger's](../classes/ranger.md) [Wasteland Wanderer: Cold](../features/passive/wasteland-wanderer-cold.md), [Wasteland Wanderer: Fire](../features/passive/wasteland-wanderer-fire.md), and [Wasteland Wanderer: Poison](../features/passive/wasteland-wanderer-poison.md)
+- [The Fiend](../classes/subclasses/the-fiend.md) [Warlock's](../classes/warlock.md) [Dark One's Blessing](../features/passive/dark-ones-blessing.md)
+- [The Great Old One](../classes/subclasses/the-great-old-one.md) [Warlock's](../classes/warlock.md) [Mortal Reminder](../features/passive/mortal-reminder.md)
+- [Thief's](../classes/subclasses/thief.md) [Fast Hands](../features/passive/fast-hands.md)
+- [Thief's](../classes/subclasses/thief.md) [Second-Story Work: Falling](../features/passive/second-story-work-falling.md)
+- [War Domain](../classes/subclasses/war-domain.md) [Cleric's](../classes/cleric.md) [War Priest](../features/passive/war-priest.md)
 
 ### Equipment
 
-- [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring)
+- [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md)
 
 ### Feats
 
-- [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler)
+- [Tavern Brawler](../features/passive/tavern-brawler.md)
 
 ### Illithid Abilities
 
-- [Ability Drain](https://bg3.wiki/wiki/Ability_Drain)
-- [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak)
+- [Ability Drain](../features/illithid-powers/ability-drain.md)
+- [Cull the Weak](../features/illithid-powers/cull-the-weak.md)
 
 ### Permanent bonuses
 
-- Permanent stat bonuses such as those provided by [Hag hair](https://bg3.wiki/wiki/Hag_hair), [Potion of Everlasting Vigour](https://bg3.wiki/wiki/Potion_of_Everlasting_Vigour), or [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
-- Permanent conditions (e.g. [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)) from [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye)).
+- Permanent stat bonuses such as those provided by [Hag hair](https://bg3.wiki/wiki/Hag_hair), [Potion of Everlasting Vigour](../items/consumables/potion-of-everlasting-vigour.md), or [Mirror of Loss](../meta/mirror-of-loss.md).
+- Permanent conditions (e.g. [See Invisibility](../conditions/see-invisibility-condition.md) from [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md)).
 
 ### Potions and Elixirs
 
@@ -66,38 +66,38 @@ Most equipment, many feats, and some class passives do not work while transforme
 
 ### Races
 
-- Most [racial passives](https://bg3.wiki/wiki/Races) (e.g. Dwarves' [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience)).
+- Most [racial passives](../races/races.md) (e.g. Dwarves' [Dwarven Resilience](../features/passive/dwarven-resilience.md)).
 
 ### Temporary bonuses
 
-- [Dark Lady's Awareness](https://bg3.wiki/wiki/Dark_Lady%27s_Awareness), [Dark Lady's Erudition](https://bg3.wiki/wiki/Dark_Lady%27s_Erudition), and [Dark Lady's Grace](https://bg3.wiki/wiki/Dark_Lady%27s_Grace)
+- [Dark Lady's Awareness](../conditions/dark-ladys-awareness.md), [Dark Lady's Erudition](../conditions/dark-ladys-erudition.md), and [Dark Lady's Grace](../conditions/dark-ladys-grace.md)
 
 ## What partially works in Slayer Form
 
 ### Class Features
 
-- [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores)'s [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) (The temporary hp persists but the additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage does not work).
+- [Circle of the Spores](../classes/subclasses/circle-of-the-spores.md)'s [Symbiotic Entity](../features/actions/symbiotic-entity.md) (The temporary hp persists but the additional [Necrotic](../core-rules/damage-types/necrotic.md) damage does not work).
 
 ## What does not work in Slayer Form
 
 ### Class Features
 
-- [Barbarian's](https://bg3.wiki/wiki/Barbarian) [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))
-- [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) [Sorcerer's](https://bg3.wiki/wiki/Sorcerer) [Draconic Resilience](https://bg3.wiki/wiki/Draconic_Resilience)
-- [Monk's](https://bg3.wiki/wiki/Monk) [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))
-- [Monk's](https://bg3.wiki/wiki/Monk) [Ki-Empowered Strikes](https://bg3.wiki/wiki/Ki-Empowered_Strikes)
-  - [Way of the Open Hand's](https://bg3.wiki/wiki/Way_of_the_Open_Hand) [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body), [Manifestation of Mind](https://bg3.wiki/wiki/Manifestation_of_Mind), and [Manifestation of Soul](https://bg3.wiki/wiki/Manifestation_of_Soul).
+- [Barbarian's](../classes/barbarian.md) [Unarmoured Defence](../features/passive/unarmoured-defence-barbarian.md)
+- [Draconic Bloodline](../classes/subclasses/draconic-bloodline.md) [Sorcerer's](../classes/sorcerer.md) [Draconic Resilience](../features/passive/draconic-resilience.md)
+- [Monk's](../classes/monk.md) [Unarmoured Defence](../features/passive/unarmoured-defence-monk.md)
+- [Monk's](../classes/monk.md) [Ki-Empowered Strikes](../features/passive/ki-empowered-strikes.md)
+  - [Way of the Open Hand's](../classes/subclasses/way-of-the-open-hand.md) [Manifestation of Body](../features/passive/manifestation-of-body.md), [Manifestation of Mind](../features/passive/manifestation-of-mind.md), and [Manifestation of Soul](../features/passive/manifestation-of-soul.md).
 
 ### Equipment
 
 - Almost all equipment in the game.
-  - Armour that works in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) such as [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking)
-  - [Mutilated Carapace](https://bg3.wiki/wiki/Mutilated_Carapace)
+  - Armour that works in [Wild Shape](../features/actions/wild-shape.md) such as [Armour of Moonbasking](../equipment/armour/armour-of-moonbasking.md)
+  - [Mutilated Carapace](../equipment/armour/mutilated-carapace.md)
 
 ### Illithid Abilities
 
-- [Charm](https://bg3.wiki/wiki/Charm)
+- [Charm](../features/passive/charm.md)
 
 ### Races
 
-- Racial passives that reduce movement speed (i.e. [Shortened Stride](https://bg3.wiki/wiki/Shortened_Stride)).
+- Racial passives that reduce movement speed (i.e. [Shortened Stride](../features/passive/shortened-stride.md)).

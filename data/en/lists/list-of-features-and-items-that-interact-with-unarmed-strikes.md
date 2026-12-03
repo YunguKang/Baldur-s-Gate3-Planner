@@ -24,7 +24,7 @@ This is a comprehensive list of all sources of effects that directly affect and 
 
 ## General effects
 
-> For a comprehensive list of effects that influence melee attack rolls, see [List of features and items that affect melee attack rolls](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_melee_attack_rolls) and [List of features and items that affect attack rolls](list-of-features-and-items-that-affect-attack-rolls.md).
+> For a comprehensive list of effects that influence melee attack rolls, see [List of features and items that affect melee attack rolls](list-of-features-and-items-that-affect-melee-attack-rolls.md) and [List of features and items that affect attack rolls](list-of-features-and-items-that-affect-attack-rolls.md).
 
 Any modifiers to melee [attack rolls](../core-rules/dice-rolls.md) and [damage rolls](../core-rules/damage.md), or all attack and damage rolls if specified for the source, will also affect unarmed strikes. The exceptions to this are:
 
@@ -51,10 +51,10 @@ Any modifiers to melee [attack rolls](../core-rules/dice-rolls.md) and [damage r
 - [Fangs of the Fire Snake](../features/actions/fangs-of-the-fire-snake.md) - Make an unarmed strike that does an additional 1d10 [Fire](../core-rules/damage-types/fire.md) damage with an extended 6 m (20 ft) range. Subsequent unarmed attacks during that turn deal additional 1d4 [Fire](../core-rules/damage-types/fire.md) damage
 - [Flurry of Blows](../features/actions/flurry-of-blows.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md)
 
-- [Flurry of Blows: Push](../features/actions/flurry-of-blows-push.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and possibly push the target 5 m / 17 ft away [Flurry of Blows: Stagger](../features/actions/flurry-of-blows-stagger.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and [Stagger](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) the target for 1 turn [Flurry of Blows: Topple](../features/actions/flurry-of-blows-topple.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and possibly knock the target [Prone](../conditions/prone.md) for 1 turn
+- [Flurry of Blows: Push](../features/actions/flurry-of-blows-push.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and possibly push the target 5 m / 17 ft away [Flurry of Blows: Stagger](../features/actions/flurry-of-blows-stagger.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and [Stagger](../conditions/open-hand-technique-staggered.md) the target for 1 turn [Flurry of Blows: Topple](../features/actions/flurry-of-blows-topple.md) - Make two rapid unarmed strikes with a [Bonus Action](../core-rules/resources.md) and possibly knock the target [Prone](../conditions/prone.md) for 1 turn
 
 - [Ki-Empowered Strikes](../features/passive/ki-empowered-strikes.md) - Unarmed strikes count as magical damage for the purpose of overcoming [resistances](../core-rules/resistances.md)
-- [Shadow Strike: Unarmed](../features/actions/shadow-strike-unarmed.md) - While [Invisible](../conditions/invisible.md) or [Sneaking](https://bg3.wiki/wiki/Sneaking), teleport to a target up to 18 m / 60 ft away, landing an unarmed strike that deals additional 3d8 [Psychic](../core-rules/damage-types/psychic.md) damage
+- [Shadow Strike: Unarmed](../features/actions/shadow-strike-unarmed.md) - While [Invisible](../conditions/invisible.md) or [Sneaking](../conditions/sneaking.md), teleport to a target up to 18 m / 60 ft away, landing an unarmed strike that deals additional 3d8 [Psychic](../core-rules/damage-types/psychic.md) damage
 - [Stunning Strike (Unarmed)](../features/actions/stunning-strike-unarmed.md) - Make an unarmed strike and possibly [Stun](../conditions/stunned.md) the target for 1 turn
 - [Tavern Brawler](../features/passive/tavern-brawler.md) - Apply the Strength [modifier](../core-rules/abilities.md) to unarmed [attack rolls](../core-rules/dice-rolls.md) and damage an additional time
 
@@ -70,28 +70,28 @@ Any modifiers to melee [attack rolls](../core-rules/dice-rolls.md) and [damage r
 - [Boots of Uninhibited Kushigo](../equipment/footwear/boots-of-uninhibited-kushigo.md) - Deal additional damage equal to your [Wisdom](../core-rules/abilities/wisdom.md) [modifier](../core-rules/abilities.md) with unarmed strikes
 - [Callous Glow Ring](../equipment/rings/callous-glow-ring.md) - Deal additional 2 [Radiant](../core-rules/damage-types/radiant.md) damage against illuminated targets
 - [Corellon's Grace](../equipment/weapons/corellons-grace.md) - Deal additional 1 damage with unarmed strikes, and gain a +1 bonus to unarmed [attack rolls](../core-rules/dice-rolls.md)
-- [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant) - Deal additional 1d4 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes
-- [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle) - Deal additional 1d4 [Fire](../core-rules/damage-types/fire.md) damage with unarmed strikes
-- [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing) - Deal additional 2 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage with unarmed strikes, and gain a +1 bonus to unarmed [attack rolls](../core-rules/dice-rolls.md)
+- [Gauntlet of the Tyrant](../equipment/handwear/gauntlet-of-the-tyrant.md) - Deal additional 1d4 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes
+- [Gloves of Cinder and Sizzle](../equipment/handwear/gloves-of-cinder-and-sizzle.md) - Deal additional 1d4 [Fire](../core-rules/damage-types/fire.md) damage with unarmed strikes
+- [Gloves of Crushing](../equipment/handwear/gloves-of-crushing.md) - Deal additional 2 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage with unarmed strikes, and gain a +1 bonus to unarmed [attack rolls](../core-rules/dice-rolls.md)
 - [Horns of the Berserker](../equipment/headwear/horns-of-the-berserker.md) - While not at full health, deal additional 2 [Necrotic](../core-rules/damage-types/necrotic.md) damage[2] with your unarmed strikes
 - [Scabby Pugilist Circlet](../equipment/headwear/scabby-pugilist-circlet.md) - When surrounded by 2+ foes, deal additional 2 damage with unarmed strikes
-- [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves) - Deal additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage with unarmed strikes
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves) - Deal additional 1d4 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes
+- [Seraphic Pugilist Gloves](../equipment/handwear/seraphic-pugilist-gloves.md) - Deal additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage with unarmed strikes
+- [Servitor of the Black Hand Gloves](../equipment/handwear/servitor-of-the-black-hand-gloves.md) - Deal additional 1d4 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes
 - [Shadow-Cloaked Ring](../equipment/rings/shadow-cloaked-ring.md) - Against [obscured](../core-rules/obscurity.md) targets or creatures made of shadow, deal additional 1d4 damage with unarmed strikes
-- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves) - Deal additional 1d4 [Cold](../core-rules/damage-types/cold.md) damage with unarmed strikes
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) - Deal additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage with unarmed strikes
+- [Snow-Dusted Monastery Gloves](../equipment/handwear/snow-dusted-monastery-gloves.md) - Deal additional 1d4 [Cold](../core-rules/damage-types/cold.md) damage with unarmed strikes
+- [Thunderpalm Strikers](../equipment/handwear/thunderpalm-strikers.md) - Deal additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage with unarmed strikes
 
 ### Bonus damage and interaction
 
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) - Deal additional 1d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage with unarmed strikes. On an unarmed hit, the target must succeed [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [save](../core-rules/saving-throws.md) or suffer [Bleeding](../conditions/bleeding.md) for 2 turns
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) - Deal additional 1d10 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes. On an unarmed hit, once per turn, regain 10 [Hit Points](../core-rules/hit-points.md). Alternatively, you may choose to exchange the healing reaction for a +5 bonus to your next [attack roll](../core-rules/dice-rolls.md) or [saving throw](../core-rules/saving-throws.md), until the end of your next turn
+- [Flawed Helldusk Gloves](../equipment/handwear/flawed-helldusk-gloves.md) - Deal additional 1d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage with unarmed strikes. On an unarmed hit, the target must succeed [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [save](../core-rules/saving-throws.md) or suffer [Bleeding](../conditions/bleeding.md) for 2 turns
+- [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md) - Deal additional 1d10 [Force](../core-rules/damage-types/force.md) damage with unarmed strikes. On an unarmed hit, once per turn, regain 10 [Hit Points](../core-rules/hit-points.md). Alternatively, you may choose to exchange the healing reaction for a +5 bonus to your next [attack roll](../core-rules/dice-rolls.md) or [saving throw](../core-rules/saving-throws.md), until the end of your next turn
 - [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md) - Deal additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage with unarmed strikes. On an unarmed hit, the target must succeed [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [save](https://bg3.wiki/wiki/Saves) or suffer [Bleeding](../conditions/bleeding.md) for 2 turns
 
 ### Bonus interaction
 
 - [Armour of Uninhibited Kushigo](../equipment/armour/armour-of-uninhibited-kushigo.md) - While your [Patient Defence](../conditions/patient-defence-condition.md) is active, you can expend your [Reaction](../core-rules/resources.md) to make an unarmed strike against an attacker that missed
 - [Hat of Uninhibited Kushigo](../equipment/headwear/hat-of-uninhibited-kushigo.md) - After dealing damage with an unarmed attack, gain a +1 bonus to [spell save DC](../core-rules/dice-rolls.md) until the end of your turn
-- [The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands) - Gain 2 [Lightning Charges](../conditions/lightning-charges.md) on each unarmed strike. Gain [advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/dice-rolls.md) against metallic creatures and armor while imbued with [Lightning Charges](../conditions/lightning-charges.md)
+- [The Sparkle Hands](../equipment/handwear/the-sparkle-hands.md) - Gain 2 [Lightning Charges](../conditions/lightning-charges.md) on each unarmed strike. Gain [advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/dice-rolls.md) against metallic creatures and armor while imbued with [Lightning Charges](../conditions/lightning-charges.md)
 - [Vest of Soul Rejuvenation](../equipment/armour/vest-of-soul-rejuvenation.md) - You can expend your [Reaction](../core-rules/resources.md) to make an unarmed strike against an attacker that missed
 
 ## Notes and references

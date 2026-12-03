@@ -21,7 +21,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
 - It is neither possible to cast spells while in Wild Shape nor take any action outside of those available while in Wild Shape. Such actions are only mentioned in this list if their effects persist after transforming.
 - Equipped items are merged into the beast form and most of them do not have any effect until reverting back. If any equipment is not listed here then it probably does not work in Wild Shape.
 - As a general rule, Wild Shape replaces a character's Strength, Dexterity, and Constitution with those of the creature. This list notes the exceptions when permanent bonuses or feats actually change those ability scores while in Wild Shape.
-- Due to the way they are coded, many reactions do not trigger in Wild Shape. However, using [Disguise Self](../spells/level-1/disguise-self.md) or [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) before transforming can cause some of these reactions to work.
+- Due to the way they are coded, many reactions do not trigger in Wild Shape. However, using [Disguise Self](../spells/level-1/disguise-self.md) or [Disguise Kit](../items/consumables/disguise-kit.md) before transforming can cause some of these reactions to work.
 - This list is NOT meant to imply that all these features *should* work with Wild Shape - many of them are not supposed to work due to the rules of 5th Edition D&D.
 - This list is far from complete. Please add any missing information noticed.
 
@@ -123,8 +123,8 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
 - [Boots of Striding](../equipment/footwear/boots-of-striding.md) - the +1 Athletics bonus works and the [Prone](../conditions/prone.md) immunity persists through Wild Shape; somehow the [Prone](../conditions/prone.md) immunity continues even if concentration is broken and only ends once the Wild Shape does
 - [Corvid Token](../equipment/amulets/corvid-token.md)
 - [Diadem of Arcane Synergy](../equipment/headwear/diadem-of-arcane-synergy.md) - must be applied before transforming
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton) - must be used before transforming
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves) - must be used before transforming
+- [Gloves of the Automaton](../equipment/handwear/gloves-of-the-automaton.md) - must be used before transforming
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md) - must be used before transforming
 - [Ring of Arcane Synergy](../equipment/rings/ring-of-arcane-synergy.md) - must be applied before transforming
 - [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md)
 - [True Love's Caress](../equipment/rings/true-loves-caress.md) - must be used before transforming, works in both directions
@@ -171,7 +171,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
   - [Superior Darkvision](../features/passive/superior-darkvision.md)
 - Movement speed:
   - Fleet of Foot (Wood elf/Wood half-elf)
-  - [Shortened Stride](https://bg3.wiki/wiki/Shortened_Stride)
+  - [Shortened Stride](../features/passive/shortened-stride.md)
 - Innate resistances:
   - [Dwarven Resilience](../features/passive/dwarven-resilience.md)
   - [Hellish Resistance](../features/passive/hellish-resistance.md)
@@ -189,7 +189,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
 
 ### Special Features
 
-- [Astarion's](../creatures/astarion.md) [Happy](https://bg3.wiki/wiki/Happy)
+- [Astarion's](../creatures/astarion.md) [Happy](../conditions/happy.md)
 
 ### Temporary Buffs
 
@@ -205,7 +205,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
   - [College of Lore](../classes/subclasses/college-of-lore.md)
     - [Cutting Words](../features/passive/cutting-words.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Cleric](../classes/cleric.md)
-  - [Divine Strike](../features/actions/divine-strike.md) - only works if using [Disguise Self](../spells/level-1/disguise-self.md) beforehand and then using [Riposte](https://bg3.wiki/wiki/Riposte)
+  - [Divine Strike](../features/actions/divine-strike.md) - only works if using [Disguise Self](../spells/level-1/disguise-self.md) beforehand and then using [Riposte](../features/actions/riposte.md)
   - [Light Domain](../classes/subclasses/light-domain.md)
     - [Improved Warding Flare](../features/passive/improved-warding-flare.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
     - [Warding Flare](../features/passive/warding-flare.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
@@ -214,14 +214,14 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
   - [Tempest Domain](../classes/subclasses/tempest-domain.md)
     - [Wrath of the Storm](../features/passive/wrath-of-the-storm.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
   - [War Domain](../classes/subclasses/war-domain.md)
-    - [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
+    - [War God's Blessing](../features/actions/war-gods-blessing.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
     - [War Priest](../features/passive/war-priest.md) - only works by using the "Attack" button until getting an option to use the War Priest Charge; does NOT work if trying to use the bonus action attack first by selecting the War Priest Charge button
 - [Druid](../classes/druid.md)
   - [Circle of the Spores](../classes/subclasses/circle-of-the-spores.md)
     - [Fungal Infestation](../features/actions/fungal-infestation.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Fighter](../classes/fighter.md)
   - [Battlemaster](https://bg3.wiki/wiki/Battlemaster)
-    - [Riposte](https://bg3.wiki/wiki/Riposte) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
+    - [Riposte](../features/actions/riposte.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Monk](../classes/monk.md)
   - [Way of the Drunken Master](../classes/subclasses/way-of-the-drunken-master.md)
     - [Redirect Attack](../features/passive/redirect-attack.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
@@ -247,7 +247,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
   - [Formless Slaughter](../features/passive/formless-slaughter.md) - works
 - [Shapeshifter Hat](../equipment/headwear/shapeshifter-hat.md) - the +1 Nature bonus disappears in Wild Shape and the extra Wild Shape charge disappears if taking a short rest while in one of the [Myrmidon](../creatures/myrmidon.md) forms; only dismissing the Myrmidon form before the short rest preserves the charge
 - Bugged equipment. Saving and reloading the save while in Wild Shape causes certain equipment auras to reappear as if the character was not transformed. If the character is spoken to by the party leader, which temporarily dismisses the wild shape and then reapplies it after leaving the dialogue scene, the aura is lost until the next save reload. This applies to the following auras:
-  - [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners) - [Demonspirit Aura](https://bg3.wiki/wiki/Demonspirit_Aura)
+  - [Abyss Beckoners](../equipment/handwear/abyss-beckoners.md) - [Demonspirit Aura](../features/passive/demonspirit-aura.md)
   - [Bhaalist Armour](../equipment/armour/bhaalist-armour.md) - [Aura of Murder](../features/passive/aura-of-murder-passive-feature.md)
   - [The Blood of Lathander's](../equipment/weapons/the-blood-of-lathander.md) [Lathander's Light](../features/passive/lathanders-light.md)
 - [Torch](../equipment/weapons/torch.md) - ignites flammable surfaces and clouds on contact; only works if torch is held before transforming)
@@ -266,7 +266,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
   - [Mage Slayer: Attack Caster](../features/passive/mage-slayer-attack-caster.md)
   - [Mage Slayer: Break Concentration](../features/passive/mage-slayer-break-concentration.md) - works
   - [Mage Slayer: Saving Throw Advantage](../features/passive/mage-slayer-saving-throw-advantage.md) - works
-- [Martial Adept](../feats/feats.md) - [Riposte](https://bg3.wiki/wiki/Riposte) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
+- [Martial Adept](../feats/feats.md) - [Riposte](../features/actions/riposte.md) - only works if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Tavern Brawler](../feats/feats.md) - the bonus to unarmed attack and damage rolls works properly; the additional +1 STR or CON does not apply in Wild Shape; requires a Wild Shape with unarmed attacks (i.e. everything except three of the Myrmidons)
 - [War Caster](../feats/feats.md)
   - [War Caster: Concentration](../features/passive/war-caster-concentration.md) - works
@@ -285,8 +285,8 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
 
 ### Miscellaneous
 
-- [Bardic Inspiration (condition)](https://bg3.wiki/wiki/Bardic_Inspiration_(condition)) - [Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) and [Bardic Defence](https://bg3.wiki/wiki/Bardic_Defence) can be used if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
-- [Combat Inspiration (condition)](https://bg3.wiki/wiki/Combat_Inspiration_(condition)) - [Valiant Attack](https://bg3.wiki/wiki/Valiant_Attack), [Valiant Defence](https://bg3.wiki/wiki/Valiant_Defence), and [Valiant Damage](https://bg3.wiki/wiki/Valiant_Damage) (this one only for myrmidons with weapons) can be used if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
+- [Bardic Inspiration (condition)](../conditions/bardic-inspiration-condition.md) - [Bardic Attack](../features/actions/bardic-attack.md) and [Bardic Defence](../features/actions/bardic-defence.md) can be used if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
+- [Combat Inspiration (condition)](../conditions/combat-inspiration-condition.md) - [Valiant Attack](../features/actions/valiant-attack.md), [Valiant Defence](../features/actions/valiant-defence.md), and [Valiant Damage](../features/actions/valiant-damage.md) (this one only for myrmidons with weapons) can be used if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Tenacity](../features/passive/tenacity.md) - only works for [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md) if [Disguise Self](../spells/level-1/disguise-self.md) is used before transforming
 - [Infernal Fury](../conditions/infernal-fury.md) - only works for the Myrmidon forms, and requires either raging beforehand or dropping the Myrmidon's hp to 1/4
 
@@ -338,7 +338,7 @@ Most equipment, many feats, and some class passives do not work while in [Wild S
 
 ### Temporary Buffs
 
-- [Refreshed](https://bg3.wiki/wiki/Refreshed)
+- [Refreshed](../conditions/refreshed.md)
 
 ## References
 

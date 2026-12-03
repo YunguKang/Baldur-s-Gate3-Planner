@@ -32,7 +32,7 @@ A flying illithid ship visited during the prologue, travelling through the Hells
 
 #### Wilderness
 
-The [Wilderness](https://bg3.wiki/wiki/Wilderness) is a heavily forested [region](https://bg3.wiki/wiki/Region) in [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard), encompassing a section of the Risen Road and part of the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar).
+The [Wilderness](../locations/wilderness.md) is a heavily forested [region](../locations/region.md) in [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard), encompassing a section of the Risen Road and part of the [River Chionthar](../locations/river-chionthar.md).
 
 [Ravaged Beach](../locations/ravaged-beach.md)
 
@@ -42,7 +42,7 @@ A beach along the river Chionthar, now strewn with the remains of a crashed Naut
 
 A large ruin near to the grove, with the remnants of what was once a chapel.
 
-[Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)
+[Mountain Pass](../locations/mountain-pass.md)
 
 A trail at the edge of the wilderness, leading off to Rosymorn Monastery.
 
@@ -64,12 +64,12 @@ An abandoned village, now occupied by goblins.
 A sacred grove and home to druids, and temporary refuge for a group of tiefling refugees.
 
 - [Inner Sanctum](../locations/inner-sanctum.md)
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool)
-- [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove)
+- [Sacred Pool](../locations/sacred-pool.md)
+- [Secluded Cove](../locations/secluded-cove.md)
 - [The Hollow](../locations/the-hollow.md)
 - [Underground Passage](../locations/underground-passage.md)
 
-[Forest](https://bg3.wiki/wiki/Forest)
+[Forest](../locations/forest.md)
 
 A patch of woodland west of the grove.
 
@@ -79,15 +79,15 @@ A patch of woodland west of the grove.
 
 An old Selûnite temple in use as a base of operations for the Cult of the Absolute.
 
-- [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple)
+- [Defiled Temple](../locations/defiled-temple.md)
 - [Shattered Sanctum](../locations/shattered-sanctum.md)
-- [Worg Pens](https://bg3.wiki/wiki/Worg_Pens)
+- [Worg Pens](../locations/worg-pens.md)
 
 [The Risen Road](../locations/the-risen-road.md)
 
 A long stretch of road that connects Elturel and Baldur's Gate, running parallel to the river Chionthar.
 
-[Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest)
+[Waukeen's Rest](../locations/waukeens-rest.md)
 
 An inn on the Risen Road, in flames after an assault from the Absolute.
 
@@ -97,7 +97,7 @@ A hidden cavern beneath the inn, the base of operations for the Black Network.
 
 #### Rosymorn Monastery Trail
 
-[Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+[Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
 
 A pilgrimage trail leading between the wilderness, Rosymorn Monastery and the Shadow-Cursed Lands.
 
@@ -109,8 +109,8 @@ A secluded monastery for monks of Lathander.
 
 Rosymorn Monastery's living quarters, transformed into a githyanki base.
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
-- [Secret Chamber](https://bg3.wiki/wiki/Secret_Chamber)
+- [Astral Plane](../locations/astral-plane.md)
+- [Secret Chamber](../locations/secret-chamber.md)
 
 ### Under-world
 
@@ -118,19 +118,19 @@ Rosymorn Monastery's living quarters, transformed into a githyanki base.
 
 The [Underdark](../locations/underdark.md) is a vast system of caverns and tunnels beneath the surface, home to the drow, duergar and deep gnomes.
 
-[Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
+[Arcane Tower](../locations/arcane-tower.md)
 
 An isolated wizard tower protected by Arcane Cannons.
 
-[Ebonlake Grotto](../unsorted/ebonlake-grotto.md)
+[Ebonlake Grotto](../locations/ebonlake-grotto.md)
 
 Home of the myconids, lead by Sovereign Spaw.
 
-[Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
+[Decrepit Village](../locations/decrepit-village.md)
 
 An abandoned village on a beach beside the Ebonlake.
 
-[Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow)
+[Dread Hollow](../locations/dread-hollow.md)
 
 A cavernous hollow growing a large Sussur tree.
 
@@ -142,7 +142,7 @@ A hidden cove, home to followers of BOOOAL
 
 An abandoned outpost which previously housed followers of Selûne.
 
-[Storehouse](https://bg3.wiki/wiki/Storehouse)
+[Storehouse](../locations/storehouse.md)
 
 A lone storehouse with an elevator leading to the surface
 
@@ -151,12 +151,12 @@ A lone storehouse with an elevator leading to the surface
 The legendary Grymforge, built by Sharran worshippers in times past.
 
 - [Adamantine Forge](../locations/adamantine-forge-location.md)
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge)
-- [Ancient Temple](https://bg3.wiki/wiki/Ancient_Temple)
+- [Abandoned Refuge](../locations/abandoned-refuge.md)
+- [Ancient Temple](../locations/ancient-temple.md)
 
 ### Other planes of existence
 
-[Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+[Astral Plane](../locations/astral-plane.md)
 
 A small section of the Astral Sea.
 
@@ -172,7 +172,7 @@ The [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) is a region shrou
 
 A large battlefield spanning half the region, with remnants of a conflict from before the shadow curse.
 
-- [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows)
+- [House in Deep Shadows](../locations/house-in-deep-shadows.md)
 
 [Last Light Inn](../locations/last-light-inn.md)
 
@@ -180,19 +180,19 @@ A sanctuary within the Shadow-Cursed Lands, currently occupied by Harpers and me
 
 - [Last Light Inn - Cellar](../locations/last-light-inn.md)
 
-[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[Reithwin Town](../locations/reithwin-town.md)
 
 A now empty town, previously home to followers of Selûne and the Thorm family.
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- [House of Healing](../locations/house-of-healing.md)
 - [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue)
-- [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild)
+- [Mason's Guild](../locations/masons-guild.md)
 - [Reithwin Graveyard](https://bg3.wiki/wiki/Reithwin_Graveyard)
-- [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse)
-- [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary)
+- [Reithwin Tollhouse](../locations/reithwin-tollhouse.md)
+- [Sharran Sanctuary](../locations/sharran-sanctuary.md)
 - [The Waning Moon](../locations/the-waning-moon.md)
 
-[Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum)
+[Grand Mausoleum](../locations/grand-mausoleum.md)
 
 The Thorm family mausoleum, resting place of Melodia Thorm and entrance to the Gauntlet of Shar.
 
@@ -204,12 +204,12 @@ The seat of the Absolute and base of their operations, located south of Reithwin
 
 - [Mind Flayer Colony](../locations/mind-flayer-colony.md)
 - [Oubliette](../locations/oubliette.md)
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
-- [Moonrise Towers Rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop)
+- [Moonrise Towers Prison](../locations/moonrise-towers-prison.md)
+- [Moonrise Towers Rooftop](../locations/moonrise-towers-rooftop.md)
 
 ### Other planes of existence
 
-[Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+[Shadowfell](../locations/shadowfell.md)
 
 A plane of shadows and domain of Shar.
 
@@ -223,12 +223,12 @@ A plane of shadows and domain of Shar.
 
 The southern-most district of Baldur's Gate, located on the southern shore of the River Chionthar and south of of Wyrm's Crossing.
 
-- [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill)
-- [Gur Camp](https://bg3.wiki/wiki/Gur_Camp)
+- [Abandoned Windmill](../locations/abandoned-windmill.md)
+- [Gur Camp](../locations/gur-camp.md)
 - [Rivington Well](https://bg3.wiki/wiki/Rivington_Well)
 - [Western Beach](../locations/western-beach.md)
 
-[Arfur's Mansion](https://bg3.wiki/wiki/Arfur's_Mansion)
+[Arfur's Mansion](../locations/arfurs-mansion.md)
 
 The home of toymaker Arfur Gregorio
 
@@ -236,7 +236,7 @@ The home of toymaker Arfur Gregorio
 
 An extraplanar circus run by ringmaster Lucretious.
 
-- [Jungle](https://bg3.wiki/wiki/Jungle)
+- [Jungle](../locations/jungle.md)
 
 [Open Hand Temple](../locations/open-hand-temple.md)
 
@@ -245,15 +245,15 @@ A temple dedicated to Ilmater, grieving after the loss of their head priest.
 - [Open Hand Temple Cellar](../locations/open-hand-temple-underground-area.md)
 - [Under Temple Cave Area](../locations/open-hand-temple-underground-area.md)
 
-[Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+[Requisitioned Barn](../locations/requisitioned-barn.md)
 
 A large barn, currently in use as storage for refugee requisitions.
 
-[South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint)
+[South Span Checkpoint](../locations/south-span-checkpoint.md)
 
 An intermediate checkpoint between Rivington and Wyrm's Crossing.
 
-[Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
+[Sword Coast Couriers](../locations/sword-coast-couriers.md)
 
 Rivington's post office, complete with pigeon carriers.
 
@@ -269,15 +269,15 @@ A weapons and armour store, run by Gyldro Angleiron and his clerk Exxvikyap.
 
 A crossing between Rivington and the Lower City of Baldur's Gate.
 
-- [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms)
-- [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse)
+- [Carm's Garms](../locations/carms-garms.md)
+- [Fraygo's Flophouse](../locations/fraygos-flophouse.md)
 - [Stylin' Horst Potion Shop](https://bg3.wiki/wiki/Stylin'_Horst_Potion_Shop)
 
 [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md)
 
 A weapons and armour store owned by Entharl Danthelon, as well as a front to a Harper hideout.
 
-[Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
+[Sharess' Caress](../locations/sharess-caress.md)
 
 A house of pleasure run by Mamzell Amira and Kira.
 
@@ -285,8 +285,8 @@ A house of pleasure run by Mamzell Amira and Kira.
 
 An island-fortress which serves as one of the Flaming Fist's headquarters.
 
-- [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway)
-- [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison)
+- [The Wyrmway](../locations/the-wyrmway.md)
+- [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md)
 
 #### Baldur's Gate
 
@@ -302,86 +302,86 @@ The mercantile hub and southernmost region of the port-side city of Baldur's Gat
 
 Minor stores and stalls:
 
-- [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
+- [Beehive General Goods](../locations/beehive-general-goods.md)
 - [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md)
-- [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique)
-- [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers)
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury)
-- [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
-- [The Glitter Gala](https://bg3.wiki/wiki/The_Glitter_Gala)
+- [Chromatic Scale](../locations/chromatic-scale.md)
+- [Facemaker's Boutique](../locations/facemakers-boutique.md)
+- [Flymm's Cobblers](../locations/flymms-cobblers.md)
+- [Stormshore Armoury](../locations/stormshore-armoury.md)
+- [The Bibliophile](../locations/the-bibliophile.md)
+- [The Glitter Gala](../locations/the-glitter-gala.md)
 - [The Singing Lute](../locations/the-singing-lute.md)
 
 [Lower City](../locations/lower-city.md)
 
 Minor NPC homes:
 
-- [Armbrust's Home](https://bg3.wiki/wiki/Armbrust's_Home)
-- [Barren's Coop](https://bg3.wiki/wiki/Barren's_Coop)
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar)
-- [Lavernica's Home](https://bg3.wiki/wiki/Lavernica's_Home)
-- [Lora's House](https://bg3.wiki/wiki/Lora's_House)
-- [Nortale's Hostel](https://bg3.wiki/wiki/Nortale's_Hostel)
-- [Old Jol's](https://bg3.wiki/wiki/Old_Jol's)
+- [Armbrust's Home](../locations/armbrusts-home.md)
+- [Barren's Coop](../locations/barrens-coop.md)
+- [Golbraith's Cellar](../locations/golbraiths-cellar.md)
+- [Lavernica's Home](../locations/lavernicas-home.md)
+- [Lora's House](../locations/loras-house.md)
+- [Nortale's Hostel](../locations/nortales-hostel.md)
+- [Old Jol's](../locations/old-jols.md)
 
-[Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth)
+[Baldur's Mouth](../locations/baldurs-mouth.md)
 
 A print shop for news broadsheets, run by editor Ettvard
 
-[Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks)
+[Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md)
 
 Barracks for the Flaming Fist and location of Heapside Prison.
 
-[Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park)
+[Bloomridge Park](../locations/bloomridge-park.md)
 
 A large park in the north of the Lower City.
 
-[Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow's_Tombstones)
+[Candulhallow's Tombstones](../locations/candulhallows-tombstones.md)
 
 An unassuming funerary store nestled along a back street.
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal)
+- [Murder Tribunal](../locations/murder-tribunal.md)
 
 [Counting House](../locations/the-counting-house.md)
 
 A banking and storage facility found along the southern coast of the Lower City.
 
-[Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
+[Devil's Fee](../locations/devils-fee.md)
 
 A curio store run by Helsik.
 
-[Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home)
+[Elerrathin's Home](../locations/elerrathins-home.md)
 
 The home of Jaheira and her wards, with a large, lush basement cavern.
 
-[Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+[Elfsong Tavern](../locations/elfsong-tavern.md)
 
 A well-known tavern, popular with adventurers and independent operators.
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout)
+- [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md)
 
-[Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks)
+[Felogyr's Fireworks](../locations/felogyrs-fireworks.md)
 
 A fireworks store in the south-east of the city.
 
-[Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo)
+[Flymm Cargo](../locations/flymm-cargo.md)
 
 A dock-side warehouse and access point to the Lower City Sewers and Iron Throne.
 
 - [Iron Throne](../locations/iron-throne.md)
 
-[Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine)
+[Forge of the Nine](../locations/forge-of-the-nine.md)
 
 An outdoor smithy, possibly run by Dammon.
 
-[Graveyard (Lower City)](https://bg3.wiki/wiki/Graveyard_(Lower_City))
+[Graveyard (Lower City)](../locations/graveyard-lower-city.md)
 
 The Lower City's graveyard, housing several mausoleums and a morgue.
 
-- [Ancient Mausoleum](https://bg3.wiki/wiki/Ancient_Mausoleum)
-- [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum)
-- [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum)
-- [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum)
+- [Ancient Mausoleum](../locations/ancient-mausoleum.md)
+- [Durinbold Mausoleum](../locations/durinbold-mausoleum.md)
+- [Gorion Mausoleum](../locations/gorion-mausoleum.md)
+- [Hhune Mausoleum](../locations/hhune-mausoleum.md)
 
 [House of Grief](../locations/house-of-grief.md)
 
@@ -389,23 +389,23 @@ A healing house run by Sharran cultists, and aboveground facade to their cloiste
 
 - [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md)
 
-[Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate)
+[Lady Jannath's Estate](../locations/lady-jannaths-estate.md)
 
 The home of Lady Jannath and her husband, the artist Oskar Fevras.
 
-[Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass)
+[Lustrous Lass](../locations/lustrous-lass.md)
 
 A cursed ship docked at Greyharbour.
 
-[Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place)
+[Old Garlow's Place](../locations/old-garlows-place.md)
 
 A somewhat rundown house and hideout for a group of hag survivors.
 
-[Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion)
+[Philgrave's Mansion](../locations/philgraves-mansion.md)
 
 A waterside mansion and home of Mystic Carrion.
 
-- [Vonayn's Home](https://bg3.wiki/wiki/Vonayn's_Home)
+- [Vonayn's Home](../locations/vonayns-home.md)
 
 [Steel Watch Foundry](../locations/steel-watch-foundry.md)
 
@@ -426,7 +426,7 @@ A house of worship in the north-eastern part of the city.
 
 Palace of Cazador Szarr and home to his vampire spawn.
 
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon)
+- [Cazador's Dungeon](../locations/cazadors-dungeon.md)
 
 [The Blushing Mermaid](../locations/the-blushing-mermaid.md)
 
@@ -440,30 +440,30 @@ A small festival taking place on the Highberry's home porch, hosted by Cora High
 
 Headquarters of the Society of Brilliance, perched high above the Greyharbour Docks.
 
-[Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House)
+[Water Queen's House](../locations/water-queens-house.md)
 
 An outdoor temple to Bitch Queen Umberlee, overseen by Wavemistress Allandra Grey.
 
 ##### Underground
 
-[Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
+[Lower City Sewers](../locations/lower-city-sewers.md)
 
 A large sewerage network beneath the Lower City.
 
-- [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern)
-- [Guildhall](https://bg3.wiki/wiki/Guildhall)
+- [Abandoned Cistern](../locations/abandoned-cistern.md)
+- [Guildhall](../locations/guildhall.md)
 
-[Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins)
+[Undercity Ruins](../locations/undercity-ruins.md)
 
 The remains of an old city, located in a vast cavern beneath Baldur's Gate.
 
-- [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
+- [Ancient Lair](../locations/ancient-lair.md)
 - [Bhaal Temple](../locations/bhaal-temple.md)
-- [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool)
+- [Morphic Pool](../locations/morphic-pool.md)
 
 ##### Upper City
 
-[Upper City](https://bg3.wiki/wiki/Upper_City)
+[Upper City](../locations/upper-city.md)
 
 A wealthy region in Baldur's Gate, home to its patriar families.
 
@@ -472,7 +472,7 @@ A wealthy region in Baldur's Gate, home to its patriar families.
 
 ### Other planes of existence
 
-[Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+[Astral Plane](../locations/astral-plane.md)
 
 A small section of the Astral Sea.
 

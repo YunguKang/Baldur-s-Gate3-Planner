@@ -162,11 +162,11 @@ This is a list of all [spells](../spells/spells.md) in *Baldur's Gate 3*.
 | [Crusader's Mantle](../spells/level-3/crusaders-mantle.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](../core-rules/damage-types/radiant.md) |
 | [Daylight](../spells/level-3/daylight.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon](../spells/level-3/elemental-weapon.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Acid](../spells/level-3/elemental-weapon-acid.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Cold](../spells/level-3/elemental-weapon-cold.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Fire](../spells/level-3/elemental-weapon-fire.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Lightning](../spells/level-3/elemental-weapon-lightning.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Thunder](../spells/level-3/elemental-weapon-thunder.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Fear](../spells/level-3/fear.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | Self<br> 9 m (30 ft) Cone | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Feign Death](../spells/level-3/feign-death.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
 | [Fireball](../spells/level-3/fireball.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 8d6 [Fire](../core-rules/damage-types/fire.md) |

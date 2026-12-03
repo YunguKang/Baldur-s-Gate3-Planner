@@ -51,7 +51,7 @@ The [Divination School](../classes/subclasses/divination-school.md) is a [Wizard
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Arcane Critical](https://bg3.wiki/wiki/Arcane_Critical) | 1 |  | Bonus Action + Level 1 Spell Slot | 1 turn | Self | - | - |
+| [Arcane Critical](../spells/level-1/arcane-critical.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 1 turn | Self | - | - |
 
 ## List of divination spells available only to NPCs
 

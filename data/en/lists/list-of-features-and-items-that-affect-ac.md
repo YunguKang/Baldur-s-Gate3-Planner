@@ -16,14 +16,14 @@ wiki_categories: []
 
 | Feature | AC bonus | Class (Level) | Notes |
 |---|---|---|---|
-| [Armour of the Swarm](https://bg3.wiki/wiki/Armour_of_the_Swarm) | +2 | Swarmkeeper Ranger (11) | Applies for one turn after using Mighty Teleport. |
+| [Armour of the Swarm](../conditions/armour-of-the-swarm.md) | +2 | Swarmkeeper Ranger (11) | Applies for one turn after using Mighty Teleport. |
 | [Bladesong](../features/actions/bladesong.md) | +2 to +4 | Bladesinger (2) | Applies while Bladesinging. Bonus starts at +2 and increases to +3 at level 5 and +4 at level 9. |
 | [Defence (fighting style)](../features/passive/defence.md) | +1 | Fighter (1), Ranger (2),<br>Paladin (2) | Applies while wearing any armour |
 | [Defensive Flourish](../features/actions/defensive-flourish-melee.md) | +4 | College of Swords Bard (3) | Applies for one turn after striking a target with the flourish. |
 | [Draconic Resilience](../features/passive/draconic-resilience.md) | +3 | Draconic Bloodline Sorcerer (1) | Equivalent to [Mage Armour](../spells/level-1/mage-armour.md). Only applies while unarmoured. Affects base AC and does not stack with other effects that change base AC. |
 | [Unarmoured Defence (Barbarian)](../features/passive/unarmoured-defence-barbarian.md) | +[CON](../core-rules/abilities/constitution.md) modifier | Barbarian (1) | Only applies while unarmoured. Affects base AC and does not stack with other effects that change base AC. |
 | [Unarmoured Defence (Monk)](../features/passive/unarmoured-defence-monk.md) | +[WIS](../core-rules/abilities/wisdom.md) modifier | Monk (1) | Only applies while unarmoured and not wearing a shield. Affects base AC and does not stack with other effects that change base AC. |
-| [Wild Magic: Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights) | +1 | Wild Magic Barbarian (3) | One of eight possible wild magic effects applied during [Rage: Wild Magic](../features/actions/rage-wild-magic.md). Affects the barbarian and all allies in 3 m (10 ft). |
+| [Wild Magic: Protective Lights](../features/actions/wild-magic-protective-lights.md) | +1 | Wild Magic Barbarian (3) | One of eight possible wild magic effects applied during [Rage: Wild Magic](../features/actions/rage-wild-magic.md). Affects the barbarian and all allies in 3 m (10 ft). |
 | [Wild Shape](../features/actions/wild-shape.md) | Varies | Druid (2) | While wild shaped, you take on the base AC of the form. This does not stack with other effects that change base AC. For a list of the base ACs of wild shape forms, see [this list](../features/actions/wild-shape.md). |
 
 ## Feats
@@ -82,7 +82,7 @@ wiki_categories: []
 | [Ring of Twilight](../equipment/rings/ring-of-twilight.md) | +1 | AC bonus only applies while [obscured](../core-rules/obscurity.md). | 2 |
 | [Robe of Supreme Defences](../equipment/armour/robe-of-supreme-defences.md) | +1 | Applies while [concentrating](https://bg3.wiki/wiki/Concentrating). | 3 |
 | [Robe of the Weave](../equipment/armour/robe-of-the-weave.md) | +2 |  | 3 |
-| [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal) | +1 | For 4 turns after using [Blazing Retaliation](https://bg3.wiki/wiki/Blazing_Retaliation). | 2 |
+| [Shield of Scorching Reprisal](../equipment/shields/shield-of-scorching-reprisal.md) | +1 | For 4 turns after using [Blazing Retaliation](../features/actions/blazing-retaliation.md). | 2 |
 | [Vest of Soul Rejuvenation](../equipment/armour/vest-of-soul-rejuvenation.md) | +2 |  | 3 |
 | [Viconia's Priestess Robe](../equipment/armour/viconias-priestess-robe.md) | +1 |  | 3 |
 | [Wavemother's Cloak](../equipment/cloaks/wavemothers-cloak.md) | +2 | Bonus is granted at the start of each turn while in combat. It is removed when taking damage. | 3 |
@@ -94,7 +94,7 @@ wiki_categories: []
 | Type | AC bonus | Duration | Notes |
 |---|---|---|---|
 | [Potion of Speed](../items/consumables/potion-of-speed.md) | +2 | 3 turns | Does not stack with any other source of [Hastened](../conditions/hastened-condition.md). |
-| [Terazul](https://bg3.wiki/wiki/Terazul) | +2 | 2 turns | Stack with any other source of [Hastened](../conditions/hastened-condition.md). |
+| [Terazul](../items/consumables/terazul.md) | +2 | 2 turns | Stack with any other source of [Hastened](../conditions/hastened-condition.md). |
 
 ## Conditions and features that give penalty to AC
 
@@ -102,9 +102,9 @@ wiki_categories: []
 |---|---|
 | [Acid](../conditions/acid-condition.md) | -2 |
 | [Dazed](../conditions/dazed.md) | -[DEX](../core-rules/abilities/dexterity.md) bonus |
-| [Houndmaster's Prey](https://bg3.wiki/wiki/Houndmaster's_Prey) | -3 |
+| [Houndmaster's Prey](../conditions/houndmasters-prey.md) | -3 |
 | [Mindsteal Link (Target)](https://bg3.wiki/wiki/Mindsteal_Link_(Target)_(condition)) Unknown condition | -2 |
-| [Mud-Drenched](https://bg3.wiki/wiki/Mud-Drenched) | -2 |
-| [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) | -2 |
+| [Mud-Drenched](../conditions/mud-drenched.md) | -2 |
+| [Shred Armour](../features/actions/shred-armour.md) | -2 |
 | [Slow](../spells/level-3/slow.md) | -2 |
-| [Spindleweb Skepticism](https://bg3.wiki/wiki/Spindleweb_Skepticism) | -6 |
+| [Spindleweb Skepticism](../conditions/spindleweb-skepticism.md) | -6 |

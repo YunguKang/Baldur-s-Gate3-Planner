@@ -35,12 +35,12 @@ This page lists all the bonuses and penalties which apply to attack rolls. Attac
 |---|---|---|---|
 | [Archery](../features/passive/archery.md) | 2 | Fighter or Ranger ([fighting style](../features/other/fighting-style.md)) | Ranged weapon attacks |
 | [Aspect of the Beast: Tiger](../features/passive/aspect-of-the-beast-tiger.md) | STR modifier[1] | Wildheart barbarian (level 6) | All attacks against [Bleeding](../conditions/bleeding.md) or [Poisoned](../conditions/poisoned.md) targets |
-| [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) | 1d6, 1d8, or 1d10 | Bard (level 1) | Any attack when using [Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) |
+| [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) | 1d6, 1d8, or 1d10 | Bard (level 1) | Any attack when using [Bardic Attack](../features/actions/bardic-attack.md) |
 | [Bend Luck](../features/actions/bend-luck.md) | 1d4 or −1d4 | Wild Magic sorcerer (level 6) | Any attack when spending 2 [Sorcery Points](../core-rules/sorcery-point.md) on Bend Luck: Attack Roll |
 | [Bolstering Magic: Boon](../features/actions/bolstering-magic-boon.md) | 1d4 | Wild Magic barbarian (level 6) | All attacks for 10 turns |
-| [Cutting Words](../features/passive/cutting-words.md) | −1d6, −1d8, or −1d10 | College of Lore Bard (level 3) | Any attack when using [Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) |
+| [Cutting Words](../features/passive/cutting-words.md) | −1d6, −1d8, or −1d10 | College of Lore Bard (level 3) | Any attack when using [Bardic Attack](../features/actions/bardic-attack.md) |
 | [Guided Strike](../features/actions/guided-strike.md) | 10 | War cleric (level 2) | Any attack when consuming [Channel Divinity Charge](../features/other/channel-divinity-charge.md) |
-| [Precision Attack](https://bg3.wiki/wiki/Precision_Attack) | 1d8 or 1d10 | Battle Master fighter (level 3) | Next weapon attack after using Precision Attack |
+| [Precision Attack](../features/actions/precision-attack.md) | 1d8 or 1d10 | Battle Master fighter (level 3) | Next weapon attack after using Precision Attack |
 | [Righteous Clarity](../features/actions/righteous-clarity.md) | [Proficiency bonus](../core-rules/proficiency.md) | [Oath of the Crown](../classes/subclasses/oath-of-the-crown.md) (level 1) | All attacks for 10 turns |
 | [Sacred Weapon](../features/actions/sacred-weapon.md) | CHA modifier | Oath of Devotion paladin (level 3) | Any attack with the blessed weapon |
 
@@ -48,31 +48,31 @@ This page lists all the bonuses and penalties which apply to attack rolls. Attac
 
 | Item | Attack roll bonus | Affects | Found in Act |
 |---|---|---|---|
-| [Bhaalist Gloves](https://bg3.wiki/wiki/Bhaalist_Gloves) | 1 | All attacks | 3 |
-| [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard's_Gauntlets) | 1 | All attacks | 3 |
+| [Bhaalist Gloves](../equipment/handwear/bhaalist-gloves.md) | 1 | All attacks | 3 |
+| [Blackguard's Gauntlets](../equipment/handwear/blackguards-gauntlets.md) | 1 | All attacks | 3 |
 | [Blightbringer](../equipment/weapons/blightbringer.md) | 1d4 | Ranged weapon attacks against [gnomes](../races/gnome.md) and [dwarves](../races/dwarf.md) | 3 |
 | [Bow of the Banshee](../equipment/weapons/bow-of-the-banshee.md) | 1d4 | All attacks against [frightened](../conditions/technical/frightened-status-group.md) targets | 1 |
 | [Caitiff Staff](../equipment/weapons/caitiff-staff.md) | 1 | Spell attacks | 3 |
 | [Circlet of Hunting](../equipment/headwear/circlet-of-hunting.md) | 1d4 | All attacks against marked[2] targets | 2 |
 | [Cloak of the Weave](../equipment/cloaks/cloak-of-the-weave.md) | 1 | Spell attacks | 3 |
 | [Corellon's Grace](../equipment/weapons/corellons-grace.md) | 1 | Unarmed attacks | 1 |
-| [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves) | 1d4[3] | All attacks for 3 turns after inflicting [frightened](../conditions/technical/frightened-status-group.md) | 3 |
-| [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) | 1 | Spell attacks | 1 |
-| [Dark Displacement Gloves](https://bg3.wiki/wiki/Dark_Displacement_Gloves) | 1 | Throwing attacks | 3 |
+| [Cerebral Citadel Gloves](../equipment/handwear/cerebral-citadel-gloves.md) | 1d4[3] | All attacks for 3 turns after inflicting [frightened](../conditions/technical/frightened-status-group.md) | 3 |
+| [Daredevil Gloves](../equipment/handwear/daredevil-gloves.md) | 1 | Spell attacks | 1 |
+| [Dark Displacement Gloves](../equipment/handwear/dark-displacement-gloves.md) | 1 | Throwing attacks | 3 |
 | [Defender Greataxe](../equipment/weapons/defender-greataxe.md) | −1 | Attacks made with this weapon when using [Defensive Attack](../features/passive/defensive-attack.md) | 2 |
 | [Despair of Athkatla](../equipment/weapons/despair-of-athkatla.md) | 1 | Spell attacks | 3 |
-| [Gauntlets of Surging Accuracy](https://bg3.wiki/wiki/Gauntlets_of_Surging_Accuracy) | 1d4 | All attacks for the rest of the turn after using [Action Surge](../features/actions/action-surge.md) | 2 |
-| [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster) | 1 | All attacks | 3 |
-| [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing) | 1 | Unarmed attacks | 2 |
+| [Gauntlets of Surging Accuracy](../equipment/handwear/gauntlets-of-surging-accuracy.md) | 1d4 | All attacks for the rest of the turn after using [Action Surge](../features/actions/action-surge.md) | 2 |
+| [Gauntlets of the Warmaster](../equipment/handwear/gauntlets-of-the-warmaster.md) | 1 | All attacks | 3 |
+| [Gloves of Crushing](../equipment/handwear/gloves-of-crushing.md) | 1 | Unarmed attacks | 2 |
 | [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) | 1 | All attacks | 1 |
-| [Gloves of The Duellist](https://bg3.wiki/wiki/Gloves_of_The_Duellist) | 2 | Melee attacks with one-handed weapons when not dual wielding | 2 |
+| [Gloves of The Duellist](../equipment/handwear/gloves-of-the-duellist.md) | 2 | Melee attacks with one-handed weapons when not dual wielding | 2 |
 | [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md) | 1 | All attacks[4] | 3 |
 | [Hood of the Weave](../equipment/headwear/hood-of-the-weave.md) | 2 | Spell attacks | 3 |
 | [Horns of the Berserker](../equipment/headwear/horns-of-the-berserker.md) | 2 | All attacks against targets under max HP | 3 |
 | [Incandescent Staff](../equipment/weapons/incandescent-staff.md) | 1 | Ranged spell attacks | 2 |
-| [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield) | 1 | Spell attacks | 2 |
+| [Ketheric's Shield](../equipment/shields/ketherics-shield.md) | 1 | Spell attacks | 2 |
 | [Least Expected](../equipment/weapons/least-expected.md) | 1d4 | Ranged weapon attacks while [obscured](../core-rules/obscurity.md) | 2 |
-| [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters) | 2 | All attacks | 3 |
+| [Legacy of the Masters](../equipment/handwear/legacy-of-the-masters.md) | 2 | All attacks | 3 |
 | [Markoheshkir](../equipment/weapons/markoheshkir.md) | 1 | Spell attacks | 3 |
 | [Marksmanship Hat](../equipment/headwear/marksmanship-hat.md) | 1 | Ranged weapons, ranged spells, and throwing attacks | 2 |
 | [Mask of Soul Perception](../equipment/headwear/mask-of-soul-perception.md) | 2 | All attacks | 3 |
@@ -83,19 +83,19 @@ This page lists all the bonuses and penalties which apply to attack rolls. Attac
 | [Rhapsody](../equipment/weapons/rhapsody.md) | 1, 2, or 3 | All attacks | 3 |
 | [Ritual Dagger](../equipment/weapons/ritual-dagger.md) | 1d4[3] | All attacks after attacking with the dagger or using [Blood Sacrifice](../features/actions/blood-sacrifice.md) | 1 |
 | [Robe of the Weave](../equipment/armour/robe-of-the-weave.md) | 1 | Spell attacks | 3 |
-| [Spellmight Gloves](https://bg3.wiki/wiki/Spellmight_Gloves) | −5 (toggleable) | Spell attacks when using [Spellmight](https://bg3.wiki/wiki/Spellmight) | 3 |
+| [Spellmight Gloves](../equipment/handwear/spellmight-gloves.md) | −5 (toggleable) | Spell attacks when using [Spellmight](../features/passive/spellmight.md) | 3 |
 | [Staff of Arcane Blessing](../equipment/weapons/staff-of-arcane-blessing.md) | 1d4 | Spell attacks for 10 turns after casting [Bless](../spells/level-1/bless.md) | 1 |
 | [Staff of Spellpower](../equipment/weapons/staff-of-spellpower.md) | 1 | Spell attacks | 3 |
 | [Staff of the Emperor](../equipment/weapons/staff-of-the-emperor.md) | 1 | Spell attacks | 3 |
 | [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md) | 1d4 | Melee weapon attacks against wounded targets | 1 |
 | [Sword of the Emperor](../equipment/weapons/sword-of-the-emperor.md) | 1d4 | All attacks against shapeshifted or polymorphed creatures | 3 |
-| [Swordmaster Gloves](https://bg3.wiki/wiki/Swordmaster_Gloves) | 1 | Melee weapon attacks | 2 |
+| [Swordmaster Gloves](../equipment/handwear/swordmaster-gloves.md) | 1 | Melee weapon attacks | 2 |
 | [The Dead Shot](../equipment/weapons/the-dead-shot.md) | [Proficiency bonus](../core-rules/proficiency.md) | Ranged weapon attacks | 3 |
 | [The Whispering Promise](../equipment/rings/the-whispering-promise.md) | 1d4 | All attacks after being healed | 1 |
-| [Unwanted Masterwork Gauntlets](https://bg3.wiki/wiki/Unwanted_Masterwork_Gauntlets) | 1 | All attacks | 3 |
+| [Unwanted Masterwork Gauntlets](../equipment/handwear/unwanted-masterwork-gauntlets.md) | 1 | All attacks | 3 |
 | [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) | 1d4 | All attacks against [githyanki](../races/githyanki.md), [aberrations](https://bg3.wiki/wiki/Aberrations), [fiends](../races/fiend.md), and [elementals](https://bg3.wiki/wiki/Elementals) | 3 |
 | [Woe](../equipment/weapons/woe.md) | 1 | Spell attacks | 3 |
-| [Winkling Gloves](https://bg3.wiki/wiki/Winkling_Gloves) | 1 | All attacks | 3 |
+| [Winkling Gloves](../equipment/handwear/winkling-gloves.md) | 1 | All attacks | 3 |
 
 ## Spells
 
@@ -122,19 +122,19 @@ This page lists all the bonuses and penalties which apply to attack rolls. Attac
 |---|---|---|
 | [Arcane Acuity](../conditions/arcane-acuity.md) | 1 per stack (max 10) | Spell attacks |
 | [Bane](../conditions/bane-condition.md) | −1d4 | All attacks |
-| [Bless](../conditions/bless-condition.md) by [Umberlee](https://bg3.wiki/wiki/Water_Queen's_House) | 1d4 | All attacks until the next long rest |
-| [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | 1d6 | All attacks until the next long rest |
-| [Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics) | −1d6 | All attacks |
-| [Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain) | −1 per stack (max −10[*verify*]) | All attacks |
-| [Happy](https://bg3.wiki/wiki/Happy) | 1 | All of Astarion's attacks after feeding with [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) |
+| [Bless](../conditions/bless-condition.md) by [Umberlee](../locations/water-queens-house.md) | 1d4 | All attacks until the next long rest |
+| [Bliss Spores](../conditions/bliss-spores.md) | 1d6 | All attacks until the next long rest |
+| [Burned Out Optics](../conditions/burned-out-optics.md) | −1d6 | All attacks |
+| [Frenzied Strain](../conditions/frenzied-strain.md) | −1 per stack (max −10[*verify*]) | All attacks |
+| [Happy](../conditions/happy.md) | 1 | All of Astarion's attacks after feeding with [Vampire Bite](../features/actions/vampire-bite.md) |
 | [Lightning Charges](../conditions/lightning-charges.md) | 1 | All attacks while you have at least one Lightning Charge |
 | [Loviatar's Love](../conditions/loviatars-love.md) | 2 | All attacks while you have less than 30% HP |
-| [Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence_(condition)) | −4 | All attacks |
+| [Multiattack Defence](../conditions/multiattack-defence-condition.md) | −4 | All attacks |
 | [Radiating Orb](../conditions/radiating-orb.md) | −1 per stack (max −10) | All attacks |
-| [Rapture](https://bg3.wiki/wiki/Rapture) | 1d6 | All attacks until the next long rest |
+| [Rapture](../conditions/rapture.md) | 1d6 | All attacks until the next long rest |
 | [Reeling](../conditions/reeling.md) | −1 per stack (max −10) | All attacks |
 | [Sweet Stone Features](../conditions/sweet-stone-features.md) | 1d4[3] | All attacks |
-| [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil_(condition)) | −3 | Spell attacks |
+| [Wizardsbane Oil](../conditions/wizardsbane-oil-condition.md) | −3 | Spell attacks |
 
 ## Notes and references
 

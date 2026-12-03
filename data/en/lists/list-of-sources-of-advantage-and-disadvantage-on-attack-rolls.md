@@ -38,8 +38,8 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - Cleric
   - [Invoke Duplicity](../features/actions/invoke-duplicity.md) - You and your allies have advantage on attack rolls against enemies within 3 m (10 ft) of illusion and attacker
 - Fighter
-  - [Distracting Strike](https://bg3.wiki/wiki/Distracting_Strike_(Melee)) - Allies have advantage on next attack roll against the target
-  - [Feinting Attack](https://bg3.wiki/wiki/Feinting_Attack) - Advantage on attack roll against the target
+  - [Distracting Strike](../features/actions/distracting-strike-melee.md) - Allies have advantage on next attack roll against the target
+  - [Feinting Attack](../features/actions/feinting-attack.md) - Advantage on attack roll against the target
 - Monk
   - [Shadow Step](../features/actions/shadow-step.md) - Advantage on your next melee attack roll
 - Paladin
@@ -48,7 +48,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
   - [Spiteful Suffering](../features/actions/spiteful-suffering.md) - Advantage on attack rolls against the target
   - [Vow of Enmity](../features/actions/vow-of-enmity.md) - Advantage on attack rolls against the target
 - Ranger
-  - [Bad Omen](https://bg3.wiki/wiki/Bad_Omen) - Advantage on attack rolls against the target
+  - [Bad Omen](../features/actions/bad-omen.md) - Advantage on attack rolls against the target
 - Rogue
   - [Assassinate: Initiative](../features/passive/assassinate-initiative.md) - Advantage on attack rolls against enemies that haven't taken a turn yet
 - Sorcerer
@@ -62,7 +62,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Entangled](../conditions/entangled.md) - Attack rolls against the target have advantage
 - [Enwebbed](../conditions/enwebbed.md) - Attack rolls against the target have advantage
 - [Invisible](../conditions/invisible.md) - Advantage on attack rolls
-- [Muddy](https://bg3.wiki/wiki/Muddy) - Attack rolls against the target have advantage
+- [Muddy](../conditions/muddy.md) - Attack rolls against the target have advantage
 - [Off Balance](../conditions/off-balance.md) - Attack rolls against the target have advantage
 - [Paralysed](../conditions/paralysed.md) - Attack rolls against the target have advantage and an attack made within 3 m (10 ft) of the target is an automatic [critical hit](../core-rules/critical-hit.md)
 - [Prone](../conditions/prone.md) - Attack rolls against the target have advantage when made within 3 m (10 ft)
@@ -72,7 +72,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 ### Spells
 
 - [Blindness](../spells/level-2/blindness.md) - Attack rolls against the target have advantage
-- [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) - Attack rolls against the target have advantage
+- [Command: Grovel](../spells/level-1/command-grovel.md) - Attack rolls against the target have advantage
 - [Faerie Fire](../spells/level-1/faerie-fire.md) - Attack rolls against the target have advantage
 - [Greater Invisibility](../spells/level-4/greater-invisibility.md) - Target has advantage on attack rolls
 - [Guiding Bolt](../spells/level-1/guiding-bolt.md) - Next attack roll against the target has advantage
@@ -87,9 +87,9 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Chancer's Carcanet](../equipment/amulets/chancers-carcanet.md) - Use a reaction to gain advantage on an attack roll
 - [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md) - Advantage on attack rolls against Monstrosities
 - [Garb of the Land and Sky](../equipment/armour/garb-of-the-land-and-sky.md) - When you use [Step of the Wind](../conditions/step-of-the-wind.md), your next attack roll has advantage
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) - Once per turn, on an unarmed hit, gain advantage on attack rolls until the end of your turn
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton) - Advantage on weapon attack rolls while you are considered a Construct
-- [Gloves of the Growling Underdog](https://bg3.wiki/wiki/Gloves_of_the_Growling_Underdog) - Advantage on melee attack rolls when surrounded by two or more enemies
+- [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md) - Once per turn, on an unarmed hit, gain advantage on attack rolls until the end of your turn
+- [Gloves of the Automaton](../equipment/handwear/gloves-of-the-automaton.md) - Advantage on weapon attack rolls while you are considered a Construct
+- [Gloves of the Growling Underdog](../equipment/handwear/gloves-of-the-growling-underdog.md) - Advantage on melee attack rolls when surrounded by two or more enemies
 - [Halberd of Vigilance](../equipment/weapons/halberd-of-vigilance.md) - Advantage on attack rolls made as a reaction
 - [Hunting Shortbow](../equipment/weapons/hunting-shortbow.md) - Advantage on attack rolls against Monstrosities
 - [Knife of the Undermountain King](../equipment/weapons/knife-of-the-undermountain-king.md) - Advantage on attack rolls against lightly or heavily [obscured](../core-rules/obscurity.md) targets
@@ -100,7 +100,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Risky Ring](../equipment/rings/risky-ring.md) - You gain advantage on attack rolls and disadvantage on saving throws
 - [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md) - Advantage on attack rolls against [Bleeding](../conditions/bleeding.md) creatures
 - [Spellseeking Gloves](../equipment/handwear/spellseeking-gloves.md) - Spend a sorcery point to gain advantage on a spell attack roll
-- [The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands) - Advantage on attack rolls against metal Constructs and enemies wearing metal armour while imbued with [Lightning Charges](../conditions/lightning-charges.md)
+- [The Sparkle Hands](../equipment/handwear/the-sparkle-hands.md) - Advantage on attack rolls against metal Constructs and enemies wearing metal armour while imbued with [Lightning Charges](../conditions/lightning-charges.md)
 - [The Watcher's Guide](../equipment/weapons/the-watchers-guide.md) - Gain [True Strike](../spells/level-0/true-strike.md) when you miss an attack with this weapon
 - [Unseen Menace](../equipment/weapons/unseen-menace.md) - Advantage on attack rolls while weapon is invisible
 - [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md) - Advantage on attack rolls against [Wet](../conditions/wet.md) creatures
@@ -122,7 +122,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
   - [Warding Flare](../features/passive/warding-flare.md) - Impose disadvantage on an attack roll
 - Fighter
   - [Evasive Footwork](../features/actions/evasive-footwork.md) - Impose disadvantage on melee attack rolls against you for one round
-  - [Goading Attack](https://bg3.wiki/wiki/Goading_Attack_(Melee)) - Target has disadvantage on attack rolls against any creature other than you
+  - [Goading Attack](../features/actions/goading-attack-melee.md) - Target has disadvantage on attack rolls against any creature other than you
 - Monk
   - [Patient Defence](../features/actions/patient-defence.md) - Impose disadvantage on attack rolls against you
 - Warlock
@@ -135,7 +135,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Enwebbed](../conditions/enwebbed.md) - Disadvantage on attack rolls
 - [Frightened](../conditions/frightened.md) - Disadvantage on attack rolls while the source of target's fear is within line of sight
 - [Invisible](../conditions/invisible.md) - Attack rolls against the target have disadvantage
-- [Muddy](https://bg3.wiki/wiki/Muddy) - Disadvantage on attack rolls
+- [Muddy](../conditions/muddy.md) - Disadvantage on attack rolls
 - [Poisoned](../conditions/poisoned.md) - Disadvantage on attack rolls
 - [Restrained](../conditions/restrained.md) - Disadvantage on attack rolls
 - [Weak Grip](../conditions/weak-grip.md) - Disadvantage on attack rolls
@@ -160,5 +160,5 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Cloak of Displacement](../equipment/cloaks/cloak-of-displacement.md) - At the beginning of your turn, enemies have disadvantage on attack rolls against you until you take damage
 - [Doom Hammer](../equipment/weapons/doom-hammer.md) - Undead targets that are hit have disadvantage on attack rolls for two turns
 - [Veil of the Morning](../equipment/armour/veil-of-the-morning.md) - Undead have disadvantage on attack rolls against you
-- [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia's_Walking_Fortress) - Spell attack rolls against you have disadvantage
+- [Viconia's Walking Fortress](../equipment/shields/viconias-walking-fortress.md) - Spell attack rolls against you have disadvantage
 - [Worgfang](../equipment/weapons/worgfang.md) - Goblins have disadvantage on attack rolls against the wielder

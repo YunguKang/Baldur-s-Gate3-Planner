@@ -13,235 +13,235 @@ wiki_categories:
 
 # List of sources of resistances
 
-This is a **list of sources of resistances**. For details on how resistance works, see [Resistances](https://bg3.wiki/wiki/Resistances).
+This is a **list of sources of resistances**. For details on how resistance works, see [Resistances](../core-rules/resistances.md).
 
 ## Resistances
 
 ### Bludgeoning Resistance
 
-- [Fiendish Resilience: Bludgeoning](https://bg3.wiki/wiki/Fiendish_Resilience:_Bludgeoning)
+- [Fiendish Resilience: Bludgeoning](../features/actions/fiendish-resilience-bludgeoning.md)
 
 ### Piercing Resistance
 
-- [Fiendish Resilience: Piercing](https://bg3.wiki/wiki/Fiendish_Resilience:_Piercing)
+- [Fiendish Resilience: Piercing](../features/actions/fiendish-resilience-piercing.md)
 
 ### Slashing Resistance
 
-- [Amulet of the Unworthy](https://bg3.wiki/wiki/Amulet_of_the_Unworthy)
-- [Fiendish Resilience: Slashing](https://bg3.wiki/wiki/Fiendish_Resilience:_Slashing)
+- [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md)
+- [Fiendish Resilience: Slashing](../features/actions/fiendish-resilience-slashing.md)
 
 ### Acid Resistance
 
-- [Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))
-- [Elemental Affinity: Acid Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Acid_Resistance)
-- [Elixir of Acid Resistance](https://bg3.wiki/wiki/Elixir_of_Acid_Resistance)
-- [Elixir of Dragonborn Prowess: Acid](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)
-- [Fiendish Resilience: Acid](https://bg3.wiki/wiki/Fiendish_Resilience:_Acid)
-- [Protection from Energy: Acid](https://bg3.wiki/wiki/Protection_from_Energy:_Acid)
-- [Transmuter's Stone: Acid Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Acid_Resistance)
-- [Varsh Ko'kuu's Boots](https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots)
+- [Draconic Ancestry](../features/passive/draconic-ancestry-acid.md)
+- [Elemental Affinity: Acid Resistance](../conditions/elemental-affinity-acid-resistance.md)
+- [Elixir of Acid Resistance](../items/consumables/elixir-of-acid-resistance.md)
+- [Elixir of Dragonborn Prowess: Acid](../items/consumables/elixir-of-dragonborn-prowess-acid.md)
+- [Fiendish Resilience: Acid](../features/actions/fiendish-resilience-acid.md)
+- [Protection from Energy: Acid](../spells/level-3/protection-from-energy-acid.md)
+- [Transmuter's Stone: Acid Resistance](../features/actions/transmuters-stone-acid-resistance.md)
+- [Varsh Ko'kuu's Boots](../equipment/footwear/varsh-kokuus-boots.md)
 
 ### Cold Resistance
 
-- [Darkfire Shortbow](https://bg3.wiki/wiki/Darkfire_Shortbow)
-- [Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))
-- [Elemental Affinity: Cold Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Cold_Resistance)
-- [Elixir of Cold Resistance](https://bg3.wiki/wiki/Elixir_of_Cold_Resistance)
-- [Elixir of Dragonborn Prowess: Frost](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)
-- [Fiendish Resilience: Cold](https://bg3.wiki/wiki/Fiendish_Resilience:_Cold)
-- [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm)
-- [Icebite Robe](https://bg3.wiki/wiki/Icebite_Robe)
-- [Protection from Energy: Cold](https://bg3.wiki/wiki/Protection_from_Energy:_Cold)
-- [Robe of Summer](https://bg3.wiki/wiki/Robe_of_Summer)
-- [Transmuter's Stone: Cold Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Cold_Resistance)
-- [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe)
+- [Darkfire Shortbow](../equipment/weapons/darkfire-shortbow.md)
+- [Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)
+- [Elemental Affinity: Cold Resistance](../conditions/elemental-affinity-cold-resistance.md)
+- [Elixir of Cold Resistance](../items/consumables/elixir-of-cold-resistance.md)
+- [Elixir of Dragonborn Prowess: Frost](../items/consumables/elixir-of-dragonborn-prowess-frost.md)
+- [Fiendish Resilience: Cold](../features/actions/fiendish-resilience-cold.md)
+- [Fire Shield: Warm](../spells/level-4/fire-shield-warm.md)
+- [Icebite Robe](../equipment/armour/icebite-robe.md)
+- [Protection from Energy: Cold](../spells/level-3/protection-from-energy-cold.md)
+- [Robe of Summer](../equipment/armour/robe-of-summer.md)
+- [Transmuter's Stone: Cold Resistance](../features/actions/transmuters-stone-cold-resistance.md)
+- [Wasteland Wanderer: Cold](../features/passive/wasteland-wanderer-cold.md)
+- [Wavemother's Robe](../equipment/armour/wavemothers-robe.md)
 
 ### Fire Resistance
 
-- [Darkfire Shortbow](https://bg3.wiki/wiki/Darkfire_Shortbow)
-- [Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))
-- [Elemental Affinity: Fire Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)
-- [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance)
-- [Elixir of Dragonborn Prowess: Fire](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal)
-- [Fiendish Resilience: Fire](https://bg3.wiki/wiki/Fiendish_Resilience:_Fire)
-- [Flame Enamelled Armour](https://bg3.wiki/wiki/Flame_Enamelled_Armour)
-- [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill)
-- [Frozen](https://bg3.wiki/wiki/Frozen)
-- [Gloves of Fire Resistance](https://bg3.wiki/wiki/Gloves_of_Fire_Resistance) *when the wearer has 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less* *(Inaccessible)*
-- [Grymskull Helm](https://bg3.wiki/wiki/Grymskull_Helm)
-- [Hellish Resistance](https://bg3.wiki/wiki/Hellish_Resistance)
-- [Incandescent Staff](https://bg3.wiki/wiki/Incandescent_Staff)
-- [Infernal Robe](https://bg3.wiki/wiki/Infernal_Robe)
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
-- [Obsidian Laced Robe](https://bg3.wiki/wiki/Obsidian_Laced_Robe)
-- [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire)
-- [Reverse Rain Cloak](https://bg3.wiki/wiki/Reverse_Rain_Cloak)
-- [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal)
-- [Transmuter's Stone: Fire Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Fire_Resistance)
-- [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail)
-- [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire)
-- [Wavemother's Cloak](https://bg3.wiki/wiki/Wavemother%27s_Cloak) *once per turn until the wearer takes damage*
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe)
-- [Wet](https://bg3.wiki/wiki/Wet)
+- [Darkfire Shortbow](../equipment/weapons/darkfire-shortbow.md)
+- [Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)
+- [Elemental Affinity: Fire Resistance](../conditions/elemental-affinity-fire-resistance.md)
+- [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md)
+- [Elixir of Dragonborn Prowess: Fire](../items/consumables/elixir-of-dragonborn-prowess-fire.md)
+- [Emblazoned Plate of the Marshal](../equipment/armour/emblazoned-plate-of-the-marshal.md)
+- [Fiendish Resilience: Fire](../features/actions/fiendish-resilience-fire.md)
+- [Flame Enamelled Armour](../equipment/armour/flame-enamelled-armour.md)
+- [Fire Shield: Chill](../spells/level-4/fire-shield-chill.md)
+- [Frozen](../conditions/frozen.md)
+- [Gloves of Fire Resistance](../equipment/handwear/gloves-of-fire-resistance.md) *when the wearer has 50% [Hit Points](../core-rules/hit-points.md) or less* *(Inaccessible)*
+- [Grymskull Helm](../equipment/headwear/grymskull-helm.md)
+- [Hellish Resistance](../features/passive/hellish-resistance.md)
+- [Incandescent Staff](../equipment/weapons/incandescent-staff.md)
+- [Infernal Robe](../equipment/armour/infernal-robe.md)
+- [Helldusk Armour](../equipment/armour/helldusk-armour.md)
+- [Obsidian Laced Robe](../equipment/armour/obsidian-laced-robe.md)
+- [Protection from Energy: Fire](../spells/level-3/protection-from-energy-fire.md)
+- [Reverse Rain Cloak](../equipment/cloaks/reverse-rain-cloak.md)
+- [Shield of Scorching Reprisal](../equipment/shields/shield-of-scorching-reprisal.md)
+- [Transmuter's Stone: Fire Resistance](../features/actions/transmuters-stone-fire-resistance.md)
+- [Unwanted Masterwork Scalemail](../equipment/armour/unwanted-masterwork-scalemail.md)
+- [Wasteland Wanderer: Fire](../features/passive/wasteland-wanderer-fire.md)
+- [Wavemother's Cloak](../equipment/cloaks/wavemothers-cloak.md) *once per turn until the wearer takes damage*
+- [Wavemother's Robe](../equipment/armour/wavemothers-robe.md)
+- [Wet](../conditions/wet.md)
 
 ### Force Resistance
 
-- [Elixir of Force Resistance](https://bg3.wiki/wiki/Elixir_of_Force_Resistance) *(Inaccessible)*
-- [Fiendish Resilience: Force](https://bg3.wiki/wiki/Fiendish_Resilience:_Force)
+- [Elixir of Force Resistance](../items/consumables/elixir-of-force-resistance.md) *(Inaccessible)*
+- [Fiendish Resilience: Force](../features/actions/fiendish-resilience-force.md)
 
 ### Lightning Resistance
 
-- [Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))
-- [Elemental Affinity: Lightning Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Lightning_Resistance)
-- [Elixir of Lightning Resistance](https://bg3.wiki/wiki/Elixir_of_Lightning_Resistance)
-- [Elixir of Dragonborn Prowess: Lightning](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)
-- [Fiendish Resilience: Lightning](https://bg3.wiki/wiki/Fiendish_Resilience:_Lightning)
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton) *for Duration: 10 turns after using* **Circuitry Interface**
-- [Protection from Energy: Lightning](https://bg3.wiki/wiki/Protection_from_Energy:_Lightning)
-- [The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall)
-- [Transmuter's Stone: Lightning Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Lightning_Resistance)
-- [Heart of the Storm: Resistance](https://bg3.wiki/wiki/Heart_of_the_Storm:_Resistance)
+- [Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)
+- [Elemental Affinity: Lightning Resistance](../conditions/elemental-affinity-lightning-resistance.md)
+- [Elixir of Lightning Resistance](../items/consumables/elixir-of-lightning-resistance.md)
+- [Elixir of Dragonborn Prowess: Lightning](../items/consumables/elixir-of-dragonborn-prowess-lightning.md)
+- [Fiendish Resilience: Lightning](../features/actions/fiendish-resilience-lightning.md)
+- [Gloves of the Automaton](../equipment/handwear/gloves-of-the-automaton.md) *for Duration: 10 turns after using* **Circuitry Interface**
+- [Protection from Energy: Lightning](../spells/level-3/protection-from-energy-lightning.md)
+- [The Sparkswall](../equipment/rings/the-sparkswall.md)
+- [Transmuter's Stone: Lightning Resistance](../features/actions/transmuters-stone-lightning-resistance.md)
+- [Heart of the Storm: Resistance](../features/passive/heart-of-the-storm-resistance.md)
 
 ### Necrotic Resistance
 
-- [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance)
-- [Fiendish Resilience: Necrotic](https://bg3.wiki/wiki/Fiendish_Resilience:_Necrotic)
-- [Inured to Undeath](https://bg3.wiki/wiki/Inured_to_Undeath)
-- [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge)
-- [Nightsinger's Favour](https://bg3.wiki/wiki/Nightsinger%27s_Favour)
-- [Protective Plate](https://bg3.wiki/wiki/Protective_Plate)
+- [Elixir of Necrotic Resistance](../items/consumables/elixir-of-necrotic-resistance.md)
+- [Fiendish Resilience: Necrotic](../features/actions/fiendish-resilience-necrotic.md)
+- [Inured to Undeath](../features/passive/inured-to-undeath.md)
+- [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md)
+- [Nightsinger's Favour](../conditions/nightsingers-favour.md)
+- [Protective Plate](../equipment/armour/protective-plate.md)
 
 ### Poison Resistance
 
-- [Elemental Affinity: Poison Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Poison_Resistance)
-- [Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Poison))
-- [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience)
-- [Elixir of Poison Resistance](https://bg3.wiki/wiki/Elixir_of_Poison_Resistance)
-- [Elixir of Dragonborn Prowess: Poison](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison)
-- [Fiendish Resilience: Poison](https://bg3.wiki/wiki/Fiendish_Resilience:_Poison)
-- [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison)
-- [Ring of Poison Resistance](https://bg3.wiki/wiki/Ring_of_Poison_Resistance)
-- [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison)
+- [Elemental Affinity: Poison Resistance](../conditions/elemental-affinity-poison-resistance.md)
+- [Draconic Ancestry](../features/passive/draconic-ancestry-poison.md)
+- [Dwarven Resilience](../features/passive/dwarven-resilience.md)
+- [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md)
+- [Elixir of Dragonborn Prowess: Poison](../items/consumables/elixir-of-dragonborn-prowess-poison.md)
+- [Fiendish Resilience: Poison](../features/actions/fiendish-resilience-poison.md)
+- [Protection from Poison](../spells/level-2/protection-from-poison.md)
+- [Ring of Poison Resistance](../equipment/rings/ring-of-poison-resistance.md)
+- [Wasteland Wanderer: Poison](../features/passive/wasteland-wanderer-poison.md)
 
 ### Psychic Resistance
 
-- [Elixir of Psychic Resistance](https://bg3.wiki/wiki/Elixir_of_Psychic_Resistance)
-- [Fiendish Resilience: Psychic](https://bg3.wiki/wiki/Fiendish_Resilience:_Psychic)
-- [Orphic Favour](https://bg3.wiki/wiki/Orphic_Favour)
-- [Psionic Ward Armour](https://bg3.wiki/wiki/Psionic_Ward_Armour) *if the wearer is [Gith](https://bg3.wiki/wiki/Githyanki)*
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) *if the wearer is [Gith](https://bg3.wiki/wiki/Githyanki)*
-- [Thought Shield: Psychic Resistance](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Resistance)
+- [Elixir of Psychic Resistance](../items/consumables/elixir-of-psychic-resistance.md)
+- [Fiendish Resilience: Psychic](../features/actions/fiendish-resilience-psychic.md)
+- [Orphic Favour](../conditions/orphic-favour.md)
+- [Psionic Ward Armour](../equipment/armour/psionic-ward-armour.md) *if the wearer is [Gith](../races/githyanki.md)*
+- [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) *if the wearer is [Gith](../races/githyanki.md)*
+- [Thought Shield: Psychic Resistance](../features/passive/thought-shield-psychic-resistance.md)
 
 ### Radiant Resistance
 
-- [Elixir of Radiant Resistance](https://bg3.wiki/wiki/Elixir_of_Radiant_Resistance)
-- [Fiendish Resilience: Radiant](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant)
+- [Elixir of Radiant Resistance](../items/consumables/elixir-of-radiant-resistance.md)
+- [Fiendish Resilience: Radiant](../features/actions/fiendish-resilience-radiant.md)
 
 ### Thunder Resistance
 
-- [Elixir of Thunder Resistance](https://bg3.wiki/wiki/Elixir_of_Thunder_Resistance) *(Inaccessible)*
-- [Fiendish Resilience: Thunder](https://bg3.wiki/wiki/Fiendish_Resilience:_Thunder)
-- [Protection from Energy: Thunder](https://bg3.wiki/wiki/Protection_from_Energy:_Thunder)
-- [Transmuter's Stone: Thunder Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Thunder_Resistance)
-- [Heart of the Storm: Resistance](https://bg3.wiki/wiki/Heart_of_the_Storm:_Resistance)
+- [Elixir of Thunder Resistance](../items/consumables/elixir-of-thunder-resistance.md) *(Inaccessible)*
+- [Fiendish Resilience: Thunder](../features/actions/fiendish-resilience-thunder.md)
+- [Protection from Energy: Thunder](../spells/level-3/protection-from-energy-thunder.md)
+- [Transmuter's Stone: Thunder Resistance](../features/actions/transmuters-stone-thunder-resistance.md)
+- [Heart of the Storm: Resistance](../features/passive/heart-of-the-storm-resistance.md)
 
 ## Multiple Resistances
 
 ### All Damage Resistance
 
-- [Elixir of Universal Resistance](https://bg3.wiki/wiki/Elixir_of_Universal_Resistance) Gain Resistance to all damage for Duration: 10 turns.
-- [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) Ward an ally. They gain Resistance to all damage.
-  - [True Love's Embrace](https://bg3.wiki/wiki/True_Love%27s_Embrace)
-  - [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress)
-- [Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding) - Grants the paladin and their allies resistance to all damage from spells
+- [Elixir of Universal Resistance](../items/consumables/elixir-of-universal-resistance.md) Gain Resistance to all damage for Duration: 10 turns.
+- [Warding Bond](../spells/level-2/warding-bond.md) Ward an ally. They gain Resistance to all damage.
+  - [True Love's Embrace](../equipment/rings/true-loves-embrace.md)
+  - [Viconia's Walking Fortress](../equipment/shields/viconias-walking-fortress.md)
+- [Aura of Warding](../features/actions/aura-of-warding.md) - Grants the paladin and their allies resistance to all damage from spells
 
 ### All Damage Resistance except Psychic
 
-- [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners) **Demonspirit Aura:** The wearer's summoned creatures have Resistance to all damage except [Psychic](https://bg3.wiki/wiki/Psychic).
-- [Feign Death](https://bg3.wiki/wiki/Feign_Death) Put an ally in a protective coma. They become Resistant to all damage except [Psychic](https://bg3.wiki/wiki/Psychic).
-- [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart) Resistance to all damage except [Psychic](https://bg3.wiki/wiki/Psychic).
+- [Abyss Beckoners](../equipment/handwear/abyss-beckoners.md) **Demonspirit Aura:** The wearer's summoned creatures have Resistance to all damage except [Psychic](../core-rules/damage-types/psychic.md).
+- [Feign Death](../spells/level-3/feign-death.md) Put an ally in a protective coma. They become Resistant to all damage except [Psychic](../core-rules/damage-types/psychic.md).
+- [Rage: Bear Heart](../features/actions/rage-bear-heart.md) Resistance to all damage except [Psychic](../core-rules/damage-types/psychic.md).
 
 ### Bludgeoning, Piercing, and Slashing Resistance
 
-- [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) Gain Resistance to all [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage for Duration: 2 turns.
-- [Circle of Bones](https://bg3.wiki/wiki/Circle_of_Bones) **Undead Ward:** Allied [undead](https://bg3.wiki/wiki/Undead) within 6m / 20ft are Resistant to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky) **Mountainous Poise:** While using [Patient Defence](https://bg3.wiki/wiki/Patient_Defence), you also gain resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage for Duration: 1 turn.
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride) **Helm's Protection:** When you heal another creature, it gains Resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage dealt by weapon attacks for Duration: 2 turns.
-- [Rage](https://bg3.wiki/wiki/Rage) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Frenzy](https://bg3.wiki/wiki/Frenzy) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Rage: Elk Heart](https://bg3.wiki/wiki/Rage:_Elk_Heart) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-  - [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) Resistance to [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) **Aegis Palms:** When you heal a creature, it gains Resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage for Duration: 2 turns.
+- [Blade Ward](../spells/level-0/blade-ward.md) Gain Resistance to all [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage for Duration: 2 turns.
+- [Circle of Bones](../equipment/headwear/circle-of-bones.md) **Undead Ward:** Allied [undead](../races/undead.md) within 6m / 20ft are Resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [Garb of the Land and Sky](../equipment/armour/garb-of-the-land-and-sky.md) **Mountainous Poise:** While using [Patient Defence](../features/actions/patient-defence.md), you also gain resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage for Duration: 1 turn.
+- [Hellrider's Pride](../equipment/handwear/hellriders-pride.md) **Helm's Protection:** When you heal another creature, it gains Resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage dealt by weapon attacks for Duration: 2 turns.
+- [Rage](../features/actions/rage.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Frenzy](../features/actions/frenzy.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Rage: Eagle Heart](../features/actions/rage-eagle-heart.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Rage: Elk Heart](../features/actions/rage-elk-heart.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Rage: Tiger Heart](../features/actions/rage-tiger-heart.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) Resistance to [Physical](../core-rules/damage.md) damage.
+  - [Rage: Wild Magic](../features/actions/rage-wild-magic.md) Resistance to [Physical](../core-rules/damage.md) damage.
+- [The Reviving Hands](../equipment/handwear/the-reviving-hands.md) **Aegis Palms:** When you heal a creature, it gains Resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage for Duration: 2 turns.
 
 ### Only Non-Magical Resistance
 
-- [Stoneskin](https://bg3.wiki/wiki/Stoneskin) Turn a creature's flesh hard as stone. It gains Resistance to all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon) Resistance to all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon) Resistance to all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [Wind Walk](https://bg3.wiki/wiki/Wind_Walk) Transform yourself and all nearby party members into tiny clouds of mist to avoid attacks. You become Resistant to all non-magical damage.
+- [Stoneskin](../spells/level-4/stoneskin.md) Turn a creature's flesh hard as stone. It gains Resistance to all non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md) Resistance to all non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md) Resistance to all non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [Wind Walk](../spells/level-6/wind-walk.md) Transform yourself and all nearby party members into tiny clouds of mist to avoid attacks. You become Resistant to all non-magical damage.
 
 ### Miscellaneous Resistances
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield) and [Cindersnap Gloves](https://bg3.wiki/wiki/Cindersnap_Gloves) allows wielder to cast [Protection from Missiles](https://bg3.wiki/wiki/Protection_from_Missiles) once per short rest, which grants a 50% damage reduction from ranged weapon attacks for 10 turns. This effect is separate from normal resistance and actually stacks multiplicatively with it for a 75% damage reduction in total.
-- [Creation's Echo](https://bg3.wiki/wiki/Creation%27s_Echo) **Elemental Resonance:** If the wielder deals [Acid](https://bg3.wiki/wiki/Acid), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), [Radiant](https://bg3.wiki/wiki/Radiant), or [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, it becomes Resistant to that damage type for Duration: 2 turns.
-- [Dampen Elements](https://bg3.wiki/wiki/Dampen_Elements) When you or an ally gets hit with [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), or [Thunder](https://bg3.wiki/wiki/Thunder) damage, you can use your reaction to give them Resistance to the attack.
-- [Darkfire Shortbow](https://bg3.wiki/wiki/Darkfire_Shortbow) Resistance to [Fire](https://bg3.wiki/wiki/Fire) and [Cold](https://bg3.wiki/wiki/Cold) damage.
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe) Resistance to [Fire](https://bg3.wiki/wiki/Fire) and [Cold](https://bg3.wiki/wiki/Cold) damage.
-- [Heart of the Storm: Resistance](https://bg3.wiki/wiki/Heart_of_the_Storm:_Resistance) Resistance to [Lightning](https://bg3.wiki/wiki/Lightning) and [Thunder](https://bg3.wiki/wiki/Thunder) damage.
-- [Slow Fall](https://bg3.wiki/wiki/Slow_Fall) When you fall, you can use your reaction to gain Resistance to Falling damage.
-- [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon) Resistance to all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage, and Resistance to all [Lightning](https://bg3.wiki/wiki/Lightning) and [Thunder](https://bg3.wiki/wiki/Thunder) damage.
-- [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) Resistance to all non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage, and Resistance to all [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [Abdel's Trusted Shield](../equipment/shields/abdels-trusted-shield.md) and [Cindersnap Gloves](../equipment/handwear/cindersnap-gloves.md) allows wielder to cast [Protection from Missiles](../spells/level-2/protection-from-missiles.md) once per short rest, which grants a 50% damage reduction from ranged weapon attacks for 10 turns. This effect is separate from normal resistance and actually stacks multiplicatively with it for a 75% damage reduction in total.
+- [Creation's Echo](../equipment/weapons/creations-echo.md) **Elemental Resonance:** If the wielder deals [Acid](../core-rules/damage-types/acid.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md), [Radiant](../core-rules/damage-types/radiant.md), or [Necrotic](../core-rules/damage-types/necrotic.md) damage, it becomes Resistant to that damage type for Duration: 2 turns.
+- [Dampen Elements](../features/passive/dampen-elements.md) When you or an ally gets hit with [Acid](../core-rules/damage-types/acid.md), [Cold](../core-rules/damage-types/cold.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md), or [Thunder](../core-rules/damage-types/thunder.md) damage, you can use your reaction to give them Resistance to the attack.
+- [Darkfire Shortbow](../equipment/weapons/darkfire-shortbow.md) Resistance to [Fire](../core-rules/damage-types/fire.md) and [Cold](../core-rules/damage-types/cold.md) damage.
+- [Wavemother's Robe](../equipment/armour/wavemothers-robe.md) Resistance to [Fire](../core-rules/damage-types/fire.md) and [Cold](../core-rules/damage-types/cold.md) damage.
+- [Heart of the Storm: Resistance](../features/passive/heart-of-the-storm-resistance.md) Resistance to [Lightning](../core-rules/damage-types/lightning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage.
+- [Slow Fall](../features/passive/slow-fall.md) When you fall, you can use your reaction to gain Resistance to Falling damage.
+- [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md) Resistance to all non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage, and Resistance to all [Lightning](../core-rules/damage-types/lightning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage.
+- [Wild Shape: Water Myrmidon](../features/actions/wild-shape-water-myrmidon.md) Resistance to all non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage, and Resistance to all [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Vulnerability
 
-- [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil) Targets with Resistance to [Fire](https://bg3.wiki/wiki/Fire) damage become Vulnerable to it instead. Targets with Immunity are unaffected.
-- [Amulet of Branding](https://bg3.wiki/wiki/Amulet_of_Branding) **Brand the Weak:** Target enemy becomes Vulnerable to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), or [Piercing](https://bg3.wiki/wiki/Piercing) damage Duration: 3 turns or until the target takes damage.
-- [Bhaalist Armour](https://bg3.wiki/wiki/Bhaalist_Armour) **Aura of Murder:** Enemies within 2 m (7 ft) become Vulnerable to [Piercing](https://bg3.wiki/wiki/Piercing) damage, unless they are Resistant or Immune to it.
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) **Exploit Weakness:** (Main Hand Only) Creatures hit with this weapon receive Vulnerability to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [Brittle](https://bg3.wiki/wiki/Brittle) Vulnerability to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Thunder](https://bg3.wiki/wiki/Thunder)
-- [Chilled](https://bg3.wiki/wiki/Chilled) Vulnerability to [Cold](https://bg3.wiki/wiki/Cold)
-- [Frozen](https://bg3.wiki/wiki/Frozen) Vulnerability to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Thunder](https://bg3.wiki/wiki/Thunder), and [Force](https://bg3.wiki/wiki/Force) damage.
-- [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift) **Paralysed (Karabasan's Gift):** Vulnerability to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing) and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [Poisoner's Ring](https://bg3.wiki/wiki/Poisoner%27s_Ring) **Virulent Venom:** Make up to three enemies vulnerable to [Poison](https://bg3.wiki/wiki/Poison) unless they succeed a Consitution saving throw.
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) All creatures within 9 m (30 ft) are [Steeped In Bliss](https://bg3.wiki/wiki/Steeped_In_Bliss), which includes Vulnerability to [Psychic](https://bg3.wiki/wiki/Psychic).
-- [Stricken With Flesh Rot](https://bg3.wiki/wiki/Stricken_With_Flesh_Rot) Vulnerability to all damage.
-- [Wet](https://bg3.wiki/wiki/Wet) Vulnerability to [Cold](https://bg3.wiki/wiki/Cold) and [Lightning](https://bg3.wiki/wiki/Lightning)
-  - [Carafe of Water](https://bg3.wiki/wiki/Carafe_of_Water)
-  - [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water)
-  - [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours)
-  - [Minor Conjuration: Create Water](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water)
-  - [Trident of the Waves](https://bg3.wiki/wiki/Trident_of_the_Waves)
-  - [Water](https://bg3.wiki/wiki/Water)
+- [Arsonist's Oil](../items/consumables/arsonists-oil.md) Targets with Resistance to [Fire](../core-rules/damage-types/fire.md) damage become Vulnerable to it instead. Targets with Immunity are unaffected.
+- [Amulet of Branding](../equipment/amulets/amulet-of-branding.md) **Brand the Weak:** Target enemy becomes Vulnerable to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), or [Piercing](../core-rules/damage-types/piercing.md) damage Duration: 3 turns or until the target takes damage.
+- [Bhaalist Armour](../equipment/armour/bhaalist-armour.md) **Aura of Murder:** Enemies within 2 m (7 ft) become Vulnerable to [Piercing](../core-rules/damage-types/piercing.md) damage, unless they are Resistant or Immune to it.
+- [Bloodthirst](../equipment/weapons/bloodthirst.md) **Exploit Weakness:** (Main Hand Only) Creatures hit with this weapon receive Vulnerability to [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [Brittle](../conditions/brittle.md) Vulnerability to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Thunder](../core-rules/damage-types/thunder.md)
+- [Chilled](../conditions/chilled.md) Vulnerability to [Cold](../core-rules/damage-types/cold.md)
+- [Frozen](../conditions/frozen.md) Vulnerability to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Thunder](../core-rules/damage-types/thunder.md), and [Force](../core-rules/damage-types/force.md) damage.
+- [Karabasan's Gift](../items/consumables/karabasans-gift.md) **Paralysed (Karabasan's Gift):** Vulnerability to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md) and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [Poisoner's Ring](../equipment/rings/poisoners-ring.md) **Virulent Venom:** Make up to three enemies vulnerable to [Poison](../core-rules/damage-types/poison.md) unless they succeed a Consitution saving throw.
+- [Resonance Stone](../items/other/resonance-stone.md) All creatures within 9 m (30 ft) are [Steeped In Bliss](../conditions/steeped-in-bliss.md), which includes Vulnerability to [Psychic](../core-rules/damage-types/psychic.md).
+- [Stricken With Flesh Rot](../conditions/stricken-with-flesh-rot.md) Vulnerability to all damage.
+- [Wet](../conditions/wet.md) Vulnerability to [Cold](../core-rules/damage-types/cold.md) and [Lightning](../core-rules/damage-types/lightning.md)
+  - [Carafe of Water](../items/other/carafe-of-water.md)
+  - [Create or Destroy Water](../spells/level-1/create-or-destroy-water.md)
+  - [Healing Vapours](../features/actions/healing-vapours.md)
+  - [Minor Conjuration: Create Water](../features/actions/minor-conjuration-create-water.md)
+  - [Trident of the Waves](../equipment/weapons/trident-of-the-waves.md)
+  - [Water](../items/other/water.md)
 
 ### Allies Only
 
-- [Amulet of the Unworthy](https://bg3.wiki/wiki/Amulet_of_the_Unworthy) Vulnerability to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- [Reverse Rain Cloak](https://bg3.wiki/wiki/Reverse_Rain_Cloak) Vulnerability to [Cold](https://bg3.wiki/wiki/Cold) and [Lightning](https://bg3.wiki/wiki/Lightning)
+- [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md) Vulnerability to [Bludgeoning](../core-rules/damage-types/bludgeoning.md)
+- [Reverse Rain Cloak](../equipment/cloaks/reverse-rain-cloak.md) Vulnerability to [Cold](../core-rules/damage-types/cold.md) and [Lightning](../core-rules/damage-types/lightning.md)
 
 ## Immunity
 
-- [Purity of Body](https://bg3.wiki/wiki/Purity_of_Body) Immunity to [Poison](https://bg3.wiki/wiki/Poison)
-- [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon) Immunity to [Poison](https://bg3.wiki/wiki/Poison)
-- [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon) Immunity to [Fire](https://bg3.wiki/wiki/Fire) and [Poison](https://bg3.wiki/wiki/Poison)
-- [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon) Immunity to [Poison](https://bg3.wiki/wiki/Poison)
-- [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) Immunity to [Poison](https://bg3.wiki/wiki/Poison)
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna) **Veil of the Wind:** Immunity to [Falling damage](https://bg3.wiki/wiki/Falling_damage)
+- [Purity of Body](../features/passive/purity-of-body.md) Immunity to [Poison](../core-rules/damage-types/poison.md)
+- [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md) Immunity to [Poison](../core-rules/damage-types/poison.md)
+- [Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md) Immunity to [Fire](../core-rules/damage-types/fire.md) and [Poison](../core-rules/damage-types/poison.md)
+- [Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md) Immunity to [Poison](../core-rules/damage-types/poison.md)
+- [Wild Shape: Water Myrmidon](../features/actions/wild-shape-water-myrmidon.md) Immunity to [Poison](../core-rules/damage-types/poison.md)
+- [Nyrulna](../equipment/weapons/nyrulna.md) **Veil of the Wind:** Immunity to [Falling damage](../core-rules/falling-damage.md)
 
 ## Ignores Resistances
 
-- [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword) **Lethal Weapon:** Ignores Resistance to [Slashing](https://bg3.wiki/wiki/Slashing)
-- [Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace) **Lethal Weapon:** Ignores Resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar) **Lethal Weapon:** Ignores Resistance to [Slashing](https://bg3.wiki/wiki/Slashing)
-- [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves) **Exoskeletal Reinforcement:** Your attacks ignore Resistance to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- [Foebreaker](https://bg3.wiki/wiki/Foebreaker) **Lethal Weapon:** Ignores Resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept): Spells you cast ignore Resistance to a damage type of your choice.
-  - [Elemental Adept: Acid](https://bg3.wiki/wiki/Elemental_Adept:_Acid)
-  - [Elemental Adept: Cold](https://bg3.wiki/wiki/Elemental_Adept:_Cold)
-  - [Elemental Adept: Fire](https://bg3.wiki/wiki/Elemental_Adept:_Fire)
-  - [Elemental Adept: Lightning](https://bg3.wiki/wiki/Elemental_Adept:_Lightning)
-  - [Elemental Adept: Thunder](https://bg3.wiki/wiki/Elemental_Adept:_Thunder)
+- [Adamantine Longsword](../equipment/weapons/adamantine-longsword.md) **Lethal Weapon:** Ignores Resistance to [Slashing](../core-rules/damage-types/slashing.md)
+- [Adamantine Mace](../equipment/weapons/adamantine-mace.md) **Lethal Weapon:** Ignores Resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md)
+- [Adamantine Scimitar](../equipment/weapons/adamantine-scimitar.md) **Lethal Weapon:** Ignores Resistance to [Slashing](../core-rules/damage-types/slashing.md)
+- [Bonespike Gloves](../equipment/handwear/bonespike-gloves.md) **Exoskeletal Reinforcement:** Your attacks ignore Resistance to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), and [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
+- [Foebreaker](../equipment/weapons/foebreaker.md) **Lethal Weapon:** Ignores Resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md)
+- [Elemental Adept](../feats/feats.md): Spells you cast ignore Resistance to a damage type of your choice.
+  - [Elemental Adept: Acid](../features/passive/elemental-adept-acid.md)
+  - [Elemental Adept: Cold](../features/passive/elemental-adept-cold.md)
+  - [Elemental Adept: Fire](../features/passive/elemental-adept-fire.md)
+  - [Elemental Adept: Lightning](../features/passive/elemental-adept-lightning.md)
+  - [Elemental Adept: Thunder](../features/passive/elemental-adept-thunder.md)

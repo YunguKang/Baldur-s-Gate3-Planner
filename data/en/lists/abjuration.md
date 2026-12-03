@@ -56,25 +56,25 @@ The [Abjuration School](../classes/subclasses/abjuration-school.md) is a [Wizard
 | [Warding Bond](../spells/level-2/warding-bond.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Beacon of Hope](../spells/level-3/beacon-of-hope.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
 | [Counterspell](../spells/level-3/counterspell.md) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
-| [Glyph of Warding: Acid](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Acid](../core-rules/damage-types/acid.md) |
-| [Glyph of Warding: Cold](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Cold](../core-rules/damage-types/cold.md) |
-| [Glyph of Warding: Detonation](https://bg3.wiki/wiki/Glyph_of_Warding:_Detonation) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
-| [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Fire](../core-rules/damage-types/fire.md) |
-| [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Lightning](../core-rules/damage-types/lightning.md) |
-| [Glyph of Warding: Sleep](https://bg3.wiki/wiki/Glyph_of_Warding:_Sleep) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
-| [Glyph of Warding: Thunder](https://bg3.wiki/wiki/Glyph_of_Warding:_Thunder) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Thunder](../core-rules/damage-types/thunder.md) |
-| [Protection from Energy: Acid](https://bg3.wiki/wiki/Protection_from_Energy:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Protection from Energy: Cold](https://bg3.wiki/wiki/Protection_from_Energy:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Protection from Energy: Lightning](https://bg3.wiki/wiki/Protection_from_Energy:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Protection from Energy: Thunder](https://bg3.wiki/wiki/Protection_from_Energy:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Glyph of Warding: Acid](../spells/level-3/glyph-of-warding-acid.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Acid](../core-rules/damage-types/acid.md) |
+| [Glyph of Warding: Cold](../spells/level-3/glyph-of-warding-cold.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Cold](../core-rules/damage-types/cold.md) |
+| [Glyph of Warding: Detonation](../spells/level-3/glyph-of-warding-detonation.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Glyph of Warding: Fire](../spells/level-3/glyph-of-warding-fire.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Fire](../core-rules/damage-types/fire.md) |
+| [Glyph of Warding: Lightning](../spells/level-3/glyph-of-warding-lightning.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Glyph of Warding: Sleep](../spells/level-3/glyph-of-warding-sleep.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Glyph of Warding: Thunder](../spells/level-3/glyph-of-warding-thunder.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Thunder](../core-rules/damage-types/thunder.md) |
+| [Protection from Energy: Acid](../spells/level-3/protection-from-energy-acid.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Protection from Energy: Cold](../spells/level-3/protection-from-energy-cold.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Protection from Energy: Fire](../spells/level-3/protection-from-energy-fire.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Protection from Energy: Lightning](../spells/level-3/protection-from-energy-lightning.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Protection from Energy: Thunder](../spells/level-3/protection-from-energy-thunder.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Remove Curse](../spells/level-3/remove-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
 | [Banishment](../spells/level-4/banishment.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | - |
 | [Death Ward](../spells/level-4/death-ward.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Freedom of Movement](../spells/level-4/freedom-of-movement.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Stoneskin](../spells/level-4/stoneskin.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](../core-rules/damage-types/force.md) |
-| [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged)) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](../core-rules/damage-types/force.md) |
+| [Banishing Smite (Melee)](../spells/level-5/banishing-smite-melee.md) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](../core-rules/damage-types/force.md) |
+| [Banishing Smite (Ranged)](../spells/level-5/banishing-smite-ranged.md) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](../core-rules/damage-types/force.md) |
 | [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | Self | - | - |
 | [Greater Restoration](../spells/level-5/greater-restoration.md) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
 | [Planar Binding](../spells/level-5/planar-binding.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
@@ -90,17 +90,17 @@ The [Abjuration School](../classes/subclasses/abjuration-school.md) is a [Wizard
 | [Absolute's Talisman: Aid](../spells/level-2/absolutes-talisman-aid.md) | 2 |  | Action | Until long rest | Self | - | 5 [Healing](../core-rules/healing.md) |
 | [Protection from Missiles](../spells/level-2/protection-from-missiles.md) | 2 |  | Action | 10 turns | Self | - | - |
 | [Khalid's Gift: Aid](../spells/level-3/khalids-gift-aid.md) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../core-rules/healing.md) |
-| [Shield of Devotion: Aid](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../core-rules/healing.md) |
-| [Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle's_Countenance) | 4 |  | Action | 10 turns | Self | - | - |
+| [Shield of Devotion: Aid](../spells/level-3/shield-of-devotion-aid.md) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../core-rules/healing.md) |
+| [Gargoyle's Countenance](../spells/level-4/gargoyles-countenance.md) | 4 |  | Action | 10 turns | Self | - | - |
 
 ## List of abjuration spells available only to NPCs
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan's_Mage_Armour) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 8 m (27 ft) | - | - |
+| [Rolan's Mage Armour](../spells/level-1/rolans-mage-armour.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 8 m (27 ft) | - | - |
 | [Shield of Screams](../spells/level-3/shield-of-screams.md) | 3 |  | Bonus Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | 2d6 [Psychic](../core-rules/damage-types/psychic.md) |
 | [Revoke Guest Status](../spells/level-5/revoke-guest-status.md) | 5 |  | Action + Level 5 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary) | 5 |  | Bonus Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 3 m (10 ft) Radius | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark) | 6 |  | Bonus Action | Until long rest | 18 m (60 ft) | - | - |
+| [Spindleweb Sanctuary](../spells/level-5/spindleweb-sanctuary.md) | 5 |  | Bonus Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 3 m (10 ft) Radius | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Silvered Bulwark](../spells/level-6/silvered-bulwark.md) | 6 |  | Bonus Action | Until long rest | 18 m (60 ft) | - | - |
 
 ￪ Back to top

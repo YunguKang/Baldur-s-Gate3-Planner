@@ -26,17 +26,17 @@ In [Honour mode](../core-rules/difficulty.md), these additional actions (except 
 #### Consumables
 
 - [Elixir of Bloodlust](../items/consumables/elixir-of-bloodlust.md): Once per turn, gain an additional [Action](../core-rules/resources.md) after killing an enemy. Lasts until a long rest. This can stack with [Hastened](../conditions/hastened-condition.md).
-- [Haste Spore Flask](https://bg3.wiki/wiki/Haste_Spore_Flask): Same as the Haste Spore Grenade except the cloud is larger and is permanent.
+- [Haste Spore Flask](../items/consumables/haste-spore-flask.md): Same as the Haste Spore Grenade except the cloud is larger and is permanent.
 - [Haste Spore Grenade](../items/consumables/haste-spore-grenade.md): Create a cloud of spores lasting 3 turns that applies [Haste Spores](../conditions/haste-spores-condition.md) which gives an extra [Action](../core-rules/resources.md) for 1 turn. The condition can be reapplied each turn for as long as the cloud lasts. This cannot stack with [Hastened](../conditions/hastened-condition.md).
 - [Potion of Speed](../items/consumables/potion-of-speed.md): Apply [Hastened](../conditions/hastened-condition.md), gaining an additional [Action](../core-rules/resources.md) each turn for 3 turns and becoming [Lethargic](../conditions/lethargic.md) after the effect ends.
-- [Scroll of Haste](https://bg3.wiki/wiki/Scroll_of_Haste): Apply [Hastened](../conditions/hastened-condition.md) to the target, giving an additional [Action](../core-rules/resources.md) each turn for up to 10 turns. When the spell ends or concentration is prematurely broken, the target becomes [Lethargic](../conditions/lethargic.md).
-- [Terazul](https://bg3.wiki/wiki/Terazul): Gain an additional [Action](../core-rules/resources.md) each turn for 2 turns, but become [Lethargic](../conditions/lethargic.md) after the effect ends. This can stack with other sources of [Hastened](../conditions/hastened-condition.md).
+- [Scroll of Haste](../items/consumables/scroll-of-haste.md): Apply [Hastened](../conditions/hastened-condition.md) to the target, giving an additional [Action](../core-rules/resources.md) each turn for up to 10 turns. When the spell ends or concentration is prematurely broken, the target becomes [Lethargic](../conditions/lethargic.md).
+- [Terazul](../items/consumables/terazul.md): Gain an additional [Action](../core-rules/resources.md) each turn for 2 turns, but become [Lethargic](../conditions/lethargic.md) after the effect ends. This can stack with other sources of [Hastened](../conditions/hastened-condition.md).
 
 #### Items
 
 - [Armour of the Sporekeeper](../equipment/armour/armour-of-the-sporekeeper.md): Create a cloud of spores lasting 3 turns that applies [Haste Spores](../conditions/haste-spores-condition.md) which gives an extra [Action](../core-rules/resources.md) for 1 turn. The condition can be reapplied each turn for as long as the cloud lasts. This cannot stack with [Hastened](../conditions/hastened-condition.md). (Recharge: [Long rest](../core-rules/resting.md))
 - [Gontr Mael](../equipment/weapons/gontr-mael.md): Apply [Celestial Haste](../conditions/celestial-haste-condition.md) to yourself, gaining an additional [Action](../core-rules/resources.md) each turn for up to 5 turns, or until concentration is broken. This does not apply [Lethargic](../conditions/lethargic.md) when it ends and does not stack with [Hastened](../conditions/hastened-condition.md).
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves): Allows the wearer to use [Martial Exertion](https://bg3.wiki/wiki/Martial_Exertion), which, in exchange for taking 6d6 [Piercing](../core-rules/damage-types/piercing.md) damage, gives the wearer one free attack – which does not benefit from [Extra Attack](../features/passive/extra-attack.md) – and doubles their movement (which is lost when the free attack is performed).(Recharge: [Short rest](../core-rules/resting.md))
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md): Allows the wearer to use [Martial Exertion](../features/actions/martial-exertion.md), which, in exchange for taking 6d6 [Piercing](../core-rules/damage-types/piercing.md) damage, gives the wearer one free attack – which does not benefit from [Extra Attack](../features/passive/extra-attack.md) – and doubles their movement (which is lost when the free attack is performed).(Recharge: [Short rest](../core-rules/resting.md))
 
 #### Class features
 
@@ -85,13 +85,13 @@ Instead of being Downed, one can "cheat death" via the effects in the chart belo
 | Condition | Source | Replacement Effect | Condition Duration | Limitation |
 |---|---|---|---|---|
 | [After Death Do Us Part](../features/passive/after-death-do-us-part-passive-feature.md) | [After Death Do Us Part](../equipment/rings/after-death-do-us-part.md) Passive | 12 max [Hit Points](../core-rules/hit-points.md) | Duration: Permanent | Applies [Shadow Possession](../conditions/shadow-possession.md)<br> Recharge: [Long rest](../core-rules/resting.md) |
-| [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) | [Death Ward](../spells/level-4/death-ward.md) Spell | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Until [long rest](../core-rules/resting.md) |  |
-| [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) | [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: 2 turns | Applies to targets [Healed](../core-rules/healing.md) |
+| [Death Ward](../conditions/death-ward-condition.md) | [Death Ward](../spells/level-4/death-ward.md) Spell | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Until [long rest](../core-rules/resting.md) |  |
+| [Death Ward](../conditions/death-ward-condition.md) | [Aegis Palms](../features/passive/aegis-palms.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: 2 turns | Applies to targets [Healed](../core-rules/healing.md) |
 | [Lathander's Blessing](../features/passive/lathanders-blessing.md) | [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) Passive | 2d6 [Hit Points](../core-rules/hit-points.md) <br> +1d6 [Hit Points](../core-rules/hit-points.md) to allies within 9 m (30 ft) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
 | [Relentless Endurance](../features/passive/relentless-endurance.md) | Level 1 [Half-Orc](../races/half-orc.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
 | [Relentless Rage](../features/passive/relentless-rage.md) | Level 11 [Barbarian](../classes/barbarian.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | If [Enraged](../conditions/rage-condition.md) <br> Recharge: [Short rest](../core-rules/resting.md) |
 | [Strength of the Grave](../features/passive/strength-of-the-grave.md) | Level 1 [Shadow Magic](../classes/subclasses/shadow-magic.md) [Sorcerer](../classes/sorcerer.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
-| [Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct_(condition)) | [Survival Instinct](../features/illithid-powers/survival-instinct.md) Action | 3d4 [Hit Points](../core-rules/hit-points.md) | Duration: 3 turns | Recharge: [Short rest](../core-rules/resting.md) |
+| [Survival Instinct](../conditions/survival-instinct-condition.md) | [Survival Instinct](../features/illithid-powers/survival-instinct.md) Action | 3d4 [Hit Points](../core-rules/hit-points.md) | Duration: 3 turns | Recharge: [Short rest](../core-rules/resting.md) |
 
 ## Spell slots
 
@@ -103,8 +103,8 @@ In addition to those gained from [normal class progression](../spells/spells.md)
 |---|---|---|
 | [Elixir of Arcane Cultivation](../items/consumables/elixir-of-arcane-cultivation.md) |  | Duration: Until [long rest](../core-rules/resting.md) |
 | [Greater Elixir of Arcane Cultivation](../items/consumables/greater-elixir-of-arcane-cultivation.md) |  | Duration: Until [long rest](../core-rules/resting.md) |
-| [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion) |  | While equipped. |
-| [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout) |  | While equipped. |
+| [Shield of Devotion](../equipment/shields/shield-of-devotion.md) |  | While equipped. |
+| [Shield of the Undevout](../equipment/shields/shield-of-the-undevout.md) |  | While equipped. |
 | [Spell Savant Amulet](../equipment/amulets/spell-savant-amulet.md) |  | While equipped. |
 | [Superior Elixir of Arcane Cultivation](../items/consumables/superior-elixir-of-arcane-cultivation.md) |  | Duration: Until [long rest](../core-rules/resting.md) |
 | [Supreme Elixir of Arcane Cultivation](../items/consumables/supreme-elixir-of-arcane-cultivation.md) |  | Duration: Until [long rest](../core-rules/resting.md) |
@@ -166,7 +166,7 @@ One can also restore *expended* slots (a used spell slot of a particular level; 
 [Sorcerers](../classes/sorcerer.md) gain [Sorcery Points](../core-rules/sorcery-point.md) equal to their Sorcerer level starting at level 2. Besides that, they have abilities to create additional [Sorcery Points](../core-rules/sorcery-point.md).
 
 - [Create Sorcery Points](../features/actions/create-sorcery-points.md): Expend a spell slot to gain [Sorcery Points](../core-rules/sorcery-point.md) equal to the level of the slot.
-- [Wild Magic: Sorcery Points](https://bg3.wiki/wiki/Wild_Magic:_Sorcery_Points): For 2 turns, each leveled spell you cast will restore [Sorcery Points](../core-rules/sorcery-point.md) equal to the level of the spell.
+- [Wild Magic: Sorcery Points](../features/actions/wild-magic-sorcery-points.md): For 2 turns, each leveled spell you cast will restore [Sorcery Points](../core-rules/sorcery-point.md) equal to the level of the spell.
 
 ### Superiority Die
 

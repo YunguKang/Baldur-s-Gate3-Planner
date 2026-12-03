@@ -20,7 +20,7 @@ In many cases, having temporary hit points from a source provides additional ben
 # Spells
 
 - [Armour of Agathys](../spells/level-1/armour-of-agathys.md) (***5 per spell level***)
-- [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance) (***7***)
+- [Bear's Endurance](../spells/level-2/bears-endurance.md) (***7***)
 - [False Life](../spells/level-1/false-life.md) (***7 plus 5 per additional spell level***)
 - [Heroism](../spells/level-1/heroism.md) (***5 per turn***)
 
@@ -46,7 +46,7 @@ In many cases, having temporary hit points from a source provides additional ben
 
 ## Gloves
 
-- [Reason's Grasp](https://bg3.wiki/wiki/Reason's_Grasp) (***15**: After wearer chooses to end their [Rage](../conditions/rage-condition.md)*)
+- [Reason's Grasp](../equipment/handwear/reasons-grasp.md) (***15**: After wearer chooses to end their [Rage](../conditions/rage-condition.md)*)
 
 ## Boots
 
@@ -60,19 +60,19 @@ In many cases, having temporary hit points from a source provides additional ben
 
 ## Shields
 
-- [Glowing Shield](https://bg3.wiki/wiki/Glowing_Shield) (***8**: Upon taking damage when below 50% HP*)
+- [Glowing Shield](../equipment/shields/glowing-shield.md) (***8**: Upon taking damage when below 50% HP*)
 
 # Abilities
 
 - [Aspect of the Beast (Stallion)](https://bg3.wiki/wiki/Aspect_of_the_Beast_(Stallion))Unknown action (***Twice [Barbarian](../classes/barbarian.md) level**: Upon [dashing](../features/actions/dash.md)*)
 - [Dark One's Blessing](../features/passive/dark-ones-blessing.md)Unknown action (***Charisma modifier + [Warlock](../classes/warlock.md) level**: After reducing an enemy to 0 HP*)
 - [Giant Form](../features/actions/giant-form.md) (***27***)
-- [Rally](https://bg3.wiki/wiki/Rally) (***8***)
+- [Rally](../features/actions/rally.md) (***8***)
 - [Mantle of Inspiration](../features/actions/mantle-of-inspiration.md) (***5 / 8 / 11*** on Bard levels 3, 6 and 10)
 - [Shield of Thralls](../features/illithid-powers/shield-of-thralls.md) (***10***)
 - [Symbiotic Entity](../features/actions/symbiotic-entity.md) (***4 per Druid level***)
 - [Tharchiate Vigour](https://bg3.wiki/wiki/Tharchiate_Vigour_(condition))Unknown action (***20**: Renewed after every long rest*)
-- [Wild Magic: Dark Tendrils](https://bg3.wiki/wiki/Wild_Magic:_Dark_Tendrils) (***1d12***)
+- [Wild Magic: Dark Tendrils](../features/actions/wild-magic-dark-tendrils.md) (***1d12***)
 
 # Items
 
@@ -85,4 +85,4 @@ You can also increase your max hit points. You can have multiple sources of max 
 
 - [Aid](../spells/level-2/aid.md) (***5 per spell level***)
 - [Heroes' Feast](../spells/level-6/heroes-feast.md) (***12***)
-- [Refreshed](https://bg3.wiki/wiki/Refreshed) (***10***)
+- [Refreshed](../conditions/refreshed.md) (***10***)

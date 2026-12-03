@@ -23,12 +23,12 @@ Most races have a base movement speed of 9 m (30 ft); [dwarves](../races/dwarf.m
 
 - **[Dash](../features/actions/dash.md) doubles movement**: Doubles a character's movement speed at the cost of an [Action](../core-rules/resources.md).
 - **[Haste](../spells/level-3/haste.md) doubles movement**: A spell which doubles a creature's movement speed. Also grants a second action, which can be used to Dash a second time for even further mobility.
-- **[Jump](../features/actions/jump.md) or [Flight](https://bg3.wiki/wiki/Flight)**: Increases the distance a creature can move.
+- **[Jump](../features/actions/jump.md) or [Flight](../conditions/flight.md)**: Increases the distance a creature can move.
 - **[Longstrider](../spells/level-1/longstrider.md) 3 m (10 ft)**: A [Ritual](../spells/spells.md) spell which increases a creature's movement speed until the next [long rest](../core-rules/resting.md).
 
 ### Companion features
 
-- **[Minthara](../creatures/minthara.md)**: [Soul Branding](https://bg3.wiki/wiki/Soul_Branding) 5 m (17 ft) Companion feature which increases movement speed and grants additional weapon damage as a [Bonus Action](../core-rules/resources.md). This condition ends upon landing a successful weapon attack or after 3 turns.
+- **[Minthara](../creatures/minthara.md)**: [Soul Branding](../features/actions/soul-branding.md) 5 m (17 ft) Companion feature which increases movement speed and grants additional weapon damage as a [Bonus Action](../core-rules/resources.md). This condition ends upon landing a successful weapon attack or after 3 turns.
 
 ### Class features and actions
 
@@ -53,13 +53,13 @@ Most races have a base movement speed of 9 m (30 ft); [dwarves](../races/dwarf.m
 
 - **[Boots of Speed](../equipment/footwear/boots-of-speed.md) Improved Dash**: Grants the bonus action **Click Heels**, doubling movement speed and inflicting Disadvantage on Opportunity Attacks against its wearer
 - **[Crusher's Ring](../equipment/rings/crushers-ring.md) 3 m (10 ft)**: Grants additional movement speed while equipped.
-- **[Elixir of Elven Elegance](https://bg3.wiki/wiki/Elixir_of_Elven_Elegance) 10 m (33 ft)**: Grants additional movement speed when consumed. This effect lasts until the next long rest.
+- **[Elixir of Elven Elegance](../items/consumables/elixir-of-elven-elegance.md) 10 m (33 ft)**: Grants additional movement speed when consumed. This effect lasts until the next long rest.
 - **[Featherlight Boots](../equipment/footwear/featherlight-boots.md) 3 m (10 ft)**: (Early Access only) Grants additional movement speed while equipped, if its wearer has 50% Hit Points or less.
 - **[Haste Helm](../equipment/headwear/haste-helm.md) Smooth Start**: At the start of combat, the wearer gains [Momentum](../conditions/momentum.md) for 3 turns.
-- **[Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves) doubles movement**: Grants the free action **Martial Exertion**, doubling movement speed and gaining an additional action at the cost of taking significant damage. This action can only be used once per [Short Rest](../core-rules/resting.md).
+- **[Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md) doubles movement**: Grants the free action **Martial Exertion**, doubling movement speed and gaining an additional action at the cost of taking significant damage. This action can only be used once per [Short Rest](../core-rules/resting.md).
 - **[Nyrulna](../equipment/weapons/nyrulna.md) 3 m (10 ft)**: Grants additional movement speed while equipped.
 - **[Springstep Boots](../equipment/footwear/springstep-boots.md) Improved Dash: [Momentum](../conditions/momentum.md)**: When the wearer [Dashes](../features/actions/dash.md) or takes a similar action during combat, they gain [Momentum](../conditions/momentum.md) for 3 turns. (Note: Momentum gear mostly triggers while in combat)
-- **[Transmuter's Stone: Speed](https://bg3.wiki/wiki/Transmuter's_Stone:_Speed) 3 m (10 ft)**: Created by a [Transmutation](transmutation.md) increases movement speed while in a character's inventory. The stone lasts until the Wizard who created it makes another stone, or until the next Long Rest.
+- **[Transmuter's Stone: Speed](../features/actions/transmuters-stone-speed.md) 3 m (10 ft)**: Created by a [Transmutation](transmutation.md) increases movement speed while in a character's inventory. The stone lasts until the Wizard who created it makes another stone, or until the next Long Rest.
 
 ### Other
 
@@ -72,28 +72,28 @@ Most races have a base movement speed of 9 m (30 ft); [dwarves](../races/dwarf.m
 
 The following condition reduces movement speed by 2.5 m (8 ft):
 
-- [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs)
+- [Trembling Legs](../conditions/trembling-legs.md)
 
 The following conditions reduce movement speed by 3 m (10 ft):
 
-- [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled)
-- [Pinched](https://bg3.wiki/wiki/Pinched)
-- [Pinned Down](https://bg3.wiki/wiki/Pinned_Down_(condition))
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost_(condition))
+- [Grasping Arrow: Entangled](../conditions/grasping-arrow-entangled.md)
+- [Pinched](../conditions/pinched.md)
+- [Pinned Down](../conditions/pinned-down-condition.md)
+- [Ray of Frost](../conditions/ray-of-frost-condition.md)
 
 The following conditions halve movement speed (after subtractions or additions):
 
-- [Black Hole](https://bg3.wiki/wiki/Black_Hole_(condition))
-- [Chain of Tyranny](https://bg3.wiki/wiki/Chain_of_Tyranny)
+- [Black Hole](../conditions/black-hole-condition.md)
+- [Chain of Tyranny](../conditions/chain-of-tyranny.md)
 - [Hamstrung](../conditions/hamstrung.md)
-- [Mindbroken](https://bg3.wiki/wiki/Mindbroken)
-- [Mud-Drenched](https://bg3.wiki/wiki/Mud-Drenched)
-- [Muddy](https://bg3.wiki/wiki/Muddy)
+- [Mindbroken](../conditions/mindbroken.md)
+- [Mud-Drenched](../conditions/mud-drenched.md)
+- [Muddy](../conditions/muddy.md)
 - [Numbed](../conditions/numbed.md)
-- [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere_(condition))
-- [Severe Arcane Hunger](https://bg3.wiki/wiki/Severe_Arcane_Hunger)
+- [Otiluke's Resilient Sphere](../conditions/otilukes-resilient-sphere-condition.md)
+- [Severe Arcane Hunger](../conditions/severe-arcane-hunger.md)
 - [Slowed](../conditions/slowed.md)
-- [Soul Overcharge](https://bg3.wiki/wiki/Soul_Overcharge)
+- [Soul Overcharge](../conditions/soul-overcharge.md)
 - [Swarmed](../conditions/swarmed.md)
 
 A [Prone](../conditions/prone.md) creature spends half its (adjusted) movement speed to stand up (or 1.5 m (5 ft) with [Athlete](../feats/feats.md) or [Leap to Your Feet](../features/passive/leap-to-your-feet.md)).
@@ -107,20 +107,20 @@ This multiplication also applies to the cost of actions that expend movement, su
 The following conditions multiply an afflicted creature's movement cost by 1.5:
 
 - [Encumbered](../conditions/encumbered.md)
-- [Abjure Enemy: Slow](https://bg3.wiki/wiki/Abjure_Enemy:_Slow)
+- [Abjure Enemy: Slow](../conditions/abjure-enemy-slow.md)
 
 The following conditions double an afflicted creature's movement cost:
 
 - [Difficult Terrain](../conditions/difficult-terrain.md)
 - [Difficult Terrain: Vines](../conditions/difficult-terrain-vines.md)
-- [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water)
-- [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava)
-- [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)
-- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)
-- [Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune's_Blessing:_Moonsnare)
-- [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians_(condition))
-- [Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain)
-- [Wasting Mortal](https://bg3.wiki/wiki/Wasting_Mortal)
+- [Difficult Terrain: Deep Water](../conditions/difficult-terrain-deep-water.md)
+- [Difficult Terrain: Lava](../conditions/difficult-terrain-lava.md)
+- [Difficult Terrain: Mud](../conditions/difficult-terrain-mud.md)
+- [Difficult Terrain: Web](../conditions/difficult-terrain-web.md)
+- [Selune's Blessing: Moonsnare](../conditions/selunes-blessing-moonsnare.md)
+- [Spirit Guardians](../conditions/spirit-guardians-condition.md)
+- [Vitality Drain](../conditions/vitality-drain.md)
+- [Wasting Mortal](../conditions/wasting-mortal.md)
 
 The following condition triples an afflicted creature's movement cost:
 
@@ -129,25 +129,25 @@ The following condition triples an afflicted creature's movement cost:
 The following conditions quadruple an afflicted creature's movement cost:
 
 - [Overgrown Foliage](../conditions/overgrown-foliage.md)
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))
+- [Plant Growth](../conditions/plant-growth-condition.md)
 
 ### Preventing Movement
 
 The following conditions prevent an afflicted creature from utilising their movement speed:
 
-- All conditions in the [Restrained](../conditions/technical/restrained-status-group.md) status group; except [Hamstrung](../conditions/hamstrung.md), [Muddy](https://bg3.wiki/wiki/Muddy), and [Pinned Down](https://bg3.wiki/wiki/Pinned_Down_(condition)).
-- All conditions in the [Frightened](../conditions/technical/frightened-status-group.md) status group; except [Fearful](../conditions/fearful.md), [Heartform Terror: Ceremorphosis](https://bg3.wiki/wiki/Heartform_Terror:_Ceremorphosis_(condition)), and [Unnerved](https://bg3.wiki/wiki/Unnerved).
-- [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane)
+- All conditions in the [Restrained](../conditions/technical/restrained-status-group.md) status group; except [Hamstrung](../conditions/hamstrung.md), [Muddy](../conditions/muddy.md), and [Pinned Down](../conditions/pinned-down-condition.md).
+- All conditions in the [Frightened](../conditions/technical/frightened-status-group.md) status group; except [Fearful](../conditions/fearful.md), [Heartform Terror: Ceremorphosis](../conditions/heartform-terror-ceremorphosis-condition.md), and [Unnerved](../conditions/unnerved.md).
+- [Blinked to the Ethereal Plane](../conditions/blinked-to-the-ethereal-plane.md)
 - [Maimed](../conditions/maimed.md)
-- [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Restraining_Curse)
+- [Mystic Carrion's Restraining Curse](../conditions/mystic-carrions-restraining-curse.md)
 
 The following conditions incapacitate or otherwise skip an afflicted creature's turn, therefore preventing them from moving:
 
 - All conditions in the [Incapacitated](../conditions/technical/incapacitated-status-group.md) and [Unconscious](../conditions/technical/unconscious-status-group.md) status groups.
 - All conditions in the [Stunned](../conditions/technical/stunned-status-group.md) status group; except [Befuddled](../conditions/befuddled-timmask-spores.md).
-- [Cursed: Dread](https://bg3.wiki/wiki/Cursed:_Dread)
-- [Galerian Revelry](https://bg3.wiki/wiki/Galerian_Revelry)
-- [Heartform Terror: Ceremorphosis](https://bg3.wiki/wiki/Heartform_Terror:_Ceremorphosis_(condition))
-- [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto's_Irresistible_Dance_(condition))
-- [Shackled](https://bg3.wiki/wiki/Shackled)
-- [Unnerved](https://bg3.wiki/wiki/Unnerved)
+- [Cursed: Dread](../conditions/cursed-dread.md)
+- [Galerian Revelry](../conditions/galerian-revelry.md)
+- [Heartform Terror: Ceremorphosis](../conditions/heartform-terror-ceremorphosis-condition.md)
+- [Otto's Irresistible Dance](../conditions/ottos-irresistible-dance-condition.md)
+- [Shackled](../conditions/shackled.md)
+- [Unnerved](../conditions/unnerved.md)

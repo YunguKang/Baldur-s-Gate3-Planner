@@ -46,20 +46,20 @@ The [Enchantment School](../classes/subclasses/enchantment-school.md) is a [Wiza
 | [Bane (spell)](../spells/level-1/bane-spell.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | - |
 | [Bless](../spells/level-1/bless.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
 | [Charm Person](../spells/level-1/charm-person.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Command: Approach](https://bg3.wiki/wiki/Command:_Approach) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Command: Flee](https://bg3.wiki/wiki/Command:_Flee) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Command: Halt](https://bg3.wiki/wiki/Command:_Halt) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Command: Approach](../spells/level-1/command-approach.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Command: Drop](../spells/level-1/command-drop.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Command: Flee](../spells/level-1/command-flee.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Command: Grovel](../spells/level-1/command-grovel.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Command: Halt](../spells/level-1/command-halt.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Compelled Duel](../spells/level-1/compelled-duel.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Dissonant Whispers](../spells/level-1/dissonant-whispers.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d6 [Psychic](../core-rules/damage-types/psychic.md) |
 | [Heroism](../spells/level-1/heroism.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Hex (Charisma)](https://bg3.wiki/wiki/Hex_(Charisma)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
-| [Hex (Constitution)](https://bg3.wiki/wiki/Hex_(Constitution)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
-| [Hex (Dexterity)](https://bg3.wiki/wiki/Hex_(Dexterity)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
-| [Hex (Intelligence)](https://bg3.wiki/wiki/Hex_(Intelligence)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
-| [Hex (Strength)](https://bg3.wiki/wiki/Hex_(Strength)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
-| [Hex (Wisdom)](https://bg3.wiki/wiki/Hex_(Wisdom)) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Charisma)](../spells/level-1/hex-charisma.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Constitution)](../spells/level-1/hex-constitution.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Dexterity)](../spells/level-1/hex-dexterity.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Intelligence)](../spells/level-1/hex-intelligence.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Strength)](../spells/level-1/hex-strength.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hex (Wisdom)](../spells/level-1/hex-wisdom.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
 | [Sleep](../spells/level-1/sleep.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | - |
 | [Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Calm Emotions](../spells/level-2/calm-emotions.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | - | - |
@@ -77,7 +77,7 @@ The [Enchantment School](../classes/subclasses/enchantment-school.md) is a [Wiza
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Exhort the Risen](../spells/level-1/exhort-the-risen.md) | 1 |  | Action | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Umberlee's Praise](https://bg3.wiki/wiki/Umberlee's_Praise) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Umberlee's Praise](../spells/level-2/umberlees-praise.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md) | 9 |  | Action | Until long rest | 6 m (20 ft) | - | - |
 
 ## List of enchantment spells granted by other sources
@@ -85,8 +85,8 @@ The [Enchantment School](../classes/subclasses/enchantment-school.md) is a [Wiza
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Dirty Trick: Vicious Mockery](../spells/level-0/dirty-trick-vicious-mockery.md) | C |  | Bonus Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 1d4 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) | 4 |  | Action | 10 turns | 18 m (60 ft) | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | - |
-| [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret) | 4 |  | Bonus Action | 1 turn | 2 m (7 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md) | 4 |  | Action | 10 turns | 18 m (60 ft) | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | - |
+| [Share Untenable Secret](../spells/level-4/share-untenable-secret.md) | 4 |  | Bonus Action | 1 turn | 2 m (7 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
 | [Divine Revelry](../spells/level-9/divine-revelry.md) | 9 |  | Action | 1 turn | 12 m (40 ft)<br> 3 m (10 ft) Radius | - | - |
 | [Power Word Kill](../spells/level-9/power-word-kill.md) | 9 |  | Action | - | 18 m (60 ft) | - | - |
 
@@ -94,26 +94,26 @@ The [Enchantment School](../classes/subclasses/enchantment-school.md) is a [Wiza
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror) | C |  | Bonus Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 + 1 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) | C |  | Action | 3 turns | 18 m (60 ft) | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | 2d8 + 3 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Vicious Mockery (Auntie Ethel)](https://bg3.wiki/wiki/Vicious_Mockery_(Auntie_Ethel)) | C |  | Bonus Action | 2 turns | 26 m (87 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Vicious Mockery (Milil)](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)) | C |  | Action | 2 turns | 26 m (87 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d8 [Psychic](../core-rules/damage-types/psychic.md)<br>2d8 [Radiant](../core-rules/damage-types/radiant.md) |
-| [Curse of Regret](https://bg3.wiki/wiki/Curse_of_Regret) | 1 |  | Action | 4 turns | 16 m (53 ft)<br> 3 m (10 ft) Radius | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | 1d4 + 1 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) | 1 |  | Action | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Curse of Terror](../spells/level-0/curse-of-terror.md) | C |  | Bonus Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 + 1 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Psychic Rend](../spells/level-0/psychic-rend.md) | C |  | Action | 3 turns | 18 m (60 ft) | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | 2d8 + 3 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Vicious Mockery (Auntie Ethel)](../spells/level-0/vicious-mockery-auntie-ethel.md) | C |  | Bonus Action | 2 turns | 26 m (87 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Vicious Mockery (Milil)](../spells/level-0/vicious-mockery-milil.md) | C |  | Action | 2 turns | 26 m (87 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d8 [Psychic](../core-rules/damage-types/psychic.md)<br>2d8 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Curse of Regret](../spells/level-1/curse-of-regret.md) | 1 |  | Action | 4 turns | 16 m (53 ft)<br> 3 m (10 ft) Radius | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | 1d4 + 1 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Fiendish Charm](../spells/level-1/fiendish-charm.md) | 1 |  | Action | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Mind Spike](../spells/level-1/mind-spike.md) | 1 |  | Action + Level 1 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d8 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Mind Spike (Foharell)](https://bg3.wiki/wiki/Mind_Spike_(Foharell)) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Psionic Suggestion: Drop](https://bg3.wiki/wiki/Psionic_Suggestion:_Drop) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Psionic Suggestion: Flee](https://bg3.wiki/wiki/Psionic_Suggestion:_Flee) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Psionic Suggestion: Grovel](https://bg3.wiki/wiki/Psionic_Suggestion:_Grovel) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Psionic Suggestion: Halt](https://bg3.wiki/wiki/Psionic_Suggestion:_Halt) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Psionic Suggestion: Hush](https://bg3.wiki/wiki/Psionic_Suggestion:_Hush) | 1 |  | Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss) | 1 |  | - | 2 turns | - | - | - |
-| [Wicked Coercion](https://bg3.wiki/wiki/Wicked_Coercion) | 2 |  | Action + Level 2 Spell Slot | 4 turns | 16 m (53 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery) | 3 |  | Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret) | 4 |  | Action | 1 turn | 2 m (7 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
-| [Forced Teleportation](https://bg3.wiki/wiki/Forced_Teleportation) | 5 |  | Bonus Action | - | 18 m (60 ft) | - | - |
+| [Mind Spike (Foharell)](../spells/level-1/mind-spike-foharell.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Psionic Suggestion: Drop](../spells/level-1/psionic-suggestion-drop.md) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Psionic Suggestion: Flee](../spells/level-1/psionic-suggestion-flee.md) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Psionic Suggestion: Grovel](../spells/level-1/psionic-suggestion-grovel.md) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Psionic Suggestion: Halt](../spells/level-1/psionic-suggestion-halt.md) | 1 |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Psionic Suggestion: Hush](../spells/level-1/psionic-suggestion-hush.md) | 1 |  | Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Sanctuary of Loss](../spells/level-1/sanctuary-of-loss.md) | 1 |  | - | 2 turns | - | - | - |
+| [Wicked Coercion](../spells/level-2/wicked-coercion.md) | 2 |  | Action + Level 2 Spell Slot | 4 turns | 16 m (53 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 2d4 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Mind Mastery](../spells/level-3/mind-mastery.md) | 3 |  | Action | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Untenable Secret](../spells/level-4/untenable-secret.md) | 4 |  | Action | 1 turn | 2 m (7 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d8 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Forced Teleportation](../spells/level-5/forced-teleportation.md) | 5 |  | Bonus Action | - | 18 m (60 ft) | - | - |
 | [Possession](../spells/level-5/possession.md) | 5 |  | Action | 10 turns | 18 m (60 ft) | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | - |
-| [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke) | 6 |  | - | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
-| [Harvest Soul](https://bg3.wiki/wiki/Harvest_Soul) | 6 |  | Action | - | 18 m (60 ft) | - | - |
+| [Beguiling Rebuke](../spells/level-6/beguiling-rebuke.md) | 6 |  | - | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Harvest Soul](../spells/level-6/harvest-soul.md) | 6 |  | Action | - | 18 m (60 ft) | - | - |
 
 ￪ Back to top

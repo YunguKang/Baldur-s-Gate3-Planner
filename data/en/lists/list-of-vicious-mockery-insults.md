@@ -14,7 +14,7 @@ wiki_categories: []
 
 ## Vicious Mockeries
 
-Lines used when casting [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) or the [College of Lore](https://bg3.wiki/wiki/College_of_Lore) feature [Cutting Words](https://bg3.wiki/wiki/Cutting_Words).
+Lines used when casting [Vicious Mockery](../spells/level-0/vicious-mockery.md) or the [College of Lore](../classes/subclasses/college-of-lore.md) feature [Cutting Words](../features/passive/cutting-words.md).
 
 - Pernicious, putrefying pissant!
 - Which worg upchucked you?
@@ -115,7 +115,7 @@ Lines used when casting [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)
 
 ## Auntie Ethel's Vicious Mockeries
 
-Lines used by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) when using her [unique variant of Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Auntie_Ethel)). They are unique to the character she is insulting.
+Lines used by [Auntie Ethel](../creatures/auntie-ethel.md) when using her [unique variant of Vicious Mockery](../spells/level-0/vicious-mockery-auntie-ethel.md). They are unique to the character she is insulting.
 
 ### Astarion
 

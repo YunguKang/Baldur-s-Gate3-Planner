@@ -14,21 +14,21 @@ wiki_categories:
 
 # List of Debtors
 
-The **List of Debtors** is a common [Note](https://bg3.wiki/wiki/Notes).
+The **List of Debtors** is a common [Note](../lore/notes.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Notes](../lore/notes.md)
+- Author: [Raphael](../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- On a rosewood desk in the Archive of the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6541 Y: 2900
+- On a rosewood desk in the Archive of the [House of Hope](../locations/house-of-hope.md) at X: -6541 Y: 2900
 
 ## Text
 

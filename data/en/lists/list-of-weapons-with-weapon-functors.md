@@ -18,30 +18,30 @@ The weapons below use **WeaponFunctors**, an older implementation of special wea
 
 | Weapon | Type | Effect | Condition |
 |---|---|---|---|
-| <br>[Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee) | [Shortbows](https://bg3.wiki/wiki/Shortbows) | [Frightened](https://bg3.wiki/wiki/Frightened) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Rat Bat](https://bg3.wiki/wiki/Rat_Bat) | [Greatclubs](https://bg3.wiki/wiki/Greatclubs) | 1d6 [Piercing](https://bg3.wiki/wiki/Piercing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage |  |
-| <br>[Sussur Dagger](https://bg3.wiki/wiki/Sussur_Dagger) | [Daggers](https://bg3.wiki/wiki/Daggers) | [Silenced](https://bg3.wiki/wiki/Silenced) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword) | [Greatswords](https://bg3.wiki/wiki/Greatswords) | [Silenced](https://bg3.wiki/wiki/Silenced) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle) | [Sickles](https://bg3.wiki/wiki/Sickles) | [Silenced](https://bg3.wiki/wiki/Silenced) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[The Baneful](https://bg3.wiki/wiki/The_Baneful) | [Shortswords](https://bg3.wiki/wiki/Shortswords) | [Bane](https://bg3.wiki/wiki/Bane_(condition)) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Twisted Oak Crook](https://bg3.wiki/wiki/Twisted_Oak_Crook) | [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) | [Ensnared](https://bg3.wiki/wiki/Ensnared) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute) | [Spears](https://bg3.wiki/wiki/Spears) | [Blinded](https://bg3.wiki/wiki/Blinded) | [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 11 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| <br>[Wulbren's Hammer](https://bg3.wiki/wiki/Wulbren%27s_Hammer) | [Light Hammers](https://bg3.wiki/wiki/Light_Hammers) | 2d4 [Force](https://bg3.wiki/wiki/Force) damage | item target |
+| <br>[Bow of the Banshee](../equipment/weapons/bow-of-the-banshee.md) | [Shortbows](../equipment/other/shortbows.md) | [Frightened](../conditions/frightened.md) | [DC](../core-rules/dice-rolls.md) 12 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Rat Bat](../equipment/weapons/rat-bat.md) | [Greatclubs](../equipment/other/greatclubs.md) | 1d6 [Piercing](../core-rules/damage-types/piercing.md)[DRS](../core-rules/damage-mechanics.md) damage |  |
+| <br>[Sussur Dagger](../equipment/weapons/sussur-dagger.md) | [Daggers](../equipment/other/daggers.md) | [Silenced](../conditions/silenced.md) | [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Sussur Greatsword](../equipment/weapons/sussur-greatsword.md) | [Greatswords](../equipment/other/greatswords.md) | [Silenced](../conditions/silenced.md) | [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Sussur Sickle](../equipment/weapons/sussur-sickle.md) | [Sickles](../equipment/other/sickles.md) | [Silenced](../conditions/silenced.md) | [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[The Baneful](../equipment/weapons/the-baneful.md) | [Shortswords](../equipment/other/shortswords.md) | [Bane](../conditions/bane-condition.md) | [DC](../core-rules/dice-rolls.md) 14 [Charisma](../core-rules/abilities/charisma.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Twisted Oak Crook](../equipment/weapons/twisted-oak-crook.md) | [Quarterstaves](../equipment/other/quarterstaves.md) | [Ensnared](../conditions/ensnared.md) | [DC](../core-rules/dice-rolls.md) 13 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Vision of the Absolute](../equipment/weapons/vision-of-the-absolute.md) | [Spears](../equipment/other/spears.md) | [Blinded](../conditions/blinded.md) | [DC](../core-rules/dice-rolls.md) 11 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) |
+| <br>[Wulbren's Hammer](../equipment/weapons/wulbrens-hammer.md) | [Light Hammers](../equipment/other/light-hammers.md) | 2d4 [Force](../core-rules/damage-types/force.md) damage | item target |
 
 ## Bugs
 
-- [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker) triggers the effects of these weapons on every valid target within its area, including allies, but not on items.
+- [Horde Breaker](../features/passive/horde-breaker.md) triggers the effects of these weapons on every valid target within its area, including allies, but not on items.
 - The following abilities do not trigger the effects of these weapons:
 
-- [Divine Strike](https://bg3.wiki/wiki/Divine_Strike)
-- [Cleave](https://bg3.wiki/wiki/Cleave)
-- [Colossal Onslaught](https://bg3.wiki/wiki/Colossal_Onslaught)
-- [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o%27_the_Wrist)
-- [Dirty Trick: Sand Toss](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)
-- [Gargantuan Cleave](https://bg3.wiki/wiki/Gargantuan_Cleave)
-- [Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike)
-- [Razor Gale](https://bg3.wiki/wiki/Razor_Gale)
-- [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee))
-- [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack)
-- [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust)
-- [Topple](https://bg3.wiki/wiki/Topple)
+- [Divine Strike](../features/actions/divine-strike.md)
+- [Cleave](../features/actions/cleave.md)
+- [Colossal Onslaught](../features/actions/colossal-onslaught.md)
+- [Dirty Trick: Flick o' the Wrist](../features/actions/dirty-trick-flick-o-the-wrist.md)
+- [Dirty Trick: Sand Toss](../features/actions/dirty-trick-sand-toss.md)
+- [Gargantuan Cleave](../features/actions/gargantuan-cleave.md)
+- [Pommel Strike](../features/actions/pommel-strike.md)
+- [Razor Gale](../features/actions/razor-gale.md)
+- [Slashing Flourish (Melee)](../features/actions/slashing-flourish-melee.md)
+- [Sweeping Attack](../features/actions/sweeping-attack.md)
+- [Tiger's Bloodlust](../features/actions/tigers-bloodlust.md)
+- [Topple](../features/actions/topple.md)

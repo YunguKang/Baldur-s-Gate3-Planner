@@ -14,7 +14,7 @@ wiki_categories:
 
 # List of equipment sets/Ability scores
 
-| Ability scores | [Classes](https://bg3.wiki/wiki/List_of_equipment_sets/Classes) | [Races](https://bg3.wiki/wiki/List_of_equipment_sets/Races) | [Damage types](https://bg3.wiki/wiki/List_of_equipment_sets/Damage_types) | [Game mechanics](https://bg3.wiki/wiki/List_of_equipment_sets/Game_mechanics) | [Other](https://bg3.wiki/wiki/List_of_equipment_sets/Other) |
+| Ability scores | [Classes](list-of-equipment-sets-classes.md) | [Races](list-of-equipment-sets-races.md) | [Damage types](list-of-equipment-sets-damage-types.md) | [Game mechanics](list-of-equipment-sets-game-mechanics.md) | [Other](list-of-equipment-sets-other.md) |
 |---|---|---|---|---|---|
 
 This page lists equipment sets by [ability](../core-rules/abilities.md) score.
@@ -23,7 +23,7 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 
 ### Modify Ability Score
 
-> Main article: [Modify Ability Score set](https://bg3.wiki/wiki/Modify_Ability_Score_set)
+> Main article: [Modify Ability Score set](../equipment/sets/modify-ability-score-set.md)
 
 | Equipment | Slot | Ability | Score Increase | Found in Act |
 |---|---|---|---|---|
@@ -32,23 +32,23 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 | [Duke Ravengard's Longsword](../equipment/weapons/duke-ravengards-longsword.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Charisma](../core-rules/abilities/charisma.md) | +2 | 3 |
 | [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
 | [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
-| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
+| [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
 | [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 23) [2] | 2 |
 | [Khalid's Gift](../equipment/amulets/khalids-gift.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Wisdom](../core-rules/abilities/wisdom.md) | +1 (up to 21) | 3 |
-| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
+| [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
 | [Smuggler's Ring](../equipment/rings/smugglers-ring.md) | [Ring](../equipment/other/rings.md) | [Charisma](../core-rules/abilities/charisma.md) | -1 | 1 |
 | [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 (up to 20) | 1 |
 | [The Mighty Cloth](../equipment/armour/the-mighty-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 20) | 2 |
 
 ### Set Ability Score
 
-> Main article: [Set Ability Score set](https://bg3.wiki/wiki/Set_Ability_Score_set)
+> Main article: [Set Ability Score set](../equipment/sets/set-ability-score-set.md)
 
 | Equipment | Slot | Ability | Score Value | Found in Act |
 |---|---|---|---|---|
 | [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](../core-rules/abilities/constitution.md) | 23 | 3 |
 | [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | 19 | 1 |
-| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | 23 | 3 |
+| [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | 23 | 3 |
 | [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | 18 | 1 |
 | [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | 18 | 3 |
 | [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md) | [Headgear](../equipment/other/headwear.md) | [Intelligence](../core-rules/abilities/intelligence.md) | 17 | 1 |
@@ -57,7 +57,7 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 
 ### Strength set
 
-> Main article: [Strength set](https://bg3.wiki/wiki/Strength_set)
+> Main article: [Strength set](../equipment/sets/strength-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
@@ -65,33 +65,33 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 | [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 23) [2] | 2 |
 | [The Mighty Cloth](../equipment/armour/the-mighty-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 20) | 2 |
 | [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | Set to 19 | 1 |
-| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | Set to 23 | 3 |
+| [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | Set to 23 | 3 |
 | [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | Set to 18 | 3 |
 
 ### Dexterity set
 
-> Main article: [Dexterity set](https://bg3.wiki/wiki/Dexterity_set)
+> Main article: [Dexterity set](../equipment/sets/dexterity-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
+| [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
 | [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 (up to 20) | 1 |
 | [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | Set to 18 | 1 |
 
 ### Constitution set
 
-> Main article: [Constitution set](https://bg3.wiki/wiki/Constitution_set)
+> Main article: [Constitution set](../equipment/sets/constitution-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
 | [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
 | [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
-| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
+| [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
 | [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](../core-rules/abilities/constitution.md) | Set to 23 | 3 |
 
 ### Intelligence set
 
-> Main article: [Intelligence set](https://bg3.wiki/wiki/Intelligence_set)
+> Main article: [Intelligence set](../equipment/sets/intelligence-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 
 ### Wisdom set
 
-> Main article: [Wisdom set](https://bg3.wiki/wiki/Wisdom_set)
+> Main article: [Wisdom set](../equipment/sets/wisdom-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
@@ -107,7 +107,7 @@ This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 
 ### Charisma set
 
-> Main article: [Charisma set](https://bg3.wiki/wiki/Charisma_set)
+> Main article: [Charisma set](../equipment/sets/charisma-set.md)
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|

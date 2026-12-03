@@ -28,15 +28,15 @@ This is meant to be a comprehensive list of all sources of effects that directly
 ### Combat
 
 - [Enrage](../features/actions/enrage.md) +2 Strength and +2 Constitution
-- [Polma's Wrath](https://bg3.wiki/wiki/Polma's_Wrath) +4 Strength*[See: Bugs]*
+- [Polma's Wrath](../features/actions/polmas-wrath.md) +4 Strength*[See: Bugs]*
 
 ### Equipment
 
-> See also: [Modify Ability Score set](https://bg3.wiki/wiki/Modify_Ability_Score_set)
+> See also: [Modify Ability Score set](../equipment/sets/modify-ability-score-set.md)
 
 - [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md) +1 Strength per nearby mask
 - [Duke Ravengard's Longsword](../equipment/weapons/duke-ravengards-longsword.md) +2 Charisma
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) +2 Dexterity to Gnomes, or +1 Dexterity to Halflings and Dwarves
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md) +2 Dexterity to Gnomes, or +1 Dexterity to Halflings and Dwarves
 
 ### Feats
 
@@ -44,7 +44,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 ### Potions
 
-- [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) +2 Strength
+- [Broken Promises](../items/consumables/broken-promises.md) +2 Strength
 
 ### Story events or dialogue
 
@@ -61,12 +61,12 @@ The following features and items do not increase ability scores if that score is
 
 ### Equipment
 
-> See also: [Modify Ability Score set](https://bg3.wiki/wiki/Modify_Ability_Score_set)
+> See also: [Modify Ability Score set](../equipment/sets/modify-ability-score-set.md)
 
 - [Birthright](../equipment/headwear/birthright.md) +2 Charisma up to 22
 - [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md) +2 Constitution up to 20
 - [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md) +2 Constitution up to 20
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) +2 Constitution up to 20
+- [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md) +2 Constitution up to 20
 - [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) +2 Strength up to 23
 - [Khalid's Gift](../equipment/amulets/khalids-gift.md) +1 Wisdom up to 21
 - [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md) +2 Dexterity up to 20
@@ -92,29 +92,29 @@ The following feats can increase scores up to 20:[1]
 
 The following passives from the [Mirror of Loss](../meta/mirror-of-loss.md) can increase scores up to 24:
 
-- [Bard's Memory](https://bg3.wiki/wiki/Bard's_Memory) +2 Charisma
-- [Barbarian's Memory](https://bg3.wiki/wiki/Barbarian's_Memory) +2 Constitution
-- [General's Memory](https://bg3.wiki/wiki/General's_Memory) +2 Strength
-- [Mother-Superior's Memory](https://bg3.wiki/wiki/Mother-Superior's_Memory) +2 Wisdom
+- [Bard's Memory](../features/passive/bards-memory.md) +2 Charisma
+- [Barbarian's Memory](../features/passive/barbarians-memory.md) +2 Constitution
+- [General's Memory](../features/passive/generals-memory.md) +2 Strength
+- [Mother-Superior's Memory](../features/passive/mother-superiors-memory.md) +2 Wisdom
 - [Patriar's Memory](../features/passive/patriars-memory.md) +1 Charisma*[See: Bugs]*
-- [Thief's Memory](https://bg3.wiki/wiki/Thief's_Memory) +2 Dexterity
-- [Wizard's Memory](https://bg3.wiki/wiki/Wizard's_Memory) +2 Intelligence
+- [Thief's Memory](../features/passive/thiefs-memory.md) +2 Dexterity
+- [Wizard's Memory](../features/passive/wizards-memory.md) +2 Intelligence
 
 ## Decreases with no minimum
 
 ### Combat
 
 - [Cheater's Folly](../conditions/cheaters-folly.md) between -1 and -4 to all abilities
-- [Infectious Bite (Rat)](https://bg3.wiki/wiki/Infectious_Bite_(Rat)) -1 Constitution
-- [Infectious Bite (Wolf Companion)](https://bg3.wiki/wiki/Infectious_Bite_(Wolf_Companion)) -1 Constitution
-- [Pacify](https://bg3.wiki/wiki/Pacify) -4 Strength, Dexterity, and Constitution
+- [Infectious Bite (Rat)](../features/actions/infectious-bite-rat.md) -1 Constitution
+- [Infectious Bite (Wolf Companion)](../features/actions/infectious-bite-wolf-companion.md) -1 Constitution
+- [Pacify](../features/actions/pacify.md) -4 Strength, Dexterity, and Constitution
 - [Psionic Drain](../conditions/psionic-drain.md) -2 Intelligence, Wisdom, and Charisma
-- [Seismic Strike](https://bg3.wiki/wiki/Seismic_Strike) -1 Dexterity
-- [Strength Drain](https://bg3.wiki/wiki/Strength_Drain) -3 Strength
+- [Seismic Strike](../features/actions/seismic-strike.md) -1 Dexterity
+- [Strength Drain](../features/actions/strength-drain.md) -3 Strength
 
 ### Equipment
 
-> See also: [Modify Ability Score set](https://bg3.wiki/wiki/Modify_Ability_Score_set)
+> See also: [Modify Ability Score set](../equipment/sets/modify-ability-score-set.md)
 
 - [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md) -1 Intelligence, Wisdom, and Charisma per nearby mask
 - [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) -1 Intelligence and Wisdom
@@ -127,7 +127,7 @@ The following passives from the [Mirror of Loss](../meta/mirror-of-loss.md) can 
 
 ### Potions
 
-- [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) -1 Strength
+- [Broken Promises](../items/consumables/broken-promises.md) -1 Strength
 - [Lover's Avarice](../items/consumables/lovers-avarice.md) -1 Wisdom
 
 ### Story events or dialogue
@@ -143,14 +143,14 @@ The following passives from the [Mirror of Loss](../meta/mirror-of-loss.md) can 
 - [Her Voice: the End of All](../conditions/her-voice-the-end-of-all.md) -4 Intelligence, Wisdom, and Charisma
 - [Monk's Madness](../features/passive/monks-madness-1.md) (-1) -1 Wisdom
 - [Monk's Madness](../features/passive/monks-madness-2.md) (-2) -2 Wisdom
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Strength)) (Strength) -2 Strength
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Dexterity)) (Dexterity) -2 Dexterity
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Constitution)) (Constitution) -2 Constitution
+- [Stolen Vigour](../conditions/stolen-vigour-strength.md) (Strength) -2 Strength
+- [Stolen Vigour](../conditions/stolen-vigour-dexterity.md) (Dexterity) -2 Dexterity
+- [Stolen Vigour](../conditions/stolen-vigour-constitution.md) (Constitution) -2 Constitution
 - [Stolen Vigour](../conditions/stolen-vigour-intelligence.md) (Intelligence) -2 Intelligence
 - [Stolen Vigour](../conditions/stolen-vigour-wisdom.md) (Wisdom) -2 Wisdom
 - [Stolen Vigour](../conditions/stolen-vigour-charisma.md) (Charisma) -2 Charisma
-- [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) -5 Constitution
-- [Weakened Constitution](https://bg3.wiki/wiki/Weakened_Constitution) -2 Constitution
+- [Tharchiate Withering](../conditions/tharchiate-withering.md) -5 Constitution
+- [Weakened Constitution](../features/passive/weakened-constitution.md) -2 Constitution
 - [Weakened Intelligence](../features/passive/weakened-intelligence.md) -2 Intelligence
 - [Weakened Wisdom](../features/passive/weakened-wisdom.md) -2 Wisdom
 
@@ -159,8 +159,8 @@ The following passives from the [Mirror of Loss](../meta/mirror-of-loss.md) can 
 ### Illithid powers
 
 - [Ability Drain](../features/illithid-powers/ability-drain.md)[2]
-  - [Ability Drain: Strength](https://bg3.wiki/wiki/Ability_Drain:_Strength) -1 Strength per stack, down to 1
-  - [Ability Drain: Dexterity](https://bg3.wiki/wiki/Ability_Drain:_Dexterity) -1 Dexterity per stack, down to 1
+  - [Ability Drain: Strength](../conditions/ability-drain-strength.md) -1 Strength per stack, down to 1
+  - [Ability Drain: Dexterity](../conditions/ability-drain-dexterity.md) -1 Dexterity per stack, down to 1
   - [Ability Drain: Intelligence](../conditions/ability-drain-intelligence.md) -1 Intelligence per stack, down to 1
   - [Ability Drain: Wisdom](../conditions/ability-drain-wisdom.md) -1 Wisdom per stack, down to 1
   - [Ability Drain: Charisma](../conditions/ability-drain-charisma.md) -1 Charisma per stack, down to 1
@@ -175,11 +175,11 @@ The following passives from the [Mirror of Loss](../meta/mirror-of-loss.md) can 
 
 ### Equipment
 
-> Main article: [Set Ability Score set](https://bg3.wiki/wiki/Set_Ability_Score_set)
+> Main article: [Set Ability Score set](../equipment/sets/set-ability-score-set.md)
 
 - [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) minimum 23 Constitution
 - [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) minimum 19 Strength
-- [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) minimum 23 Strength
+- [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md) minimum 23 Strength
 - [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) minimum 18 Dexterity
 - [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) minimum 18 Strength
 - [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md) minimum 17 Intelligence
@@ -213,16 +213,16 @@ Most shapeshifted forms change only Strength, Dexterity, and Constitution.[3]
 ### Story events or dialogue
 
 - [Big Pig](../conditions/big-pig.md)
-- [Careful What You Wish For](https://bg3.wiki/wiki/Careful_What_You_Wish_For)
+- [Careful What You Wish For](../spells/level-4/careful-what-you-wish-for.md)
 - [Cattle Prattle](../conditions/cattle-prattle.md)
 - [Formsculpt: Tressym](../spells/level-9/formsculpt-tressym.md)
 - [Slayer (class action)](../features/actions/slayer-class-action.md) changes all abilities
 - [Toad Mode](../conditions/toad-mode.md)
-- [Vampire Bat Form](https://bg3.wiki/wiki/Vampire_Bat_Form)
+- [Vampire Bat Form](../features/actions/vampire-bat-form.md)
 
 ## Bugs
 
-- The description of [Polma's Wrath](https://bg3.wiki/wiki/Polma's_Wrath) implies it only increases Polma's strength, but it can provide its effect to characters at a very close range.
+- The description of [Polma's Wrath](../features/actions/polmas-wrath.md) implies it only increases Polma's strength, but it can provide its effect to characters at a very close range.
 - The description of the [Actor](../feats/feats.md) feat states it can only increase Charisma up to a maximum of 20, but it actually has no maximum.
 - The description of [Patriar's Memory](../features/passive/patriars-memory.md) states it grants +2 Charisma, but it actually only grants +1.
 

@@ -43,45 +43,45 @@ Transmutation magic involves magically changing the properties of objects and cr
 | [Shillelagh](../spells/level-0/shillelagh.md) | C |  | Bonus Action | 10 turns | Self | - | - |
 | [Thaumaturgy](../spells/level-0/thaumaturgy.md) | C |  | Action | 10 turns | Self | - | - |
 | [Thorn Whip](../spells/level-0/thorn-whip.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../core-rules/damage-types/piercing.md) |
-| [Bludgeon the Weak](https://bg3.wiki/wiki/Bludgeon_the_Weak) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
+| [Bludgeon the Weak](../spells/level-1/bludgeon-the-weak.md) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
 | [Create Water](../spells/level-1/create-water.md) | 1 |  | Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft)<br> 4 m (13 ft) Radius | - | - |
-| [Destroy Water](https://bg3.wiki/wiki/Destroy_Water) | 1 |  | Action + Level 1 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | - | - |
+| [Destroy Water](../spells/level-1/destroy-water.md) | 1 |  | Action + Level 1 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | - | - |
 | [Enhance Leap](../spells/level-1/enhance-leap.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
 | [Expeditious Retreat](../spells/level-1/expeditious-retreat.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | Self | - | - |
 | [Feather Fall](../spells/level-1/feather-fall.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
 | [Goodberry](../spells/level-1/goodberry.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Longstrider](../spells/level-1/longstrider.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Pierce the Weak](https://bg3.wiki/wiki/Pierce_the_Weak) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
-| [Slash the Weak](https://bg3.wiki/wiki/Slash_the_Weak) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
+| [Pierce the Weak](../spells/level-1/pierce-the-weak.md) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
+| [Slash the Weak](../spells/level-1/slash-the-weak.md) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
 | [Barkskin](../spells/level-2/barkskin.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Bear's Endurance](../spells/level-2/bears-endurance.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Bull's Strength](../spells/level-2/bulls-strength.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Cat's Grace](../spells/level-2/cats-grace.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Darkvision (spell)](../spells/level-2/darkvision-spell.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Eagle's Splendour](https://bg3.wiki/wiki/Eagle's_Splendour) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Eagle's Splendour](../spells/level-2/eagles-splendour.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Enlarge](../spells/level-2/enlarge.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Fox's Cunning](https://bg3.wiki/wiki/Fox's_Cunning) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Fox's Cunning](../spells/level-2/foxs-cunning.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Heat Metal](../spells/level-2/heat-metal.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 2d8 [Fire](../core-rules/damage-types/fire.md) |
 | [Knock](../spells/level-2/knock.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Magic Weapon](../spells/level-2/magic-weapon.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Owl's Wisdom](https://bg3.wiki/wiki/Owl's_Wisdom) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Reduce](https://bg3.wiki/wiki/Reduce) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
+| [Owl's Wisdom](../spells/level-2/owls-wisdom.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Reduce](../spells/level-2/reduce.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
 | [Spike Growth](../spells/level-2/spike-growth.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](../core-rules/damage-types/piercing.md) |
 | [Blink](../spells/level-3/blink.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
-| [Burning Age](https://bg3.wiki/wiki/Burning_Age) | 3 |  | Bonus Action | Until long rest | - | - | - |
-| [Corrosive Age](https://bg3.wiki/wiki/Corrosive_Age) | 3 |  | Bonus Action | Until long rest | Self | - | - |
-| [Draconic Elemental Weapon: Acid](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Acid) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Cold](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Cold) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Fire](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Fire) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Lightning](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Lightning) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Thunder](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Thunder) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Burning Age](../spells/level-3/burning-age.md) | 3 |  | Bonus Action | Until long rest | - | - | - |
+| [Corrosive Age](../spells/level-3/corrosive-age.md) | 3 |  | Bonus Action | Until long rest | Self | - | - |
+| [Draconic Elemental Weapon: Acid](../spells/level-3/draconic-elemental-weapon-acid.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Cold](../spells/level-3/draconic-elemental-weapon-cold.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Fire](../spells/level-3/draconic-elemental-weapon-fire.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Lightning](../spells/level-3/draconic-elemental-weapon-lightning.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Thunder](../spells/level-3/draconic-elemental-weapon-thunder.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Elemental Weapon: Acid](../spells/level-3/elemental-weapon-acid.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Cold](../spells/level-3/elemental-weapon-cold.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Fire](../spells/level-3/elemental-weapon-fire.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Lightning](../spells/level-3/elemental-weapon-lightning.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Thunder](../spells/level-3/elemental-weapon-thunder.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Gaseous Form](../spells/level-3/gaseous-form.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Glacial Age](https://bg3.wiki/wiki/Glacial_Age) | 3 |  | Bonus Action | Until long rest | - | - | - |
+| [Glacial Age](../spells/level-3/glacial-age.md) | 3 |  | Bonus Action | Until long rest | - | - | - |
 | [Grant Flight](../spells/level-3/grant-flight.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
 | [Haste](../spells/level-3/haste.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
 | [Lightning Arrow](../spells/level-3/lightning-arrow.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 4d8 [Lightning](../core-rules/damage-types/lightning.md)<br>2d8 [Lightning](../core-rules/damage-types/lightning.md) |
@@ -97,20 +97,20 @@ Transmutation magic involves magically changing the properties of objects and cr
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Pulling Web](https://bg3.wiki/wiki/Pulling_Web) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Pulling Web](../spells/level-0/pulling-web.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../core-rules/damage-types/piercing.md) |
 | [Sorrowful Lash](../spells/level-0/sorrowful-lash.md) | C |  | Bonus Action | - | 9 m (30 ft) | - | 1d4 + [Spellcasting modifier](../spells/spells.md) [Piercing](../core-rules/damage-types/piercing.md) |
 | [Brand the Weak](../spells/level-1/brand-the-weak.md) | 1 |  | Bonus Action | - | 18 m (60 ft) | - | - |
-| [Pierce the Weak](https://bg3.wiki/wiki/Pierce_the_Weak) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
-| [Slash the Weak](https://bg3.wiki/wiki/Slash_the_Weak) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
+| [Pierce the Weak](../spells/level-1/pierce-the-weak.md) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
+| [Slash the Weak](../spells/level-1/slash-the-weak.md) | 1 |  | Bonus Action | 3 turns | 18 m (60 ft) | - | - |
 | [Sethan: Reduce](../spells/level-2/sethan-reduce.md) | 2 |  | Action | 5 turns | 9 m (30 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
 | [Whossa Large Fellow?](../spells/level-2/whossa-large-fellow.md) | 2 |  | Action | 10 turns | Self | - | - |
 | [Celestial Haste](../spells/level-3/celestial-haste.md) | 3 |  | Action | 5 turns | Self | - | - |
 | [Draconic Elemental Weapon](../spells/level-3/draconic-elemental-weapon.md) | 3 |  | Action | - | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Acid](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Acid) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Cold](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Cold) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Fire](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Fire) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Lightning](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Lightning) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Draconic Elemental Weapon: Thunder](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Thunder) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Acid](../spells/level-3/draconic-elemental-weapon-acid.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Cold](../spells/level-3/draconic-elemental-weapon-cold.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Fire](../spells/level-3/draconic-elemental-weapon-fire.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Lightning](../spells/level-3/draconic-elemental-weapon-lightning.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Draconic Elemental Weapon: Thunder](../spells/level-3/draconic-elemental-weapon-thunder.md) | 3 |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
 | [Elemental Age](../spells/level-3/elemental-age.md) | 3 |  | Bonus Action | - | Self | - | - |
 | [Fly (bonus action)](../spells/level-3/fly-bonus-action.md) | 3 |  | Bonus Action | 10 turns | Self | - | - |
 | [Githborn: Flying Boots](../spells/level-3/githborn-flying-boots.md) | 3 |  | Bonus Action | 10 turns | - | - | - |
@@ -121,8 +121,8 @@ Transmutation magic involves magically changing the properties of objects and cr
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) | C |  | Bonus Action | 10 turns | Self | - | - |
-| [Create Water (variant)](https://bg3.wiki/wiki/Create_Water_(variant)) | 1 |  | Action | 2 turns | 9 m (30 ft)<br> 2 m (7 ft) Radius | - | - |
-| [Careful What You Wish For](https://bg3.wiki/wiki/Careful_What_You_Wish_For) | 4 |  | Action | 20 turns | 18 m (60 ft) | - | - |
+| [Strengthened Shillelagh](../spells/level-0/strengthened-shillelagh.md) | C |  | Bonus Action | 10 turns | Self | - | - |
+| [Create Water (variant)](../spells/level-1/create-water-variant.md) | 1 |  | Action | 2 turns | 9 m (30 ft)<br> 2 m (7 ft) Radius | - | - |
+| [Careful What You Wish For](../spells/level-4/careful-what-you-wish-for.md) | 4 |  | Action | 20 turns | 18 m (60 ft) | - | - |
 
 ￪ Back to top
