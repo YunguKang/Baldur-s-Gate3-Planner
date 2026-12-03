@@ -105,7 +105,7 @@ Each [origin character](../character-creation/origins.md), including the [Dark U
 > “ You are curious and well-read, with an unending thirst for knowledge. Learning about rare lore of the world will inspire you to put this knowledge to greater purpose. „
 
 - *Skill proficiencies: [Arcana](../core-rules/skills/arcana.md), [History](../core-rules/skills/history.md)*
-- *Characters: [Gale](https://bg3.wiki/wiki/Gale), [Sir Fuzzalump](../creatures/sir-fuzzalump.md)*
+- *Characters: [Gale](../creatures/gale.md), [Sir Fuzzalump](../creatures/sir-fuzzalump.md)*
 
 ## Soldier
 
