@@ -1,0 +1,74 @@
+---
+id: spell-rot-necrosis
+title_en: Spell Rot Necrosis
+section: conditions
+source_url: https://bg3.wiki/wiki/Spell_Rot_Necrosis
+source_revision: 447894
+source_lastmod: '2026-11-28T13:57:18Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Has stack ID
+- No status groups (temp)
+- No tick type (temp)
+- No stack priority (temp)
+- No status properties (temp)
+- Has stack type
+- Conditions
+uids:
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE
+---
+
+# Spell Rot Necrosis
+
+**Spell Rot Necrosis**
+
+- You received 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) on [Tactician](https://bg3.wiki/wiki/Tactician) and above) per level for casting a spell while you have [Spell Rot](https://bg3.wiki/wiki/Spell_Rot).
+
+## Technical details
+
+UIDs
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6_HARDCORE`
+
+[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_ANCIENTLAIR_CURSE_DAMAGE`
+
+[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+
+## Sources of Spell Rot Necrosis
+
+- [Spell Rot](https://bg3.wiki/wiki/Spell_Rot)
