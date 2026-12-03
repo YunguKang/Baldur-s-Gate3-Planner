@@ -62,3 +62,31 @@ properties: { ... }     # 인포박스 속성 (영어 원문 유지)
 ```
 
 - 내부 링크는 저장소 안에 있는 문서면 상대 경로, 아직 없는 문서면 bg3.wiki 주소로 둔다. 문서가 추가되면 `tools/links.py`가 다시 연결한다.
+
+## 용어 수정 방법
+
+게임 공식 표기와 다른 용어를 발견하면 다음 순서로 고친다.
+
+1. `data/glossary/terms.tsv`에서 해당 영어 항목의 `ko`를 고치고 `status`를 `verified`로 바꾼다.
+2. `data/glossary/renames.tsv`에 `옛 표기<TAB>새 표기<TAB>메모`를 추가한다.
+3. `python3 tools/termfix.py replace "옛 표기" "새 표기" --apply`로 번역된 모든 문서에 반영한다 (조사 자동 보정, 링크 주소·코드는 건드리지 않음).
+4. `python3 tools/verify.py`로 검사한다.
+
+## 진행 상황 (2026-12-03 기준)
+
+영어 원문: bg3.wiki 13,329개 문서 중 약 11,000개 수집·변환.
+
+| 섹션 | 한국어 | 영어 |
+|---|---|---|
+| `backgrounds/` | 13 | 13 |
+| `character-creation/` | 2 | 2 |
+| `classes/` | 71 | 71 |
+| `conditions/` | 4 | 1624 |
+| `core-rules/` | 119 | 171 |
+| `feats/` | 1 | 1 |
+| `races/` | 91 | 95 |
+| `spells/` | 612 | 612 |
+
+- `feats/`는 모든 특기가 Feats 문서 한 곳에 정리되어 있어 1개 문서로 완료된다.
+- 다음 순서: 상태(conditions) → 특성(features) → 장비(equipment) → 그 밖의 섹션.
+- 번역은 Fable 모델 사용 한도 안에서 진행한다.
