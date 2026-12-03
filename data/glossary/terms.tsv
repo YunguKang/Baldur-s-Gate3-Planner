@@ -424,6 +424,7 @@ Assassinate: Ambush	암살: 매복	draft	medium	feature
 Assassinate: Initiative	암살: 우선권	draft	low	feature
 Assistant to the Extra-Planar Agent	이계 요원의 조수	draft	low	inspiration
 Astarion	아스타리온	draft	high	character
+Astral Conduit	아스트랄 도관	draft	low	condition
 Astral Gravity	아스트랄 중력	draft	low	condition
 Astral Knowledge	아스트랄 지식	draft	medium	feature
 Astral Knowledge (condition)	아스트랄 지식 (상태)	draft	low	condition
@@ -930,6 +931,7 @@ Call Lightning	번개 소환	draft	medium	spell
 Call Lightning (condition)	번개 소환 (상태)	draft	medium	condition
 Call of the Crustacean	갑각류의 부름	draft	low	spell
 Call of the Damned	저주받은 자들의 부름	draft	low	action
+Call of the Dark Lady	어둠의 여인의 부름	draft	medium	condition
 Callous Glow Ring	냉담한 빛의 반지	draft	low	item
 Calm Emotions	감정 진정	draft	medium	spell
 Calmed	진정됨	draft	low	condition
@@ -1061,7 +1063,9 @@ Check	판정	draft	medium	rule
 Checks	판정	draft	medium	rule
 Cheeky Nora	건방진 노라	draft	low	character
 Cheeky Tipple	대담한 한 잔	draft	low	feature
+Cheese Wheel	치즈 덩어리	draft	low	creature
 Cheese Your Way Through	말솜씨로 뚫고 가기	draft	low	background goal
+Cheesy Smell	치즈 냄새	draft	low	action
 Chenti	첸티	draft	low	character
 Cherishing Family	가족을 소중히	draft	low	feature
 Chessa	체사	draft	low	character
@@ -1390,6 +1394,7 @@ Criminal	범죄자	draft	medium	background
 Crimson	크림슨	draft	low	character
 Crimson Draughts	진홍빛 물약	draft	low	location
 Crimson Mischief	진홍빛 장난	draft	low	item
+Crippling Pinch	무력화의 꼬집기	draft	low	action
 Critical Failure	치명적 실패	draft	medium	rule
 critical hit	치명타	draft	high	rule
 critical hit threshold	치명타 기준값	draft	low	rule
@@ -1563,6 +1568,7 @@ Dead Myconid	죽은 마이코니드	draft	low	character
 Dead Myconid Sprout	죽은 마이코니드 새싹	draft	low	character
 Dead Pixie	죽은 픽시	draft	low	item
 Deadlier than Arsenic	비소보다 치명적인	draft	low	spell
+Deadly Channeller Gloves	치명적인 전달자의 장갑	draft	low	item
 Deadly Orders	치명적인 명령	draft	low	spell
 Deafened	귀먹음	draft	medium	condition
 Death	죽음	draft	medium	other
@@ -1925,6 +1931,7 @@ Dungeon Magazine	던전 매거진	draft	low	rule
 Dungeons & Dragons	던전 앤 드래곤	draft	high	rule
 Dungeons & Dragons 5th Edition	던전 앤 드래곤 5판	draft	medium	rule
 Dungeons and Dragons 5th Edition	던전 앤 드래곤 5판	draft	medium	rule
+Dunnol	더놀	draft	low	character
 Durable	튼튼함	draft	low	feature; 재주
 Duranga	두랑가	draft	low	character
 Duration	지속 시간	draft	high	rule
@@ -2193,6 +2200,7 @@ Exterminator's Axe	박멸자의 도끼	draft	low	item
 Extra Attack	추가 공격	draft	high	feature
 Extra Reach	추가 긴 간격	draft	low	rule
 Extract Brain	뇌 적출	draft	medium	feature
+Extraplanar Summons	이계 소환	draft	low	action
 Extravagance Required	사치는 필수	draft	low	feature
 Exxvikyap	엑스비키압	draft	low	character
 Eyebite	눈길 물기	draft	low	spell
@@ -2460,6 +2468,7 @@ Foharell	포하렐	draft	low	character
 Folk Hero	민중 영웅	draft	medium	background
 followers	추종자	draft	low	rule
 Following the Instructions	지시를 따라서	draft	low	feature
+Fonmara	폰마라	draft	low	character
 Font of Inspiration	고양감의 샘	draft	medium	feature
 Food	음식	draft	medium	item
 Food for the Soul	영혼의 양식	draft	low	inspiration
@@ -2573,6 +2582,8 @@ Gas Vent	가스 환기구	draft	low	item
 Gaseous Form	기체 형상	draft	medium	spell
 Gaseous Form (condition)	기체 형상 (상태)	draft	medium	condition
 Gaseous Form (creature)	기체 형상 (크리처)	draft	low	creature
+Gate Master Ri'zel	관문지기 리젤	draft	low	character
+Gate Master Zyrlak	관문지기 지를라크	draft	low	character
 Gather Your Allies	동맹 규합	draft	low	quest
 Gather Your Allies (class action)	동맹 규합 (클래스 행동)	draft	medium	feature
 Gathered Swarm	모여든 무리	draft	low	feature
@@ -3402,8 +3413,11 @@ Jungle	정글	draft	medium	location
 Just Look At Those Cheekbones!	저 광대뼈 좀 봐!	draft	low	condition
 Just Passing Through	그냥 지나가는 길	draft	low	background goal
 Justice Sees All	정의는 모든 것을 본다	draft	low	inspiration
+Justiciar	심판관	draft	medium	creature
 Justiciar Avenger	심판관 복수자	draft	low	creature
 Justiciar Crusader	심판관 성전사	draft	low	creature
+Justiciar Crusader Nightmist	심판관 성전사 나이트미스트	draft	low	character
+Justiciar Crusader Owltalon	심판관 성전사 아울탈론	draft	low	character
 Justiciar Nightweaver	심판관 밤의 직조자	draft	low	creature
 Justiciar Soulhunter	심판관 영혼 사냥꾼	draft	low	creature
 Justiciar's Greatshield	심판관의 대형 방패	draft	low	item
@@ -3442,6 +3456,7 @@ Ketheric's Loss	케더릭의 상실	draft	low	inspiration
 Ketheric's Netherstone	케더릭의 네더스톤	draft	medium	item
 Ketheric's Shield	케더릭의 방패	draft	medium	item
 Ketheric's Warhammer	케더릭의 전쟁 망치	draft	low	item
+Kettel	케텔	draft	low	character
 Key abilities	핵심 능력치	draft	low	rule
 Key of the Ancients	고대의 열쇠	draft	low	item
 Key to the Vault	금고의 열쇠	draft	low	feature
@@ -3642,6 +3657,7 @@ Lieges of the Underdark Blessing	언더다크 군주들의 축복	draft	low	cond
 Life	생명	draft	high	rule
 Life Domain	생명 권역	draft	medium	class
 Life Drain	생명력 흡수	draft	low	spell
+Life Drain (Dark Justiciar)	생명력 흡수 (어둠의 심판관)	draft	medium	spell
 Life Essence	생명 정수	draft	low	condition
 Life of the Party	파티의 생명	draft	low	feature
 Life Stealing Critical	생명력 강탈 치명타	draft	low	feature
@@ -3849,6 +3865,7 @@ Magma Mephit	마그마 메핏	draft	medium	creature
 Mahkloompah	마클룸파	draft	low	other
 Maim	불구	draft	low	condition
 Maimed	불구	draft	low	condition
+Maiming Pinch	불구의 꼬집기	draft	low	action
 Main article	주 문서	draft	medium	rule
 Main brine pool	주 염수 웅덩이	draft	low	location
 main hand	주 무기 손	draft	medium	other
@@ -4415,6 +4432,7 @@ Omeluum's	오멜룸의	draft	medium	character
 On Black Wings	검은 날개로	draft	low	feature
 On Miss	빗나갈 시	draft	medium	rule
 On Save	내성 성공 시	draft	medium	rule
+Once per battle	전투당 1회	draft	medium	rule
 One For The Ages	길이 남을 한 판	draft	low	feature
 One of Us	우리 중 하나	draft	low	background goal
 One with Shadows	그림자와 하나	draft	low	feature
@@ -4950,6 +4968,7 @@ Ray of Frost (condition)	서리 광선	draft	medium	condition
 Ray of Sickness	질병 광선	draft	medium	spell
 Rays of Fire	화염 광선	draft	low	spell
 Rays of Fire (Cantrip)	화염 광선 (소마법)	draft	low	spell
+Razor Claw	면도날 집게발	draft	low	action
 Re-tasting the Kill	살해를 다시 맛보다	draft	low	background goal
 Reach	긴 간격	draft	low	other; 무기 속성
 Reach from Beyond	저 너머의 손길	draft	low	spell
@@ -4997,6 +5016,7 @@ Redirect Attack	공격 전환	draft	low	feature
 Reduce	축소	draft	medium	spell
 Reduce (duergar)	축소 (두에르가)	draft	low	spell
 Reduced	축소	draft	medium	condition
+Reduced (Duergar)	축소 (두에르가)	draft	medium	condition
 Redvein Savagery	붉은 핏줄의 야만	draft	low	feature
 Reeling	비틀거림	draft	low	condition
 Refectory	식당	draft	low	location
@@ -5745,6 +5765,7 @@ Sina'zith	시나지스	draft	low	character
 Singing	노래	draft	low	feature
 Singing Sword: Shriek	노래하는 검: 비명	draft	low	spell
 Sinister Howl	불길한 울부짖음	draft	low	feature
+Sinister Lord	사악한 군주	draft	low	character
 Siphoned	흡수됨	draft	low	condition
 Sir Fuzzalump	퍼잘럼프 경	draft	low	character
 Sister Anya	아냐 수녀	draft	low	character
@@ -5860,6 +5881,7 @@ Sorcery Points	마술 점수	draft	medium	align plural with Sorcery Point
 Sorn Orlith	소른 올리스	draft	low	character
 Sorrow	슬픔	draft	low	item
 Sorrowful Lash	슬픔의 채찍	draft	low	spell
+Soul	영혼	draft	medium	rule
 Soul Ascension	영혼 승천	draft	low	feature
 Soul Branding	영혼 낙인	draft	low	feature
 Soul Caged	영혼이 갇힘	draft	low	condition
@@ -5946,6 +5968,7 @@ Sphere of Elemental Balance	원소 균형의 구체	draft	low	spell
 Sphere of Elemental Balance: Acid	원소 균형의 구체: 산성	draft	medium	spell
 Sphere of Elemental Balance: Cold	원소 균형의 구체: 냉기	draft	medium	spell
 Sphere of Elemental Balance: Fire	원소 균형의 구체: 화염	draft	medium	spell
+Sphere of Elemental Balance: Poison	원소 균형의 구체: 독	draft	medium	spell
 Spider	거미	draft	high	creature
 Spider Egg Sac	거미 알주머니	draft	low	item
 Spider meat	거미 고기	draft	low	item
@@ -6673,6 +6696,7 @@ Ulnar	울나	draft	low	character
 Ulova	울로바	draft	low	character
 Umberlee's Praise	움버리의 찬양	draft	low	spell
 Umbral Ally	그림자 아군	draft	low	spell
+Umbral Form	그림자 형상	draft	low	condition
 Umbral Gem	암영 보석	draft	low	item
 Umbral Influx	그림자 유입	draft	low	condition
 Umbral Shroud	그림자 장막	draft	low	feature
@@ -6722,6 +6746,7 @@ Unholy Assassin of Bhaal	바알의 부정한 암살자	draft	low	creature
 Unholy Assassin Rycke	부정한 암살자 라이크	draft	low	character
 Unicorn Horn	유니콘 뿔	draft	low	item
 Unimplemented spells	구현되지 않은 주문	draft	low	rule
+UNKNOWN SHAPE	알 수 없는 형태	draft	low	rule
 Unlock the Ancient Tome	고대의 책 해독	draft	low	quest
 Unlucky Thief's Gloves	불운한 도둑의 장갑	draft	low	item
 Unmasking the Truth	진실의 가면을 벗기다	draft	low	inspiration
