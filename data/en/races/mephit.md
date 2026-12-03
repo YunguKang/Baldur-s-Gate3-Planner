@@ -23,9 +23,9 @@ wiki_categories:
 
 ## About mephits
 
-Ancient mud and ice mephits can be summoned using the spells [Conjure Minor Elemental: Mud Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Mud_Mephits) and [Conjure Minor Elemental: Ice Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Ice_Mephits) respectively.
+Ancient mud and ice mephits can be summoned using the spells [Conjure Minor Elemental: Mud Mephits](../spells/level-4/conjure-minor-elemental-mud-mephits.md) and [Conjure Minor Elemental: Ice Mephits](../spells/level-4/conjure-minor-elemental-ice-mephits.md) respectively.
 
-Mephits have a [Death Burst](https://bg3.wiki/wiki/Death_Burst) action and passive, which allows them to deal explosive damage in an area upon death. Each type of mephit has a different version of this feature dealing an appropriate damage type. These effects do *not* trigger if the Mephit is knocked unconscious.
+Mephits have a [Death Burst](../features/passive/death-burst.md) action and passive, which allows them to deal explosive damage in an area upon death. Each type of mephit has a different version of this feature dealing an appropriate damage type. These effects do *not* trigger if the Mephit is knocked unconscious.
 
 ### Racial features
 
@@ -41,10 +41,10 @@ Mephits have a [Death Burst](https://bg3.wiki/wiki/Death_Burst) action and passi
 ## Mephit enemy variants
 
 - [Grease Mephit](../creatures/grease-mephit.md)
-  - [Young Grease Mephit](https://bg3.wiki/wiki/Young_Grease_Mephit)
+  - [Young Grease Mephit](../creatures/young-grease-mephit.md)
 - [Magma Mephit](../creatures/magma-mephit.md)
-  - [Young Magma Mephit](https://bg3.wiki/wiki/Young_Magma_Mephit)
+  - [Young Magma Mephit](../creatures/young-magma-mephit.md)
 - [Mud Mephit](../creatures/mud-mephit.md)
-  - [Ancient Mud Mephit](https://bg3.wiki/wiki/Ancient_Mud_Mephit)
-  - [Young Mud Mephit](https://bg3.wiki/wiki/Young_Mud_Mephit)
+  - [Ancient Mud Mephit](../creatures/ancient-mud-mephit.md)
+  - [Young Mud Mephit](../creatures/young-mud-mephit.md)
 - [Ice Mephit](../creatures/ice-mephit.md)

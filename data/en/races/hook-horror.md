@@ -37,4 +37,4 @@ They are large, vulture-like creatures with beaks for mouths and hooks for limbs
 
 ## Hook horror variants
 
-- [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature))
+- [Hook Horror (creature)](../creatures/hook-horror-creature.md)

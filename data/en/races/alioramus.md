@@ -24,17 +24,17 @@ wiki_categories:
 
 ## About alioramus
 
-Alioramus, which means "different branch", are a dinosaur beast found in the [jungles](https://bg3.wiki/wiki/Jungle) of [Chult](https://forgottenrealms.fandom.com/wiki/Chult), often said to be one of the most dangerous places in Faerûn. They are recognisable by their colourful crests and, characteristic of theropods, three toes and claws on each limb.
+Alioramus, which means "different branch", are a dinosaur beast found in the [jungles](../locations/jungle.md) of [Chult](https://forgottenrealms.fandom.com/wiki/Chult), often said to be one of the most dangerous places in Faerûn. They are recognisable by their colourful crests and, characteristic of theropods, three toes and claws on each limb.
 
-Alioramus pounce on enemies, using their sharp teeth to bite and deal piercing damage. The alioramus colossa can also drive its pack into a [Mating Frenzy](https://bg3.wiki/wiki/Mating_Frenzy) to give them additional damage and resistances.
+Alioramus pounce on enemies, using their sharp teeth to bite and deal piercing damage. The alioramus colossa can also drive its pack into a [Mating Frenzy](../conditions/mating-frenzy.md) to give them additional damage and resistances.
 
 ## Alioramus enemy variants
 
-- [Chult Alioramus](https://bg3.wiki/wiki/Chult_Alioramus)
-- [Chult Alioramus Colossa](https://bg3.wiki/wiki/Chult_Alioramus_Colossa)
+- [Chult Alioramus](../creatures/chult-alioramus.md)
+- [Chult Alioramus Colossa](../creatures/chult-alioramus-colossa.md)
 
 ## Notes
 
 - Alioramus is a real genus of tyrannosaurid theropod dinosaur.
-- Alioramus use a similar model to the dilophosaurus used for [Crimson](https://bg3.wiki/wiki/Crimson) and [Wild Shape: Dilophosaurus](../features/actions/wild-shape-dilophosaurus.md) (also a real dinosaur from the same clade, theropoda).
+- Alioramus use a similar model to the dilophosaurus used for [Crimson](../creatures/crimson.md) and [Wild Shape: Dilophosaurus](../features/actions/wild-shape-dilophosaurus.md) (also a real dinosaur from the same clade, theropoda).
 - The alioramus and dilophosaurus models were designed by character artist Luna Wullaert.

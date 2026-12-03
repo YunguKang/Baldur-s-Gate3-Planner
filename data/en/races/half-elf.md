@@ -25,7 +25,7 @@ wiki_categories:
 
 Half-elves walk between two worlds, embodying a mixture of [human](human.md) ambition and [elven](elf.md) grace. They inherit keen senses and a longer view of life, tempered by humanity’s adaptability and restless drive. This balance grants them unusual insight, enabling them to read hearts and intentions with quiet clarity.
 
-Yet belonging does not come easily. Neither fully claimed by elven enclaves nor entirely at home in human cities, half-elves often define themselves beyond bloodline. In [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), they are wanderers, diplomats, and bridge-builders, shaping identities rooted not in purity, but in choice.
+Yet belonging does not come easily. Neither fully claimed by elven enclaves nor entirely at home in human cities, half-elves often define themselves beyond bloodline. In [Faerûn](../locations/faerun.md), they are wanderers, diplomats, and bridge-builders, shaping identities rooted not in purity, but in choice.
 
 ## Racial features
 
@@ -89,7 +89,7 @@ Yet belonging does not come easily. Neither fully claimed by elven enclaves nor 
 
 - [Drow Magic](../features/other/drow-magic.md)
 
-- You gain access to the following [spells](../spells/spells.md): • Cantrip: [Dancing Lights](../spells/level-0/dancing-lights.md) (at character Level 1).<br>• 1st-Level Spell: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire) (at character level 3; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd-Level Spell: [Darkness](../spells/level-2/darkness.md) (at character level 5; Recharge: [Long rest](../core-rules/resting.md)).
+- You gain access to the following [spells](../spells/spells.md): • Cantrip: [Dancing Lights](../spells/level-0/dancing-lights.md) (at character Level 1).<br>• 1st-Level Spell: [Drow Magic: Faerie Fire](../spells/level-1/drow-magic-faerie-fire.md) (at character level 3; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd-Level Spell: [Darkness](../spells/level-2/darkness.md) (at character level 5; Recharge: [Long rest](../core-rules/resting.md)).
 - These spells use [Charisma](../core-rules/abilities/charisma.md) as their [spellcasting ability](../spells/spells.md).
 
 ## Notable half-elves
@@ -97,33 +97,33 @@ Yet belonging does not come easily. Neither fully claimed by elven enclaves nor 
 ### High half-elves
 
 - [Apikusis](../creatures/apikusis.md)
-- [Barth](https://bg3.wiki/wiki/Barth)
-- [Benryn](https://bg3.wiki/wiki/Benryn)
+- [Barth](../creatures/barth.md)
+- [Benryn](../creatures/benryn.md)
 - [Isobel](../creatures/isobel.md)
 - [Jaheira](../creatures/jaheira.md)
 - [Ketheric Thorm](../creatures/ketheric-thorm.md)
-- [Rion](https://bg3.wiki/wiki/Rion)
+- [Rion](../creatures/rion.md)
 - [Shadowheart](../creatures/shadowheart.md)
-- [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra)
+- [Slick Inatra](../creatures/slick-inatra.md)
 - [Zenovia Dawg](../creatures/zenovia-dawg.md)
 
 ### Wood half-elves
 
-- [Adept Bel](https://bg3.wiki/wiki/Bel)
-- [Adventurer Rosanna](https://bg3.wiki/wiki/Rosanna)
-- [Brother Donnick](https://bg3.wiki/wiki/Donnick)
-- [Cheeky Nora](https://bg3.wiki/wiki/Cheeky_Nora)
-- [Iron Consul Mian](https://bg3.wiki/wiki/Mian)
+- [Adept Bel](../creatures/bel.md)
+- [Adventurer Rosanna](../creatures/rosanna.md)
+- [Brother Donnick](../creatures/donnick.md)
+- [Cheeky Nora](../creatures/cheeky-nora.md)
+- [Iron Consul Mian](../creatures/mian.md)
 
 ### Drow half-elves
 
 - [Aelis Siryasius](../creatures/aelis-siryasius.md)
-- [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel))
-- [Clerk Zollerix](https://bg3.wiki/wiki/Zollerix)
+- [Mask of Vengeance](../creatures/mask-of-vengeance-overgrown-tunnel.md)
+- [Clerk Zollerix](../creatures/zollerix.md)
 
 ### Uncategorized half-elves
 
-- [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth)
+- [Alan Alyth](../creatures/alan-alyth.md)
 
 ## See also
 

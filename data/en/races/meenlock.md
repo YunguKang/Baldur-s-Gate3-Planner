@@ -33,8 +33,8 @@ Meenlocks are crustacean-like critters with large, paralysing claws, and a prese
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- **[Light Sensitivity](../features/passive/light-sensitivity.md)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
 
 ## Meenlock variants
 
-- [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature))
+- [Meenlock (creature)](../creatures/meenlock-creature.md)

@@ -31,9 +31,9 @@ Cloakers are large, flying creatures that resemble large, flying (manta) rays. T
 - **Base Racial Speed**: 16m / 53ft (Flying)
 - **Size**: Large
 
-- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- **[Light Sensitivity](../features/passive/light-sensitivity.md)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
 
 ## Cloaker variants
 
-- [Cloaker (creature)](https://bg3.wiki/wiki/Cloaker_(creature))
-- [Phantasm](https://bg3.wiki/wiki/Phantasm)
+- [Cloaker (creature)](../creatures/cloaker-creature.md)
+- [Phantasm](../creatures/phantasm.md)

@@ -16,7 +16,7 @@ wiki_categories:
 
 # Ghoul
 
-> This article is about the race. For other uses, see [Ghoul (disambiguation)](https://bg3.wiki/wiki/Ghoul_(disambiguation)).
+> This article is about the race. For other uses, see [Ghoul (disambiguation)](../disambiguation/ghoul-disambiguation.md).
 
 **Ghouls** are a type of [undead](undead.md) and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
@@ -37,17 +37,17 @@ Ghouls devour the flesh of corpses and hunger for that of the living. Their claw
 
 ## Ghoul characters
 
-- [Benji](https://bg3.wiki/wiki/Benji)
-- [Carpal](https://bg3.wiki/wiki/Carpal)
-- [Ghast (creature)](https://bg3.wiki/wiki/Ghast_(creature))
-- [Hamate](https://bg3.wiki/wiki/Hamate)
-- [Ligus](https://bg3.wiki/wiki/Ligus)
-- [Rectus](https://bg3.wiki/wiki/Rectus)
+- [Benji](../creatures/benji.md)
+- [Carpal](../creatures/carpal.md)
+- [Ghast (creature)](../creatures/ghast-creature.md)
+- [Hamate](../creatures/hamate.md)
+- [Ligus](../creatures/ligus.md)
+- [Rectus](../creatures/rectus.md)
 
 ## Ghoul enemy variants
 
-- [Ghoul (Animate Dead)](https://bg3.wiki/wiki/Ghoul_(Animate_Dead))
-- [Ghoul (Danse Macabre)](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre))
-- [Ghoul (creature)](https://bg3.wiki/wiki/Ghoul_(creature))
-- [Ghoul Medic](https://bg3.wiki/wiki/Ghoul_Medic)
-- [Ghoul Scout](https://bg3.wiki/wiki/Ghoul_Scout)
+- [Ghoul (Animate Dead)](../creatures/ghoul-animate-dead.md)
+- [Ghoul (Danse Macabre)](../creatures/ghoul-danse-macabre.md)
+- [Ghoul (creature)](../creatures/ghoul-creature.md)
+- [Ghoul Medic](../creatures/ghoul-medic.md)
+- [Ghoul Scout](../creatures/ghoul-scout.md)

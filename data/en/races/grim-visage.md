@@ -15,7 +15,7 @@ wiki_categories:
 
 # Grim visage
 
-**Grim visages** are a type of [undead](undead.md) in [Act Two](../quests/acts/act-two.md). They haunt the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) alongside its tollmaster [Gerringothe Thorm](../creatures/gerringothe-thorm.md), muttering madness the whole time. Each grim visage resembles a floating skull filled with billowing green smoke.
+**Grim visages** are a type of [undead](undead.md) in [Act Two](../quests/acts/act-two.md). They haunt the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md) alongside its tollmaster [Gerringothe Thorm](../creatures/gerringothe-thorm.md), muttering madness the whole time. Each grim visage resembles a floating skull filled with billowing green smoke.
 
 > “ These skulls spawned from Gerringothe Thorm's twisted psyche. Manifestations of her worst flaws, they keep the coins of her protective armour intact. „
 
@@ -23,14 +23,14 @@ wiki_categories:
 
 ## About grim visages
 
-Each visage guards a portion of the [accursed coins](https://bg3.wiki/wiki/Accursed_Coins) that provide Gerringothe with her power. Each visage destroyed will, in turn, remove 100 of her maximum hit points and a piece of her [Coin Armour](https://bg3.wiki/wiki/Coin_Armour). Outside of combat, each visage is protected by [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)), preventing the party from preemptively weakening Gerringothe.
+Each visage guards a portion of the [accursed coins](../features/passive/accursed-coins.md) that provide Gerringothe with her power. Each visage destroyed will, in turn, remove 100 of her maximum hit points and a piece of her [Coin Armour](../features/passive/coin-armour.md). Outside of combat, each visage is protected by [Shadow Visage](../conditions/shadow-visage-condition.md), preventing the party from preemptively weakening Gerringothe.
 
 ### Racial Features
 
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Tiny
 
-- **[Accursed Coins](https://bg3.wiki/wiki/Accursed_Coins)**: This cursed visage controls part of the coins protecting the [Toll Collector](../creatures/gerringothe-thorm.md).
+- **[Accursed Coins](../features/passive/accursed-coins.md)**: This cursed visage controls part of the coins protecting the [Toll Collector](../creatures/gerringothe-thorm.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -38,9 +38,9 @@ Each visage guards a portion of the [accursed coins](https://bg3.wiki/wiki/Accur
 
 There are six visages in total:
 
-- [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
-- [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed)
-- [Visage of Guilt](https://bg3.wiki/wiki/Visage_of_Guilt)
-- [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
-- [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience)
-- [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Visage of Cowardice](../creatures/visage-of-cowardice.md)
+- [Visage of Greed](../creatures/visage-of-greed.md)
+- [Visage of Guilt](../creatures/visage-of-guilt.md)
+- [Visage of Heartlessness](../creatures/visage-of-heartlessness.md)
+- [Visage of Obedience](../creatures/visage-of-obedience.md)
+- [Visage of Regret](../creatures/visage-of-regret.md)

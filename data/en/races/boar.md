@@ -33,13 +33,13 @@ wiki_categories:
 
 ## Notable boars
 
-- [Scared Boar](https://bg3.wiki/wiki/Scared_Boar)
-- [Tusk](https://bg3.wiki/wiki/Tusk)
+- [Scared Boar](../creatures/scared-boar.md)
+- [Tusk](../creatures/tusk.md)
 
 ## Boar variants
 
-- [Boar (creature)](https://bg3.wiki/wiki/Boar_(creature))
-- [Exsanguinated Boar](https://bg3.wiki/wiki/Exsanguinated_Boar)
-- [Verres](https://bg3.wiki/wiki/Verres)
-- [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
-- [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+- [Boar (creature)](../creatures/boar-creature.md)
+- [Exsanguinated Boar](../creatures/exsanguinated-boar.md)
+- [Verres](../creatures/verres.md)
+- [Verres Calamitosus](../creatures/verres-calamitosus.md)
+- [Verres Major](../creatures/verres-major.md)

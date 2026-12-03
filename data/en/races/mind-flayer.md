@@ -26,7 +26,7 @@ wiki_categories:
 
 ## About mind flayers
 
-Mind flayers are psionic aberrations with a humanoid-like figure and a tentacled head that communicate using telepathy. They feast on the brains of intelligent beings and can enthral other creatures to their will. Every mind flayer is connected to an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain), a colossal and powerful psionic brain that commands the mind flayers it is linked to.
+Mind flayers are psionic aberrations with a humanoid-like figure and a tentacled head that communicate using telepathy. They feast on the brains of intelligent beings and can enthral other creatures to their will. Every mind flayer is connected to an [Elder Brain](../creatures/elder-brain.md), a colossal and powerful psionic brain that commands the mind flayers it is linked to.
 
 Mind flayers reproduce by infecting other creatures with a [Mind Flayer Tadpole](../creatures/mind-flayer-tadpole.md) that consumes its host from the inside, transforming them into another mind flayer in a process called [Ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis).
 
@@ -37,21 +37,21 @@ Thousands of years ago, mind flayers were a dominant planar power. Using massive
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
+- **[Magic Resistance](../features/passive/magic-resistance.md)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
 ## Mind flayer characters
 
-- [Dead Mind Flayer (Goblin Camp)](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp))
-- [Mind Flayer (nautiloid wreck)](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck))
-- [Mind Flayer (prologue)](https://bg3.wiki/wiki/Mind_Flayer_(prologue))
+- [Dead Mind Flayer (Goblin Camp)](../creatures/dead-mind-flayer-goblin-camp.md)
+- [Mind Flayer (nautiloid wreck)](../creatures/mind-flayer-nautiloid-wreck.md)
+- [Mind Flayer (prologue)](../creatures/mind-flayer-prologue.md)
 - [Mind Flayer (windmill)](../creatures/mind-flayer-windmill.md)
 - [Omeluum](../creatures/omeluum.md)
 - [The Emperor](../creatures/the-emperor.md)
 
 ## Mind flayer enemy variants
 
-- [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature))
-- [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+- [Mind Flayer (creature)](../creatures/mind-flayer-creature.md)
+- [Illithid Arcanist](../creatures/illithid-arcanist.md)
 
 ## Notes and references
 

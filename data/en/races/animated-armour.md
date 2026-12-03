@@ -24,21 +24,21 @@ wiki_categories:
 
 ## About animated armours
 
-Animated armours are magically created constructs usually made to serve their creators, either for defensive purposes or as general labourers. They are roughly humanoid in shape, but cannot speak. As they are constructed with magic, they are vulnerable to any sort of anti-magic field, including those created by [Sussur Blooms](https://bg3.wiki/wiki/Sussur_Bloom).
+Animated armours are magically created constructs usually made to serve their creators, either for defensive purposes or as general labourers. They are roughly humanoid in shape, but cannot speak. As they are constructed with magic, they are vulnerable to any sort of anti-magic field, including those created by [Sussur Blooms](../items/other/sussur-bloom.md).
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Antimagic Susceptibility](https://bg3.wiki/wiki/Antimagic_Susceptibility)**: Held together by the Weave itself, this armour is [Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- **[Antimagic Susceptibility](../features/passive/antimagic-susceptibility.md)**: Held together by the Weave itself, this armour is [Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
 
 ## Animated armour characters
 
-- [Klank](https://bg3.wiki/wiki/Klank)
-- [Krank](https://bg3.wiki/wiki/Krank)
+- [Klank](../creatures/klank.md)
+- [Krank](../creatures/krank.md)
 
 ## Animated armour variants
 
-- [Animated Armour (creature)](https://bg3.wiki/wiki/Animated_Armour_(creature))
-- [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour)
+- [Animated Armour (creature)](../creatures/animated-armour-creature.md)
+- [Hollow Armour](../creatures/hollow-armour.md)

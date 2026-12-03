@@ -37,17 +37,17 @@ A raven companion, [Dire Raven Companion](../features/actions/dire-raven-compani
 
 ## Raven characters
 
-- [Quothe](https://bg3.wiki/wiki/Quothe)
-- [Raven (white)](https://bg3.wiki/wiki/Raven_(white))
+- [Quothe](../creatures/quothe.md)
+- [Raven (white)](../creatures/raven-white.md)
 
 ## Raven variants
 
-- [Corvus](https://bg3.wiki/wiki/Corvus)
-- [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer)
-- [Corvus Major](https://bg3.wiki/wiki/Corvus_Major)
+- [Corvus](../creatures/corvus.md)
+- [Corvus Celer](../creatures/corvus-celer.md)
+- [Corvus Major](../creatures/corvus-major.md)
 - [Dire Raven](../creatures/dire-raven.md)
 - [Shadow-Cursed Raven](../creatures/shadow-cursed-raven.md)
 
 ## Related items
 
-- [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves)
+- [Raven Gloves](../equipment/handwear/raven-gloves.md)

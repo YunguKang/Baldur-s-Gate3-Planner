@@ -22,7 +22,7 @@ wiki_categories:
 
 ## About halflings
 
-Halflings are small in stature but famously resilient, possessing quick reflexes and an uncanny knack for defying the odds. While many cherish home, hearth, and good company, others leverage their unassuming size to master stealth and intrigue, or to satisfy ruthless ambition. Whether tending quiet villages, navigating shadowy underworlds, or braving wild frontier lands, halflings rely on quiet resolve, courage, and remarkable luck to navigate a [world](https://bg3.wiki/wiki/Faer%C3%BBn) built for much larger folk.
+Halflings are small in stature but famously resilient, possessing quick reflexes and an uncanny knack for defying the odds. While many cherish home, hearth, and good company, others leverage their unassuming size to master stealth and intrigue, or to satisfy ruthless ambition. Whether tending quiet villages, navigating shadowy underworlds, or braving wild frontier lands, halflings rely on quiet resolve, courage, and remarkable luck to navigate a [world](../locations/faerun.md) built for much larger folk.
 
 ## Racial features
 
@@ -59,42 +59,42 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 
 Certain items have bonuses when wielded or worn by a Halfling. These bonuses can be enabled by being [disguised](../spells/level-1/disguise-self.md) as one before equipping the item.
 
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves): [Nimblefinger](https://bg3.wiki/wiki/Nimblefinger) - a Halfling wearing this gloves gains +1 Dexterity.
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md): [Nimblefinger](../features/passive/nimblefinger.md) - a Halfling wearing this gloves gains +1 Dexterity.
 
 ## Notable halflings
 
 ### Lightfoot halflings
 
-- [Arron](https://bg3.wiki/wiki/Arron)
-- [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry)
-- [Dashkent Moliver](https://bg3.wiki/wiki/Dashkent_Moliver)
+- [Arron](../creatures/arron.md)
+- [Cora Highberry](../creatures/cora-highberry.md)
+- [Dashkent Moliver](../creatures/dashkent-moliver.md)
 - [Findal](../creatures/findal.md)
-- [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson)
-- [Hydrangea Wubb](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel))
-- [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
+- [Happy Hoarson](../creatures/happy-hoarson.md)
+- [Hydrangea Wubb](../creatures/mask-of-regret-overgrown-tunnel.md)
+- [Ironfinger](../creatures/ironfinger.md)
 - [Linsella](../creatures/linsella.md)
-- [Miklaur](https://bg3.wiki/wiki/Miklaur)
+- [Miklaur](../creatures/miklaur.md)
 - [Olodan](../creatures/olodan.md)
 - [Roah Moonglow](../creatures/roah-moonglow.md)
-- [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry)
+- [Roger Highberry](../creatures/roger-highberry.md)
 - [Yannis](../creatures/yannis.md)
 
 ### Strongheart halflings
 
-- [Nonabune](https://bg3.wiki/wiki/Nonabune)
-- [Robbin Datherswick](https://bg3.wiki/wiki/Robbin_Datherswick)
+- [Nonabune](../creatures/nonabune.md)
+- [Robbin Datherswick](../creatures/robbin-datherswick.md)
 
 ### Uncategorized halflings
 
-- [Bad Twin Bubbins](https://bg3.wiki/wiki/Bad_Twin_Bubbins)
-- [Greymask](https://bg3.wiki/wiki/Greymask)
-- [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson)
-- [Huido](https://bg3.wiki/wiki/Huido)
-- [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
+- [Bad Twin Bubbins](../creatures/bad-twin-bubbins.md)
+- [Greymask](../creatures/greymask.md)
+- [Happy Hoarson](../creatures/happy-hoarson.md)
+- [Huido](../creatures/huido.md)
+- [Ironfinger](../creatures/ironfinger.md)
 - [Linsella](../creatures/linsella.md)
-- [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
-- [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt)
-- [Three-Piece](https://bg3.wiki/wiki/Three-Piece)
+- [Sledge Pettifeet](../creatures/sledge-pettifeet.md)
+- [Terse Torvalt](../creatures/terse-torvalt.md)
+- [Three-Piece](../creatures/three-piece.md)
 
 ## See also
 

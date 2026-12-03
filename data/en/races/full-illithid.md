@@ -63,8 +63,8 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mind Flayer Form**](https://bg3.wiki/wiki/Mind_Flayer_Form)• Affected entity has completed ceremorphosis and become a mind flayer.
-- [**Permanent Mind Sanctuary**](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary_(condition))• While in combat, Mind Flayers can use actions and bonus actions interchangeably.
+- [**Mind Flayer Form**](../conditions/mind-flayer-form.md)• Affected entity has completed ceremorphosis and become a mind flayer.
+- [**Permanent Mind Sanctuary**](../conditions/permanent-mind-sanctuary-condition.md)• While in combat, Mind Flayers can use actions and bonus actions interchangeably.
 
 ## Features
 
@@ -81,13 +81,13 @@ A **full-illithid** is a character who has undergone complete [ceremorphosis](..
 
 ## Overview
 
-This option only becomes available after travelling to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) during the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
+This option only becomes available after travelling to the [Astral Plane](../locations/astral-plane.md) during the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
-In order to transform, the player character must offer to do so while in dialogue with the [Emperor](../creatures/the-emperor.md) or [Orpheus](../creatures/orpheus.md) once they have reached the Astral Plane after travelling to the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool). If [Karlach](../creatures/karlach.md) is present, she also offers to transform. It is not necessary for the player character or Karlach to have accepted the [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) and become a [partial-illithid](partial-illithid.md) to become a full-illithid.
+In order to transform, the player character must offer to do so while in dialogue with the [Emperor](../creatures/the-emperor.md) or [Orpheus](../creatures/orpheus.md) once they have reached the Astral Plane after travelling to the [Morphic Pool](../locations/morphic-pool.md). If [Karlach](../creatures/karlach.md) is present, she also offers to transform. It is not necessary for the player character or Karlach to have accepted the [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) and become a [partial-illithid](partial-illithid.md) to become a full-illithid.
 
 While all party members may become partial-illithid, only the player character, Orpheus or Karlach may undergo the full transformation.
 
-Undoing the transformation is only possible for [Gale](https://bg3.wiki/wiki/Gale) as an [Origin](../character-creation/origins.md) character. If he completes [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) and hands over the [Crown of Karsus](../items/other/crown-of-karsus.md) to [Mystra](../creatures/mystra.md), the goddess of magic transforms Gale back into his human self to show her gratitude.
+Undoing the transformation is only possible for [Gale](../creatures/gale.md) as an [Origin](../character-creation/origins.md) character. If he completes [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md) and hands over the [Crown of Karsus](../items/other/crown-of-karsus.md) to [Mystra](../creatures/mystra.md), the goddess of magic transforms Gale back into his human self to show her gratitude.
 
 ## Changes
 
@@ -97,8 +97,8 @@ A transformed Orpheus has slightly different stats, and only has access to his i
 
 ### Conditions
 
-- [Mind Flayer Form](https://bg3.wiki/wiki/Mind_Flayer_Form)
-- [Permanent Mind Sanctuary](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary_(condition))
+- [Mind Flayer Form](../conditions/mind-flayer-form.md)
+- [Permanent Mind Sanctuary](../conditions/permanent-mind-sanctuary-condition.md)
 
 ### New abilities
 

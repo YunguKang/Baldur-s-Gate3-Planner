@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About gnomes
 
-Gnomes are a small, long-lived race known for their sharp intellect, innate magic, and boundless curiosity. Distantly related to the fey,[1] their keen minds and natural mental resilience – known as Gnome Cunning[2] – allow them to parse complex arcane theory, master intricate engineering, or navigate danger with cleverness rather than brute force. Though many gnomes approach life with cheerful optimism and a delight in discovery, their culture is far from monolithic. In [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), gnomes span a wide spectrum: from the inventive Gondian artificers of [Baldur's Gate](../locations/baldurs-gate.md) to the reclusive deep gnomes of the [Underdark](../locations/underdark.md). Whether crafting bizarre contraptions, unlocking ancient lore, or fighting for survival in shadowy subterranean realms, gnomes rely on resourcefulness and ingenuity to leave an indelible mark on the world.
+Gnomes are a small, long-lived race known for their sharp intellect, innate magic, and boundless curiosity. Distantly related to the fey,[1] their keen minds and natural mental resilience – known as Gnome Cunning[2] – allow them to parse complex arcane theory, master intricate engineering, or navigate danger with cleverness rather than brute force. Though many gnomes approach life with cheerful optimism and a delight in discovery, their culture is far from monolithic. In [Faerûn](../locations/faerun.md), gnomes span a wide spectrum: from the inventive Gondian artificers of [Baldur's Gate](../locations/baldurs-gate.md) to the reclusive deep gnomes of the [Underdark](../locations/underdark.md). Whether crafting bizarre contraptions, unlocking ancient lore, or fighting for survival in shadowy subterranean realms, gnomes rely on resourcefulness and ingenuity to leave an indelible mark on the world.
 
 ## Racial features
 
@@ -32,7 +32,7 @@ Gnomes are a small, long-lived race known for their sharp intellect, innate magi
 
 - **[Gnome Cunning](../features/passive/gnome-cunning.md)**: You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 
-- **[Shortened Stride](https://bg3.wiki/wiki/Shortened_Stride)**: Your movement speed is 7.5 m (25 ft).
+- **[Shortened Stride](../features/passive/shortened-stride.md)**: Your movement speed is 7.5 m (25 ft).
 
 ## Subraces
 
@@ -76,46 +76,46 @@ Gnomes are a small, long-lived race known for their sharp intellect, innate magi
 
 Certain items have unique bonuses when wielded or worn by a Gnome. These bonuses can be enabled by being [disguised](../spells/level-1/disguise-self.md) as one before equipping the item.
 
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves): [Nimblefinger](https://bg3.wiki/wiki/Nimblefinger) - a Gnome wearing this gloves gains +2 Dexterity.
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md): [Nimblefinger](../features/passive/nimblefinger.md) - a Gnome wearing this gloves gains +2 Dexterity.
 
-Rock gnomes uniquely start with a [Music Box](https://bg3.wiki/wiki/Music_Box).
+Rock gnomes uniquely start with a [Music Box](../items/other/music-box.md).
 
 ## Notable gnomes
 
 ### Rock gnomes
 
 - [Devella Fountainhead](../creatures/devella-fountainhead.md)
-- [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno)
+- [Fishbait Arno](../creatures/fishbait-arno.md)
 - [Phase](../creatures/phase.md)
 - [Vicar Humbletoes](../creatures/humbletoes.md)
-- [Warryn](https://bg3.wiki/wiki/Warryn)
-- [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Warryn](../creatures/warryn.md)
+- [Zanner Toobin](../creatures/zanner-toobin.md)
 
 ### Forest gnomes
 
-- [Grout](https://bg3.wiki/wiki/Grout)
-- [Rossina](https://bg3.wiki/wiki/Rossina)
+- [Grout](../creatures/grout.md)
+- [Rossina](../creatures/rossina.md)
 
 ### Deep gnomes
 
-- [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
-- [Beldron](https://bg3.wiki/wiki/Beldron)
-- [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel)
-- [Laridda](https://bg3.wiki/wiki/Laridda)
-- [Nickels](https://bg3.wiki/wiki/Nickels)
-- [Nimble](https://bg3.wiki/wiki/Nimble)
-- [Philomeen](https://bg3.wiki/wiki/Philomeen)
-- [Skickpit](https://bg3.wiki/wiki/Skickpit)
-- [Thulla](https://bg3.wiki/wiki/Thulla)
+- [Barcus Wroot](../creatures/barcus-wroot.md)
+- [Beldron](../creatures/beldron.md)
+- [Bumpnagel](../creatures/bumpnagel.md)
+- [Laridda](../creatures/laridda.md)
+- [Nickels](../creatures/nickels.md)
+- [Nimble](../creatures/nimble.md)
+- [Philomeen](../creatures/philomeen.md)
+- [Skickpit](../creatures/skickpit.md)
+- [Thulla](../creatures/thulla.md)
 - [Wulbren Bongle](../creatures/wulbren-bongle.md)
 
 ### Uncategorized gnomes
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
-- [Bearclaw](https://bg3.wiki/wiki/Bearclaw)
-- [Garrigan](https://bg3.wiki/wiki/Garrigan)
+- [Baff Elkhorn](../creatures/baff-elkhorn.md)
+- [Bearclaw](../creatures/bearclaw.md)
+- [Garrigan](../creatures/garrigan.md)
 - [Gimblebock](../creatures/gimblebock.md)
-- [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse)
+- [Lobo Denysse](../creatures/lobo-denysse.md)
 
 ## See also
 

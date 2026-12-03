@@ -31,9 +31,9 @@ Though the party encounters birds with varied personalities, all share low intel
 
 ## Bird characters
 
-- [Blue Jay](https://bg3.wiki/wiki/Blue_Jay)
-- [Commander Lightfeather](https://bg3.wiki/wiki/Commander_Lightfeather)
-- [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken)
-- [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq)
-- [Topaz](https://bg3.wiki/wiki/Topaz_(Blue_Jay))
-- [Wounded Bird](https://bg3.wiki/wiki/Wounded_Bird)
+- [Blue Jay](../creatures/blue-jay.md)
+- [Commander Lightfeather](../creatures/commander-lightfeather.md)
+- [Dishevelled Chicken](../creatures/dishevelled-chicken.md)
+- [Tingmiaq](../creatures/tingmiaq.md)
+- [Topaz](../creatures/topaz-blue-jay.md)
+- [Wounded Bird](../creatures/wounded-bird.md)

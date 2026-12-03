@@ -135,7 +135,7 @@ Crab
 
 ## About crabs
 
-Crabs are crustaceans found around [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). Only two crabs are known inside the game, both found dead at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). There are variants of the normal crab in-game via summoning though (see crab characters bellow).
+Crabs are crustaceans found around [Faerûn](../locations/faerun.md). Only two crabs are known inside the game, both found dead at the [Grey Harbour Docks](../locations/grey-harbour-docks.md). There are variants of the normal crab in-game via summoning though (see crab characters bellow).
 
 ### Racial features
 
@@ -144,8 +144,8 @@ Crabs are crustaceans found around [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
 
 ## Crab characters
 
-- [Armoured Crab](https://bg3.wiki/wiki/Armoured_Crab)
-- [Conjured Crab](https://bg3.wiki/wiki/Conjured_Crab)
+- [Armoured Crab](../creatures/armoured-crab.md)
+- [Conjured Crab](../creatures/conjured-crab.md)
 
 ## Loot
 

@@ -31,20 +31,20 @@ Once inhabiting the shores and islands of the surface world, kuo-toa now dwell i
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Kuo-toa characters
 
 - [Pooldripp the Zealous](../creatures/pooldripp.md)
-- [Proselyte of Mahkloompah](https://bg3.wiki/wiki/Proselyte_of_Mahkloompah)
+- [Proselyte of Mahkloompah](../creatures/proselyte-of-mahkloompah.md)
 
 ## Kuo-toa enemy variants
 
-- [Kuo-Toa (creature)](https://bg3.wiki/wiki/Kuo-Toa_(creature))
-- [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter)
-- [Cursed Kuo-Toa (melee)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(melee))
-- [Cursed Kuo-Toa (ranged)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(ranged))
-- [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief)
+- [Kuo-Toa (creature)](../creatures/kuo-toa-creature.md)
+- [Kuo-Toa Hunter](../creatures/kuo-toa-hunter.md)
+- [Cursed Kuo-Toa (melee)](../creatures/cursed-kuo-toa-melee.md)
+- [Cursed Kuo-Toa (ranged)](../creatures/cursed-kuo-toa-ranged.md)
+- [Cursed Kuo-Toa Chief](../creatures/cursed-kuo-toa-chief.md)
 
 ## See also
 

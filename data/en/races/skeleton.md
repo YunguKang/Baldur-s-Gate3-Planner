@@ -30,47 +30,47 @@ Party members can summon and directly control skeletons with [Animate Dead](../s
 
 ## Skeleton characters
 
-- [Boris](https://bg3.wiki/wiki/Boris)
-- [Chatterteeth](https://bg3.wiki/wiki/Chatterteeth)
-- [Godey](https://bg3.wiki/wiki/Godey)
-- [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
-- [Jacob](https://bg3.wiki/wiki/Jacob)
-- [Librarian Eternal Debtor](https://bg3.wiki/wiki/Librarian_Eternal_Debtor)
-- [Lucille](https://bg3.wiki/wiki/Lucille)
+- [Boris](../creatures/boris.md)
+- [Chatterteeth](../creatures/chatterteeth.md)
+- [Godey](../creatures/godey.md)
+- [Infernal Mason](../creatures/infernal-mason.md)
+- [Jacob](../creatures/jacob.md)
+- [Librarian Eternal Debtor](../creatures/librarian-eternal-debtor.md)
+- [Lucille](../creatures/lucille.md)
 - [Withers](../creatures/withers.md)
 
 ## Skeleton enemy variants
 
-- [Skeleton (creature)](https://bg3.wiki/wiki/Skeleton_(creature))
+- [Skeleton (creature)](../creatures/skeleton-creature.md)
 
 #### Act One
 
 - [Agile Guardian](../creatures/agile-guardian.md)
 - [Death Shepherd](../creatures/death-shepherd.md)
-- [Entombed Scribe](https://bg3.wiki/wiki/Entombed_Scribe)
-- [Entombed Warrior](https://bg3.wiki/wiki/Entombed_Warrior)
-- [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian)
+- [Entombed Scribe](../creatures/entombed-scribe.md)
+- [Entombed Warrior](../creatures/entombed-warrior.md)
+- [Robust Guardian](../creatures/robust-guardian.md)
 
 #### Act Two
 
-- [Apostate Defender](https://bg3.wiki/wiki/Apostate_Defender)
-- [Apostate Destroyer](https://bg3.wiki/wiki/Apostate_Destroyer)
-- [Apostate Librarian](https://bg3.wiki/wiki/Apostate_Librarian)
-- [Apostate Sentinel](https://bg3.wiki/wiki/Apostate_Sentinel)
-- [Necromite](https://bg3.wiki/wiki/Necromite)
-- [Reconstituted Arcanist](https://bg3.wiki/wiki/Reconstituted_Arcanist)
-- [Reconstituted Duellist](https://bg3.wiki/wiki/Reconstituted_Duellist)
-- [Reconstituted Marksman](https://bg3.wiki/wiki/Reconstituted_Marksman)
+- [Apostate Defender](../creatures/apostate-defender.md)
+- [Apostate Destroyer](../creatures/apostate-destroyer.md)
+- [Apostate Librarian](../creatures/apostate-librarian.md)
+- [Apostate Sentinel](../creatures/apostate-sentinel.md)
+- [Necromite](../creatures/necromite.md)
+- [Reconstituted Arcanist](../creatures/reconstituted-arcanist.md)
+- [Reconstituted Duellist](../creatures/reconstituted-duellist.md)
+- [Reconstituted Marksman](../creatures/reconstituted-marksman.md)
 
 #### Act Three
 
-- [Bloodmarrow Skeleton](https://bg3.wiki/wiki/Bloodmarrow_Skeleton)
-- [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion)
-- [Fallen Fighter](https://bg3.wiki/wiki/Fallen_Fighter)
-- [Fallen Ranger](https://bg3.wiki/wiki/Fallen_Ranger)
-- [Fallen Wizard](https://bg3.wiki/wiki/Fallen_Wizard)
-- [Giant Skeleton](https://bg3.wiki/wiki/Giant_Skeleton)
+- [Bloodmarrow Skeleton](../creatures/bloodmarrow-skeleton.md)
+- [Fallen Champion](../creatures/fallen-champion.md)
+- [Fallen Fighter](../creatures/fallen-fighter.md)
+- [Fallen Ranger](../creatures/fallen-ranger.md)
+- [Fallen Wizard](../creatures/fallen-wizard.md)
+- [Giant Skeleton](../creatures/giant-skeleton.md)
 
 ## Skeleton summons
 
-- [Skeleton (Animate Dead)](https://bg3.wiki/wiki/Skeleton_(Animate_Dead))
+- [Skeleton (Animate Dead)](../creatures/skeleton-animate-dead.md)

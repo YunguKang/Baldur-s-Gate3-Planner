@@ -16,7 +16,7 @@ wiki_categories:
 
 # Ghost
 
-**Ghosts** are a type of [Undead](undead.md) creature in *Baldur's Gate 3*. They primarily appear in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) and the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) in the [Lower City](../locations/lower-city.md).
+**Ghosts** are a type of [Undead](undead.md) creature in *Baldur's Gate 3*. They primarily appear in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) and the [Murder Tribunal](../locations/murder-tribunal.md) in the [Lower City](../locations/lower-city.md).
 
 > “ The soul of a once-living creature, bound to the material plane by its desire to resolve some unfinished task from its life. „
 
@@ -33,28 +33,28 @@ Ghosts are a spectral form of undead. They cannot be summoned or controlled by t
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
+- **[Ethereal](../features/passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
-- **[Incorporeal Movement](https://bg3.wiki/wiki/Incorporeal_Movement)**: Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- **[Incorporeal Movement](../features/passive/incorporeal-movement.md)**: Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 
 ## Ghost characters
 
-- [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
-- [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan)
-- [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera)
-- [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai)
-- [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev)
-- [Gordis](https://bg3.wiki/wiki/Gordis)
-- [Houndmaster Pol](https://bg3.wiki/wiki/Pol)
-- [Rocky](https://bg3.wiki/wiki/Rocky)
-- [Zina](https://bg3.wiki/wiki/Zina)
+- [Echo of a Lost Love](../creatures/echo-of-a-lost-love.md)
+- [Echo of Abazigal](../creatures/echo-of-abazigal.md)
+- [Echo of Amelyssan](../creatures/echo-of-amelyssan.md)
+- [Echo of Illasera](../creatures/echo-of-illasera.md)
+- [Echo of Sendai](../creatures/echo-of-sendai.md)
+- [Farslayer of Bhaal Ghislev](../creatures/ghislev.md)
+- [Gordis](../creatures/gordis.md)
+- [Houndmaster Pol](../creatures/pol.md)
+- [Rocky](../creatures/rocky.md)
+- [Zina](../creatures/zina.md)
 
 ## Ghost enemy variants
 
-- [Tribunal Ghost](https://bg3.wiki/wiki/Tribunal_Ghost)
-- [Tormented Soul](https://bg3.wiki/wiki/Tormented_Soul)
-- [Vengeful Soul](https://bg3.wiki/wiki/Vengeful_Soul)
+- [Tribunal Ghost](../creatures/tribunal-ghost.md)
+- [Tormented Soul](../creatures/tormented-soul.md)
+- [Vengeful Soul](../creatures/vengeful-soul.md)
 
 ## Notes
 

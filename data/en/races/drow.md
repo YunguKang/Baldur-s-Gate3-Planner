@@ -30,20 +30,20 @@ Drow are shaped by life in the subterranean [Underdark](../locations/underdark.m
 - **Base racial speed**: You can move 9 m (30 ft) per turn.
 - **Size**: Medium
 
-- **[Drow Weapon Training](https://bg3.wiki/wiki/Drow_Weapon_Training)**: You have [proficiency](../core-rules/proficiency.md) with [Rapiers](../equipment/other/rapiers.md), [Shortswords](../equipment/other/shortswords.md), and [Hand Crossbows](../equipment/other/hand-crossbows.md).
+- **[Drow Weapon Training](../features/passive/drow-weapon-training.md)**: You have [proficiency](../core-rules/proficiency.md) with [Rapiers](../equipment/other/rapiers.md), [Shortswords](../equipment/other/shortswords.md), and [Hand Crossbows](../equipment/other/hand-crossbows.md).
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
 - **[Fey Ancestry](../features/passive/fey-ancestry.md)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](../conditions/sleeping.md).
 
-- **[Keen Senses](https://bg3.wiki/wiki/Keen_Senses)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
-- **[Drow Magic](../features/other/drow-magic.md)**: You gain access to the following [Spells](../spells/spells.md): • Cantrip: [Dancing Lights](../spells/level-0/dancing-lights.md) (at character Level 1)<br>• 1st Level Spell: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire) (at character level 3) Recharge: [Long rest](../core-rules/resting.md)<br>• 2nd Level Spell: [Darkness](../spells/level-2/darkness.md) (at character level 5) Recharge: [Long rest](../core-rules/resting.md)
+- **[Keen Senses](../features/passive/keen-senses.md)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
+- **[Drow Magic](../features/other/drow-magic.md)**: You gain access to the following [Spells](../spells/spells.md): • Cantrip: [Dancing Lights](../spells/level-0/dancing-lights.md) (at character Level 1)<br>• 1st Level Spell: [Drow Magic: Faerie Fire](../spells/level-1/drow-magic-faerie-fire.md) (at character level 3) Recharge: [Long rest](../core-rules/resting.md)<br>• 2nd Level Spell: [Darkness](../spells/level-2/darkness.md) (at character level 5) Recharge: [Long rest](../core-rules/resting.md)
 
 ### NPC features
 
 While player-characters do not, certain NPC drow characters have the following passive feature in addition to the above:
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Subraces
 
@@ -96,36 +96,36 @@ Items can have unique bonuses when wielded or worn by drow characters. These can
 
 The following items are drow-themed, but don't grant any associated bonuses in terms of gameplay mechanics.
 
-- [Dostrealt's Piccolo](https://bg3.wiki/wiki/Dostrealt's_Piccolo) - a [flute](https://bg3.wiki/wiki/Flute) themed around [Captain Dostrealt](https://forgottenrealms.fandom.com/wiki/Dostrealt), a drow wizard.
+- [Dostrealt's Piccolo](../equipment/other/dostrealts-piccolo.md) - a [flute](../items/other/flute.md) themed around [Captain Dostrealt](https://forgottenrealms.fandom.com/wiki/Dostrealt), a drow wizard.
 - [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) - a [mace](../equipment/other/maces.md) themed around followers of Lolth.
 - [Phalar Aluve](../equipment/weapons/phalar-aluve.md) - a [longsword](../equipment/other/longswords.md) with [finesse](../equipment/weapon-properties/finesse.md) themed around Eilistraee and the Seldarine drow.
 - [Ring of Salving](../equipment/rings/ring-of-salving.md) - a healing [ring](../equipment/other/rings.md) themed around followers of Eilistraee.
 - [Shadow of Menzoberranzan](../equipment/headwear/shadow-of-menzoberranzan.md) - a [cowl](../equipment/other/headwear.md) with a reference to the drow city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan).
-- [Swordmaster Gloves](https://bg3.wiki/wiki/Swordmaster_Gloves) - a pair of [gloves](../equipment/other/handwear.md) themed around [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do'Urden), a famous drow adventurer.
+- [Swordmaster Gloves](../equipment/handwear/swordmaster-gloves.md) - a pair of [gloves](../equipment/other/handwear.md) themed around [Drizzt Do'Urden](../characters/drizzt-dourden.md), a famous drow adventurer.
 
 ## Notable drow
 
 ### Lolth-sworn drow
 
 - [Araj Oblodra](../creatures/araj-oblodra.md)
-- [Dhourn](https://bg3.wiki/wiki/Dhourn)
-- [Dorikel](https://bg3.wiki/wiki/Dorikel)
-- [Filro](https://bg3.wiki/wiki/Filro)
-- [Furek](https://bg3.wiki/wiki/Furek)
-- [Jhaam](https://bg3.wiki/wiki/Jhaam)
+- [Dhourn](../creatures/dhourn.md)
+- [Dorikel](../creatures/dorikel.md)
+- [Filro](../creatures/filro.md)
+- [Furek](../creatures/furek.md)
+- [Jhaam](../creatures/jhaam.md)
 - [Minthara](../creatures/minthara.md)
 - [Nere](../creatures/nere.md)
-- [Tamara](https://bg3.wiki/wiki/Tamara)
-- [Tomboldt the Pallid](https://bg3.wiki/wiki/Tomboldt_the_Pallid)
+- [Tamara](../creatures/tamara.md)
+- [Tomboldt the Pallid](../creatures/tomboldt-the-pallid.md)
 - [Viconia DeVir](../creatures/viconia-devir.md)
-- [Xargrim](https://bg3.wiki/wiki/Xargrim)
+- [Xargrim](../creatures/xargrim.md)
 
 ### Seldarine drow
 
-- [Sorn Orlith](https://bg3.wiki/wiki/Sorn_Orlith)
-- [Nym Orlith](https://bg3.wiki/wiki/Nym_Orlith)
+- [Sorn Orlith](../creatures/sorn-orlith.md)
+- [Nym Orlith](../creatures/nym-orlith.md)
 - [Ver'yll Wenkiir](../creatures/veryll-wenkiir.md)
-- [Zira](https://bg3.wiki/wiki/Zira)
+- [Zira](../creatures/zira.md)
 
 ## See also
 
@@ -139,5 +139,5 @@ The following items are drow-themed, but don't grant any associated bonuses in t
 
 ## Notes and references
 
-1. ↑ See [The Shattered Seldarine](https://bg3.wiki/wiki/The_Shattered_Seldarine).
-2. ↑ Although the [Harpers](https://bg3.wiki/wiki/Harpers) are not known for working together with the Spider Queen, one of their members, [Jhaam](https://bg3.wiki/wiki/Jhaam), a dead female scout found in a cage at the [Grymforge](../locations/grymforge.md) docks, is of the Lolth-sworn subrace.
+1. ↑ See [The Shattered Seldarine](../items/books/the-shattered-seldarine.md).
+2. ↑ Although the [Harpers](../lore/harpers.md) are not known for working together with the Spider Queen, one of their members, [Jhaam](../creatures/jhaam.md), a dead female scout found in a cage at the [Grymforge](../locations/grymforge.md) docks, is of the Lolth-sworn subrace.

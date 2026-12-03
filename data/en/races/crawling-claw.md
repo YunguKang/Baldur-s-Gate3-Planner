@@ -16,7 +16,7 @@ wiki_categories:
 
 # Crawling claw
 
-**Crawling claws** are a type of non-playable race and [undead](https://bg3.wiki/wiki/Undead) creature in Acts [Two](https://bg3.wiki/wiki/Act_Two) and [Three](https://bg3.wiki/wiki/Act_Three).
+**Crawling claws** are a type of non-playable race and [undead](undead.md) creature in Acts [Two](../quests/acts/act-two.md) and [Three](../quests/acts/act-three.md).
 
 > “ Severed from their owners and skittering along on digits still stiff with rigor mortis, these hands can squeeze the breath from a throat in an instant. „
 
@@ -33,18 +33,18 @@ Crawling Claws do not have a great deal of health or significant attacks, instea
 - **Base Racial Speed**: 6m / 20ft
 - **Size**: Tiny
 
-- **[Blindsight](https://bg3.wiki/wiki/Blindsight)**: This creature can perceive its surroundings without relying on sight.
+- **[Blindsight](../features/passive/blindsight.md)**: This creature can perceive its surroundings without relying on sight.
 
 ## Crawling claw characters
 
-- [Itchy](https://bg3.wiki/wiki/Itchy)
-- [Scratchy](https://bg3.wiki/wiki/Scratchy)
+- [Itchy](../creatures/itchy.md)
+- [Scratchy](../creatures/scratchy.md)
 
 ## Crawling claw variants
 
-- [Crawling Claw (creature)](https://bg3.wiki/wiki/Crawling_Claw_(creature))
+- [Crawling Claw (creature)](../creatures/crawling-claw-creature.md)
 
 ## Notes
 
-- Crawling Claws have a unique "Rock On" [victory animation](https://www.youtube.com/watch?v=yMNul2RM-6I) if they are part of the player character's party, which plays after the end of combat. While they normally cannot be allied with the party, it is possible to observe this behavior by taking control of one with the [Control Undead](https://bg3.wiki/wiki/Control_Undead) ability.
-- Crawling Claws are the only creature that possess [Blindsight](https://bg3.wiki/wiki/Blindsight) without also possessing some value of [Darkvision](https://bg3.wiki/wiki/Darkvision). This means that, in areas of [Obscurity](https://bg3.wiki/wiki/Obscurity), all attacks against it gain [Advantage](https://bg3.wiki/wiki/Advantage) despite the creature "not relying on sight".
+- Crawling Claws have a unique "Rock On" [victory animation](https://www.youtube.com/watch?v=yMNul2RM-6I) if they are part of the player character's party, which plays after the end of combat. While they normally cannot be allied with the party, it is possible to observe this behavior by taking control of one with the [Control Undead](../features/actions/control-undead.md) ability.
+- Crawling Claws are the only creature that possess [Blindsight](../features/passive/blindsight.md) without also possessing some value of [Darkvision](../features/passive/darkvision.md). This means that, in areas of [Obscurity](../core-rules/obscurity.md), all attacks against it gain [Advantage](../core-rules/advantage.md) despite the creature "not relying on sight".

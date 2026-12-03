@@ -24,7 +24,7 @@ wiki_categories:
 
 ## About doppelgangers
 
-Doppelgangers can completely transform their appearance to mimic almost any [Humanoid](humanoid.md) creature. They refer to themselves as **Shallar**. They disguise themselves as other humanoids, then try to [Ambush](https://bg3.wiki/wiki/Ambushed) enemies by reverting to their true form. Successfully ambushing an enemy allows them to use their multiattack.
+Doppelgangers can completely transform their appearance to mimic almost any [Humanoid](humanoid.md) creature. They refer to themselves as **Shallar**. They disguise themselves as other humanoids, then try to [Ambush](../conditions/ambushed.md) enemies by reverting to their true form. Successfully ambushing an enemy allows them to use their multiattack.
 
 ### Racial features
 
@@ -33,50 +33,50 @@ Doppelgangers can completely transform their appearance to mimic almost any [Hum
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Multiattack: Morphic Ambush](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)**: Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if the target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- **[Multiattack: Morphic Ambush](../features/passive/multiattack-morphic-ambush.md)**: Can [Multiattack](../features/actions/multiattack-doppelganger.md) if the target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
 
 ## Known doppelganger characters
 
 ### Circus of the Last Days
 
 - [Fumm](../creatures/dribbles.md) / (disguised as [Dribbles](../creatures/dribbles.md))
-- [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) (unamed) / (disguised as [Keren](https://bg3.wiki/wiki/Keren))
-- [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) (unamed) / (disguised as [Ryland](https://bg3.wiki/wiki/Ryland))
+- [Doppelganger](../creatures/doppelganger-creature.md) (unamed) / (disguised as [Keren](../creatures/keren.md))
+- [Doppelganger](../creatures/doppelganger-creature.md) (unamed) / (disguised as [Ryland](../creatures/ryland.md))
 
 ### Danthelon's Dancing Axe
 
-- [Gavv](https://bg3.wiki/wiki/Thonos) / (disguised as [Harper Thonos](https://bg3.wiki/wiki/Thonos))
-- [Hemm](https://bg3.wiki/wiki/Chelvin) / (disguised as [Harper Chelvin](https://bg3.wiki/wiki/Chelvin))
-- [Lunn](https://bg3.wiki/wiki/Leysin) / (disguised as [Harper Leysin](https://bg3.wiki/wiki/Leysin))
-- [Zoll](https://bg3.wiki/wiki/Leistine) / (disguised as [Harper Leistine](https://bg3.wiki/wiki/Leistine))
+- [Gavv](../creatures/thonos.md) / (disguised as [Harper Thonos](../creatures/thonos.md))
+- [Hemm](../creatures/chelvin.md) / (disguised as [Harper Chelvin](../creatures/chelvin.md))
+- [Lunn](../creatures/leysin.md) / (disguised as [Harper Leysin](../creatures/leysin.md))
+- [Zoll](../creatures/leistine.md) / (disguised as [Harper Leistine](../creatures/leistine.md))
 
 ### Open Hand Temple
 
-- [Muzz](https://bg3.wiki/wiki/Muzz)
-- [Rudd](https://bg3.wiki/wiki/Rudd)
-- [Zomm](https://bg3.wiki/wiki/Zomm)
+- [Muzz](../creatures/muzz.md)
+- [Rudd](../creatures/rudd.md)
+- [Zomm](../creatures/zomm.md)
 
 ### Facemaker's Boutique
 
-- [Gujj](https://bg3.wiki/wiki/Gujj)
-- [Rull](https://bg3.wiki/wiki/Rull)
-- [Soxx](https://bg3.wiki/wiki/Soxx)
-- [Wobb](https://bg3.wiki/wiki/Wobb)
-- [Woyy](https://bg3.wiki/wiki/Woyy)
+- [Gujj](../creatures/gujj.md)
+- [Rull](../creatures/rull.md)
+- [Soxx](../creatures/soxx.md)
+- [Wobb](../creatures/wobb.md)
+- [Woyy](../creatures/woyy.md)
 
 ### Stonelord Hideout
 
-- [Gazz](https://bg3.wiki/wiki/Edward_Tremby) / (disguised as [Edward Tremby](https://bg3.wiki/wiki/Edward_Tremby))
-- [Gozz](https://bg3.wiki/wiki/Jaheira_(doppelganger)) / (disguised as ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger)))
-- [Vutt](https://bg3.wiki/wiki/Aicir_Tapol) / (disguised as [Aicir Tapol](https://bg3.wiki/wiki/Aicir_Tapol))
+- [Gazz](../creatures/edward-tremby.md) / (disguised as [Edward Tremby](../creatures/edward-tremby.md))
+- [Gozz](../creatures/jaheira-doppelganger.md) / (disguised as ['Jaheira'](../creatures/jaheira-doppelganger.md))
+- [Vutt](../creatures/aicir-tapol.md) / (disguised as [Aicir Tapol](../creatures/aicir-tapol.md))
 
 ### Wine Festival
 
-- [Koll](https://bg3.wiki/wiki/Koll_(doppelganger))
-- [Ludd](https://bg3.wiki/wiki/Ludd)
-- [Podd](https://bg3.wiki/wiki/Podd)
-- [Rigg](https://bg3.wiki/wiki/Rigg)
+- [Koll](../creatures/koll-doppelganger.md)
+- [Ludd](../creatures/ludd.md)
+- [Podd](../creatures/podd.md)
+- [Rigg](../creatures/rigg.md)
 
 ### Other
 
-- [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) (unamed) / (disguised as [Olfaith Olumssdottir](https://bg3.wiki/wiki/Olfaith_Olumssdottir))
+- [Doppelganger](../creatures/doppelganger-creature.md) (unamed) / (disguised as [Olfaith Olumssdottir](../creatures/olfaith-olumssdottir.md))

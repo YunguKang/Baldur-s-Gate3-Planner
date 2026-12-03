@@ -16,7 +16,7 @@ wiki_categories:
 
 # Displacer beast
 
-> This article is about the race. For the individual creature type, see [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_Beast_(creature)).
+> This article is about the race. For the individual creature type, see [Displacer Beast (creature)](../creatures/displacer-beast-creature.md).
 
 **Displacer beasts** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of the [beast](../creatures/beast.md) type.
 
@@ -41,12 +41,12 @@ Displacer beasts can be spoken to using [Speak with Animals](../spells/level-1/s
 
 ## Displacer beast characters
 
-- [Nessa](https://bg3.wiki/wiki/Nessa)
-- [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers)
+- [Nessa](../creatures/nessa.md)
+- [Shadow-Whiskers](../creatures/shadow-whiskers.md)
 
 ## Displacer beast variants
 
-- [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_Beast_(creature))
+- [Displacer Beast (creature)](../creatures/displacer-beast-creature.md)
 
 ## Notes
 

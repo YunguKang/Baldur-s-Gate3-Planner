@@ -85,7 +85,7 @@ wiki_categories:
 
 ## Features
 
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -132,7 +132,7 @@ wiki_categories:
 
 ## Features
 
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 **Azer** are a type of [Elemental](elemental.md) creature and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
@@ -143,7 +143,7 @@ wiki_categories:
 
 ## Involvement
 
-Azer can be summoned using the spell [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer).
+Azer can be summoned using the spell [Conjure Minor Elemental: Azer](../spells/level-4/conjure-minor-elemental-azer.md).
 
 ## Combat
 
@@ -163,7 +163,7 @@ Release a fraction of your inner fire. All nearby creatures take damage and star
 - Range: Self
 - AoE: 2 m (7 ft) Radius
 
-[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Azer)) (Action) – [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
+[Searing Smite](../spells/level-1/searing-smite-azer.md) (Action) – [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
 
 Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](../conditions/searing-smite-condition.md).
 
@@ -174,7 +174,7 @@ Your weapon flares with white-hot intensity. It deals, on top of weapon damage, 
 ### Equipment
 
 - [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Notes
 

@@ -31,20 +31,20 @@ Typically found in the Hells, Cambions are half-fiend, half-mortal, and are resi
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Fiendish Blessing](https://bg3.wiki/wiki/Fiendish_Blessing)**: Protected by the blood of their fiendish ancestors, cambions have a +2 bonus to their [Armour Class](../core-rules/armour-class.md).
+- **[Fiendish Blessing](../features/passive/fiendish-blessing.md)**: Protected by the blood of their fiendish ancestors, cambions have a +2 bonus to their [Armour Class](../core-rules/armour-class.md).
 
 ## Cambion characters
 
-- [Cirrus](https://bg3.wiki/wiki/Cirrus)[1]
+- [Cirrus](../creatures/cirrus.md)[1]
 - [Commander Zhalk](../creatures/zhalk.md)
-- [Feena](https://bg3.wiki/wiki/Feena)[1]
+- [Feena](../creatures/feena.md)[1]
 - [Mizora](../creatures/mizora.md)[1]
-- [Raphael](https://bg3.wiki/wiki/Raphael) [1]
+- [Raphael](../creatures/raphael.md) [1]
 
 ## Cambion variants
 
-- [Cambion (creature)](https://bg3.wiki/wiki/Cambion_(creature))
-- [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally))
+- [Cambion (creature)](../creatures/cambion-creature.md)
+- [Cambion (Planar Ally)](../creatures/cambion-planar-ally.md)
 - [Vengeful Cambion](../creatures/vengeful-cambion.md)
 
 ## Notes

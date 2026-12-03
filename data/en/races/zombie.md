@@ -23,45 +23,45 @@ wiki_categories:
 
 ## About zombies
 
-Zombies of different kinds are found throughout the game. A special type of [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)) can be created via [Animate Dead](../spells/level-3/animate-dead.md) and similar actions.
+Zombies of different kinds are found throughout the game. A special type of [Zombie](../creatures/zombie-animate-dead.md) can be created via [Animate Dead](../spells/level-3/animate-dead.md) and similar actions.
 
-In [Act One](../quests/acts/act-one.md), depending on quest choices, one can raise [Connor](https://bg3.wiki/wiki/Connor_Vinderblad) back from the dead as a zombie.
+In [Act One](../quests/acts/act-one.md), depending on quest choices, one can raise [Connor](../creatures/connor-vinderblad.md) back from the dead as a zombie.
 
-Common hostile [zombies](https://bg3.wiki/wiki/Zombie_(creature)) are encountered in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) in [Act Two](../quests/acts/act-two.md) and in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in [Act Three](../quests/acts/act-three.md) among other places.
+Common hostile [zombies](../creatures/zombie-creature.md) are encountered in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) in [Act Two](../quests/acts/act-two.md) and in the [Ancient Lair](../locations/ancient-lair.md) in [Act Three](../quests/acts/act-three.md) among other places.
 
-Some friendly zombies like [Thrumbo](https://bg3.wiki/wiki/Thrumbo) are involved in the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant) in Act Three.
+Some friendly zombies like [Thrumbo](../creatures/thrumbo.md) are involved in the quest [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md) in Act Three.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude)**: If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- **[Undead Fortitude](../features/passive/undead-fortitude.md)**: If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Known zombie characters
 
-- [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad)
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Morbus](https://bg3.wiki/wiki/Morbus)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Sacrum](https://bg3.wiki/wiki/Sacrum)
+- [Connor Vinderblad](../creatures/connor-vinderblad.md)
+- [Flinster Sunseeker](../creatures/flinster-sunseeker.md)
+- [Lumbar](../creatures/lumbar.md)
+- [Morbus](../creatures/morbus.md)
+- [Raloric Windbane](../creatures/raloric-windbane.md)
+- [Sacrum](../creatures/sacrum.md)
 - [Shirra Clarwen](../creatures/shirra-clarwen.md)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
-- [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
+- [Suttida Attana](../creatures/suttida-attana.md)
+- [Thrumbo](../creatures/thrumbo.md)
 - [Zombie Dror Ragzlin](../creatures/dror-ragzlin.md)
 - [Zombie Minthara](../creatures/minthara.md)
 - [Zombie Wulbren](../creatures/wulbren-bongle.md)
 
 ## Zombie enemy variants
 
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
-- [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie)
+- [Blighted Actor](../creatures/blighted-actor.md)
+- [Blighted Barman](../creatures/blighted-barman.md)
+- [Blighted Patron](../creatures/blighted-patron.md)
+- [Blighted Troubador](../creatures/blighted-troubador.md)
+- [Fungal Zombie](../creatures/fungal-zombie.md)
 - [Greater Zombie](../creatures/greater-zombie.md)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse)
-- [Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
-- [Zombie (Animate Dead)](https://bg3.wiki/wiki/Zombie_(Animate_Dead))
-- [Zombie (creature)](https://bg3.wiki/wiki/Zombie_(creature))
+- [Reanimated Corpse](../creatures/reanimated-corpse.md)
+- [Zealous Assistant](../creatures/zealous-assistant.md)
+- [Zombie (Animate Dead)](../creatures/zombie-animate-dead.md)
+- [Zombie (creature)](../creatures/zombie-creature.md)

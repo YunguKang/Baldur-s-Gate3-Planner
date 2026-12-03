@@ -31,20 +31,20 @@ As the Underdark lacks in food sources or light, myconid have evolved to sustain
 
 ## Myconids characters
 
-- [Sovereign Glut](https://bg3.wiki/wiki/Glut)
-- [Sovereign Spaw](https://bg3.wiki/wiki/Spaw)
+- [Sovereign Glut](../creatures/glut.md)
+- [Sovereign Spaw](../creatures/spaw.md)
 
 ## Myconoid variants
 
-- [Mossy Myconid](https://bg3.wiki/wiki/Mossy_Myconid)
-- [Noxious Myconid](https://bg3.wiki/wiki/Noxious_Myconid)
-- [Restless Myconid](https://bg3.wiki/wiki/Restless_Myconid)
+- [Mossy Myconid](../creatures/mossy-myconid.md)
+- [Noxious Myconid](../creatures/noxious-myconid.md)
+- [Restless Myconid](../creatures/restless-myconid.md)
 
 ### Dead myconids
 
-- [Dead Myconid](https://bg3.wiki/wiki/Dead_Myconid)
-- [Dead Myconid Sprout](https://bg3.wiki/wiki/Dead_Myconid_Sprout)
+- [Dead Myconid](../creatures/dead-myconid.md)
+- [Dead Myconid Sprout](../creatures/dead-myconid-sprout.md)
 
 ## Notes and references
 
-1. ↑ Dialogue with [Glut](https://bg3.wiki/wiki/Glut) while trying to leave the Underdark.
+1. ↑ Dialogue with [Glut](../creatures/glut.md) while trying to leave the Underdark.

@@ -38,7 +38,7 @@ Hollyphant are winged miniature elephant-like creatures with golden fur.
 
 #### Hollyphants in Baldur's Gate 3
 
-- [Valeria](https://bg3.wiki/wiki/Valeria)
+- [Valeria](../creatures/valeria.md)
 
 ## Other
 

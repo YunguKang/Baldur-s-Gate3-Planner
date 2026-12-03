@@ -56,7 +56,7 @@ They also immediately obtain the following [powers](../features/illithid-powers/
 ## Notes
 
 - During the partial ceremorphosis scene, some of the character's teeth may fall out. However, a full set of teeth are still seen in later scenes with the character.
-- With the exception of [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto), who comments on changed eyes in Sharess's Caress, non-party NPCs have not been observed commenting about transformed characters.
+- With the exception of [Naoise Nallinto](../creatures/naoise-nallinto.md), who comments on changed eyes in Sharess's Caress, non-party NPCs have not been observed commenting about transformed characters.
 - Becoming partial-illithid changes only the character's appearance, access to illithid powers, and a small set of companion comments; it does not consequentially affect story choices.
 - [Partial Ceremorphosis](../features/passive/partial-ceremorphosis.md) is a permanent passive condition.
   - The change in a character's appearance from this passive follows them into any [disguise](../spells/level-1/disguise-self.md) they use.

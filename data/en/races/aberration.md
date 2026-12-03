@@ -54,7 +54,7 @@ Cloakers are intelligent floating creatures that resemble large stingrays. When 
 
 #### Cloakers in Baldur's Gate 3
 
-- [Phantasm](https://bg3.wiki/wiki/Phantasm)
+- [Phantasm](../creatures/phantasm.md)
 
 ### Phasm
 
@@ -68,7 +68,7 @@ Phasms are sentient, though amorphous, shapechangers that can take the shape of 
 
 #### Phasms in Baldur's Gate 3
 
-- [Zlorb](https://bg3.wiki/wiki/Strange_Ox)[1]
+- [Zlorb](../creatures/strange-ox.md)[1]
 
 ### Mind flayer
 
@@ -84,7 +84,7 @@ Highly intelligent, sadistic creatures that possess powerful psionic abilities, 
 
 #### Mind flayers in Baldur's Gate 3
 
-- [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+- [Illithid Arcanist](../creatures/illithid-arcanist.md)
 - [Omeluum](../creatures/omeluum.md)
 - [The Emperor](../creatures/the-emperor.md)
 
@@ -93,8 +93,8 @@ Highly intelligent, sadistic creatures that possess powerful psionic abilities, 
 - [Countermeasure](../creatures/countermeasure.md)
 - [Flaming Fist Marcus](../creatures/marcus-falgor.md)
 - [Intellect Devourer](../creatures/intellect-devourer.md)
-- [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton)
-- [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(creature))
+- [Intellect Glutton](../creatures/intellect-glutton.md)
+- [Mind Flayer Tadpole](../creatures/mind-flayer-tadpole-creature.md)
 - [Netherbrain](../creatures/the-netherbrain.md)
 - [Spectral Flumph](../creatures/spectral-flumph.md)
 - [Tentacle](../creatures/tentacle.md)
@@ -103,12 +103,12 @@ Highly intelligent, sadistic creatures that possess powerful psionic abilities, 
 ## Related items
 
 - [Aberration Hunters' Amulet](../equipment/amulets/aberration-hunters-amulet.md) – If worn by a githyanki, aberations have [Disadvantage](../core-rules/advantage.md) against the wearer
-- [Arrow of Aberration Slaying](https://bg3.wiki/wiki/Arrow_of_Aberration_Slaying) – Deals double damage against aberrations
+- [Arrow of Aberration Slaying](../items/consumables/arrow-of-aberration-slaying.md) – Deals double damage against aberrations
 - [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) – Bonus +1d4 to attack rolls and damage against aberrations
 
 ## Related spells and abilities
 
-- [Moan](https://bg3.wiki/wiki/Moan) – Frightens and damages targets, unless they are aberrations
+- [Moan](../features/actions/moan.md) – Frightens and damages targets, unless they are aberrations
 - [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) – Aberrations have [Disadvantage](../core-rules/advantage.md) on attacks against the target
 
 ## Notes

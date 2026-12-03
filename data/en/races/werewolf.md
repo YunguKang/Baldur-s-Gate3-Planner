@@ -25,30 +25,30 @@ wiki_categories:
 
 ## About werewolves
 
-Werewolves possess the feature [Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf)), and have the very rare distinction of being [immune](../core-rules/resistances.md) to non-magical Bludgeoning, Slashing, and Piercing damage. This makes them dangerous against opponents who do not wield magical weapons or cast spells.
+Werewolves possess the feature [Multiattack: Wounded](../features/passive/multiattack-wounded-werewolf.md), and have the very rare distinction of being [immune](../core-rules/resistances.md) to non-magical Bludgeoning, Slashing, and Piercing damage. This makes them dangerous against opponents who do not wield magical weapons or cast spells.
 
-Werewolves receive [Lycanthropic Fury](https://bg3.wiki/wiki/Lycanthropic_Fury) when they are damaged while their *attacker's* hitpoints are below 30% of their maximum ([see bugs](https://bg3.wiki/wiki/Lycanthropic_Fury_(condition)#Bugs)).
+Werewolves receive [Lycanthropic Fury](../conditions/lycanthropic-fury.md) when they are damaged while their *attacker's* hitpoints are below 30% of their maximum ([see bugs](https://bg3.wiki/wiki/Lycanthropic_Fury_(condition)#Bugs)).
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf))**: Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Werewolf)) if the target is [Prone](../conditions/prone.md) or if its [hit points](../core-rules/hit-points.md) are at 60% or less.
+- **[Multiattack: Wounded](../features/passive/multiattack-wounded-werewolf.md)**: Can [Multiattack](../features/actions/multiattack-werewolf.md) if the target is [Prone](../conditions/prone.md) or if its [hit points](../core-rules/hit-points.md) are at 60% or less.
 
 ## Werewolf characters
 
-- [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)[1]
-- [Blaise Hhune](https://bg3.wiki/wiki/Blaise_Hhune)
-- [Duver Rillyn](https://bg3.wiki/wiki/Duver_Rillyn)
-- [Gheris Hhune](https://bg3.wiki/wiki/Gheris_Hhune)
-- [Helia](https://bg3.wiki/wiki/Helia)[2]
-- [Lurianna Sauvage](https://bg3.wiki/wiki/Lurianna_Sauvage)
-- [Werewolf (creature)](https://bg3.wiki/wiki/Werewolf_(creature))
+- [Arnell Hallowleaf](../creatures/arnell-hallowleaf.md)[1]
+- [Blaise Hhune](../creatures/blaise-hhune.md)
+- [Duver Rillyn](../creatures/duver-rillyn.md)
+- [Gheris Hhune](../creatures/gheris-hhune.md)
+- [Helia](../creatures/helia.md)[2]
+- [Lurianna Sauvage](../creatures/lurianna-sauvage.md)
+- [Werewolf (creature)](../creatures/werewolf-creature.md)
 
 ## Werewolf enemy variants
 
-- [Predator Werewolf](https://bg3.wiki/wiki/Predator_Werewolf)
+- [Predator Werewolf](../creatures/predator-werewolf.md)
 
 ## Notes
 

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Githyanki
 
-> Not to be confused with [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction)) and [Githzerai](https://bg3.wiki/wiki/Githzerai)
+> Not to be confused with [Githyanki (faction)](../lore/githyanki-faction.md) and [Githzerai](githzerai.md)
 
 **Githyanki** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
@@ -24,7 +24,7 @@ wiki_categories:
 
 ## About githyanki
 
-Githyanki are peerless warriors from the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane), known for their legendary silver blades and red dragon mounts. They seek the total destruction of [mind flayers](mind-flayer.md), whose ancient empire enslaved the ancestral [Gith](../disambiguation/gith.md) for millennia.
+Githyanki are peerless warriors from the [Astral Plane](../locations/astral-plane.md), known for their legendary silver blades and red dragon mounts. They seek the total destruction of [mind flayers](mind-flayer.md), whose ancient empire enslaved the ancestral [Gith](../disambiguation/gith.md) for millennia.
 
 Because the effects of time are nearly suspended in their native Astral Plane, githyanki are hatched from eggs across realmspace in outposts called crèches. Crèches serve multiple functions outside the Astral Plane, acting simultaneously as hatcheries, training grounds, and shelters.[1]
 
@@ -37,7 +37,7 @@ Githyanki society is highly militaristic.[2] They are ruled by their lich queen,
 - **[Astral Knowledge](../features/actions/astral-knowledge.md)**: Gain [Proficiency](../core-rules/proficiency.md) in all [Skills](../core-rules/abilities.md) corresponding to a chosen [Ability](../core-rules/abilities.md) (Recharge: [Long rest](../core-rules/resting.md))
 - **Githyanki Psionics**: You gain access to the following [Spells](../spells/spells.md): • Cantrip: [Githyanki Psionics: Mage Hand](../spells/level-0/githyanki-psionics-mage-hand.md) (Character level 1). Your Mage Hand is invisible when cast via Githyanki Psionics. Recharge: [Long rest](../core-rules/resting.md)<br>• 1st Level Spell: [Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Character level 3) Recharge: [Long rest](../core-rules/resting.md)<br>• 2nd Level Spell: [Misty Step](../spells/level-2/misty-step.md) (Character level 5) Recharge: [Long rest](../core-rules/resting.md)
 
-- **[Martial Prodigy](https://bg3.wiki/wiki/Martial_Prodigy)**: A lifetime of relentless training gave you [Armour proficiency](../core-rules/proficiency.md) with [Light armour](../equipment/armour/armour.md) and [Medium armour](../equipment/armour/armour.md), as well as [Proficiency](../core-rules/proficiency.md) with [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- **[Martial Prodigy](../features/passive/martial-prodigy.md)**: A lifetime of relentless training gave you [Armour proficiency](../core-rules/proficiency.md) with [Light armour](../equipment/armour/armour.md) and [Medium armour](../equipment/armour/armour.md), as well as [Proficiency](../core-rules/proficiency.md) with [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
 
 ## Religion
 
@@ -72,22 +72,22 @@ Certain items have unique bonuses when wielded or worn by a Githyanki; their bon
 ## Notable Githyanki
 
 - [Baretha](../creatures/baretha.md)
-- [Jeera](https://bg3.wiki/wiki/Jeera)
+- [Jeera](../creatures/jeera.md)
 - [Lae'zel](../creatures/laezel.md)
-- [Losiir](https://bg3.wiki/wiki/Losiir)
+- [Losiir](../creatures/losiir.md)
 - [Orpheus](../creatures/orpheus.md)
-- [Ptaris](https://bg3.wiki/wiki/Ptaris)
-- [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
-- [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- [Ptaris](../creatures/ptaris.md)
+- [Stornugoss](../creatures/stornugoss.md)
+- [Therezzyn](../creatures/therezzyn.md)
 - [Varrl](../creatures/varrl.md)
 - [Vlaakith](../creatures/vlaakith.md) - Former
 - [Voss](../creatures/voss.md)
-- [W'wargaz](https://bg3.wiki/wiki/W'wargaz)
+- [W'wargaz](../creatures/wwargaz.md)
 
 ## See also
 
-- [Githyanki vocabulary](https://bg3.wiki/wiki/Githyanki_vocabulary)
-- [Githyanki literature](https://bg3.wiki/wiki/Githyanki_Slates)
+- [Githyanki vocabulary](../lore/githyanki-vocabulary.md)
+- [Githyanki literature](../lore/githyanki-slates.md)
 - List of all githyanki
 
 ## Notes and references
@@ -99,8 +99,8 @@ Certain items have unique bonuses when wielded or worn by a Githyanki; their bon
 5. ↑ *A Guide to the Astral Plane* (2nd Edition) and *Mordenkainen’s Tome of Foes* (5th Edition) relates the githyanki rejection of deities.
 6. ↑ *Dungeon Magazine #100* ("The Lich-Queen’s Beloved") outlines how Vlaakith grants spells to her loyalists despite lacking true divinity.
 7. ↑ Under 5th Edition rules, clerics must technically serve a deity to gain spells. Since Vlaakith is not a deity, a "Cleric of Vlaakith" is a lore contradiction. Baldur's Gate 3 does allow githyanki clerics, which ensures players have the mechanical freedom to play any class/race combination. While the game does not explicitly label this a concession, it does lack unique reactivity for clerics of Vlaakith – even when meeting Vlaakith herself – which strongly suggests the class was implemented as a mechanical option rather than an integrated lore path.
-8. ↑ In-game dialogue with [Voss](../creatures/voss.md) and the events within the [Astral Prism](https://bg3.wiki/wiki/Astral_Prism) confirm the true nature of Vlaakith's Ascension ritual.
+8. ↑ In-game dialogue with [Voss](../creatures/voss.md) and the events within the [Astral Prism](../disambiguation/astral-prism.md) confirm the true nature of Vlaakith's Ascension ritual.
 9. ↑ Possible dialogue choices with Voss during an evening cut-scene with Lae'zel, after having entered the Astral Prism in [Crèche Y'llek](../locations/creche-yllek.md) and leaving the Rosymorn Monastery Trail.
 10. ↑ The betrayal of Gith to Tiamat is heavily implied as a closely guarded secret in *Dungeon Magazine #100* and later editions of the *Monster Manual* (Red Dragon entries).
-11. ↑ If [Lae'zel](../creatures/laezel.md) is played as [origin](../character-creation/origins.md), she remarks on [Losiir's](https://bg3.wiki/wiki/Losiir) death after escaping the [Nautiloid](../locations/nautiloid.md), pronouncing, *"Losiir is gone. His spirit now swims the Astral Sea."*
+11. ↑ If [Lae'zel](../creatures/laezel.md) is played as [origin](../character-creation/origins.md), she remarks on [Losiir's](../creatures/losiir.md) death after escaping the [Nautiloid](../locations/nautiloid.md), pronouncing, *"Losiir is gone. His spirit now swims the Astral Sea."*
 12. ↑ *A [Guide to the Astral Plane](https://www.drivethrurpg.com/en/product/17287/a-guide-to-the-astral-plane-2e/)* details the fate of githyanki souls.

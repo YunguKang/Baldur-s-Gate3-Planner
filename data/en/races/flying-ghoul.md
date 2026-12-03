@@ -16,7 +16,7 @@ wiki_categories:
 
 # Flying ghoul
 
-**Flying ghouls** are an [undead](https://bg3.wiki/wiki/Undead) non-playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Flying ghouls** are an [undead](undead.md) non-playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ With their jagged wings and razor-sharp teeth, these undead gorge on humanoid flesh in the depth of night. „
 
@@ -24,16 +24,16 @@ wiki_categories:
 
 ## About flying ghouls
 
-Flying ghouls can fly, unlike their [ghoul](https://bg3.wiki/wiki/Ghoul) counterparts. Ghouls devour the flesh of corpses and hunger for that of the living. Their claws can cause [paralysis](https://bg3.wiki/wiki/Paralysed), and they are immune to [Poison](https://bg3.wiki/wiki/Poison).
+Flying ghouls can fly, unlike their [ghoul](ghoul.md) counterparts. Ghouls devour the flesh of corpses and hunger for that of the living. Their claws can cause [paralysis](../conditions/paralysed.md), and they are immune to [Poison](../core-rules/damage-types/poison.md).
 
 ### Racial features
 
 - **Base Racial Speed**: 12m / 40ft (flying)
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Flying ghoul variants
 
-- [Flying Ghoul (creature)](https://bg3.wiki/wiki/Flying_Ghoul_(creature))
-- [Winged Horror](https://bg3.wiki/wiki/Winged_Horror)
+- [Flying Ghoul (creature)](../creatures/flying-ghoul-creature.md)
+- [Winged Horror](../creatures/winged-horror.md)

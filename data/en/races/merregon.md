@@ -34,12 +34,12 @@ Merregon are faceless warriors, and permanently wear a [mask](../equipment/headw
 
 - **[Extra Attack](../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
+- **[Magic Resistance](../features/passive/magic-resistance.md)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
 ## Known merregon characters
 
-- [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon)
-- [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
+- [Hoarding Merregon](../creatures/hoarding-merregon.md)
+- [Merregon Legionnaire](../creatures/merregon-legionnaire.md)
 
 ## Merregon variants
 
@@ -47,4 +47,4 @@ Merregon are faceless warriors, and permanently wear a [mask](../equipment/headw
 
 ## Related literature
 
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)
+- [Sharran's Journal](../items/books/sharrans-journal.md)

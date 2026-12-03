@@ -35,4 +35,4 @@ Meazels are short humanoids with clawed hands and feet. They are malicious creat
 
 ## Meazel variants
 
-- [Meazel (creature)](https://bg3.wiki/wiki/Meazel_(creature))
+- [Meazel (creature)](../creatures/meazel-creature.md)

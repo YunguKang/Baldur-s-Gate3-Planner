@@ -17,13 +17,13 @@ wiki_categories:
 
 **Cats** are a type of [beast](../creatures/beast.md) and non-playable [race](races.md)[1] in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
-> “ Cat got your tongue? If not, [Boo](https://bg3.wiki/wiki/Boo) will take it. „
+> “ Cat got your tongue? If not, [Boo](../creatures/boo.md) will take it. „
 
 — [Minsc](../creatures/minsc.md)
 
 ## About cats
 
-Cats are domesticated, carnivorous animals, found across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). Proud and affectionate, they are valued for their companionship and hunting capabilities.
+Cats are domesticated, carnivorous animals, found across [Faerûn](../locations/faerun.md). Proud and affectionate, they are valued for their companionship and hunting capabilities.
 
 Cats can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). They are also available as a familiar with the spell [Find Familiar](../spells/level-1/find-familiar.md). [Druid](../classes/druid.md) characters can transform into a cat using [Wild Shape: Cat](../features/actions/wild-shape-cat.md).
 
@@ -34,32 +34,32 @@ Cats can be spoken to using [Speak with Animals](../spells/level-1/speak-with-an
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Feline Fall](https://bg3.wiki/wiki/Feline_Fall)**: Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- **[Feline Fall](../features/passive/feline-fall.md)**: Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
 
 ## Known cat characters
 
-- [Barsik](https://bg3.wiki/wiki/Barsik)
-- [Grub](https://bg3.wiki/wiki/Grub)
-- [His Majesty](https://bg3.wiki/wiki/His_Majesty)
-- [Kira the Cat](https://bg3.wiki/wiki/Kira)
-- [Malta](https://bg3.wiki/wiki/Malta)
-- [Myshka](https://bg3.wiki/wiki/Myshka)
-- [Steelclaw](https://bg3.wiki/wiki/Steelclaw)
-- [Tambourine](https://bg3.wiki/wiki/Tambourine)
-- [Zambomba](https://bg3.wiki/wiki/Zambomba)
+- [Barsik](../creatures/barsik.md)
+- [Grub](../creatures/grub.md)
+- [His Majesty](../creatures/his-majesty.md)
+- [Kira the Cat](../creatures/kira.md)
+- [Malta](../creatures/malta.md)
+- [Myshka](../creatures/myshka.md)
+- [Steelclaw](../creatures/steelclaw.md)
+- [Tambourine](../creatures/tambourine.md)
+- [Zambomba](../creatures/zambomba.md)
 
 ## Cat-like creatures
 
-- [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature))
-- [Nessa](https://bg3.wiki/wiki/Nessa)
-- [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers)
-- [Tara](https://bg3.wiki/wiki/Tara)
+- [Gremishka (creature)](../creatures/gremishka-creature.md)
+- [Nessa](../creatures/nessa.md)
+- [Shadow-Whiskers](../creatures/shadow-whiskers.md)
+- [Tara](../creatures/tara.md)
 
 ## Cat Summons
 
-- [Cat (Minor Illusion)](https://bg3.wiki/wiki/Cat_(Minor_Illusion))
-- [Cat (wild shape)](https://bg3.wiki/wiki/Cat_(wild_shape))
-- [Conjured Cat](https://bg3.wiki/wiki/Conjured_Cat)
+- [Cat (Minor Illusion)](../creatures/cat-minor-illusion.md)
+- [Cat (wild shape)](../creatures/cat-wild-shape.md)
+- [Conjured Cat](../creatures/conjured-cat.md)
 
 ## Notes
 

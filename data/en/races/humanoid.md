@@ -39,9 +39,9 @@ Bugbears are tall, hairy humanoids related to goblins who thrive in the heat of 
 #### Bugbears in Baldur's Gate 3
 
 - [Bugbear Assassin](../creatures/bugbear-assassin.md)
-- [Chop](https://bg3.wiki/wiki/Chop)
-- [Grukkoh](https://bg3.wiki/wiki/Grukkoh)
-- [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv)
+- [Chop](../creatures/chop.md)
+- [Grukkoh](../creatures/grukkoh.md)
+- [Lann Tarv](../creatures/lann-tarv.md)
 
 ### Gnoll
 
@@ -51,14 +51,14 @@ Bugbears are tall, hairy humanoids related to goblins who thrive in the heat of 
 
 — In-game racial description
 
-Gnolls are large, bipedal hyena-like creatures that are consumed with a primal bloodlust and hunger. Gnolls are often found in hunting packs, and typically worship the god [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+Gnolls are large, bipedal hyena-like creatures that are consumed with a primal bloodlust and hunger. Gnolls are often found in hunting packs, and typically worship the god [Yeenoghu](../creatures/yeenoghu.md).
 
 #### Gnolls in Baldur's Gate 3
 
-- [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu)
-- [Gnoll Flesh Gnawer](https://bg3.wiki/wiki/Gnoll_Flesh_Gnawer)
-- [Gnoll Hunter](https://bg3.wiki/wiki/Gnoll_Hunter)
-- [Newborn Gnoll](https://bg3.wiki/wiki/Newborn_Gnoll)
+- [Gnoll Fang of Yeenoghu](../creatures/gnoll-fang-of-yeenoghu.md)
+- [Gnoll Flesh Gnawer](../creatures/gnoll-flesh-gnawer.md)
+- [Gnoll Hunter](../creatures/gnoll-hunter.md)
+- [Newborn Gnoll](../creatures/newborn-gnoll.md)
 
 ### Goblin
 
@@ -72,15 +72,15 @@ Goblins are small humanoid creatures who often live in underground caverns in la
 
 #### Goblins in Baldur's Gate 3
 
-- [Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
-- [Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
-- [Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
-- [Goblin Devout](https://bg3.wiki/wiki/Goblin_Devout)
-- [Goblin Sapper](https://bg3.wiki/wiki/Goblin_Sapper)
-- [Goblin Sharp-Eye](https://bg3.wiki/wiki/Goblin_Sharp-Eye)
-- [Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
-- [Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock)
-- [Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+- [Goblin Brawler](../creatures/goblin-brawler.md)
+- [Goblin Booyahg](../creatures/goblin-booyahg.md)
+- [Goblin Boss](../creatures/goblin-boss.md)
+- [Goblin Devout](../creatures/goblin-devout.md)
+- [Goblin Sapper](../creatures/goblin-sapper.md)
+- [Goblin Sharp-Eye](../creatures/goblin-sharp-eye.md)
+- [Goblin Tracker](../creatures/goblin-tracker.md)
+- [Goblin Warlock](../creatures/goblin-warlock.md)
+- [Goblin Warrior](../creatures/goblin-warrior.md)
 
 ### Hobgoblin
 
@@ -96,7 +96,7 @@ Hobgoblins are larger, stronger versions of Goblins and share many features, exc
 
 - [Dror Ragzlin](../creatures/dror-ragzlin.md)
 - [Blurg](../creatures/blurg.md)
-- [Kled](https://bg3.wiki/wiki/Kled)
+- [Kled](../creatures/kled.md)
 
 ### Kobold
 
@@ -110,9 +110,9 @@ Kobolds are very similar to goblins except they resemble small scaley lizards th
 
 #### Kobolds in Baldur's Gate 3
 
-- [Kobold Inventor](https://bg3.wiki/wiki/Kobold_Inventor)
-- [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter)
-- [Kobold Scout](https://bg3.wiki/wiki/Kobold_Scout)
+- [Kobold Inventor](../creatures/kobold-inventor.md)
+- [Kobold Looter](../creatures/kobold-looter.md)
+- [Kobold Scout](../creatures/kobold-scout.md)
 
 ### Kuo-toa
 
@@ -126,10 +126,10 @@ Kuo-toa are humanoid, fish-like creatures which inhabit the seas but can occasio
 
 #### Kuo-toa in Baldur's Gate 3
 
-- [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter)
-- [Cursed Kuo-Toa (melee)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(melee))
-- [Cursed Kuo-Toa (ranged)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(ranged))
-- [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief)
+- [Kuo-Toa Hunter](../creatures/kuo-toa-hunter.md)
+- [Cursed Kuo-Toa (melee)](../creatures/cursed-kuo-toa-melee.md)
+- [Cursed Kuo-Toa (ranged)](../creatures/cursed-kuo-toa-ranged.md)
+- [Cursed Kuo-Toa Chief](../creatures/cursed-kuo-toa-chief.md)
 - [Pooldripp](../creatures/pooldripp.md)
 
 ### Meazel
@@ -150,7 +150,7 @@ Meazel are small, hairy creatures that are recluses. When disturbed, they respon
 
 — In-game racial description
 
-Shadar-kai are special elves who are bound to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), and are characterized by pale white skin and hair.
+Shadar-kai are special elves who are bound to the [Shadowfell](../locations/shadowfell.md), and are characterized by pale white skin and hair.
 
 #### Shadar-kai in Baldur's Gate 3
 
@@ -170,11 +170,11 @@ Werewolves are savage predators created by a curse which is transmitted by being
 
 #### Werewolves in Baldur's Gate 3
 
-- [Blaise Hhune](https://bg3.wiki/wiki/Blaise_Hhune)
-- [Duver Rillyn](https://bg3.wiki/wiki/Duver_Rillyn)
-- [Gheris Hhune](https://bg3.wiki/wiki/Gheris_Hhune)
-- [Lurianna Sauvage](https://bg3.wiki/wiki/Lurianna_Sauvage)
-- [Predator Werewolf](https://bg3.wiki/wiki/Predator_Werewolf)
+- [Blaise Hhune](../creatures/blaise-hhune.md)
+- [Duver Rillyn](../creatures/duver-rillyn.md)
+- [Gheris Hhune](../creatures/gheris-hhune.md)
+- [Lurianna Sauvage](../creatures/lurianna-sauvage.md)
+- [Predator Werewolf](../creatures/predator-werewolf.md)
 
 ### Other humanoids
 
@@ -184,26 +184,26 @@ Werewolves are savage predators created by a curse which is transmitted by being
 
 ## Related items
 
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying) - double damage against humanoid creatures
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md) - double damage against humanoid creatures
 - [Clown Hammer](../equipment/weapons/clown-hammer.md) - [Hideous Laughter](../conditions/hideous-laughter.md) is only applied if the target is humanoid
 - [Surgeon's Subjugation Amulet](../equipment/amulets/surgeons-subjugation-amulet.md) - [Paralysing Critical](../features/passive/paralysing-critical.md) only paralyzes humanoid targets
 
 ## Related spells and abilities
 
 - [Animate Dead](../spells/level-3/animate-dead.md) - only works on humanoids
-- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - only works on monstrosities, humanoids, and beasts
-- [Ascendant Bite](../features/actions/ascendant-bite.md) - grants [Happy](https://bg3.wiki/wiki/Happy) if the user is humanoid
-- [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - affects beasts and humanoids (except elves)
+- [Animating Spores](../features/actions/animating-spores.md) - only works on monstrosities, humanoids, and beasts
+- [Ascendant Bite](../features/actions/ascendant-bite.md) - grants [Happy](../conditions/happy.md) if the user is humanoid
+- [Burden of Time Aura](../conditions/burden-of-time-aura.md) - affects beasts and humanoids (except elves)
 - [Charm Person](../spells/level-1/charm-person.md) - only works on humanoids
 - [Crown of Madness](../spells/level-2/crown-of-madness.md) - only works on humanoids
 - [Crowning Strike](../features/actions/crowning-strike.md) - only usable on humanoids
 - [Dominate Person](../spells/level-5/dominate-person.md) - only works on humanoids
-- [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) - only works on humanoids
+- [Fiendish Charm](../spells/level-1/fiendish-charm.md) - only works on humanoids
 - [Fungal Infestation](../features/actions/fungal-infestation.md) - only works on beasts and humanoids
-- [Garrotte (Meazel)](https://bg3.wiki/wiki/Garrotte_(Meazel)) - only works on humanoids
+- [Garrotte (Meazel)](../features/actions/garrotte-meazel.md) - only works on humanoids
 - [Hold Person](../spells/level-2/hold-person.md) - only works on humanoids
-- [Incubus Charm](https://bg3.wiki/wiki/Incubus_Charm) - only works on humanoids
-- [Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) - only works on humanoids
-- [Singing](https://bg3.wiki/wiki/Singing) - only affects humanoids
-- [Fear Aura](https://bg3.wiki/wiki/Fear_Aura) - affects humanoids and beasts
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) - grants [Happy](https://bg3.wiki/wiki/Happy) if the target is humanoid
+- [Incubus Charm](../features/actions/incubus-charm.md) - only works on humanoids
+- [Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md) - only works on humanoids
+- [Singing](../conditions/singing.md) - only affects humanoids
+- [Fear Aura](../conditions/fear-aura.md) - affects humanoids and beasts
+- [Vampire Bite](../features/actions/vampire-bite.md) - grants [Happy](../conditions/happy.md) if the target is humanoid

@@ -25,15 +25,15 @@ wiki_categories:
 
 Elves are an ancient and long-lived people, their origins entwined with the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild) and the primal magic of the world. Possessed of keen senses and unearthly grace, they move through life with a patience born of centuries. Elven societies prize art, poetry, and arcane study, preserving traditions that stretch back to lost empires and forgotten ages. To other races, their measured speech and distant composure can seem aloof, yet beneath it lies deep feeling and fierce loyalty.
 
-Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — from reclusive woodland kin who guard ancestral forests to cosmopolitan high elves devoted to scholarship and spellcraft. Though diminished from their ancient heights, elves remain bound to memory and legacy, carrying the weight of history even as they carve careful paths into the future.
+Across [Faerûn](../locations/faerun.md), elven cultures differ — from reclusive woodland kin who guard ancestral forests to cosmopolitan high elves devoted to scholarship and spellcraft. Though diminished from their ancient heights, elves remain bound to memory and legacy, carrying the weight of history even as they carve careful paths into the future.
 
 ## Racial features
 
 - **Base Racial Speed**: You can move 9 m (30 ft) per turn.
 - **Size**: Medium
-- **[Keen Senses](https://bg3.wiki/wiki/Keen_Senses)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
+- **[Keen Senses](../features/passive/keen-senses.md)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
 
-- **[Elven Weapon Training](https://bg3.wiki/wiki/Elven_Weapon_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
+- **[Elven Weapon Training](../features/passive/elven-weapon-training.md)**: You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -84,27 +84,27 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 ### High elves
 
-- [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
+- [Arnell Hallowleaf](../creatures/arnell-hallowleaf.md)
 - [Astarion](../creatures/astarion.md)
 - [Counsellor Florrick](../creatures/florrick.md)
-- [Lucretious](https://bg3.wiki/wiki/Lucretious)
-- [Quelenna](https://bg3.wiki/wiki/Quelenna)
-- [Gyordi](https://bg3.wiki/wiki/Gyordi)
+- [Lucretious](../creatures/lucretious.md)
+- [Quelenna](../creatures/quelenna.md)
+- [Gyordi](../creatures/gyordi.md)
 
 ### Wood elves
 
 - [Halsin](../creatures/halsin.md)
-- [Branthos](https://bg3.wiki/wiki/Branthos)
-- [Elifer](https://bg3.wiki/wiki/Elifer)
+- [Branthos](../creatures/branthos.md)
+- [Elifer](../creatures/elifer.md)
 - [Jeorna](../creatures/jeorna.md)
 - [Kagha](../creatures/kagha.md)
-- [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto)
-- [The Professor](https://bg3.wiki/wiki/The_Professor)
+- [Naoise Nallinto](../creatures/naoise-nallinto.md)
+- [The Professor](../creatures/the-professor.md)
 - [Klaus](../creatures/klaus.md)
 
 ### Uncategorized elves
 
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Lyrthindor](../creatures/lyrthindor.md)
 
 ## See also
 

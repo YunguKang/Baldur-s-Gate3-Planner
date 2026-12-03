@@ -33,4 +33,4 @@ Harpies are winged monstrosities resembling a human female with large eagle-like
 
 ## Harpy variants
 
-- [Harpy (creature)](https://bg3.wiki/wiki/Harpy_(creature))
+- [Harpy (creature)](../creatures/harpy-creature.md)

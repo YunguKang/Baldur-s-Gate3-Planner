@@ -34,12 +34,12 @@ Drider are centaur-like creatures that appear to have the upper body of a Drow, 
 
 - **[Improved Critical](../features/passive/improved-critical.md)**: The number you need to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
-- **[Multiattack: Wounded Target](https://bg3.wiki/wiki/Multiattack:_Wounded_Target)**: The drider can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
+- **[Multiattack: Wounded Target](../features/passive/multiattack-wounded-target.md)**: The drider can [Multiattack](../features/actions/multiattack-drider.md) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Notable driders
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
+- [Kar'niss](../creatures/karniss.md)

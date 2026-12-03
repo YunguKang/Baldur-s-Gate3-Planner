@@ -24,14 +24,14 @@ wiki_categories:
 
 Dwarves are a stalwart and ancient people, shaped by stone, steel, and unyielding tradition. Dwelling in mountain halls and subterranean strongholds, they hold craftsmanship, clan loyalty, and ancestral honor as central pillars of their culture.[1] Their lives are long, their memories longer still, and every triumph or grievance is etched into song and stone.[2] Patience and discipline guide them, whether at the forge, the council table, or the battlefield.
 
-Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](dwarf.md) – the gray dwarves of the [Underdark](../locations/underdark.md) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
+Dwarven culture is diverse across [Faerûn](../locations/faerun.md), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](dwarf.md) – the gray dwarves of the [Underdark](../locations/underdark.md) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
 
 ## Racial features
 
 - **Base Racial Speed**: You can move 7.5 m (25 ft) per turn.
 - **Size**: Medium
 
-- **[Dwarven Combat Training](https://bg3.wiki/wiki/Dwarven_Combat_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
+- **[Dwarven Combat Training](../features/passive/dwarven-combat-training.md)**: You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -77,7 +77,7 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 Additionally, non-player duergar characters also have:
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Religions
 
@@ -98,50 +98,50 @@ Due to the position Laduguer takes within duergar society, only duergar [Clerics
 Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses can be enabled by being [disguised](../spells/level-1/disguise-self.md) as one before equipping the item.
 
 - [Dwarven Thrower](../equipment/weapons/dwarven-thrower.md): [Dwarven Thrower (passive feature)](../features/passive/dwarven-thrower-passive-feature.md) - a Dwarf throwing this warhammer deals an extra 1d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. If the target is a Large, Huge or Gargantuan creature, the strike deals an additional 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves): [Nimblefinger](https://bg3.wiki/wiki/Nimblefinger) - a Dwarf wearing this gloves gains +1 Dexterity.
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md): [Nimblefinger](../features/passive/nimblefinger.md) - a Dwarf wearing this gloves gains +1 Dexterity.
 
 ## Notable dwarves
 
 ### Gold dwarves
 
 - [Baelen Bonecloak](../creatures/baelen-bonecloak.md)
-- [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
+- [Carmen Pennygood](../creatures/carmen-pennygood.md)
 - [Derryth Bonecloak](../creatures/derryth-bonecloak.md)
 - [Dolor](../creatures/dolor.md)
-- [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon)
-- [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
+- [Entharl Danthelon](../creatures/entharl-danthelon.md)
+- [Figaro Pennygood](../creatures/figaro-pennygood.md)
 - [Hope](../creatures/hope.md)
 - [Helsik](../creatures/helsik.md)
 - [Korrilla](../creatures/korrilla-hearthflame.md)
 - [Nettie](../creatures/nettie.md)
-- [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
-- [Redhammer the Diviser](https://bg3.wiki/wiki/Redhammer)
+- [Rakath Glitterbeard](../creatures/rakath-glitterbeard.md)
+- [Redhammer the Diviser](../creatures/redhammer.md)
 
 ### Shield dwarves
 
 - [Delverdenn](../creatures/delverdenn.md)
-- [Malek Stones](https://bg3.wiki/wiki/Malek_Stones)
-- [Old Troutman](https://bg3.wiki/wiki/Old_Troutman)
+- [Malek Stones](../creatures/malek-stones.md)
+- [Old Troutman](../creatures/old-troutman.md)
 
 ### Uncategorized dwarves
 
-- [Manip Nestor](https://bg3.wiki/wiki/Nestor)
-- [Roveer](https://bg3.wiki/wiki/Roveer)
+- [Manip Nestor](../creatures/nestor.md)
+- [Roveer](../creatures/roveer.md)
 
 ## Notable Duergar
 
-- [Brathwen](https://bg3.wiki/wiki/Brathwen)
-- [Corsair Greymon](https://bg3.wiki/wiki/Greymon)
+- [Brathwen](../creatures/brathwen.md)
+- [Corsair Greymon](../creatures/greymon.md)
 - [Elder Brithvar](../creatures/brithvar.md)
 - [Gekh Coal](../creatures/gekh-coal.md)
 - [Havkelaag](../creatures/havkelaag.md)
-- [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall)
+- [Herdmaster Skarjall](../creatures/skarjall.md)
 - [Morghal](../creatures/morghal.md)
-- [Murmath](https://bg3.wiki/wiki/Murmath)
-- [Pistle](https://bg3.wiki/wiki/Pistle)
-- [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
-- [Stonemason Kith](https://bg3.wiki/wiki/Kith)
-- [Stone Guard Kur](https://bg3.wiki/wiki/Kur)
+- [Murmath](../creatures/murmath.md)
+- [Pistle](../creatures/pistle.md)
+- [Sergeant Thrinn](../creatures/elenna-thrinn.md)
+- [Stonemason Kith](../creatures/kith.md)
+- [Stone Guard Kur](../creatures/kur.md)
 
 ## See also
 
@@ -162,7 +162,7 @@ Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses
 
 1. ↑ *Player's Handbook* (5e), Chapter 2: Races, pp. 18–20.
 2. ↑ *Player's Handbook* (5e), Chapter 2, p. 18; *Forgotten Realms Campaign Setting* (3.5e), p. 11.
-3. ↑ See [Dwarven Taxonomy](https://bg3.wiki/wiki/Dwarven_Taxonomy)
+3. ↑ See [Dwarven Taxonomy](../items/books/dwarven-taxonomy.md)
 4. ↑ Each Dwarf subrace equates to a specific type of Dwarf subrace in Dungeons & Dragons Fifth Edition, as they share their unique traits, a Shield Dwarf equates to a Mountain Dwarf in 5e.
 5. ↑ Each Dwarf subrace equates to a specific type of Dwarf subrace in Dungeons & Dragons Fifth Edition, as they share their unique traits, a Gold Dwarf equates to a Hill Dwarf in 5e.
 6. ↑ *Sword Coast Adventurer's Guide* (5e), Chapter 3: Races of the Sword Coast, pp. 103–105; *Mordenkainen’s Tome of Foes* (5e), Chapter 3.

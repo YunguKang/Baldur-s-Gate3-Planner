@@ -34,27 +34,27 @@ Goblins are [small-sized](../core-rules/creature-size.md), which is advantageous
 
 #### Tactician only
 
-- **[Fury of the Small](https://bg3.wiki/wiki/Fury_of_the_Small)**: When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- **[Fury of the Small](../features/passive/fury-of-the-small.md)**: When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 
 ## Notable goblins
 
 - [Crusher](../creatures/crusher.md)
-- [Fezzerk](https://bg3.wiki/wiki/Fezzerk)
-- [Grat](https://bg3.wiki/wiki/Grat)
+- [Fezzerk](../creatures/fezzerk.md)
+- [Grat](../creatures/grat.md)
 - [Gut](../creatures/gut.md)
-- [Sazza](https://bg3.wiki/wiki/Sazza)
+- [Sazza](../creatures/sazza.md)
 
 ## Goblin enemy variants
 
-- [Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
-- [Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
-- [Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
-- [Goblin Devout](https://bg3.wiki/wiki/Goblin_Devout)
-- [Goblin Sapper](https://bg3.wiki/wiki/Goblin_Sapper)
-- [Goblin Sharp-Eye](https://bg3.wiki/wiki/Goblin_Sharp-Eye)
-- [Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
-- [Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock)
-- [Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+- [Goblin Brawler](../creatures/goblin-brawler.md)
+- [Goblin Booyahg](../creatures/goblin-booyahg.md)
+- [Goblin Boss](../creatures/goblin-boss.md)
+- [Goblin Devout](../creatures/goblin-devout.md)
+- [Goblin Sapper](../creatures/goblin-sapper.md)
+- [Goblin Sharp-Eye](../creatures/goblin-sharp-eye.md)
+- [Goblin Tracker](../creatures/goblin-tracker.md)
+- [Goblin Warlock](../creatures/goblin-warlock.md)
+- [Goblin Warrior](../creatures/goblin-warrior.md)
 
 ## See also
 

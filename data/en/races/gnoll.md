@@ -15,7 +15,7 @@ wiki_categories:
 
 # Gnoll
 
-**Gnolls** are non-playable [humanoid](humanoid.md) creatures in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They closely resemble [hyenas](hyena.md) and are consumed with a primal bloodlust and hunger. Oftentimes, gnolls worship the demon lord [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+**Gnolls** are non-playable [humanoid](humanoid.md) creatures in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They closely resemble [hyenas](hyena.md) and are consumed with a primal bloodlust and hunger. Oftentimes, gnolls worship the demon lord [Yeenoghu](../creatures/yeenoghu.md).
 
 > “ Feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, Yeenoghu. „
 
@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About gnolls
 
-Gnolls are a race of carnivorous humanoids, tall and lean with a craving for the hunt. They have a strong affinity for family and blood ties, though this comradery is not always extended to separate packs. Gnolls are fond of hyenas, viewing them as brethren and keeping them as pets or hunting companions. Gnolls can be born from [bloated hyenas](https://bg3.wiki/wiki/Bloated_Hyena) that are fat off the spoils of a massacre.
+Gnolls are a race of carnivorous humanoids, tall and lean with a craving for the hunt. They have a strong affinity for family and blood ties, though this comradery is not always extended to separate packs. Gnolls are fond of hyenas, viewing them as brethren and keeping them as pets or hunting companions. Gnolls can be born from [bloated hyenas](../creatures/bloated-hyena.md) that are fat off the spoils of a massacre.
 
 ### Flinds
 
@@ -36,21 +36,21 @@ Flinds are a stronger and more vicious cousin to gnolls who have become part [fi
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Rampage](https://bg3.wiki/wiki/Rampage)**: When a Gnoll [Downs](../conditions/downed.md) a creature with a melee attack, the gnoll can use a [Bonus Action](../core-rules/resources.md) to move up to half its [Movement Speed](../core-rules/resources.md) and make a bite attack.
+- **[Rampage](../features/passive/rampage.md)**: When a Gnoll [Downs](../conditions/downed.md) a creature with a melee attack, the gnoll can use a [Bonus Action](../core-rules/resources.md) to move up to half its [Movement Speed](../core-rules/resources.md) and make a bite attack.
 
 ## Gnoll characters
 
 - ['Barnabus'](../creatures/barnabus.md)
 - [Flind](../creatures/flind.md)
-- ['Timothy'](https://bg3.wiki/wiki/'Timothy')
-- ['Tomelia'](https://bg3.wiki/wiki/'Tomelia')
+- ['Timothy'](../creatures/timothy.md)
+- ['Tomelia'](../creatures/tomelia.md)
 
 ## Gnoll enemy variants
 
-- [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu)
-- [Gnoll Flesh Gnawer](https://bg3.wiki/wiki/Gnoll_Flesh_Gnawer)
-- [Gnoll Hunter](https://bg3.wiki/wiki/Gnoll_Hunter)
-- [Newborn Gnoll](https://bg3.wiki/wiki/Newborn_Gnoll)
+- [Gnoll Fang of Yeenoghu](../creatures/gnoll-fang-of-yeenoghu.md)
+- [Gnoll Flesh Gnawer](../creatures/gnoll-flesh-gnawer.md)
+- [Gnoll Hunter](../creatures/gnoll-hunter.md)
+- [Newborn Gnoll](../creatures/newborn-gnoll.md)
 
 ## Notes
 

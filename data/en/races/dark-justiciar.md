@@ -15,7 +15,7 @@ wiki_categories:
 
 # Dark Justiciar
 
-**Dark Justiciars** are elite warriors of [Shar](../creatures/shar.md), gifted with supernatural abilities, and carry out her will throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+**Dark Justiciars** are elite warriors of [Shar](../creatures/shar.md), gifted with supernatural abilities, and carry out her will throughout [Faerûn](../locations/faerun.md).
 
 > “ Remnants of the once-living that are trapped between life and death. „
 
@@ -23,11 +23,11 @@ wiki_categories:
 
 ## Overview
 
-All Dark Justiciars encountered in *Baldur's Gate 3* are dead or undead with the exception of [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in [Grymforge](../locations/grymforge.md) and [Shadowheart](../creatures/shadowheart.md) herself, if she is anointed as one after she kills [Aylin](../creatures/aylin.md) during her personal quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+All Dark Justiciars encountered in *Baldur's Gate 3* are dead or undead with the exception of [Lyrthindor](../creatures/lyrthindor.md) in [Grymforge](../locations/grymforge.md) and [Shadowheart](../creatures/shadowheart.md) herself, if she is anointed as one after she kills [Aylin](../creatures/aylin.md) during her personal quest [Daughter of Darkness](../quests/daughter-of-darkness.md).
 
-Dark Justiciars were far more numerous in the past, terrorizing [Reithwin](https://bg3.wiki/wiki/Reithwin) under the leadership of [Ketheric Thorm](../creatures/ketheric-thorm.md) and building such architectural marvels as the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and [Grymforge](../locations/grymforge.md). They were beaten back by a broad coalition of forces, including [Harpers](https://bg3.wiki/wiki/Harpers) and [Emerald Grove](../locations/emerald-grove.md) druids, suffering significant losses in the process.
+Dark Justiciars were far more numerous in the past, terrorizing [Reithwin](https://bg3.wiki/wiki/Reithwin) under the leadership of [Ketheric Thorm](../creatures/ketheric-thorm.md) and building such architectural marvels as the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and [Grymforge](../locations/grymforge.md). They were beaten back by a broad coalition of forces, including [Harpers](../lore/harpers.md) and [Emerald Grove](../locations/emerald-grove.md) druids, suffering significant losses in the process.
 
-The remaining Dark Justiciars were finally defeated after an infernal bargain struck between [Morfred](https://bg3.wiki/wiki/Infernal_Mason) and [Raphael](https://bg3.wiki/wiki/Raphael) resulted in Raphael ordering [Yurgir](https://bg3.wiki/wiki/Yurgir) to decimate [Grymforge](../locations/grymforge.md). Yurgir then proceeded to hunt down and kill virtually every remaining Justiciar in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
+The remaining Dark Justiciars were finally defeated after an infernal bargain struck between [Morfred](../creatures/infernal-mason.md) and [Raphael](../creatures/raphael.md) resulted in Raphael ordering [Yurgir](../creatures/yurgir.md) to decimate [Grymforge](../locations/grymforge.md). Yurgir then proceeded to hunt down and kill virtually every remaining Justiciar in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ## Common abilities
 
@@ -44,19 +44,19 @@ The remaining Dark Justiciars were finally defeated after an infernal bargain st
 ## Dark Justiciar characters
 
 - [Ketheric Thorm](../creatures/ketheric-thorm.md) - former
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Lyrthindor](../creatures/lyrthindor.md)
 - [Shadowheart](../creatures/shadowheart.md)[1]
 - Netasha[2]
 
 ## Dark Justiciar enemy variants
 
-- [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel)
-- [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel)
-- [Justiciar Avenger](https://bg3.wiki/wiki/Justiciar_Avenger)
-- [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader)
-- [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver)
-- [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter)
-- [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
+- [Charismatic Sentinel](../creatures/charismatic-sentinel.md)
+- [Intelligent Sentinel](../creatures/intelligent-sentinel.md)
+- [Justiciar Avenger](../creatures/justiciar-avenger.md)
+- [Justiciar Crusader](../creatures/justiciar-crusader.md)
+- [Justiciar Nightweaver](../creatures/justiciar-nightweaver.md)
+- [Justiciar Soulhunter](../creatures/justiciar-soulhunter.md)
+- [Wise Sentinel](../creatures/wise-sentinel.md)
 
 ## Related items
 
@@ -64,17 +64,17 @@ The remaining Dark Justiciars were finally defeated after an infernal bargain st
 
 ## Related literature
 
-- [Secret Societies of the Sword Coast: Exposed](https://bg3.wiki/wiki/Secret_Societies_of_the_Sword_Coast:_Exposed)
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
+- [Secret Societies of the Sword Coast: Exposed](../items/books/secret-societies-of-the-sword-coast-exposed.md)
+- [Sharran's Journal](../items/books/sharrans-journal.md)
+- [Teachings of Loss: Dark Justiciar](../items/books/teachings-of-loss-dark-justiciar.md)
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Kill Raphael's Old Enemy](https://bg3.wiki/wiki/Kill_Raphael's_Old_Enemy)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
+- [Kill Raphael's Old Enemy](../quests/kill-raphaels-old-enemy.md)
 
 ## Notes and references
 
-1. ↑ Only if she kills [Aylin](../creatures/aylin.md) in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell).
-2. ↑ As mentioned in [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger).
+1. ↑ Only if she kills [Aylin](../creatures/aylin.md) in the [Shadowfell](../locations/shadowfell.md).
+2. ↑ As mentioned in [Madeline's Ledger](../items/books/madelines-ledger.md).

@@ -22,7 +22,7 @@ wiki_categories:
 
 ## About dragonborn
 
-Dragonborn are a race of draconic mortals native to [Abeir](https://bg3.wiki/wiki/Abeir), the twin world of [Toril](https://bg3.wiki/wiki/Toril) given over to the primordials in ancient times.[1] For millennia, their ancestors lived in bondage under draconic overlords until the cataclysmic [Spellplague](https://forgottenrealms.fandom.com/wiki/Spellplague) transplanted their nation of [Tymanther](https://forgottenrealms.fandom.com/wiki/Tymanther) directly onto [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).[2]
+Dragonborn are a race of draconic mortals native to [Abeir](../lore/abeir.md), the twin world of [Toril](../locations/toril.md) given over to the primordials in ancient times.[1] For millennia, their ancestors lived in bondage under draconic overlords until the cataclysmic [Spellplague](https://forgottenrealms.fandom.com/wiki/Spellplague) transplanted their nation of [Tymanther](https://forgottenrealms.fandom.com/wiki/Tymanther) directly onto [Faerûn](../locations/faerun.md).[2]
 
 Frequently defined by clan loyalty and individual honor, most dragonborn hold self-reliance as a central virtue. Driven by the history of their enslavement, many abhor dragons and view religious devotion with skepticism.[3] Whether their scales reflect chromatic or metallic heritage,[4] dragonborn strive to prove their worth through personal mastery rather than the patronage of higher powers.
 
@@ -162,29 +162,29 @@ Certain items have unique bonuses when wielded or worn by a Dragonborn.
 ## Notable dragonborn
 
 - [The Dark Urge](../creatures/the-dark-urge-origin.md) (default race)
-- [Droralias Dryselis](https://bg3.wiki/wiki/Droralias_Dryselis)
-- [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap)
-- [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
-- [Jatlo](https://bg3.wiki/wiki/Jatlo)
-- [Listelia Dryselis](https://bg3.wiki/wiki/Listelia_Dryselis)
-- [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat)
-- [Medrash](https://bg3.wiki/wiki/Medrash)
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
-- [Pritt Yellowbreath](https://bg3.wiki/wiki/Pritt_Yellowbreath)
+- [Droralias Dryselis](../creatures/droralias-dryselis.md)
+- [Exxvikyap](../creatures/exxvikyap.md)
+- [Haskinn Xhesilaphin](../characters/haskinn-xhesilaphin.md)
+- [Jatlo](../creatures/jatlo.md)
+- [Listelia Dryselis](../creatures/listelia-dryselis.md)
+- [Lyrux Goldthroat](../creatures/lyrux-goldthroat.md)
+- [Medrash](../creatures/medrash.md)
+- [Old Flake-Eyes](../creatures/old-flake-eyes.md)
+- [Pritt Yellowbreath](../creatures/pritt-yellowbreath.md)
 - [Quil Grootslang](../creatures/quil-grootslang.md)
-- [Tarhun Mnemonis](https://bg3.wiki/wiki/Tarhun_Mnemonis)
-- [Thomas C. Quirkilious](https://bg3.wiki/wiki/Thomas_C._Quirkilious)
+- [Tarhun Mnemonis](../creatures/tarhun-mnemonis.md)
+- [Thomas C. Quirkilious](../creatures/thomas-c-quirkilious.md)
 
 ## See also
 
-- [Draconic vocabulary](https://bg3.wiki/wiki/Draconic_vocabulary)
+- [Draconic vocabulary](../lore/draconic-vocabulary.md)
 - List of all dragonborn
 
 ## Notes and references
 
 1. ↑ *Forgotten Realms Campaign Guide* (4e), Chapter 1, detailing the primordial rule of Abeir and its separation from Toril during the Dawn War.
-2. ↑ *Forgotten Realms Player's Guide* (4e), Chapter 1; *Sword Coast Adventurer's Guide* (5e), Chapter 3, pp. 104–105. See also [Scaled Scions of Abeir](https://bg3.wiki/wiki/Scaled_Scions_of_Abeir).
-3. ↑ *Player's Handbook* (5e), Chapter 2, pp. 32–34; Evans, Erin M., *Ashes of the Tyrant* (2015). See also [Scaled Scions of Abeir](https://bg3.wiki/wiki/Scaled_Scions_of_Abeir).
+2. ↑ *Forgotten Realms Player's Guide* (4e), Chapter 1; *Sword Coast Adventurer's Guide* (5e), Chapter 3, pp. 104–105. See also [Scaled Scions of Abeir](../items/books/scaled-scions-of-abeir.md).
+3. ↑ *Player's Handbook* (5e), Chapter 2, pp. 32–34; Evans, Erin M., *Ashes of the Tyrant* (2015). See also [Scaled Scions of Abeir](../items/books/scaled-scions-of-abeir.md).
 4. ↑ *Player's Handbook* (5e), Chapter 2: Races, pp. 32–34.
 
 ## Bugs

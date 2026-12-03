@@ -14,7 +14,7 @@ wiki_categories:
 
 # Half-Orc
 
-**Half-orcs** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are born of both [human](human.md) and [orc](https://bg3.wiki/wiki/Orc) ancestry, and exhibit a blend of orcish and human characteristics, their appearances varying widely.
+**Half-orcs** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are born of both [human](human.md) and [orc](orc.md) ancestry, and exhibit a blend of orcish and human characteristics, their appearances varying widely.
 
 > “ Creatures of intense emotion, half-orcs are more inclined to act than contemplate - whether the rage burning their bodies compels them to fight, or the love filling their hearts inspires acts of incredible kindness. „
 
@@ -28,7 +28,7 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 
 - **Base Racial Speed**: You can move 9 m (30 ft) per turn.
 - **Size**: Medium
-- **[Menacing](https://bg3.wiki/wiki/Menacing)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Intimidation](../core-rules/skills/intimidation.md) skill.
+- **[Menacing](../features/passive/menacing.md)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Intimidation](../core-rules/skills/intimidation.md) skill.
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -39,16 +39,16 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 ## Notable half-orcs
 
 - [Bedi](../creatures/bedi.md)
-- [Enforcer Skoona](https://bg3.wiki/wiki/Skoona)
-- [Gronch](https://bg3.wiki/wiki/Gronch)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Jord](https://bg3.wiki/wiki/Jord)
-- [Manip Shuurga](https://bg3.wiki/wiki/Shuurga)
-- [Tender Henk](https://bg3.wiki/wiki/Henk)
-- [Tender Honk](https://bg3.wiki/wiki/Honk)
-- [Somi](https://bg3.wiki/wiki/Somi)
-- [Tairn](https://bg3.wiki/wiki/Tairn)
-- [Tusgront](https://bg3.wiki/wiki/Tusgront)
+- [Enforcer Skoona](../creatures/skoona.md)
+- [Gronch](../creatures/gronch.md)
+- [Kansif](../creatures/kansif.md)
+- [Jord](../creatures/jord.md)
+- [Manip Shuurga](../creatures/shuurga.md)
+- [Tender Henk](../creatures/henk.md)
+- [Tender Honk](../creatures/honk.md)
+- [Somi](../creatures/somi.md)
+- [Tairn](../creatures/tairn.md)
+- [Tusgront](../creatures/tusgront.md)
 - [Disciple Z'rell](../creatures/zrell.md)
 
 ## See also
@@ -57,5 +57,5 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 
 ## Notes and references
 
-1. ↑ See [Adopters of Culture](https://bg3.wiki/wiki/Adopters_of_Culture).
+1. ↑ See [Adopters of Culture](../items/books/adopters-of-culture.md).
 2. ↑ Despite being known for having no fixed home and living everywhere, no half-orcs are seen in [Act One](../quests/acts/act-one.md).

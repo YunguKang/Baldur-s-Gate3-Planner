@@ -36,20 +36,20 @@ Imps are found throughout the game as enemies, including as the very first scrip
 
 ## Known imp characters
 
-- [Cruor](https://bg3.wiki/wiki/Cruor)
+- [Cruor](../creatures/cruor.md)
 
 ## Imp enemy variants
 
-- [Acid Hallucination](https://bg3.wiki/wiki/Acid_Hallucination_(creature))
-- [Cold Hallucination](https://bg3.wiki/wiki/Cold_Hallucination_(creature))
-- [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp)
-- [Fire Hallucination](https://bg3.wiki/wiki/Fire_Hallucination_(creature))
+- [Acid Hallucination](../creatures/acid-hallucination-creature.md)
+- [Cold Hallucination](../creatures/cold-hallucination-creature.md)
+- [Cursed Imp](../creatures/cursed-imp.md)
+- [Fire Hallucination](../creatures/fire-hallucination-creature.md)
 - [Gilded Imp](../creatures/gilded-imp.md)
 - [Lesser Imp](../creatures/lesser-imp.md)
-- [Lightning Hallucination](https://bg3.wiki/wiki/Lightning_Hallucination)
-- [Poison Hallucination](https://bg3.wiki/wiki/Poison_Hallucination_(creature))
+- [Lightning Hallucination](../creatures/lightning-hallucination.md)
+- [Poison Hallucination](../creatures/poison-hallucination-creature.md)
 - [Vengeful Imp](../creatures/vengeful-imp-creature.md)
 
 ## Imp Summons
 
-- [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp)
+- [Conjured Imp](../creatures/conjured-imp.md)

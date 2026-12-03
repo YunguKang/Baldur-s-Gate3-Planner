@@ -24,7 +24,7 @@ wiki_categories:
 
 ## Characteristics
 
-Fiends come in a variety of forms and sizes. Some are intelligent, while others are not. They are so long-lived that they have an unknown lifespan; as such they do not grow old. With the possible exceptions of [Shovel](../creatures/shovel-familiar.md) and [Haarlep](https://bg3.wiki/wiki/Haarlep), most fiends in the game are from the (nine) Hells, rather than the Abyss.[1]
+Fiends come in a variety of forms and sizes. Some are intelligent, while others are not. They are so long-lived that they have an unknown lifespan; as such they do not grow old. With the possible exceptions of [Shovel](../creatures/shovel-familiar.md) and [Haarlep](../creatures/haarlep.md), most fiends in the game are from the (nine) Hells, rather than the Abyss.[1]
 
 Most fiend creatures are resistant or immune to [Fire](../core-rules/damage-types/fire.md) damage, due to coming from the Lower Planes.
 
@@ -42,10 +42,10 @@ Cambion are half-humanoid half-fiend hybrids.
 
 #### Cambions in Baldur's Gate 3
 
-- [Cirrus](https://bg3.wiki/wiki/Cirrus)
-- [Feena](https://bg3.wiki/wiki/Feena)
+- [Cirrus](../creatures/cirrus.md)
+- [Feena](../creatures/feena.md)
 - [Mizora](../creatures/mizora.md)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../creatures/raphael.md)
 - [Vengeful Cambion](../creatures/vengeful-cambion.md)
 - [Zhalk](../creatures/zhalk.md)
 
@@ -61,7 +61,7 @@ Devils are highly lawful fiends that believe in order. They differ greatly from 
 
 #### Devils in Baldur's Gate 3
 
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../creatures/raphael.md)
 
 *In game data, there is no devil race. Raphael is defined as a Cambion instead.*
 
@@ -109,8 +109,8 @@ Imps are a small, manipulative fiends that serve their masters as foot soldiers 
 
 #### Imps in Baldur's Gate 3
 
-- [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp)
-- [Cruor](https://bg3.wiki/wiki/Cruor)
+- [Cursed Imp](../creatures/cursed-imp.md)
+- [Cruor](../creatures/cruor.md)
 - [Gilded Imp](../creatures/gilded-imp.md)
 - [Lesser Imp](../creatures/lesser-imp.md)
 - [Vengeful Imp](../creatures/vengeful-imp-creature.md)
@@ -127,8 +127,8 @@ Merregon are the foot soldiers of the armies of most devils in the Nine Hells an
 
 #### Merregons in Baldur's Gate 3
 
-- [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon)
-- [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
+- [Hoarding Merregon](../creatures/hoarding-merregon.md)
+- [Merregon Legionnaire](../creatures/merregon-legionnaire.md)
 - [Vengeful Merregon](../creatures/vengeful-merregon.md)
 
 ### Succubus & Incubus
@@ -147,7 +147,7 @@ Succubi/Incubi are crafty demons whose purpose is to seduce and tempt mortals in
 
 #### Succubi / Incubi in Baldur's Gate 3
 
-- [Haarlep](https://bg3.wiki/wiki/Haarlep)
+- [Haarlep](../creatures/haarlep.md)
 
 ## Other fiends
 
@@ -161,7 +161,7 @@ Orthons are hulking humanoid fiends that serve as heavy infantry in the Nine Hel
 
 #### Orthons in Baldur's Gate 3
 
-- [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Yurgir](../creatures/yurgir.md)
 
 ### Quasit
 
@@ -171,13 +171,13 @@ Quasits are a chaotic race of fiend that embody wickedness and cruelty.
 
 #### Quasits in Baldur's Gate 3
 
-- [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit)
+- [Conjured Quasit](../creatures/conjured-quasit.md)
 - [Shovel](../creatures/shovel-familiar.md)
 
 ## Related items
 
 - [Hammer of the Just](../equipment/weapons/hammer-of-the-just.md) - additional 1d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage against fiends
-- [Holy Water](https://bg3.wiki/wiki/Holy_Water) - deals 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage against fiends
+- [Holy Water](../items/consumables/holy-water.md) - deals 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage against fiends
 - [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) - blinds nearby fiends
 - [The Undead Bane](../equipment/weapons/the-undead-bane.md) - deals additional damage and applies [Bane](../conditions/bane-condition.md) to fiends
 - [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) - +1d4 bonus to attack rolls and damage against fiends
@@ -187,12 +187,12 @@ Quasits are a chaotic race of fiend that embody wickedness and cruelty.
 - [Aura of Hate](../features/actions/aura-of-hate.md) - nearby fiends deal [Charisma](../core-rules/abilities/charisma.md) modifier additional damage with weapon attacks
 - [Divine Sense](../features/actions/divine-sense.md) - grants advantage on attack rolls against fiends
 - [Divine Smite](../features/actions/divine-smite.md) - deals an additional 1d8 [Radiant](../core-rules/damage-types/radiant.md) to fiends
-- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) - deals an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) per turn to fiends
+- [Holy Fire](../conditions/holy-fire-condition.md) - deals an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) per turn to fiends
 - [Planar Binding](../spells/level-5/planar-binding.md) - if successful, takes control of enemy fiend
 - [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - fiends have disadvantage against the target
 - [Turn the Faithless](../features/actions/turn-the-faithless.md) - turns fiends, causing them to flee
 - [Turn the Unholy](../features/actions/turn-the-unholy.md) - turns fiends, causing them to flee
-- [Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura) - allied fiends become resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [Undead Ward Aura](../conditions/undead-ward-aura.md) - allied fiends become resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Notes and references
 

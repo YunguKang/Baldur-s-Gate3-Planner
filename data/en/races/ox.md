@@ -19,7 +19,7 @@ wiki_categories:
 
 ## About oxen
 
-Oxen are a mammals, found across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are valued for their meat and carrying capacity.
+Oxen are a mammals, found across [Faerûn](../locations/faerun.md). They are valued for their meat and carrying capacity.
 
 ### Racial features
 
@@ -28,12 +28,12 @@ Oxen are a mammals, found across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). T
 
 ## Known oxen characters
 
-- [Bored Ox](https://bg3.wiki/wiki/Bored_Ox)
-- [Caravan Ox](https://bg3.wiki/wiki/Caravan_Ox)
-- [Frightened Ox](https://bg3.wiki/wiki/Frightened_Ox)
-- [Hungry Ox](https://bg3.wiki/wiki/Hungry_Ox)
-- [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
+- [Bored Ox](../creatures/bored-ox.md)
+- [Caravan Ox](../creatures/caravan-ox.md)
+- [Frightened Ox](../creatures/frightened-ox.md)
+- [Hungry Ox](../creatures/hungry-ox.md)
+- [Strange Ox](../creatures/strange-ox.md)
 
 ## Related quests
 
-- [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox)
+- [Help the Devilish Ox](../quests/help-the-devilish-ox.md)

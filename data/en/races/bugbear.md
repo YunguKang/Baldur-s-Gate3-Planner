@@ -32,7 +32,7 @@ Bugbears often fight alongside [goblins](goblin.md) and other members of the [Ab
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Brute](https://bg3.wiki/wiki/Brute)**: Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- **[Brute](../features/passive/brute.md)**: Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
 
 #### Tactician Only
 
@@ -40,21 +40,21 @@ Bugbears often fight alongside [goblins](goblin.md) and other members of the [Ab
 
 ## Bugbear characters
 
-- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao'ek'nuk)
+- [Bao'ek'nuk](../creatures/baoeknuk.md)
 - [Bugbear Assassin](../creatures/bugbear-assassin.md)
-- [Chop](https://bg3.wiki/wiki/Chop)
-- [Fyodor](https://bg3.wiki/wiki/Fyodor)
-- [Grukkoh](https://bg3.wiki/wiki/Grukkoh)
-- [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry)
-- [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv)
-- [Scrawny Bugbear](https://bg3.wiki/wiki/Scrawny_Bugbear)
-- [Severn](https://bg3.wiki/wiki/Severn)
-- [Stimk](https://bg3.wiki/wiki/Stimk)
-- [Teghun](https://bg3.wiki/wiki/Teghun)
+- [Chop](../creatures/chop.md)
+- [Fyodor](../creatures/fyodor.md)
+- [Grukkoh](../creatures/grukkoh.md)
+- [Hairy Henry](../creatures/hairy-henry.md)
+- [Lann Tarv](../creatures/lann-tarv.md)
+- [Scrawny Bugbear](../creatures/scrawny-bugbear.md)
+- [Severn](../creatures/severn.md)
+- [Stimk](../creatures/stimk.md)
+- [Teghun](../creatures/teghun.md)
 
 ## Bugbear variants
 
-- [Bugbear (creature)](https://bg3.wiki/wiki/Bugbear_(creature))
+- [Bugbear (creature)](../creatures/bugbear-creature.md)
 
 ## See also
 

@@ -40,13 +40,13 @@ Ogres are quick-tempered, dull creatures that kill for food and for fun.
 
 #### Ogres in Baldur's Gate 3
 
-- [Buthir](https://bg3.wiki/wiki/Buthir)
-- [Chock](https://bg3.wiki/wiki/Chock)
-- [Fank](https://bg3.wiki/wiki/Fank)
-- [Glourik](https://bg3.wiki/wiki/Glourik)
+- [Buthir](../creatures/buthir.md)
+- [Chock](../creatures/chock.md)
+- [Fank](../creatures/fank.md)
+- [Glourik](../creatures/glourik.md)
 - [Lump the Enlightened](../creatures/lump.md)
-- [Mig](https://bg3.wiki/wiki/Mig)
-- [Polma](https://bg3.wiki/wiki/Polma)
+- [Mig](../creatures/mig.md)
+- [Polma](../creatures/polma.md)
 
 ## Notes and references
 

@@ -32,13 +32,13 @@ Hobgoblins resemble larger [Goblins](goblin.md) with dark orange or red-orange s
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Martial Advantage](https://bg3.wiki/wiki/Martial_Advantage)**: Once per turn, the Hobgoblin can deal an extra 2d6 [Physical](../core-rules/damage.md) damage to a creature it hits with a weapon attack. The hobgoblin must have an ally who is within 2 m (7 ft) of the target and isn't [Incapacitated](../conditions/incapacitated-condition.md).
+- **[Martial Advantage](../features/passive/martial-advantage.md)**: Once per turn, the Hobgoblin can deal an extra 2d6 [Physical](../core-rules/damage.md) damage to a creature it hits with a weapon attack. The hobgoblin must have an ally who is within 2 m (7 ft) of the target and isn't [Incapacitated](../conditions/incapacitated-condition.md).
 
 ## Notable hobgoblins
 
 - [Blurg](../creatures/blurg.md)
 - [Dror Ragzlin](../creatures/dror-ragzlin.md)
-- [Kled](https://bg3.wiki/wiki/Kled)
+- [Kled](../creatures/kled.md)
 
 ## See also
 

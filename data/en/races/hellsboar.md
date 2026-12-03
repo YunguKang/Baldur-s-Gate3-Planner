@@ -33,13 +33,13 @@ Hellsboars resemble regular [boar](boar.md), except their face and body feature 
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Medium
 
-- **[Blazing Hide](https://bg3.wiki/wiki/Blazing_Hide)**: When the hellsboar is hit with a melee attack, the attacker starts [Burning](../conditions/burning.md) for 3 turns.
+- **[Blazing Hide](../features/passive/blazing-hide.md)**: When the hellsboar is hit with a melee attack, the attacker starts [Burning](../conditions/burning.md) for 3 turns.
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Hellsboar enemy variants
 
 - [Gilded Hellsboar](../creatures/gilded-hellsboar.md)
-- [Hellsboar](https://bg3.wiki/wiki/Hellsboar_(creature))
+- [Hellsboar](../creatures/hellsboar-creature.md)
 - [Lesser Hellsboar](../creatures/lesser-hellsboar.md)
 - [Vengeful Boar](../creatures/vengeful-boar-creature.md) – technically defined as a separate race in game data

@@ -24,7 +24,7 @@ wiki_categories:
 
 ## About ghasts
 
-Ghasts are similar to [ghouls](ghoul.md) – sharing a hunched, lean appearance and [Paralysing](../conditions/paralysed.md) claw attack – though larger, stronger, and permanently bearing an aura that resists being [Turned](../conditions/turned.md). They also have the unique ability to weaponise their stench and cause [Nausea](https://bg3.wiki/wiki/Nauseous) in foes.
+Ghasts are similar to [ghouls](ghoul.md) – sharing a hunched, lean appearance and [Paralysing](../conditions/paralysed.md) claw attack – though larger, stronger, and permanently bearing an aura that resists being [Turned](../conditions/turned.md). They also have the unique ability to weaponise their stench and cause [Nausea](../conditions/nauseous.md) in foes.
 
 ### Racial features
 
@@ -35,10 +35,10 @@ Ghasts are similar to [ghouls](ghoul.md) – sharing a hunched, lean appearance 
 
 ## Ghast characters
 
-- [Thenar](https://bg3.wiki/wiki/Thenar)
-- [Ulnar](https://bg3.wiki/wiki/Ulnar)
+- [Thenar](../creatures/thenar.md)
+- [Ulnar](../creatures/ulnar.md)
 
 ## Ghast enemy variants
 
-- [Fallen Gur Hunter](https://bg3.wiki/wiki/Fallen_Gur_Hunter)
-- [Ghast (creature)](https://bg3.wiki/wiki/Ghast_(creature))
+- [Fallen Gur Hunter](../creatures/fallen-gur-hunter.md)
+- [Ghast (creature)](../creatures/ghast-creature.md)

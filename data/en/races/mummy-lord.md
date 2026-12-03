@@ -34,13 +34,13 @@ Mummy lords are a more powerful type of [mummy](mummy.md) who are effectively im
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed)**: Creature can't be disarmed.
+- **[Permanently Armed](../features/passive/permanently-armed.md)**: Creature can't be disarmed.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
+- **[Magic Resistance](../features/passive/magic-resistance.md)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
-- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- **[Multiattack: Frightened](../features/passive/multiattack-frightened.md)**: The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
 
-- **[Turn Resistance](https://bg3.wiki/wiki/Turn_Resistance)**: **Turn Resistance** gives [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- **[Turn Resistance](../features/passive/turn-resistance.md)**: **Turn Resistance** gives [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Mummy lord characters
 

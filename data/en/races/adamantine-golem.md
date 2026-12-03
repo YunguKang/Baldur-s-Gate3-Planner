@@ -32,8 +32,8 @@ Adamantine golems are extremely difficult to damage, often immune to damage from
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Adamantine Skin](https://bg3.wiki/wiki/Adamantine_Skin)**: Made entirely from adamantine, this mass is about as heavy as a dragon, and nearly as indestructible. Only intense heat can soften the metal enough to be shaped.
+- **[Adamantine Skin](../features/passive/adamantine-skin.md)**: Made entirely from adamantine, this mass is about as heavy as a dragon, and nearly as indestructible. Only intense heat can soften the metal enough to be shaped.
 
 ## Known adamantine golem characters
 
-- [Grym](https://bg3.wiki/wiki/Grym)
+- [Grym](../creatures/grym.md)

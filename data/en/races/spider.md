@@ -39,41 +39,41 @@ Non-hostile Spiders can be spoken to using [Speak with Animals](../spells/level-
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Spider characters
 
-- [Lur Fu](https://bg3.wiki/wiki/Lur_Fu)
-- [Lur Jox](https://bg3.wiki/wiki/Lur_Jox)
-- [Lur Otan](https://bg3.wiki/wiki/Lur_Otan)
-- [Lur Xanta](https://bg3.wiki/wiki/Lur_Xanta)
+- [Lur Fu](../creatures/lur-fu.md)
+- [Lur Jox](../creatures/lur-jox.md)
+- [Lur Otan](../creatures/lur-otan.md)
+- [Lur Xanta](../creatures/lur-xanta.md)
 
 ## Spider variants
 
-- [Aggressive Crag Spider](https://bg3.wiki/wiki/Aggressive_Crag_Spider)
-- [Aranea](https://bg3.wiki/wiki/Aranea) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
-- [Aranea Major](https://bg3.wiki/wiki/Aranea_Major) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
-- [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling)
+- [Aggressive Crag Spider](../creatures/aggressive-crag-spider.md)
+- [Aranea](../creatures/aranea.md) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
+- [Aranea Major](../creatures/aranea-major.md) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
+- [Aranea Aculeata](../creatures/aranea-aculeata.md) ([Beast Master](../classes/subclasses/beast-master.md) Ranger pet)
+- [Combustion Belly Spiderling](../creatures/combustion-belly-spiderling.md)
 - [Crag Spider](../creatures/crag-spider.md)
-- [Larger Giant Spider](https://bg3.wiki/wiki/Larger_Giant_Spider)
-- [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider)
-- [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider)
-- [Sword Spider](https://bg3.wiki/wiki/Sword_Spider)
+- [Larger Giant Spider](../creatures/larger-giant-spider.md)
+- [Sharran Spider](../creatures/sharran-spider.md)
+- [Smaller Giant Spider](../creatures/smaller-giant-spider.md)
+- [Sword Spider](../creatures/sword-spider.md)
 
 ## Spider summons
 
-- [Conjured Spider](https://bg3.wiki/wiki/Conjured_Spider_(Find_Familiar))
+- [Conjured Spider](../creatures/conjured-spider-find-familiar.md)
 
 ## Related items
 
 - [Disintegrating Night Walkers](../equipment/footwear/disintegrating-night-walkers.md) - cannot be [Enwebbed](../conditions/enwebbed.md)
 - [Poisoner's Robe](../equipment/armour/poisoners-robe.md)
-- [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac) - summons five friendly [crag spiders](../creatures/crag-spider.md)
+- [Spider Egg Sac](../items/consumables/spider-egg-sac.md) - summons five friendly [crag spiders](../creatures/crag-spider.md)
 - [Spiderstep Boots](../equipment/footwear/spiderstep-boots.md) - cannot be [Enwebbed](../conditions/enwebbed.md), ignore webbed surface movement reduction
 
 ## See also
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss) - a [drider](drider.md); a drow who is partially transformed into a spider, this happens typically as punishment for failing a test of [Lolth](../creatures/lolth.md)
-- [Phase Spider](https://bg3.wiki/wiki/Phase_Spider_(creature)) - a separate race of spiders, categorized as [Monstrosities](../creatures/monstrosity.md) rather than [Beasts](../creatures/beast.md)
-- [Spider meat](https://bg3.wiki/wiki/Spider_meat) - a spider carcass found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
+- [Kar'niss](../creatures/karniss.md) - a [drider](drider.md); a drow who is partially transformed into a spider, this happens typically as punishment for failing a test of [Lolth](../creatures/lolth.md)
+- [Phase Spider](../creatures/phase-spider-creature.md) - a separate race of spiders, categorized as [Monstrosities](../creatures/monstrosity.md) rather than [Beasts](../creatures/beast.md)
+- [Spider meat](../meta/spider-meat.md) - a spider carcass found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md)

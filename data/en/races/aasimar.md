@@ -27,4 +27,4 @@ Similar to tieflings, aasimar are creatures either descended from or touched by 
 ## Notable aasimar
 
 - [Dame Aylin](../creatures/aylin.md) is a special aasimar. Most aasimars have a distant angelic relative which grants them the ability to temporarily summon wings and make their eyes glow. Dame Aylin is in fact a demigod - she is a daughter of [Selûne](../creatures/selune.md), and because of this she is immortal.
-- [Olam](https://bg3.wiki/wiki/Olam) is an aasimar spellcaster and [Harper](https://bg3.wiki/wiki/Harper) that battled [Ketheric Thorm](../creatures/ketheric-thorm.md) more than a hundred years ago, before falling prey to the darkness and effects of the [Shadow Curse](../lore/shadow-curse.md).
+- [Olam](../creatures/olam.md) is an aasimar spellcaster and [Harper](https://bg3.wiki/wiki/Harper) that battled [Ketheric Thorm](../creatures/ketheric-thorm.md) more than a hundred years ago, before falling prey to the darkness and effects of the [Shadow Curse](../lore/shadow-curse.md).

@@ -30,7 +30,7 @@ wiki_categories:
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Large
 
-- **[Ogre's Mark](https://bg3.wiki/wiki/Ogre's_Mark)**: Damage is increased by 1d6.
+- **[Ogre's Mark](../features/passive/ogres-mark.md)**: Damage is increased by 1d6.
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -38,15 +38,15 @@ wiki_categories:
 
 ## Ogre characters
 
-- [Buthir](https://bg3.wiki/wiki/Buthir)
-- [Chock](https://bg3.wiki/wiki/Chock)
-- [Fank](https://bg3.wiki/wiki/Fank)
-- [Glourik](https://bg3.wiki/wiki/Glourik)
-- [Gurgon](https://bg3.wiki/wiki/Gurgon)
+- [Buthir](../creatures/buthir.md)
+- [Chock](../creatures/chock.md)
+- [Fank](../creatures/fank.md)
+- [Glourik](../creatures/glourik.md)
+- [Gurgon](../creatures/gurgon.md)
 - [Lump the Enlightened](../creatures/lump.md)
-- [Mig](https://bg3.wiki/wiki/Mig)
-- [Polma](https://bg3.wiki/wiki/Polma)
+- [Mig](../creatures/mig.md)
+- [Polma](../creatures/polma.md)
 
 ## Ogre enemy variants
 
-- [Ogre Brute](https://bg3.wiki/wiki/Ogre_Brute)
+- [Ogre Brute](../creatures/ogre-brute.md)

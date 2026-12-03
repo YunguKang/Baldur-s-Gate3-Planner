@@ -89,13 +89,13 @@ Lava elementals are similar in appearance to earth elementals except they are ma
 
 ## Related items
 
-- [Arrow of Elemental Slaying](https://bg3.wiki/wiki/Arrow_of_Elemental_Slaying) - deals double damage against Constructs
+- [Arrow of Elemental Slaying](../items/consumables/arrow-of-elemental-slaying.md) - deals double damage against Constructs
 - [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) - +1d4 bonus to attack rolls and damage against elementals
 
 ## Related spells and abilities
 
 - [Banishing Smite](../spells/level-5/banishing-smite.md) - if successful, banishes an elemental back to their plane of existence.
-- [Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy) - won't grant advantage against injured elementals
+- [Blood Frenzy](../features/actions/blood-frenzy.md) - won't grant advantage against injured elementals
 - [Planar Binding](../spells/level-5/planar-binding.md) - if successful, takes control of enemy elemental
 - [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - elementals have disadvantage against the target
-- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - won't apply [Crawling Gnaw](../conditions/crawling-gnaw.md) to elementals
+- [Slam (Zombie)](../features/actions/slam-zombie.md) - won't apply [Crawling Gnaw](../conditions/crawling-gnaw.md) to elementals

@@ -29,8 +29,8 @@ Bulettes are dangerous monstrosities. Their natural armour consists of thick pla
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Large
 
-- **[Territorial](https://bg3.wiki/wiki/Territorial)**: The Bulette will attack other monstrosities before going after smaller prey.
+- **[Territorial](../features/passive/territorial.md)**: The Bulette will attack other monstrosities before going after smaller prey.
 
 ## Bulette variants
 
-- [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature))
+- [Bulette (creature)](../creatures/bulette-creature.md)

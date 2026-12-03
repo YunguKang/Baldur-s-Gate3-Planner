@@ -24,7 +24,7 @@ wiki_categories:
 
 ## About
 
-Ettercaps are [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)), making them dangerous to attack with melee weapons. This can be removed by dealing [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage to them. Two of them are in the [Whispering Depths](../locations/whispering-depths.md).
+Ettercaps are [Infested](../conditions/infested-ettercap.md), making them dangerous to attack with melee weapons. This can be removed by dealing [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage to them. Two of them are in the [Whispering Depths](../locations/whispering-depths.md).
 
 ### Racial features
 
@@ -33,8 +33,8 @@ Ettercaps are [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)), making them
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Ettercap creatures
 
-- [Ettercap (creature)](https://bg3.wiki/wiki/Ettercap_(creature))
+- [Ettercap (creature)](../creatures/ettercap-creature.md)

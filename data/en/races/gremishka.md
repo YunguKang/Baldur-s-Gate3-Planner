@@ -37,4 +37,4 @@ Gremishkas somewhat resemble a fur-less feline with the ears of a bat, and razor
 
 ## Gremishka variants
 
-- [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature))
+- [Gremishka (creature)](../creatures/gremishka-creature.md)

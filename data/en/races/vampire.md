@@ -27,7 +27,7 @@ Vampires are one of the most feared and powerful undead, and can turn other huma
 
 ## Tactics
 
-Vampires regenerate health each turn with their [Vampire Regeneration](https://bg3.wiki/wiki/Vampire_Regeneration) ability, and can also turn into a fog cloud which is resistant to damage. However, both of these abilities can be countered by exploiting their [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity), for instance; casting the level three evocation spell [Daylight](../spells/level-3/daylight.md).
+Vampires regenerate health each turn with their [Vampire Regeneration](../features/passive/vampire-regeneration.md) ability, and can also turn into a fog cloud which is resistant to damage. However, both of these abilities can be countered by exploiting their [Sunlight Hypersensitivity](../features/passive/sunlight-hypersensitivity.md), for instance; casting the level three evocation spell [Daylight](../spells/level-3/daylight.md).
 
 ## Notable vampire characters
 
@@ -36,9 +36,9 @@ Vampires regenerate health each turn with their [Vampire Regeneration](https://b
 
 ### Mentioned / referenced only
 
-- [Amanita Szarr](https://bg3.wiki/wiki/Amanita_Szarr) (her diaries and journals can be found the [Szarr Palace](../locations/szarr-palace.md))[2]
+- [Amanita Szarr](../characters/amanita-szarr.md) (her diaries and journals can be found the [Szarr Palace](../locations/szarr-palace.md))[2]
 - [Strahd von Zarovich](https://forgottenrealms.fandom.com/wiki/Strahd_von_Zarovich) (referenced only)
-- [Vellioth](https://bg3.wiki/wiki/Vellioth) (his skull can be found in the Szarr Palace)
+- [Vellioth](../creatures/vellioth.md) (his skull can be found in the Szarr Palace)
 
 ## Notes and references
 

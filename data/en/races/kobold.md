@@ -30,9 +30,9 @@ Kobolds resemble small scaley lizards that stand upright, and can be found at th
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Small
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../conditions/incapacitated-condition.md), your [Attack Rolls](../core-rules/attacks.md) against the target have [Advantage](../core-rules/advantage.md).
+- **[Pack Tactics](../features/passive/pack-tactics.md)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../conditions/incapacitated-condition.md), your [Attack Rolls](../core-rules/attacks.md) against the target have [Advantage](../core-rules/advantage.md).
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -42,13 +42,13 @@ Kobolds resemble small scaley lizards that stand upright, and can be found at th
 
 ## Kobold characters
 
-- [Bugthimble](https://bg3.wiki/wiki/Bugthimble)
-- [Koll](https://bg3.wiki/wiki/Koll_(kobold))
-- [Popper](https://bg3.wiki/wiki/Popper)
+- [Bugthimble](../creatures/bugthimble.md)
+- [Koll](../creatures/koll-kobold.md)
+- [Popper](../creatures/popper.md)
 
 ## Kobold enemy variants
 
-- [Kobold Inventor](https://bg3.wiki/wiki/Kobold_Inventor)
-- [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter)
-- [Kobold Scout](https://bg3.wiki/wiki/Kobold_Scout)
-- [Kobold Thief](https://bg3.wiki/wiki/Kobold_Thief)
+- [Kobold Inventor](../creatures/kobold-inventor.md)
+- [Kobold Looter](../creatures/kobold-looter.md)
+- [Kobold Scout](../creatures/kobold-scout.md)
+- [Kobold Thief](../creatures/kobold-thief.md)

@@ -14,17 +14,17 @@ wiki_categories:
 
 # Orc
 
-> Not to be confused with [Half-orc](https://bg3.wiki/wiki/Half-orc)
+> Not to be confused with [Half-orc](half-orc.md)
 
-**Orcs** are a race of [humanoids](https://bg3.wiki/wiki/Humanoid) that are not present but mentioned in *Baldur's Gate 3*.
+**Orcs** are a race of [humanoids](humanoid.md) that are not present but mentioned in *Baldur's Gate 3*.
 
 ## Overview
 
-Orcs are known for their poor temperaments and tendencies toward anger. The offspring of a [human](https://bg3.wiki/wiki/Human) and an orc is known as a [half-orc](https://bg3.wiki/wiki/Half-orc).
+Orcs are known for their poor temperaments and tendencies toward anger. The offspring of a [human](human.md) and an orc is known as a [half-orc](half-orc.md).
 
-They have a tense relationship with [shield dwarves](https://bg3.wiki/wiki/Dwarf#Shield_dwarves), having warred against them and taken many of their ancient kingdoms.
+They have a tense relationship with [shield dwarves](dwarf.md), having warred against them and taken many of their ancient kingdoms.
 
 ## Related literature
 
-- [The Approachable East, Vol. 6](https://bg3.wiki/wiki/The_Approachable_East,_Vol._6)
-- [Orcs of the Trielta Hills](https://bg3.wiki/wiki/Orcs_of_the_Trielta_Hills)
+- [The Approachable East, Vol. 6](../items/books/the-approachable-east-vol-6.md)
+- [Orcs of the Trielta Hills](../items/books/orcs-of-the-trielta-hills.md)

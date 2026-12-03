@@ -34,11 +34,11 @@ Phase spiders are arachnid-kin who dwell in the ethereal plane. Four of them can
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Phase spider enemy variants
 
-- [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature))
+- [Phase Spider (creature)](../creatures/phase-spider-creature.md)
 - [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md)
-- [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling)
-- [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider)
+- [Phase Spiderling](../creatures/phase-spiderling.md)
+- [Sharran Spider](../creatures/sharran-spider.md)

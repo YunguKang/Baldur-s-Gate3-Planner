@@ -32,28 +32,28 @@ Non-hostile, non-summoned wolves can be spoken with using [Speak with Animals](.
 - **Base Racial Speed**: 9 m (30 ft)
 - **Size**: Medium
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../conditions/incapacitated-condition.md), your [Attack Rolls](../core-rules/attacks.md) against the target have [Advantage](../core-rules/advantage.md).
+- **[Pack Tactics](../features/passive/pack-tactics.md)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../conditions/incapacitated-condition.md), your [Attack Rolls](../core-rules/attacks.md) against the target have [Advantage](../core-rules/advantage.md).
 
 ## Wolf characters
 
-- [Indra](https://bg3.wiki/wiki/Indra)
-- [Isbeth](https://bg3.wiki/wiki/Isbeth)
-- [Istor](https://bg3.wiki/wiki/Istor)
-- [Lupus](https://bg3.wiki/wiki/Lupus)
-- [Lupus Major](https://bg3.wiki/wiki/Lupus_Major)
-- [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
-- [Silver](https://bg3.wiki/wiki/Silver)
-- [Vulk](https://bg3.wiki/wiki/Vulk)
+- [Indra](../creatures/indra.md)
+- [Isbeth](../creatures/isbeth.md)
+- [Istor](../creatures/istor.md)
+- [Lupus](../creatures/lupus.md)
+- [Lupus Major](../creatures/lupus-major.md)
+- [Lupus Optumus](../creatures/lupus-optumus.md)
+- [Silver](../creatures/silver.md)
+- [Vulk](../creatures/vulk.md)
 
 ### Dire wolf characters
 
-- [Bloodfang](https://bg3.wiki/wiki/Bloodfang)
-- [D'hak](https://bg3.wiki/wiki/D'hak)
+- [Bloodfang](../creatures/bloodfang.md)
+- [D'hak](../creatures/dhak.md)
 - [Dire Wolf](../creatures/dire-wolf.md)
-- [Dire Wolf (wild shape)](https://bg3.wiki/wiki/Dire_Wolf_(wild_shape))
-- [Ur'uth](https://bg3.wiki/wiki/Ur'uth)
-- [Whitemist](https://bg3.wiki/wiki/Whitemist)
+- [Dire Wolf (wild shape)](../creatures/dire-wolf-wild-shape.md)
+- [Ur'uth](../creatures/uruth.md)
+- [Whitemist](../creatures/whitemist.md)
 
 ## Notes
 
-- [Shadowheart](../creatures/shadowheart.md) has the hidden passive ability [Fear of Wolves](https://bg3.wiki/wiki/Fear_of_Wolves) which triggers when she stands within 9 m (30 ft) of one.
+- [Shadowheart](../creatures/shadowheart.md) has the hidden passive ability [Fear of Wolves](../features/passive/fear-of-wolves.md) which triggers when she stands within 9 m (30 ft) of one.

@@ -35,17 +35,17 @@ Death Knights appear fully clad in armour, such that you cannot see anything ben
 
 - **[Improved Extra Attack](../features/passive/improved-extra-attack.md)**: You can make two additional attacks after attacking with your main-hand weapon.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
+- **[Magic Resistance](../features/passive/magic-resistance.md)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
-- **[Revenant's Ire](https://bg3.wiki/wiki/Revenant's_Ire)**: This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- **[Revenant's Ire](../features/passive/revenants-ire.md)**: This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
-- **[Parry](https://bg3.wiki/wiki/Parry)**: Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- **[Parry](../features/passive/parry.md)**: Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
 
 - **[Riposte](../features/passive/riposte-passive-feature.md)**: When a hostile creature misses you with a melee attack, expend a superiority die to retaliate with a powerful strike that deals an additional [Superiority Die](../features/other/superiority-die.md) damage.
 
 ## Known death knight characters
 
-- [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
-- [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks)
-- [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches)
-- [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee)
+- [That Which Guards](../creatures/that-which-guards.md)
+- [That Which Lurks](../creatures/that-which-lurks.md)
+- [That Which Watches](../creatures/that-which-watches.md)
+- [Stalker Svignee](../creatures/stalker-svignee.md)

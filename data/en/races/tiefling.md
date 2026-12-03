@@ -22,7 +22,7 @@ wiki_categories:
 
 ## About tieflings
 
-Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](../locations/nine-hells.md). Born from ancient pacts or distant devilish ancestry, they bear horns, tails, and ember-bright eyes that set them apart. Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), they frequently face suspicion, prejudice, and fear, regardless of how they choose to live.[1] Whether descended from [Asmodeus](../locations/nine-hells.md), [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles), or [Zariel](../creatures/zariel.md), many tieflings by necessity develop a resilient, self-reliant nature as they continually strive to define themselves on their own terms – as survivors, mercenaries, or heroes in an often unwelcoming world.[2]
+Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](../locations/nine-hells.md). Born from ancient pacts or distant devilish ancestry, they bear horns, tails, and ember-bright eyes that set them apart. Across [Faerûn](../locations/faerun.md), they frequently face suspicion, prejudice, and fear, regardless of how they choose to live.[1] Whether descended from [Asmodeus](../locations/nine-hells.md), [Mephistopheles](../creatures/mephistopheles.md), or [Zariel](../creatures/zariel.md), many tieflings by necessity develop a resilient, self-reliant nature as they continually strive to define themselves on their own terms – as survivors, mercenaries, or heroes in an often unwelcoming world.[2]
 
 ## Racial features
 
@@ -45,7 +45,7 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 
 - Infernal Legacy
 
-- Gain the following [Spells](../spells/spells.md): • Cantrip: [Produce Flame](../spells/level-0/produce-flame.md) (Level 1).<br>• 1st Level Spell: [Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd Level Spell: [Darkness](../spells/level-2/darkness.md) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
+- Gain the following [Spells](../spells/spells.md): • Cantrip: [Produce Flame](../spells/level-0/produce-flame.md) (Level 1).<br>• 1st Level Spell: [Infernal Legacy: Hellish Rebuke](../spells/level-1/infernal-legacy-hellish-rebuke.md) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd Level Spell: [Darkness](../spells/level-2/darkness.md) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
 - Note: These spells use [Charisma](../core-rules/abilities/charisma.md) as their spellcasting modifier, except for [Produce Flame](../spells/level-0/produce-flame.md).[3]
 
 ### Mephistopheles tiefling
@@ -58,7 +58,7 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 
 - Legacy of Cania
 
-- Gain the following [Spells](../spells/spells.md): • Cantrip: [Mage Hand](../spells/level-0/mage-hand.md) (Level 1).<br>• 1st level spell: [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd level spell: [Legacy of Cania: Flame Blade](https://bg3.wiki/wiki/Legacy_of_Cania:_Flame_Blade) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
+- Gain the following [Spells](../spells/spells.md): • Cantrip: [Mage Hand](../spells/level-0/mage-hand.md) (Level 1).<br>• 1st level spell: [Legacy of Cania: Burning Hands](../spells/level-1/legacy-of-cania-burning-hands.md) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd level spell: [Legacy of Cania: Flame Blade](../spells/level-2/legacy-of-cania-flame-blade.md) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
 - Note: These spells use [Charisma](../core-rules/abilities/charisma.md) as their spellcasting modifier.
 
 ### Zariel tiefling
@@ -71,7 +71,7 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 
 - Legacy of Avernus
 
-- Gain the following [Spells](../spells/spells.md): • Cantrip: [Thaumaturgy](../spells/level-0/thaumaturgy.md) (Level 1).<br>• 1st Level Spell: [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd Level Spell: [Legacy of Avernus: Branding Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Branding_Smite) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
+- Gain the following [Spells](../spells/spells.md): • Cantrip: [Thaumaturgy](../spells/level-0/thaumaturgy.md) (Level 1).<br>• 1st Level Spell: [Legacy of Avernus: Searing Smite](../spells/level-1/legacy-of-avernus-searing-smite.md) (Level 3; casts as if using a second-level slot; Recharge: [Long rest](../core-rules/resting.md)).<br>• 2nd Level Spell: [Legacy of Avernus: Branding Smite](../spells/level-2/legacy-of-avernus-branding-smite.md) (Level 5; Recharge: [Long rest](../core-rules/resting.md)).
 - Note: These spells use [Charisma](../core-rules/abilities/charisma.md) as their spellcasting modifier.
 
 ## Notable tieflings
@@ -79,24 +79,24 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 ### Asmodeus tieflings
 
 - [Alfira](../creatures/alfira.md)
-- [Bex](https://bg3.wiki/wiki/Bex)
-- [Cerys](https://bg3.wiki/wiki/Cerys)
+- [Bex](../creatures/bex.md)
+- [Cerys](../creatures/cerys.md)
 - [Dammon](../creatures/dammon.md)
-- [Danis](https://bg3.wiki/wiki/Danis)
-- [Lakrissa](https://bg3.wiki/wiki/Lakrissa)
+- [Danis](../creatures/danis.md)
+- [Lakrissa](../creatures/lakrissa.md)
 - [Rolan](../creatures/rolan.md)
 - [The Warden](../creatures/the-warden.md)
 - [Zevlor](../creatures/zevlor.md)
 
 ### Mephistopheles tieflings
 
-- [Amek](https://bg3.wiki/wiki/Amek)
-- [Brilgor](https://bg3.wiki/wiki/Brilgor)
-- [Lens the Journalist](https://bg3.wiki/wiki/Lens)
-- [Nocturne](https://bg3.wiki/wiki/Nocturne)
-- [The Archivist](https://bg3.wiki/wiki/Archivist)
+- [Amek](../creatures/amek.md)
+- [Brilgor](../creatures/brilgor.md)
+- [Lens the Journalist](../creatures/lens.md)
+- [Nocturne](../creatures/nocturne.md)
+- [The Archivist](../creatures/archivist.md)
 - [Traveller Griska](../creatures/griska.md)
-- [Xeph](https://bg3.wiki/wiki/Xeph)
+- [Xeph](../creatures/xeph.md)
 
 ### Zariel tieflings
 
@@ -105,8 +105,8 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 ### Uncategorized tieflings
 
 - [Arabella](../creatures/arabella.md)
-- [Mattis](https://bg3.wiki/wiki/Mattis)
-- [Mol](https://bg3.wiki/wiki/Mol)
+- [Mattis](../creatures/mattis.md)
+- [Mol](../creatures/mol.md)
 
 ## See also
 
@@ -122,6 +122,6 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 
 ## Notes and references
 
-1. ↑ See [A Warning to the Sword Coast](https://bg3.wiki/wiki/A_Warning_to_the_Sword_Coast).
-2. ↑ See [The Devil You Know: An Autobiography](https://bg3.wiki/wiki/The_Devil_You_Know:_An_Autobiography).
-3. ↑ Contrary to the other spells granted by Infernal Legacy, [Produce Flame](../spells/level-0/produce-flame.md) uses the character's Wisdom stat instead of Charisma for attack rolls. As stated in the [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl) tooltip.
+1. ↑ See [A Warning to the Sword Coast](../items/books/a-warning-to-the-sword-coast.md).
+2. ↑ See [The Devil You Know: An Autobiography](../items/books/the-devil-you-know-an-autobiography.md).
+3. ↑ Contrary to the other spells granted by Infernal Legacy, [Produce Flame](../spells/level-0/produce-flame.md) uses the character's Wisdom stat instead of Charisma for attack rolls. As stated in the [Produce Flame: Hurl](../spells/level-0/produce-flame-hurl.md) tooltip.

@@ -18,7 +18,7 @@ wiki_categories:
 
 > See also: [Mummy lord](mummy-lord.md)
 
-> Not to be confused with [Mummy (wraith)](https://bg3.wiki/wiki/Mummy_(wraith))
+> Not to be confused with [Mummy (wraith)](../creatures/mummy-wraith.md)
 
 **Mummies** are a non-playable [undead](undead.md) race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
@@ -35,13 +35,13 @@ wiki_categories:
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- **[Multiattack: Frightened](../features/passive/multiattack-frightened.md)**: The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
 
 ## Mummy characters
 
-- [Zara the Mummy](https://bg3.wiki/wiki/Zara)
+- [Zara the Mummy](../creatures/zara.md)
 
 ## Mummy enemy variants
 
-- [Ancient Servant](https://bg3.wiki/wiki/Ancient_Servant)
-- [Mummy (Create Undead)](https://bg3.wiki/wiki/Mummy_(Create_Undead))
+- [Ancient Servant](../creatures/ancient-servant.md)
+- [Mummy (Create Undead)](../creatures/mummy-create-undead.md)

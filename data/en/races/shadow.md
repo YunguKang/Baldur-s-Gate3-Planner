@@ -29,12 +29,12 @@ They are twisted remnants of humanoids that were transformed by the [shadow curs
 ## Shadow enemy variants
 
 - [Shadow (creature)](../creatures/shadow-creature.md)
-- [Shadow Friend](https://bg3.wiki/wiki/Shadow_Friend)
-- [Shadow Plush](https://bg3.wiki/wiki/Shadow_Plush)
+- [Shadow Friend](../creatures/shadow-friend.md)
+- [Shadow Plush](../creatures/shadow-plush.md)
 
 ## Shadow creatures
 
-- [The Judge](https://bg3.wiki/wiki/The_Judge)
+- [The Judge](../creatures/the-judge.md)
 
 ## Related items
 

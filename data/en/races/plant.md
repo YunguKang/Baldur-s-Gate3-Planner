@@ -40,8 +40,8 @@ Blights are twisted, corrupted plants that have been tainted by evil. They resem
 
 #### Blights in Baldur's Gate 3
 
-- [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight)
-- [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
+- [Shadow-Cursed Needle Blight](../creatures/shadow-cursed-needle-blight.md)
+- [Shadow-Cursed Vine Blight](../creatures/shadow-cursed-vine-blight.md)
 
 ### Myconid
 
@@ -55,11 +55,11 @@ Myconid are a species of sentient fungi that inhabit the Underdark. They typical
 
 #### Myconids in Baldur's Gate 3
 
-- [Sovereign Glut](https://bg3.wiki/wiki/Glut)
-- [Mossy Myconid](https://bg3.wiki/wiki/Mossy_Myconid)
-- [Noxious Myconid](https://bg3.wiki/wiki/Noxious_Myconid)
-- [Restless Myconid](https://bg3.wiki/wiki/Restless_Myconid)
-- [Sovereign Spaw](https://bg3.wiki/wiki/Spaw)
+- [Sovereign Glut](../creatures/glut.md)
+- [Mossy Myconid](../creatures/mossy-myconid.md)
+- [Noxious Myconid](../creatures/noxious-myconid.md)
+- [Restless Myconid](../creatures/restless-myconid.md)
+- [Sovereign Spaw](../creatures/spaw.md)
 
 ### Shambling Mound
 
@@ -73,13 +73,13 @@ Shambling mounds are large, rotting masses of plant material that dwells often i
 
 #### Shambling mounds in Baldur's Gate 3
 
-- [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
+- [Shadow-Cursed Shambling Mound](../creatures/shadow-cursed-shambling-mound.md)
 
 ## Other
 
 - [Wood Woad](../creatures/wood-woad.md)
-- [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper)
-- [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine_(creature))
+- [Giant Shadow Creeper](../creatures/giant-shadow-creeper.md)
+- [Grasping Vine](../creatures/grasping-vine-creature.md)
 - [Shadow Creeper](../creatures/shadow-creeper.md)
 
 ## Related items
@@ -91,5 +91,5 @@ Shambling mounds are large, rotting masses of plant material that dwells often i
 
 - [Blight](../spells/level-4/blight.md) - always deals maximum damage on plant creatures.
 - [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md) - charms plants on success
-- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - [Crawling Gnaw](../conditions/crawling-gnaw.md) does not apply to plant creatures.
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite), [Ascendant Bite](../features/actions/ascendant-bite.md), and [Bite (Mother's Loathing)](https://bg3.wiki/wiki/Bite_(Mother's_Loathing)) - cannot be used on plant creatures.
+- [Slam (Zombie)](../features/actions/slam-zombie.md) - [Crawling Gnaw](../conditions/crawling-gnaw.md) does not apply to plant creatures.
+- [Vampire Bite](../features/actions/vampire-bite.md), [Ascendant Bite](../features/actions/ascendant-bite.md), and [Bite (Mother's Loathing)](../features/actions/bite-mothers-loathing.md) - cannot be used on plant creatures.

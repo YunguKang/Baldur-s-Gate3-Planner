@@ -48,5 +48,5 @@ Undead dragons are an extremely rare type of dragon that are reanimated from the
 
 ## Related items
 
-- [Arrow of Dragon Slaying](https://bg3.wiki/wiki/Arrow_of_Dragon_Slaying) - consumable arrow that deals double damage against dragon targets.
+- [Arrow of Dragon Slaying](../items/consumables/arrow-of-dragon-slaying.md) - consumable arrow that deals double damage against dragon targets.
 - [Staff of the Ram](../equipment/weapons/staff-of-the-ram.md) - Knockback not applied against dragons or Huge creatures.

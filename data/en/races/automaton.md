@@ -31,8 +31,8 @@ Automatons are simple constructs, usually built to perform manual labour or to a
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Multiattack: Static Discharge](https://bg3.wiki/wiki/Multiattack:_Static_Discharge)**: Benard can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) while under the effects of his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
+- **[Multiattack: Static Discharge](../features/passive/multiattack-static-discharge.md)**: Benard can [Multiattack](../features/actions/multiattack-bernard.md) while under the effects of his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
 
 ## Known automaton characters
 
-- [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Bernard](../creatures/bernard.md)

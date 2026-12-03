@@ -30,7 +30,7 @@ Conversely, almost all healing effects; including [Healing Word](../spells/level
 
 ### Crawling claw
 
-> Main articles: [Crawling claw](https://bg3.wiki/wiki/Crawling_claw) and [Crawling claw](https://forgottenrealms.fandom.com/wiki/Crawling_claw) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Crawling claw](crawling-claw.md) and [Crawling claw](https://forgottenrealms.fandom.com/wiki/Crawling_claw) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Severed from their owners and skittering along on digits still stiff with rigor mortis, these hands can squeeze the breath from a throat in an instant. „
 
@@ -40,8 +40,8 @@ Crawling claw and reanimated severed limbs, usually created to perform menial ta
 
 #### Crawling claws in Baldur's Gate 3
 
-- [Itchy](https://bg3.wiki/wiki/Itchy)
-- [Scratchy](https://bg3.wiki/wiki/Scratchy)
+- [Itchy](../creatures/itchy.md)
+- [Scratchy](../creatures/scratchy.md)
 
 ### Dark Justiciar
 
@@ -51,18 +51,18 @@ Crawling claw and reanimated severed limbs, usually created to perform menial ta
 
 — In-game racial description
 
-Dark Justiciars are elite warriors who serve Shar, some even after death. Their skeletal remains are in [Grymforge](../locations/grymforge.md) during Act One, and all but [one](https://bg3.wiki/wiki/Lyrthindor) serve the [Dark Lady](../creatures/shar.md) as undead in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) in Act Two.
+Dark Justiciars are elite warriors who serve Shar, some even after death. Their skeletal remains are in [Grymforge](../locations/grymforge.md) during Act One, and all but [one](../creatures/lyrthindor.md) serve the [Dark Lady](../creatures/shar.md) as undead in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) in Act Two.
 
 #### Dark Justiciars in Baldur's Gate 3
 
-- [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel)
-- [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel)
-- [Justiciar Avenger](https://bg3.wiki/wiki/Justiciar_Avenger)
-- [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader)
-- [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter)
-- [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver)
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
-- [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
+- [Charismatic Sentinel](../creatures/charismatic-sentinel.md)
+- [Intelligent Sentinel](../creatures/intelligent-sentinel.md)
+- [Justiciar Avenger](../creatures/justiciar-avenger.md)
+- [Justiciar Crusader](../creatures/justiciar-crusader.md)
+- [Justiciar Soulhunter](../creatures/justiciar-soulhunter.md)
+- [Justiciar Nightweaver](../creatures/justiciar-nightweaver.md)
+- [Lyrthindor](../creatures/lyrthindor.md)
+- [Wise Sentinel](../creatures/wise-sentinel.md)
 
 ### Death Knight
 
@@ -76,14 +76,14 @@ Death knights are reanimated warriors, often created from those who were evil in
 
 #### Death knights in Baldur's Gate 3
 
-- [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee)
-- [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
-- [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks)
-- [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches)
+- [Stalker Svignee](../creatures/stalker-svignee.md)
+- [That Which Guards](../creatures/that-which-guards.md)
+- [That Which Lurks](../creatures/that-which-lurks.md)
+- [That Which Watches](../creatures/that-which-watches.md)
 
 ### Flying ghoul
 
-> Main articles: [Flying ghoul](https://bg3.wiki/wiki/Flying_ghoul)
+> Main articles: [Flying ghoul](flying-ghoul.md)
 
 > “ With their jagged wings and razor-sharp teeth, these undead gorge on humanoid flesh in the depth of night. „
 
@@ -93,7 +93,7 @@ Flying ghouls are flying variants of the regular ghoul. They have large jagged w
 
 #### Flying ghouls in Baldur's Gate 3
 
-- [Winged Horror](https://bg3.wiki/wiki/Winged_Horror)
+- [Winged Horror](../creatures/winged-horror.md)
 
 ### Ghast
 
@@ -103,12 +103,12 @@ Flying ghouls are flying variants of the regular ghoul. They have large jagged w
 
 — In-game racial description
 
-Ghasts are very similar to ghouls - humanoid creatures that can paralyze their foes with their claws and teeth. They are generally more cunning and deadly, but carry the stench of rotting flesh. This stench is so severe it can cause [nausea](https://bg3.wiki/wiki/Nauseous), and even [paralysis](../conditions/paralysed.md).
+Ghasts are very similar to ghouls - humanoid creatures that can paralyze their foes with their claws and teeth. They are generally more cunning and deadly, but carry the stench of rotting flesh. This stench is so severe it can cause [nausea](../conditions/nauseous.md), and even [paralysis](../conditions/paralysed.md).
 
 #### Ghasts in Baldur's Gate 3
 
-- [Fallen Gur Hunter](https://bg3.wiki/wiki/Fallen_Gur_Hunter)
-- [Ulnar](https://bg3.wiki/wiki/Ulnar)
+- [Fallen Gur Hunter](../creatures/fallen-gur-hunter.md)
+- [Ulnar](../creatures/ulnar.md)
 
 ### Ghost
 
@@ -122,19 +122,19 @@ Ghosts are spirits which are bound to someone or some place, either from being d
 
 #### Ghosts in Baldur's Gate 3
 
-- [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
-- [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan)
-- [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera)
-- [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai)
-- [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev)
-- [Gordis](https://bg3.wiki/wiki/Gordis)
-- [Houndmaster Pol](https://bg3.wiki/wiki/Pol)
-- [Rocky](https://bg3.wiki/wiki/Rocky)
-- [Tribunal Ghost](https://bg3.wiki/wiki/Tribunal_Ghost)
-- [Tormented Soul](https://bg3.wiki/wiki/Tormented_Soul)
-- [Vengeful Soul](https://bg3.wiki/wiki/Vengeful_Soul)
-- [Zina](https://bg3.wiki/wiki/Zina)
+- [Echo of a Lost Love](../creatures/echo-of-a-lost-love.md)
+- [Echo of Abazigal](../creatures/echo-of-abazigal.md)
+- [Echo of Amelyssan](../creatures/echo-of-amelyssan.md)
+- [Echo of Illasera](../creatures/echo-of-illasera.md)
+- [Echo of Sendai](../creatures/echo-of-sendai.md)
+- [Farslayer of Bhaal Ghislev](../creatures/ghislev.md)
+- [Gordis](../creatures/gordis.md)
+- [Houndmaster Pol](../creatures/pol.md)
+- [Rocky](../creatures/rocky.md)
+- [Tribunal Ghost](../creatures/tribunal-ghost.md)
+- [Tormented Soul](../creatures/tormented-soul.md)
+- [Vengeful Soul](../creatures/vengeful-soul.md)
+- [Zina](../creatures/zina.md)
 
 ### Ghoul
 
@@ -148,12 +148,12 @@ Ghouls are humanoid looking carnivorous creatures that devour corpses and hunger
 
 #### Ghouls in Baldur's Gate 3
 
-- [Benji](https://bg3.wiki/wiki/Benji)
-- [Carpal](https://bg3.wiki/wiki/Carpal)
-- [Ghoul Medic](https://bg3.wiki/wiki/Ghoul_Medic)
-- [Hamate](https://bg3.wiki/wiki/Hamate)
-- [Ligus](https://bg3.wiki/wiki/Ligus)
-- [Rectus](https://bg3.wiki/wiki/Rectus)
+- [Benji](../creatures/benji.md)
+- [Carpal](../creatures/carpal.md)
+- [Ghoul Medic](../creatures/ghoul-medic.md)
+- [Hamate](../creatures/hamate.md)
+- [Ligus](../creatures/ligus.md)
+- [Rectus](../creatures/rectus.md)
 
 ### Grim Visage
 
@@ -167,12 +167,12 @@ Grim visages are floating skulls created from various aspects of [Gerringothe Th
 
 #### Grim Visages in Baldur's Gate 3
 
-- [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
-- [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed)
-- [Visage of Guilt](https://bg3.wiki/wiki/Visage_of_Guilt)
-- [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
-- [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience)
-- [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Visage of Cowardice](../creatures/visage-of-cowardice.md)
+- [Visage of Greed](../creatures/visage-of-greed.md)
+- [Visage of Guilt](../creatures/visage-of-guilt.md)
+- [Visage of Heartlessness](../creatures/visage-of-heartlessness.md)
+- [Visage of Obedience](../creatures/visage-of-obedience.md)
+- [Visage of Regret](../creatures/visage-of-regret.md)
 
 ### Mummy
 
@@ -182,12 +182,12 @@ Grim visages are floating skulls created from various aspects of [Gerringothe Th
 
 — In-game racial description
 
-Mummies are undead creatures created from preserved, mummified corpses. They retain the bandages which wrapped and preserved their body, but are in various stages of extreme decay. If attacked by a mummy, a condition known as [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot) may be inflicted.
+Mummies are undead creatures created from preserved, mummified corpses. They retain the bandages which wrapped and preserved their body, but are in various stages of extreme decay. If attacked by a mummy, a condition known as [Mummy Rot](../conditions/mummy-rot.md) may be inflicted.
 
 #### Mummies in Baldur's Gate 3
 
-- [Ancient Servant](https://bg3.wiki/wiki/Ancient_Servant)
-- [Zara the Mummy](https://bg3.wiki/wiki/Zara)
+- [Ancient Servant](../creatures/ancient-servant.md)
+- [Zara the Mummy](../creatures/zara.md)
 
 ### Mummy lord
 
@@ -211,13 +211,13 @@ Mummy lords are more powerful, intelligent versions of Mummies which are created
 
 — In-game racial description
 
-Shadows are dark, incorporeal creatures. Those found in Act Two are the are twisted remnants of once living creatures who have been corrupted and consumed by the [Shadow Curse](../lore/shadow-curse.md). When defeated, they usually leave behind a [Shadow Vestige](https://bg3.wiki/wiki/Shadow_Vestige); interacting with these reveals fragments of their former lives.
+Shadows are dark, incorporeal creatures. Those found in Act Two are the are twisted remnants of once living creatures who have been corrupted and consumed by the [Shadow Curse](../lore/shadow-curse.md). When defeated, they usually leave behind a [Shadow Vestige](../world/shadow-vestige.md); interacting with these reveals fragments of their former lives.
 
 #### Shadows in Baldur's Gate 3
 
-- [Shadow Friend](https://bg3.wiki/wiki/Shadow_Friend)
-- [Shadow Plush](https://bg3.wiki/wiki/Shadow_Plush)
-- [The Judge](https://bg3.wiki/wiki/The_Judge)
+- [Shadow Friend](../creatures/shadow-friend.md)
+- [Shadow Plush](../creatures/shadow-plush.md)
+- [The Judge](../creatures/the-judge.md)
 
 ### Skeleton
 
@@ -232,27 +232,27 @@ Skeletons are a commonly encountered form of undead. They are animated from a co
 #### Skeletons in Baldur's Gate 3
 
 - [Agile Guardian](../creatures/agile-guardian.md)
-- [Apostate Destroyer](https://bg3.wiki/wiki/Apostate_Destroyer)
-- [Apostate Defender](https://bg3.wiki/wiki/Apostate_Defender)
-- [Apostate Librarian](https://bg3.wiki/wiki/Apostate_Librarian)
-- [Apostate Sentinel](https://bg3.wiki/wiki/Apostate_Sentinel)
-- [Bloodmarrow Skeleton](https://bg3.wiki/wiki/Bloodmarrow_Skeleton)
-- [Chatterteeth](https://bg3.wiki/wiki/Chatterteeth)
+- [Apostate Destroyer](../creatures/apostate-destroyer.md)
+- [Apostate Defender](../creatures/apostate-defender.md)
+- [Apostate Librarian](../creatures/apostate-librarian.md)
+- [Apostate Sentinel](../creatures/apostate-sentinel.md)
+- [Bloodmarrow Skeleton](../creatures/bloodmarrow-skeleton.md)
+- [Chatterteeth](../creatures/chatterteeth.md)
 - [Death Shepherd](../creatures/death-shepherd.md)
-- [Entombed Scribe](https://bg3.wiki/wiki/Entombed_Scribe)
-- [Entombed Warrior](https://bg3.wiki/wiki/Entombed_Warrior)
-- [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion)
-- [Fallen Fighter](https://bg3.wiki/wiki/Fallen_Fighter)
-- [Fallen Ranger](https://bg3.wiki/wiki/Fallen_Ranger)
-- [Fallen Wizard](https://bg3.wiki/wiki/Fallen_Wizard)
-- [Giant Skeleton](https://bg3.wiki/wiki/Giant_Skeleton)
-- [Godey](https://bg3.wiki/wiki/Godey)
-- [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
-- [Necromite](https://bg3.wiki/wiki/Necromite)
-- [Reconstituted Arcanist](https://bg3.wiki/wiki/Reconstituted_Arcanist)
-- [Reconstituted Duellist](https://bg3.wiki/wiki/Reconstituted_Duellist)
-- [Reconstituted Marksman](https://bg3.wiki/wiki/Reconstituted_Marksman)
-- [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian)
+- [Entombed Scribe](../creatures/entombed-scribe.md)
+- [Entombed Warrior](../creatures/entombed-warrior.md)
+- [Fallen Champion](../creatures/fallen-champion.md)
+- [Fallen Fighter](../creatures/fallen-fighter.md)
+- [Fallen Ranger](../creatures/fallen-ranger.md)
+- [Fallen Wizard](../creatures/fallen-wizard.md)
+- [Giant Skeleton](../creatures/giant-skeleton.md)
+- [Godey](../creatures/godey.md)
+- [Infernal Mason](../creatures/infernal-mason.md)
+- [Necromite](../creatures/necromite.md)
+- [Reconstituted Arcanist](../creatures/reconstituted-arcanist.md)
+- [Reconstituted Duellist](../creatures/reconstituted-duellist.md)
+- [Reconstituted Marksman](../creatures/reconstituted-marksman.md)
+- [Robust Guardian](../creatures/robust-guardian.md)
 - [Withers](../creatures/withers.md)
 
 ### Undead Dragon
@@ -277,7 +277,7 @@ Undead dragons are exceedingly rare creatures reanimated by use of extraordinari
 
 — In-game racial description
 
-Vampires are powerful undead creatures known for their pale-skin, sharp claws, blood-red eyes, and sharp teeth used to pierce and drink the blood of their victims. They can regenerate, as well as turn other humanoid creatures into vampire spawn by feeding on them. They are also known for their [sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity) to sunlight, and their skin burns in its presence.
+Vampires are powerful undead creatures known for their pale-skin, sharp claws, blood-red eyes, and sharp teeth used to pierce and drink the blood of their victims. They can regenerate, as well as turn other humanoid creatures into vampire spawn by feeding on them. They are also known for their [sensitivity](../features/passive/sunlight-sensitivity.md) to sunlight, and their skin burns in its presence.
 
 **Vampires in Baldur's Gate 3**
 
@@ -296,22 +296,22 @@ Vampire spawn are creatures created when a vampire bites and drinks the blood of
 **Vampire spawn in Baldur's Gate 3**
 
 - [Astarion](../creatures/astarion.md)
-- [Andrik](https://bg3.wiki/wiki/Andrik)
-- [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay)
-- [Aurelia](https://bg3.wiki/wiki/Aurelia)
-- [Chessa](https://bg3.wiki/wiki/Chessa)
-- [Dalyria](https://bg3.wiki/wiki/Dalyria)
-- [Gondlemead](https://bg3.wiki/wiki/Gondlemead)
-- [Hapdim](https://bg3.wiki/wiki/Hapdim)
-- [Kass](https://bg3.wiki/wiki/Kass)
-- [Leon](https://bg3.wiki/wiki/Leon)
-- [Misha](https://bg3.wiki/wiki/Misha)
-- [Petras](https://bg3.wiki/wiki/Petras)
-- [Sebastian](https://bg3.wiki/wiki/Sebastian)
-- [Vanja](https://bg3.wiki/wiki/Vanja)
-- [Wensleydale](https://bg3.wiki/wiki/Wensleydale)
-- [Violet](https://bg3.wiki/wiki/Violet)
-- [Yousen](https://bg3.wiki/wiki/Yousen)
+- [Andrik](../creatures/andrik.md)
+- [Antwun Dufay](../creatures/antwun-dufay.md)
+- [Aurelia](../creatures/aurelia.md)
+- [Chessa](../creatures/chessa.md)
+- [Dalyria](../creatures/dalyria.md)
+- [Gondlemead](../creatures/gondlemead.md)
+- [Hapdim](../creatures/hapdim.md)
+- [Kass](../creatures/kass.md)
+- [Leon](../creatures/leon.md)
+- [Misha](../creatures/misha.md)
+- [Petras](../creatures/petras.md)
+- [Sebastian](../creatures/sebastian.md)
+- [Vanja](../creatures/vanja.md)
+- [Wensleydale](../creatures/wensleydale.md)
+- [Violet](../creatures/violet.md)
+- [Yousen](../creatures/yousen.md)
 
 ### Wraith
 
@@ -321,12 +321,12 @@ Vampire spawn are creatures created when a vampire bites and drinks the blood of
 
 — In-game racial description
 
-Wraiths are similar in appearance to Shadows, and can also be found in Act Two. In combat, Wraiths frequently teleport from shadow to shadow. They also generate an [Aura of Vile Oblivion](https://bg3.wiki/wiki/Aura_of_Vile_Oblivion_(condition)) which snuffs out nearby light sources and can drain the life of their enemies.
+Wraiths are similar in appearance to Shadows, and can also be found in Act Two. In combat, Wraiths frequently teleport from shadow to shadow. They also generate an [Aura of Vile Oblivion](../conditions/aura-of-vile-oblivion-condition.md) which snuffs out nearby light sources and can drain the life of their enemies.
 
 #### Wraiths in Baldur's Gate 3
 
-- [Daddy](https://bg3.wiki/wiki/Daddy)
-- [Mummy](https://bg3.wiki/wiki/Mummy_(wraith))
+- [Daddy](../creatures/daddy.md)
+- [Mummy](../creatures/mummy-wraith.md)
 
 ### Zombie
 
@@ -340,29 +340,29 @@ Zombies are a common form of undead similar to Skeletons except for retaining si
 
 #### Zombies in Baldur's Gate 3
 
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
-- [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad)
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
+- [Blighted Actor](../creatures/blighted-actor.md)
+- [Blighted Barman](../creatures/blighted-barman.md)
+- [Blighted Patron](../creatures/blighted-patron.md)
+- [Blighted Troubador](../creatures/blighted-troubador.md)
+- [Connor Vinderblad](../creatures/connor-vinderblad.md)
+- [Flinster Sunseeker](../creatures/flinster-sunseeker.md)
 - [Greater Zombie](../creatures/greater-zombie.md)
-- [Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Morbus](https://bg3.wiki/wiki/Morbus)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Sacrum](https://bg3.wiki/wiki/Sacrum)
+- [Lumbar](../creatures/lumbar.md)
+- [Morbus](../creatures/morbus.md)
+- [Reanimated Corpse](../creatures/reanimated-corpse.md)
+- [Raloric Windbane](../creatures/raloric-windbane.md)
+- [Sacrum](../creatures/sacrum.md)
 - [Shirra Clarwen](../creatures/shirra-clarwen.md)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
-- [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
-- [Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
+- [Suttida Attana](../creatures/suttida-attana.md)
+- [Thrumbo](../creatures/thrumbo.md)
+- [Zealous Assistant](../creatures/zealous-assistant.md)
 - [Zombie Dror Ragzlin](../creatures/dror-ragzlin.md)
 - [Zombie Minthara](../creatures/minthara.md)
 - [Zombie Wulbren](../creatures/wulbren-bongle.md)
 
 ## Other
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+- [Apostle of Myrkul](../creatures/apostle-of-myrkul.md)
 - [Balthazar](../creatures/balthazar.md)
 - [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 - [Ketheric Thorm](../creatures/ketheric-thorm.md)
@@ -370,27 +370,27 @@ Zombies are a common form of undead similar to Skeletons except for retaining si
 - [Oathbreaker Knight](../creatures/oathbreaker-knight.md)
 - [Poltergeist](../creatures/poltergeist.md)
 - [Shadow-Cursed Raven](../creatures/shadow-cursed-raven.md)
-- [Sister Anya](https://bg3.wiki/wiki/Anya)
-- [Sister Geanne](https://bg3.wiki/wiki/Geanne)
-- [Sister Hunna](https://bg3.wiki/wiki/Hunna)
+- [Sister Anya](../creatures/anya.md)
+- [Sister Geanne](../creatures/geanne.md)
+- [Sister Hunna](../creatures/hunna.md)
 - [Sister Lidwin](../creatures/anna-lidwin.md)
-- [Sister Sinda](https://bg3.wiki/wiki/Sinda)
-- [Sister Vanessa](https://bg3.wiki/wiki/Vanessa)
-- [Squire](https://bg3.wiki/wiki/Squire)
+- [Sister Sinda](../creatures/sinda.md)
+- [Sister Vanessa](../creatures/vanessa.md)
+- [Squire](../creatures/squire.md)
 - [Thisobald Thorm](../creatures/thisobald-thorm.md)
 
 ## Related items
 
-- [Arrow of Undead Slaying](https://bg3.wiki/wiki/Arrow_of_Undead_Slaying) - double damage against undead creatures
+- [Arrow of Undead Slaying](../items/consumables/arrow-of-undead-slaying.md) - double damage against undead creatures
 - [Blade of Oppressed Souls](../equipment/weapons/blade-of-oppressed-souls.md) - [Crowning Strike](../features/actions/crowning-strike.md) won't apply Crown of Madness to undead
 - [Circle of Bones](../equipment/headwear/circle-of-bones.md) - grants all nearby allied undead Resistance to physical damage
 - [Doom Hammer](../equipment/weapons/doom-hammer.md) - prevents healing and applies [Disadvantage](../core-rules/advantage.md) to their attacks
 - [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md) - [Sacred Munitions](../features/actions/sacred-munitions.md) allows ranged weapon attacks to turn undead
 - [Hammer of the Just](../equipment/weapons/hammer-of-the-just.md) - additional damage against undead
-- [Holy Water](https://bg3.wiki/wiki/Holy_Water) - deals 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage against undead
+- [Holy Water](../items/consumables/holy-water.md) - deals 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage against undead
 - [Pelorsun Blade](../equipment/weapons/pelorsun-blade.md) - [Advantage](../core-rules/advantage.md) against undead
 - [Planeslayer Flail](../equipment/weapons/planeslayer-flail.md) (inaccessible) - bonus damage and attack roll against undead
-- [Resonance Stone](../unsorted/resonance-stone.md) - does not affect undead
+- [Resonance Stone](../items/other/resonance-stone.md) - does not affect undead
 - [Ring of Exalted Marrow](../equipment/rings/ring-of-exalted-marrow.md) - grants [Exhort the Risen](../spells/level-1/exhort-the-risen.md) to command undead
 - [Sword of Life Stealing](../equipment/weapons/sword-of-life-stealing.md) - target takes additional [Necrotic](../core-rules/damage-types/necrotic.md) damage unless it is undead
 - [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) - blinds nearby undead creatures
@@ -404,38 +404,38 @@ Zombies are a common form of undead similar to Skeletons except for retaining si
 
 - [Aura of Hate](../features/actions/aura-of-hate.md) - nearby undead deal [Charisma](../core-rules/abilities/charisma.md) modifier additional damage with weapon attacks
 - [Bone Chill](../spells/level-0/bone-chill.md) - Undead receive disadvantage on attack rolls.
-- [Carrion's Explosive Cloudkill](https://bg3.wiki/wiki/Carrion's_Explosive_Cloudkill) - forces an undead corpse to explode, creating a [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud)) cloud
-- [Claws (Flying Ghoul)](https://bg3.wiki/wiki/Claws_(Flying_Ghoul)) - undead are not paralyzed by the attack
+- [Carrion's Explosive Cloudkill](../spells/level-5/carrions-explosive-cloudkill.md) - forces an undead corpse to explode, creating a [Cloudkill](../core-rules/surfaces/cloudkill-cloud.md) cloud
+- [Claws (Flying Ghoul)](../features/actions/claws-flying-ghoul.md) - undead are not paralyzed by the attack
 - [Control Undead](../features/actions/control-undead.md) - must be used on undead
 - [Crown of Madness](../spells/level-2/crown-of-madness.md) - takes control of target undead for a period of time
 - [Divine Sense](../features/actions/divine-sense.md) - grants advantage on attack rolls against undead
 - [Divine Smite](../features/actions/divine-smite.md) - deals an additional 1d6 [Radiant](../core-rules/damage-types/radiant.md) to undead
-- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) - deals an extra 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn
-- [Marshal Undead](https://bg3.wiki/wiki/Marshal_Undead) - grants nearby undead resistance to [Turn Undead](../features/actions/turn-undead.md)
-- [Mortal Uncoiling](https://bg3.wiki/wiki/Mortal_Uncoiling) - Controls an undead but kills it at the end of battle
-- [No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked) - Raises a fallen undead creature with half its hit points
+- [Holy Fire](../conditions/holy-fire-condition.md) - deals an extra 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn
+- [Marshal Undead](../conditions/marshal-undead.md) - grants nearby undead resistance to [Turn Undead](../features/actions/turn-undead.md)
+- [Mortal Uncoiling](../features/actions/mortal-uncoiling.md) - Controls an undead but kills it at the end of battle
+- [No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md) - Raises a fallen undead creature with half its hit points
 - [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - undead have disadvantage against the target
-- [Sacred Defiance Aura](https://bg3.wiki/wiki/Sacred_Defiance_Aura) - grants nearby undead resistance to [Turn Undead](../features/actions/turn-undead.md)
+- [Sacred Defiance Aura](../conditions/sacred-defiance-aura.md) - grants nearby undead resistance to [Turn Undead](../features/actions/turn-undead.md)
 - [Turn the Unholy](../features/actions/turn-the-unholy.md) - Forces nearby undead to flee
 - [Turn Undead](../features/actions/turn-undead.md) - Forces nearby undead to flee
-- [Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura) - allied undead become resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [Undead Ward Aura](../conditions/undead-ward-aura.md) - allied undead become resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## List of abilities that do not work on undead
 
 - [Ascendant Bite](../features/actions/ascendant-bite.md)
-- [Bite (Mother's Loathing)](https://bg3.wiki/wiki/Bite_(Mother's_Loathing))
-- [Balm of the Moonmaiden](https://bg3.wiki/wiki/Balm_of_the_Moonmaiden)
+- [Bite (Mother's Loathing)](../features/actions/bite-mothers-loathing.md)
+- [Balm of the Moonmaiden](../features/actions/balm-of-the-moonmaiden.md)
 - [Blight](../spells/level-4/blight.md)
 - [Charm Person](../spells/level-1/charm-person.md)
 - [Clench of the North Wind](../features/actions/clench-of-the-north-wind.md)
 - [Command](../spells/level-1/command.md)
 - [Cure Wounds](../spells/level-1/cure-wounds.md)
-- [Daddy's Lecture](https://bg3.wiki/wiki/Daddy's_Lecture)
-- [Devour (Ghoul)](https://bg3.wiki/wiki/Devour_(Ghoul))
-- [Disconcerting Visage](https://bg3.wiki/wiki/Disconcerting_Visage)
+- [Daddy's Lecture](../features/actions/daddys-lecture.md)
+- [Devour (Ghoul)](../features/actions/devour-ghoul.md)
+- [Disconcerting Visage](../spells/level-5/disconcerting-visage.md)
 - [Divine Intervention: Opulent Revival](../features/actions/divine-intervention-opulent-revival.md)
 - [Dominate Person](../spells/level-5/dominate-person.md)
-- [Dread Embrace](https://bg3.wiki/wiki/Dread_Embrace)
+- [Dread Embrace](../features/actions/dread-embrace.md)
 - [Heal](../spells/level-6/heal.md)
 - [Healing Incense Aura](../features/actions/healing-incense-aura.md)
 - [Healing Radiance](../features/actions/healing-radiance.md)
@@ -443,16 +443,16 @@ Zombies are a common form of undead similar to Skeletons except for retaining si
 - [Hold Monster](../spells/level-5/hold-monster.md)
 - [Hold Person](../spells/level-2/hold-person.md)
 - [Lay on Hands](../features/actions/lay-on-hands.md)
-- [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure)
-- [Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing)
-- [Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing)
+- [Lay on Hands: Cure](../features/actions/lay-on-hands-cure.md)
+- [Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md)
+- [Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md)
 - [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md)
 - [Mass Healing Word](../spells/level-3/mass-healing-word.md)
-- [Perturbing Visage](https://bg3.wiki/wiki/Perturbing_Visage)
+- [Perturbing Visage](../spells/level-5/perturbing-visage.md)
 - [Prayer of Healing](../spells/level-2/prayer-of-healing.md)
 - [Preserve Life](../features/actions/preserve-life.md)
 - [Selûne's Dream](../spells/level-0/selunes-dream.md)
 - [Sleep](../spells/level-1/sleep.md)
-- [Terrifying Visage](https://bg3.wiki/wiki/Terrifying_Visage)
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite)
-- [Vampiric Shout](https://bg3.wiki/wiki/Vampiric_Shout)
+- [Terrifying Visage](../spells/level-5/terrifying-visage.md)
+- [Vampire Bite](../features/actions/vampire-bite.md)
+- [Vampiric Shout](../features/actions/vampiric-shout.md)

@@ -16,7 +16,7 @@ wiki_categories:
 
 # Rat
 
-**Rats** are a type of [beast](../creatures/beast.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+**Rats** are a type of [beast](../creatures/beast.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found throughout [Faerûn](../locations/faerun.md).
 
 > “ Sure, they carry disease, but there's something inherently gossip-laden about the expression of a rat, as if they know all your secrets. „
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 Rats are long-tailed rodents who often live with and near [humanoids](humanoid.md). They are sometimes kept as pets or familiars, used in research, as food, or as working animals.
 
-Rats can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md), and they can be conjured with the Find Familiar variant [Find Familiar: Rat](https://bg3.wiki/wiki/Find_Familiar:_Rat).
+Rats can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md), and they can be conjured with the Find Familiar variant [Find Familiar: Rat](../spells/level-1/find-familiar-rat.md).
 
 ### Racial features
 
@@ -37,33 +37,33 @@ Rats can be spoken to using [Speak with Animals](../spells/level-1/speak-with-an
 
 ## Rat characters
 
-- [Eternal Rat](https://bg3.wiki/wiki/Eternal_Rat)
-- [Messenger Rat](https://bg3.wiki/wiki/Messenger_Rat)
-- [Rat (albino)](https://bg3.wiki/wiki/Rat_(albino))
-- [Rat (The Hollow)](https://bg3.wiki/wiki/Rat_(The_Hollow))
-- [Ratin Sesescor](https://bg3.wiki/wiki/Ratin_Sesescor)
-- [Skittle](https://bg3.wiki/wiki/Skittle)
+- [Eternal Rat](../creatures/eternal-rat.md)
+- [Messenger Rat](../creatures/messenger-rat.md)
+- [Rat (albino)](../creatures/rat-albino.md)
+- [Rat (The Hollow)](../creatures/rat-the-hollow.md)
+- [Ratin Sesescor](../creatures/ratin-sesescor.md)
+- [Skittle](../creatures/skittle.md)
 
 ## Rat enemy variants
 
-- [Cranium Rat](https://bg3.wiki/wiki/Cranium_Rat)
-- [Giant Rat](https://bg3.wiki/wiki/Giant_Rat)
-- [Necrotic Rat](https://bg3.wiki/wiki/Necrotic_Rat)
-- [Rat (creature)](https://bg3.wiki/wiki/Rat_(creature))
-- [Soporific Rat](https://bg3.wiki/wiki/Soporific_Rat)
+- [Cranium Rat](../creatures/cranium-rat.md)
+- [Giant Rat](../creatures/giant-rat.md)
+- [Necrotic Rat](../creatures/necrotic-rat.md)
+- [Rat (creature)](../creatures/rat-creature.md)
+- [Soporific Rat](../creatures/soporific-rat.md)
 
 ## Rat summons
 
-- [Conjured Rat](https://bg3.wiki/wiki/Conjured_Rat)
+- [Conjured Rat](../creatures/conjured-rat.md)
 
 ## Related quests
 
-- [Break Yurgir's Contract](https://bg3.wiki/wiki/Break_Yurgir's_Contract)
-- [Roveer's Storehouse](https://bg3.wiki/wiki/Roveer's_Storehouse)
+- [Break Yurgir's Contract](../quests/break-yurgirs-contract.md)
+- [Roveer's Storehouse](../quests/roveers-storehouse.md)
 
 ## Related items
 
-- [Fried Rat Skewer](https://bg3.wiki/wiki/Fried_Rat_Skewer)
+- [Fried Rat Skewer](../items/consumables/fried-rat-skewer.md)
 - [Rat Bat](../equipment/weapons/rat-bat.md)
 
 ## Notes

@@ -25,7 +25,7 @@ wiki_categories:
 
 Bears are carnivorous mammals with stocky legs, long snouts and small, rounded ears. In combat, bears are notable for their large [health](../core-rules/hit-points.md) pools and slashing claw attacks.
 
-Bears can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Beast Master](../classes/subclasses/beast-master.md) Rangers may summon a [Bear Companion](../features/actions/bear-companion.md), and [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) Druids may turn into a bear with [Wild Shape: Bear](../features/actions/wild-shape-bear.md). [Halsin](../creatures/halsin.md) has the unique ability [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear).
+Bears can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Beast Master](../classes/subclasses/beast-master.md) Rangers may summon a [Bear Companion](../features/actions/bear-companion.md), and [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) Druids may turn into a bear with [Wild Shape: Bear](../features/actions/wild-shape-bear.md). [Halsin](../creatures/halsin.md) has the unique ability [Wild Shape: Cave Bear](../features/actions/wild-shape-cave-bear.md).
 
 ### Racial features
 
@@ -34,24 +34,24 @@ Bears can be spoken to using [Speak with Animals](../spells/level-1/speak-with-a
 
 ## Bear characters
 
-- [Bear (wild shape)](https://bg3.wiki/wiki/Bear_(wild_shape))
-- [Bosk](https://bg3.wiki/wiki/Bosk)
-- [Cave Bear](https://bg3.wiki/wiki/Cave_Bear)
-- [Ormn](https://bg3.wiki/wiki/Ormn)
-- [Orsu](https://bg3.wiki/wiki/Orsu)
-- [Tuffet](https://bg3.wiki/wiki/Tuffet)
-- [Ursa](https://bg3.wiki/wiki/Ursa)
-- [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens)
-- [Ursa Major](https://bg3.wiki/wiki/Ursa_Major)
+- [Bear (wild shape)](../creatures/bear-wild-shape.md)
+- [Bosk](../creatures/bosk.md)
+- [Cave Bear](../creatures/cave-bear.md)
+- [Ormn](../creatures/ormn.md)
+- [Orsu](../creatures/orsu.md)
+- [Tuffet](../creatures/tuffet.md)
+- [Ursa](../creatures/ursa.md)
+- [Ursa Ingens](../creatures/ursa-ingens.md)
+- [Ursa Major](../creatures/ursa-major.md)
 
 ## Stuffed Bears
 
-- [Clive](https://bg3.wiki/wiki/Clive)
-- [Darkmaw the Wicked](https://bg3.wiki/wiki/Darkmaw_the_Wicked)
-- [Stuffed Bear](https://bg3.wiki/wiki/Stuffed_Bear)
-- [Stuffed Bear (Big)](https://bg3.wiki/wiki/Stuffed_Bear_(Big))
+- [Clive](../items/other/clive.md)
+- [Darkmaw the Wicked](../meta/darkmaw-the-wicked.md)
+- [Stuffed Bear](../items/other/stuffed-bear.md)
+- [Stuffed Bear (Big)](../world/stuffed-bear-big.md)
 
 ## Bear-related abilities
 
 - [Aspect of the Beast (Bear)](https://bg3.wiki/wiki/Aspect_of_the_Beast_(Bear))
-- [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance)
+- [Bear's Endurance](../spells/level-2/bears-endurance.md)

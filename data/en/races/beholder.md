@@ -40,6 +40,6 @@ Beholders are large sphere-like creatures that resemble a giant floating head wi
 ## Related items
 
 - [Beholder Iris](../items/other/beholder-iris.md)
-- [Boiled Beholder Eyestalks](https://bg3.wiki/wiki/Boiled_Beholder_Eyestalks)
+- [Boiled Beholder Eyestalks](../items/consumables/boiled-beholder-eyestalks.md)
 - [Essence of Beholder Eye](../items/other/essence-of-beholder-eye.md)
-- [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)
+- [Fables of Faerûn V: The Boy and the Beholder](../items/books/fables-of-faerun-v-the-boy-and-the-beholder.md)

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Human
 
-**Humans** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are one of the most populous races in [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), exhibiting a versatile range of skills rather than any one mastery.
+**Humans** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are one of the most populous races in [Faerûn](../locations/faerun.md), exhibiting a versatile range of skills rather than any one mastery.
 
 > “ The most common face in Faerûn, humans are known for their tenacity, creativity, and endless capacity for growth. „
 
@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About humans
 
-Humans are the most widespread and adaptable people of [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), defined by ambition and versatility rather than ancient tradition.[1] Their relatively short lifespans drive them to achieve greatness quickly, producing heroes, tyrants, scholars, and explorers in equal measure. Culturally diverse and endlessly resourceful, humans found kingdoms, forge alliances, and reshape history.[2] They reflect this adaptability by excelling in virtually any role, relying on determination and balance rather than singular strength.
+Humans are the most widespread and adaptable people of [Faerûn](../locations/faerun.md), defined by ambition and versatility rather than ancient tradition.[1] Their relatively short lifespans drive them to achieve greatness quickly, producing heroes, tyrants, scholars, and explorers in equal measure. Culturally diverse and endlessly resourceful, humans found kingdoms, forge alliances, and reshape history.[2] They reflect this adaptability by excelling in virtually any role, relying on determination and balance rather than singular strength.
 
 ## Racial features
 
@@ -43,13 +43,13 @@ Humans are the most widespread and adaptable people of [Faerûn](https://bg3.wik
 - [Beorn Wunterbrood](../creatures/beorn-wunterbrood.md)
 - [Duke Ulder Ravengard](../creatures/ulder-ravengard.md)
 - [Elminster](../creatures/elminster.md)
-- [Gale](https://bg3.wiki/wiki/Gale)
+- [Gale](../creatures/gale.md)
 - [Gandrel](../creatures/gandrel.md)
-- [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Harper Lassandra](../creatures/lassandra.md)
 - [Lord Enver Gortash](../creatures/enver-gortash.md)
 - [Minsc](../creatures/minsc.md)
 - [Nine-Fingers Keene](../creatures/nine-fingers-keene.md)
-- [Ulma](https://bg3.wiki/wiki/Ulma)
+- [Ulma](../creatures/ulma.md)
 - [Volo](../creatures/volo.md)
 - [Wyll](../creatures/wyll.md)
 - [Zealot Malik](../creatures/malik-zealot.md)
@@ -61,9 +61,9 @@ Humans are the most widespread and adaptable people of [Faerûn](https://bg3.wik
 ## Bugs
 
 - Sound effects are completely missing from nine melee attack animation types used by Human **Body Type 4**. These animations affect usage with the following weapons:
-  - Attacks with a [Javelin](../equipment/weapons/javelin.md) with and without an equipped [Shield (item)](https://bg3.wiki/wiki/Shield_(item))
+  - Attacks with a [Javelin](../equipment/weapons/javelin.md) with and without an equipped [Shield (item)](../equipment/shields/shield-item.md)
   - Attacks with a [Quarterstaff](../equipment/weapons/quarterstaff.md)
-  - Attacks with a [Spear](../equipment/weapons/spear.md) with and without an equipped [Shield (item)](https://bg3.wiki/wiki/Shield_(item))
+  - Attacks with a [Spear](../equipment/weapons/spear.md) with and without an equipped [Shield (item)](../equipment/shields/shield-item.md)
   - Attacks with a [Glaive](../equipment/weapons/glaive.md), [Halberd](../equipment/weapons/halberd.md), [Pike](../equipment/weapons/pike.md), or [Trident](../equipment/weapons/trident.md)
   - All main-hand attacks with a [Slashing](../core-rules/damage-types/slashing.md) weapon while dual-wielding another weapon in the off-hand
   - All off-hand attacks with a [Piercing](../core-rules/damage-types/piercing.md) weapon

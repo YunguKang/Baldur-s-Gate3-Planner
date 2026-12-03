@@ -25,7 +25,7 @@ wiki_categories:
 
 Frogs are carnivorous amphibians, widely distributed over a range of different climates such as deserts and swamps. They also sometimes serve as familiars to magic users.
 
-Frogs can be spoken to with [Speak with Animals](../spells/level-1/speak-with-animals.md), and conjured as a familiar with the spell [Find Familiar: Frog](https://bg3.wiki/wiki/Find_Familiar:_Frog). It is also possible to be briefly polymorphed into a frog through the condition [Toad Mode](../conditions/toad-mode.md) cast by [Dolly Dolly Dolly](../creatures/dolly-dolly-dolly.md).
+Frogs can be spoken to with [Speak with Animals](../spells/level-1/speak-with-animals.md), and conjured as a familiar with the spell [Find Familiar: Frog](../spells/level-1/find-familiar-frog.md). It is also possible to be briefly polymorphed into a frog through the condition [Toad Mode](../conditions/toad-mode.md) cast by [Dolly Dolly Dolly](../creatures/dolly-dolly-dolly.md).
 
 ### Racial features
 
@@ -34,8 +34,8 @@ Frogs can be spoken to with [Speak with Animals](../spells/level-1/speak-with-an
 
 ## Frog characters
 
-- [Addled Frog](https://bg3.wiki/wiki/Addled_Frog)
+- [Addled Frog](../creatures/addled-frog.md)
 
 ## Frog summons
 
-- [Conjured Frog](https://bg3.wiki/wiki/Conjured_Frog)
+- [Conjured Frog](../creatures/conjured-frog.md)

@@ -31,4 +31,4 @@ wiki_categories:
 
 ## Hollyphant characters
 
-- [Valeria](https://bg3.wiki/wiki/Valeria)
+- [Valeria](../creatures/valeria.md)

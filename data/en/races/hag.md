@@ -24,7 +24,7 @@ wiki_categories:
 
 ## About hags
 
-According to [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye) there are three known kinds of hags: Green Hags, Sea Hags, and Night Hags. Night Hags are named after their ability to haunt a mortal's dreams. They slowly devour the mortal's vital essense, collecting it in their soul bag. They are known to be petty and selfish, and prone to bragging. Sea Hags are said to smell of fish, and prefer to eat their victims whole. They can kill with a glance. Green Hags can appear as beautiful mortals, are very dangerous, and are quick to anger.
+According to [The Evil Eye](../items/books/the-evil-eye.md) there are three known kinds of hags: Green Hags, Sea Hags, and Night Hags. Night Hags are named after their ability to haunt a mortal's dreams. They slowly devour the mortal's vital essense, collecting it in their soul bag. They are known to be petty and selfish, and prone to bragging. Sea Hags are said to smell of fish, and prefer to eat their victims whole. They can kill with a glance. Green Hags can appear as beautiful mortals, are very dangerous, and are quick to anger.
 
 ## Hag characters
 
@@ -32,9 +32,9 @@ According to [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye) there are three 
 
 ## Related items
 
-- [Auntie Ethel's Charm](https://bg3.wiki/wiki/Auntie_Ethel's_Charm)
+- [Auntie Ethel's Charm](../items/consumables/auntie-ethels-charm.md)
 - [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md)
-- [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce)
+- [Bitter Divorce](../items/other/bitter-divorce.md)
 - [Staff of Crones](../equipment/weapons/staff-of-crones.md)
 - [Tarnished Charm](../equipment/amulets/tarnished-charm.md)
 - [The Ever-Seeing Eye](../equipment/amulets/the-ever-seeing-eye.md)
@@ -42,16 +42,16 @@ According to [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye) there are three 
 
 ## Related literature
 
-- [A Brush with Evil: On Hags](https://bg3.wiki/wiki/A_Brush_with_Evil:_On_Hags)
-- [A Hunter's Guide to Hags](https://bg3.wiki/wiki/A_Hunter's_Guide_to_Hags)
-- [Hag Research Notes](https://bg3.wiki/wiki/Hag_Research_Notes)
-- [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye)
-- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag's_Bane)
+- [A Brush with Evil: On Hags](../items/books/a-brush-with-evil-on-hags.md)
+- [A Hunter's Guide to Hags](../items/books/a-hunters-guide-to-hags.md)
+- [Hag Research Notes](../items/books/hag-research-notes.md)
+- [The Evil Eye](../items/books/the-evil-eye.md)
+- [The Hag's Bane](../items/books/the-hags-bane.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Get Help from Auntie Ethel](../quests/get-help-from-auntie-ethel.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
 - [Save Mayrina](../quests/save-mayrina.md)
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Save Vanra](../quests/save-vanra.md)
