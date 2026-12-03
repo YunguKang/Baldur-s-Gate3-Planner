@@ -14,33 +14,33 @@ wiki_categories:
 
 # The Waning Moon
 
-| [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) | [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) | [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) | [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) | [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) |
+| [Reithwin Town](reithwin-town.md) | [Reithwin Town](reithwin-town.md) | [Reithwin Town](reithwin-town.md) | [Reithwin Town](reithwin-town.md) | [Reithwin Town](reithwin-town.md) |
 |---|---|---|---|---|
-|  |  | [House of Healing](https://bg3.wiki/wiki/House_of_Healing) |  |  |
+|  |  | [House of Healing](house-of-healing.md) |  |  |
 |  |  | ↑ |  |  |
-| [Baldur's Gate](baldurs-gate.md) | ← | **Waning Moon** | → | [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) |
+| [Baldur's Gate](baldurs-gate.md) | ← | **Waning Moon** | → | [Reithwin Tollhouse](reithwin-tollhouse.md) |
 |  |  | ↓ |  |  |
 |  |  | [Moonrise Towers](moonrise-towers.md) |  |  |
 
-The **Waning Moon** is a [Location](https://bg3.wiki/wiki/Location) within [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) in [Act Two](../quests/acts/act-two.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Waning Moon** is a [Location](https://bg3.wiki/wiki/Location) within [Reithwin Town](reithwin-town.md) in [Act Two](../quests/acts/act-two.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ The fat cat's burst out of his breeches - Say, hey, for the pub!
 > Drink has torn his mortal stitches - Say, hey, for the pub!
 > Now we get to loot his riches - Say, hey, for the pub! „
 
-— [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador), singing after the party finish the bartender off peacefully
+— [Blighted Troubador](../creatures/blighted-troubador.md), singing after the party finish the bartender off peacefully
 
 ## Overview
 
-The Waning Moon is located westward from the central square. It is a distillery and a bar, clearly the den of leisure and pleasure for the Reithwin citizens before the [Shadow Curse](../lore/shadow-curse.md) fell. It is a huge building adjacent to a rocky ridge enframing the northern part of the city. Exploring the Waning Moon is key to progressing the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked), which can be started at the [Ruined Battlefield](ruined-battlefield.md).
+The Waning Moon is located westward from the central square. It is a distillery and a bar, clearly the den of leisure and pleasure for the Reithwin citizens before the [Shadow Curse](../lore/shadow-curse.md) fell. It is a huge building adjacent to a rocky ridge enframing the northern part of the city. Exploring the Waning Moon is key to progressing the quest [Punish the Wicked](../quests/punish-the-wicked.md), which can be started at the [Ruined Battlefield](ruined-battlefield.md).
 
-The Waning Moon has several entrances both from the city streets and river shore. Like the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse), its inner arrangement accomodates to the gradually lowering level of the ground; thus, some of entrances lead to the inner gallery, while the others lead to the ground floor of the distillery. The locked door at X: -187 Y: -53 opens into a small attic.
+The Waning Moon has several entrances both from the city streets and river shore. Like the [Reithwin Tollhouse](reithwin-tollhouse.md), its inner arrangement accomodates to the gradually lowering level of the ground; thus, some of entrances lead to the inner gallery, while the others lead to the ground floor of the distillery. The locked door at X: -187 Y: -53 opens into a small attic.
 
 ### Main hall
 
 The main hall has two levels; the upper level is a gallery running around three walls and connected with the ground level via two wide scaffolds. The upper level previously provided the additional space for the clients, and encompassed a lesser bar for "halflings and gnomes" as well.
 
-On the lower level is a main bar counter and multiple complex mechanisms, pipes and cisterns for distilling and brewing. Of these, some are partly destroyed, while others remain partly functional with strange liquids under the impact of the curse. At the counter, the the bartender [Thisobald Thorm](../creatures/thisobald-thorm.md) waits for a traveller brave enough to try his special brew and share with him some stories of their adventures. He has a small retinue of zombies: [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor) and [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman) wander the ground level, while [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron) and [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador) loaf about the gallery. If a battle occurs, all four side with Thisobald, but must amble to the conflict.
+On the lower level is a main bar counter and multiple complex mechanisms, pipes and cisterns for distilling and brewing. Of these, some are partly destroyed, while others remain partly functional with strange liquids under the impact of the curse. At the counter, the the bartender [Thisobald Thorm](../creatures/thisobald-thorm.md) waits for a traveller brave enough to try his special brew and share with him some stories of their adventures. He has a small retinue of zombies: [Blighted Actor](../creatures/blighted-actor.md) and [Blighted Barman](../creatures/blighted-barman.md) wander the ground level, while [Blighted Patron](../creatures/blighted-patron.md) and [Blighted Troubador](../creatures/blighted-troubador.md) loaf about the gallery. If a battle occurs, all four side with Thisobald, but must amble to the conflict.
 
 When the closest party member approaches the ground floor, approximately in the middle of the room, an automated dialogue with Thisobald Thorm begins. The bartender then offers them a drink of his special brew. If the interacting party member accepts, they notice the bartender's belly is swelled almost to the point of bursting; all they need to do is to "outdrink" Thisobald until he bursts open, to his death.
 
@@ -72,11 +72,11 @@ Talking to Thisobald Thorm, revealing his story and defeating him is a necessary
 - [Familicide](../backgrounds/soldier.md) for characters with the [Soldier](../backgrounds/soldier.md) background for killing all prominent members of the Thorm family, except Ketheric.
 - [Power Corrupts... Absolutely](../backgrounds/folk-hero.md) for characters with the [Folk Hero](../backgrounds/folk-hero.md) background - same as above.
 - [Thorm Family Secrets](../backgrounds/sage.md) for characters with the [Sage](../backgrounds/sage.md) background - for discovering the fate of each of said members.
-- [Town of Shadows](../backgrounds/entertainer.md) for characters with the [Entertainer](../backgrounds/entertainer.md) background - for discovering the fate of each of said members plus [Morfred](https://bg3.wiki/wiki/Infernal_Mason), the head of Mason's Guild.
+- [Town of Shadows](../backgrounds/entertainer.md) for characters with the [Entertainer](../backgrounds/entertainer.md) background - for discovering the fate of each of said members plus [Morfred](../creatures/infernal-mason.md), the head of Mason's Guild.
 
-After Thisobald Thorm is defeated, the gore of his remains can be looted for some [alchemical](../core-rules/alchemy.md) ingredients and the [Worn Key (Waning Moon)](https://bg3.wiki/wiki/Worn_Key_(Waning_Moon)), which opens the metal door in the end of the bar.
+After Thisobald Thorm is defeated, the gore of his remains can be looted for some [alchemical](../core-rules/alchemy.md) ingredients and the [Worn Key (Waning Moon)](../items/other/worn-key-waning-moon.md), which opens the metal door in the end of the bar.
 
-Behind the bar, a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) reveals some loose planks hiding [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger), which is required for the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked). If the party have this quest active and leave the main building, the white [Raven](https://bg3.wiki/wiki/Raven_(white)) appears nearby and reminds them about the request from [He Who Was](../creatures/he-who-was.md), then teleports away.[2]
+Behind the bar, a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) reveals some loose planks hiding [Madeline's Ledger](../items/books/madelines-ledger.md), which is required for the quest [Punish the Wicked](../quests/punish-the-wicked.md). If the party have this quest active and leave the main building, the white [Raven](../creatures/raven-white.md) appears nearby and reminds them about the request from [He Who Was](../creatures/he-who-was.md), then teleports away.[2]
 
 Several chests around the main hall and nearby contain various alchemical ingredients; the one at X: -208 Y: -90 has a [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md) inside. Also, leaning up against the bar is the [Rat Bat](../equipment/weapons/rat-bat.md). Several bottles of various sorts of wine and mugs of beer, inaffected by the Shadow Curse, can be gathered around the establishment to serve as [Camp Supplies](../items/consumables/camp-supplies.md).
 
@@ -84,55 +84,55 @@ Several chests around the main hall and nearby contain various alchemical ingred
 
 This is a cavernous area, which served Thisobald both as an office, a private laboratory, and a storage for the most precious supplies and closet skeletons - literally.
 
-In the middle of the area is a laboratory workbench with Thisobald's [Research Notes](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)) which reveal a potent poison that he was developing. From reading the book, a successful DC 14 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md)) reveals where to find the last ingredient for the concoction; the marker is then added to the map.[3] In spite of what the notes claim, three pieces of [Purple Worm Gullet](../items/other/purple-worm-gullet.md) can be found around the lab - just enough to uncover a new toxic coating recipe.
+In the middle of the area is a laboratory workbench with Thisobald's [Research Notes](../items/books/research-notes-waning-moon.md) which reveal a potent poison that he was developing. From reading the book, a successful DC 14 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md)) reveals where to find the last ingredient for the concoction; the marker is then added to the map.[3] In spite of what the notes claim, three pieces of [Purple Worm Gullet](../items/other/purple-worm-gullet.md) can be found around the lab - just enough to uncover a new toxic coating recipe.
 
-At X: -260 Y: -91 a locked chest (requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick) contains the [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md) and the treatise [On Serpent Venom Toxin](https://bg3.wiki/wiki/On_Serpent_Venom_Toxin). Around the nearby table lie several potions and Thisobald's personal diary titled [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments), shedding light on how the Selûnite resistance was uncovered.
+At X: -260 Y: -91 a locked chest (requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick) contains the [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md) and the treatise [On Serpent Venom Toxin](../items/books/on-serpent-venom-toxin.md). Around the nearby table lie several potions and Thisobald's personal diary titled [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md), shedding light on how the Selûnite resistance was uncovered.
 
 A Small part of the cavern at X: -258 Y: -96 has been turned into a storage area, separated by a trapped metal cage door (DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to notice a trap, DC 14 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm, and DC 5 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick).
 
 Inside are three unlocked rustic chests with various [alchemical](../core-rules/alchemy.md) ingredients, including [Yellow Musk Creeper Petals](../items/other/yellow-musk-creeper-petals.md) needed to unlock the recipe of the [Potion of Superior Healing](../items/consumables/potion-of-superior-healing.md). In the far corner of the storage area several barrels contain skeletal remains of a woman; the party's comments on it depend on whether they have already read Thisobald's diary.
 
-Another locked chest at X: -253 Y: -67 (DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) contains [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves) and some more alchemic ingredients.
+Another locked chest at X: -253 Y: -67 (DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) contains [Ichorous Gloves](../equipment/handwear/ichorous-gloves.md) and some more alchemic ingredients.
 
 ### Outside the distillery
 
-One of the exits from the ground floor leads to a sequence of stone stairs ascending to the central square of the Reithwin Town. Near its start at X: -210 Y: -49 is an outhouse. Inside, a skeleton can be found with a bottle of [Antidote](../items/consumables/antidote.md) on it. Nearby lies the [key](https://bg3.wiki/wiki/Key_(The_Waning_Moon)) to the distillery's attic.
+One of the exits from the ground floor leads to a sequence of stone stairs ascending to the central square of the Reithwin Town. Near its start at X: -210 Y: -49 is an outhouse. Inside, a skeleton can be found with a bottle of [Antidote](../items/consumables/antidote.md) on it. Nearby lies the [key](../items/other/key-the-waning-moon.md) to the distillery's attic.
 
-In the front yard at X: -182 Y: -60 is a message board with several announcements of missing pets. This is actually only a part of a group of interactable objects; the second part is a heap of pets' collars near the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse). The party members' comments depend on which of these two halves they have found first.
+In the front yard at X: -182 Y: -60 is a message board with several announcements of missing pets. This is actually only a part of a group of interactable objects; the second part is a heap of pets' collars near the [Reithwin Tollhouse](reithwin-tollhouse.md). The party members' comments depend on which of these two halves they have found first.
 
 In a small barn at X: -248 Y: -4 is a secret stash where alchemical supplies requested by Thisobald Thorm are hidden. If the party succeeded the [Investigation](../core-rules/skills/investigation.md) check when reading his research notes, a Dirt Mound is already revealed and can be dug up. Otherwise, a DC 21 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) is required to find it. Inside, there is enough [Corpse Rose](../items/other/corpse-rose.md) to create a portion of the vile poison Thisobald invented, [Thisobald's Brewed-Up Bellyglummer](../items/consumables/thisobalds-brewed-up-bellyglummer.md). Crafting it for the first time grants the following inspirations:
 
 - [Notes of an Amateur](../backgrounds/criminal.md) for characters with the [Criminal](../backgrounds/criminal.md) background
 - [Special Iced Arsenic... Brew?](../backgrounds/guild-artisan.md) for characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background[4]
 
-A small stone footbridge straddles the road north-west of the distillery, next to the barn. If the party have been marked for death by [Vlaakith](../creatures/vlaakith.md), first approaching the footbridge causes a githyanki raiding party led by [Tska'an](../creatures/tskaan.md) to attempt an ambush on the party. If the party obtained the [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua'nith_Psionic_Detector) from [Voss](../creatures/voss.md), it rings here for the first time, giving warning; the party member's comments on it depend on whether they know of the device's function.
+A small stone footbridge straddles the road north-west of the distillery, next to the barn. If the party have been marked for death by [Vlaakith](../creatures/vlaakith.md), first approaching the footbridge causes a githyanki raiding party led by [Tska'an](../creatures/tskaan.md) to attempt an ambush on the party. If the party obtained the [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md) from [Voss](../creatures/voss.md), it rings here for the first time, giving warning; the party member's comments on it depend on whether they know of the device's function.
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
   - [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
-- [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance)
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
-- [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked)
+- [Investigate the Selûnite Resistance](../quests/investigate-the-selunite-resistance.md)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
+- [Punish the Wicked](../quests/punish-the-wicked.md)
 
 ## Characters
 
 - [Thisobald Thorm](../creatures/thisobald-thorm.md)
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
-- [Raven](https://bg3.wiki/wiki/Raven_(white))
+- [Blighted Actor](../creatures/blighted-actor.md)
+- [Blighted Barman](../creatures/blighted-barman.md)
+- [Blighted Patron](../creatures/blighted-patron.md)
+- [Blighted Troubador](../creatures/blighted-troubador.md)
+- [Raven](../creatures/raven-white.md)
 
 ## Loot
 
 ### Quest Items
 
-- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger)
+- [Madeline's Ledger](../items/books/madelines-ledger.md)
 
 ### Notable items
 
-- [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves)
+- [Ichorous Gloves](../equipment/handwear/ichorous-gloves.md)
 - [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md)
 - [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md)
 - [Rat Bat](../equipment/weapons/rat-bat.md)
@@ -150,14 +150,14 @@ A small stone footbridge straddles the road north-west of the distillery, next t
 
 ## Related literature
 
-- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger)
-- [Research Notes](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon))
-- [BAN LIST](https://bg3.wiki/wiki/BAN_LIST)
-- [On Serpent Venom Toxin](https://bg3.wiki/wiki/On_Serpent_Venom_Toxin)
-- [Record of Shipment](https://bg3.wiki/wiki/Record_of_Shipment)
-- [Songs for Sailors, Soldiers, and Sirens](https://bg3.wiki/wiki/Songs_for_Sailors,_Soldiers,_and_Sirens)
-- [The Big Book of Little Drinking Games](https://bg3.wiki/wiki/The_Big_Book_of_Little_Drinking_Games)
-- [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments)
+- [Madeline's Ledger](../items/books/madelines-ledger.md)
+- [Research Notes](../items/books/research-notes-waning-moon.md)
+- [BAN LIST](../items/books/ban-list.md)
+- [On Serpent Venom Toxin](../items/books/on-serpent-venom-toxin.md)
+- [Record of Shipment](../items/books/record-of-shipment.md)
+- [Songs for Sailors, Soldiers, and Sirens](../items/books/songs-for-sailors-soldiers-and-sirens.md)
+- [The Big Book of Little Drinking Games](../items/books/the-big-book-of-little-drinking-games.md)
+- [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md)
 
 ## Notes and references
 

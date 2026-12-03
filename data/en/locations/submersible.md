@@ -14,11 +14,11 @@ wiki_categories:
 
 # Submersible
 
-The **Submersible** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It can be accessed from the basement of [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo), and provides access to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+The **Submersible** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It can be accessed from the basement of [Flymm Cargo](flymm-cargo.md), and provides access to the [Iron Throne](iron-throne.md).
 
 ## Information
 
-The Submersible is the only way to access the Iron Throne. Taking control of it awards the [Lantanna Marvel](https://bg3.wiki/wiki/Guild_Artisan#Lantanna_Marvel) inspiration to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+The Submersible is the only way to access the Iron Throne. Taking control of it awards the [Lantanna Marvel](../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 Upon docking at the Iron Throne, the party start in this "safe location": the timer for the Iron Throne does not begin until a party member descends through the hatch to the Iron Throne itself.
 
@@ -30,19 +30,19 @@ Once the party disembark from the Submersible after returning from the Iron Thro
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-  - [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Retrieve Omeluum](../quests/retrieve-omeluum.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+  - [The Grand Duke](../quests/the-grand-duke.md)
 
 ## Related locations
 
-- [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo)
-- [Iron Throne](https://bg3.wiki/wiki/Iron_Throne)
+- [Flymm Cargo](flymm-cargo.md)
+- [Iron Throne](iron-throne.md)
 
 ## Related literature
 
-- [Schematics for Subsurface Vessel](https://bg3.wiki/wiki/Schematics_for_Subsurface_Vessel)
-- [Submersible Maintenance](https://bg3.wiki/wiki/Submersible_Maintenance)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
+- [Schematics for Subsurface Vessel](../items/books/schematics-for-subsurface-vessel.md)
+- [Submersible Maintenance](../items/books/submersible-maintenance.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)

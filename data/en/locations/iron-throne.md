@@ -16,7 +16,7 @@ wiki_categories:
 
 | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) |  |  |
+|  |  | [Flymm Cargo](flymm-cargo.md) |  |  |
 |  |  | ↑ |  |  |
 |  |  | **Iron Throne** |  |  |
 
@@ -28,19 +28,19 @@ The **Iron Throne** is a [Location](https://bg3.wiki/wiki/Location) within the [
 
 ## Overview
 
-The Iron Throne is an underwater facility, secretly built on the orders of [Enver Gortash](../creatures/enver-gortash.md) deep under the surface of the [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks), in the deepest parts of the mouth of the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar). It is used by Gortash and by his fellow followers of the Cult of [Bane](https://bg3.wiki/wiki/Bane_(deity)) as a prison for most valued captives of Gortash's and (in lesser part) as a place for conducting egregious experiments on them.
+The Iron Throne is an underwater facility, secretly built on the orders of [Enver Gortash](../creatures/enver-gortash.md) deep under the surface of the [Grey Harbour](grey-harbour-docks.md), in the deepest parts of the mouth of the [River Chionthar](river-chionthar.md). It is used by Gortash and by his fellow followers of the Cult of [Bane](../creatures/bane-deity.md) as a prison for most valued captives of Gortash's and (in lesser part) as a place for conducting egregious experiments on them.
 
 ### History
 
 About a century prior to the game events, a bulging building named "The Iron Throne" stood near the Grey Harbour Docks and served as a headquarters for the Baldurian branch of the namesake organization specializing in armsdealing and mercenary services, lead by [Sarevok Anchev](../creatures/sarevok-anchev.md) and his foster father. After the Bhaalspawn crisis, the five-storied building of the Iron Throne was torn from its foundation, levitated across the docks and plunged to the bottom of the Chionthar by the efforts of seventeen city mages.[1]
 
-When Enver Gortash needed a totally secluded place for preparing his power-wielding projects, he rediscovered the ruins of the building and arranged the installation of the underwater prison around its upper floors. The construction used parts manufactured at the [Steel Watch Foundry](steel-watch-foundry.md) and delivered to the site via the [Submersible](https://bg3.wiki/wiki/Submersible), and the whole process was overseen by Gortash's follower [Waldemar Prinski](https://bg3.wiki/wiki/Waldemar_Prinski), who used the labour of [sahuagin](../creatures/sahuagin.md) with the help of Umberlee renegade [Antiope](https://bg3.wiki/wiki/Mentioned_characters).[2] In the time following, the hostages and supplies were delivered to the prison by the same submersible.
+When Enver Gortash needed a totally secluded place for preparing his power-wielding projects, he rediscovered the ruins of the building and arranged the installation of the underwater prison around its upper floors. The construction used parts manufactured at the [Steel Watch Foundry](steel-watch-foundry.md) and delivered to the site via the [Submersible](submersible.md), and the whole process was overseen by Gortash's follower [Waldemar Prinski](../creatures/waldemar-prinski.md), who used the labour of [sahuagin](../creatures/sahuagin.md) with the help of Umberlee renegade [Antiope](../characters/mentioned-characters.md).[2] In the time following, the hostages and supplies were delivered to the prison by the same submersible.
 
 ### Access
 
-The submersible is the only way to reach the Iron Throne and return alive. It is moored in the sub-aquatic docks of [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) in the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). To locate the possible starting point of the route, the party must progress either [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) or [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned) quests to a certain point.
+The submersible is the only way to reach the Iron Throne and return alive. It is moored in the sub-aquatic docks of [Flymm Cargo](flymm-cargo.md) in the [Grey Harbour Docks](grey-harbour-docks.md). To locate the possible starting point of the route, the party must progress either [Save the Gondians](../quests/save-the-gondians.md) or [Avenge the Drowned](../quests/avenge-the-drowned.md) quests to a certain point.
 
-The docks can also be discovered by exploring the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), using the *"Greasy, Smelly Way Up"* at X: -158 Y: 835.
+The docks can also be discovered by exploring the [Lower City Sewers](lower-city-sewers.md), using the *"Greasy, Smelly Way Up"* at X: -158 Y: 835.
 
 Once the party enters the submersible it immediately journeys to the Iron Throne; they cannot fast-travel or return to the [Campsite](campsite.md) to rest until events there are resolved. The Iron Throne is unreachable if the Steel Watch Foundry is destroyed before visiting it.
 
@@ -50,31 +50,31 @@ The submersible docks at the upper dome of the sub-aquatic facility, which appar
 
 The prison is made up of a central area with four tunnels leading off in each cardinal direction. Eastward and westward tunnels lead to the cell wings, southward is the half-flooded laboratory wing with several cells for the test subjects as well; the northern one was apparently reserved for personnel.
 
-The tunnels have [Sturdy](https://bg3.wiki/wiki/Sturdy) or [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) Double Glasshouse Doors at the each end, which can be closed by using a lever inside the tunnel next to the door. Once closed, they cannot be reopened, and various party members then comment on this. This must be taken into consideration when planning the escape from the Iron Throne.
+The tunnels have [Sturdy](../conditions/sturdy.md) or [Medium Toughness](../conditions/medium-toughness.md) Double Glasshouse Doors at the each end, which can be closed by using a lever inside the tunnel next to the door. Once closed, they cannot be reopened, and various party members then comment on this. This must be taken into consideration when planning the escape from the Iron Throne.
 
-All tunnels also have a pair of heat detectors, located between the doors. If these detectors are destroyed, or suffer any [Fire](../core-rules/damage-types/fire.md) or [Force](../core-rules/damage-types/force.md) damage (including the exploding [Oil Barrels](https://bg3.wiki/wiki/Oil_Barrel), which are scattered about the tunnels), they trigger and block the doors at both ends of the tunnel in question. Although they can be disarmed with a DC 7 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), it is instead recommended to use these detectors to prevent attempts by prison guards to catch up with the party (see Tactics subsection below).
+All tunnels also have a pair of heat detectors, located between the doors. If these detectors are destroyed, or suffer any [Fire](../core-rules/damage-types/fire.md) or [Force](../core-rules/damage-types/force.md) damage (including the exploding [Oil Barrels](../items/consumables/oil-barrel.md), which are scattered about the tunnels), they trigger and block the doors at both ends of the tunnel in question. Although they can be disarmed with a DC 7 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), it is instead recommended to use these detectors to prevent attempts by prison guards to catch up with the party (see Tactics subsection below).
 
-The prison is guarded by hostile [Sahuagin](../creatures/sahuagin.md) of various types which patrol the corridors. Initially there are few of them, but more spawn over time from the deep water in the southern hall. Points of spawning are shown as *"Bubbling Emergences"* in the Initiative Tracker, which at this stage cannot be damaged or interacted with. With their low damage output and overall weakness, the Sahuagin are unlikely to pose an actual threat to the party, but they can kill the prisoners – who they may prioritize over party members – or [ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) characters with their [nets](https://bg3.wiki/wiki/Net).
+The prison is guarded by hostile [Sahuagin](../creatures/sahuagin.md) of various types which patrol the corridors. Initially there are few of them, but more spawn over time from the deep water in the southern hall. Points of spawning are shown as *"Bubbling Emergences"* in the Initiative Tracker, which at this stage cannot be damaged or interacted with. With their low damage output and overall weakness, the Sahuagin are unlikely to pose an actual threat to the party, but they can kill the prisoners – who they may prioritize over party members – or [ensnare](../conditions/ensnared-net.md) characters with their [nets](../features/actions/net.md).
 
 The Sahuagin stop pursuing any prisoners or party members who ascend the ladder from the prison to the sluice chamber. They can, however, end their turn at the foot of the ladder, blocking the way up to the submersible.
 
 #### Cells
 
-There are nine cells throughout the prison, each locked by a [Sturdy](https://bg3.wiki/wiki/Sturdy) Glasshouse Door which can be opened and closed by pulling a nearby lever, or lockpicked with a DC 21-25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Using the levers requires having an action available, though opening the cells by hand does not actually consume one. Ranged attacks (with either weapon or spell) can be used to trigger the levers from a distance.
+There are nine cells throughout the prison, each locked by a [Sturdy](../conditions/sturdy.md) Glasshouse Door which can be opened and closed by pulling a nearby lever, or lockpicked with a DC 21-25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Using the levers requires having an action available, though opening the cells by hand does not actually consume one. Ranged attacks (with either weapon or spell) can be used to trigger the levers from a distance.
 
-Two prisoners in one of the cells in westward wing are already dead.[3] Their corpses are labelled as *"Civilian"*, and do not count for the purposes of completing the quest or obtaining corresponding inspiration (see below). Also, [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin) stands in the beginning of the southern corridor instead of locked in cell. The Sahuagin which guards the central area does not attack her for some reason.
+Two prisoners in one of the cells in westward wing are already dead.[3] Their corpses are labelled as *"Civilian"*, and do not count for the purposes of completing the quest or obtaining corresponding inspiration (see below). Also, [Obelia Toobin](../creatures/obelia-toobin.md) stands in the beginning of the southern corridor instead of locked in cell. The Sahuagin which guards the central area does not attack her for some reason.
 
 There are thirteen Gondian hostages in total who can be freed from the cells, and (possibly) two more prisoners as part of other quests which may be active due to the party's previous choices in-game. Their locations are marked by quest icons on the map, and on the mini-map in game.
 
 ## Involvement
 
-Visiting the Iron Throne is a part of [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) quest, which in turn is connected to other quests, such as [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch), [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone), and [Gather Your Allies](../quests/gather-your-allies-quest.md).
+Visiting the Iron Throne is a part of [Save the Gondians](../quests/save-the-gondians.md) quest, which in turn is connected to other quests, such as [Disable the Steel Watch](../quests/disable-the-steel-watch.md), [Get Gortash's Netherstone](../quests/get-gortashs-netherstone.md), and [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 On the way to the Iron Throne, Enver Gortash speaks to the party via a screen in the submersible console. The party can choose to dock at the prison or to return to the docks. If they choose to dock, Gortash triggers the explosion which eventually collapse the building, burying everybody left inside, and the bargain with Gortash (if striken beforehand) is ended. Alternatively, the party can immediately leave the Iron Throne again by interacting with the controls of the submersible. This results in the destruction of the entire building and the death of everyone inside.
 
 *After docking, the party stays in the submersible at first, not yet engaged in a fight. At this moment, it is recommended to conduct a full check-up: drink long-lasting elixirs, prepare spells, and change/equip gear if needed, to avoid spending precious actions afterwards.*
 
-Arriving at the Iron Throne triggers a countdown, its duration depends on the [difficulty](../core-rules/difficulty.md) level: 8 turns on *Explorer*, 6 turns on *Balanced*, and 5 turns on *Tactician* or *Honour*. When the countdown concludes, any characters who have not returned to the submersible die instantly, possibly failing their respective quests. Characters must climb up into the sluice chamber to be considered as saved. Party members and prisoners who die, either during the escape or due to the structural failures, are washed up on the small beach south of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place). Dead party members can be revived as usual after the survivors leave for the surface.
+Arriving at the Iron Throne triggers a countdown, its duration depends on the [difficulty](../core-rules/difficulty.md) level: 8 turns on *Explorer*, 6 turns on *Balanced*, and 5 turns on *Tactician* or *Honour*. When the countdown concludes, any characters who have not returned to the submersible die instantly, possibly failing their respective quests. Characters must climb up into the sluice chamber to be considered as saved. Party members and prisoners who die, either during the escape or due to the structural failures, are washed up on the small beach south of [Old Garlow's Place](old-garlows-place.md). Dead party members can be revived as usual after the survivors leave for the surface.
 
 The game can be put in turn-based mode before leaving the submersible, allowing the party to apply limited duration conditions, such as weapon coatings, before the turn counter starts.
 
@@ -82,19 +82,19 @@ The game can be put in turn-based mode before leaving the submersible, allowing 
 
 There are thirteen [Gondian](https://bg3.wiki/wiki/Gondian) hostages (including one human) located in various parts of the prison. The parentheses in the following list indicate the number of *Gondian* prisoners in each area; Ravengard and Omeluum are counted separately.
 
-- Central area (3): Two cells with a single hostage in each, and [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin) in the southern tunnel. A [Sahuagin](../creatures/sahuagin.md) guards the central area near one of these cells.
+- Central area (3): Two cells with a single hostage in each, and [Obelia Toobin](../creatures/obelia-toobin.md) in the southern tunnel. A [Sahuagin](../creatures/sahuagin.md) guards the central area near one of these cells.
 - Western wing (6): Two cells with three hostages in each of them. The wing is guarded by two Sahuagin, and has the doors leading to the corridors to the northern and southern wings, which are initially locked (require DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick each, or the [Knock](../spells/level-2/knock.md) spell).
-- Southern wing (2): One prisoner is locked in a cell. Another one, [Santoria](https://bg3.wiki/wiki/Santoria), is tied to a lab triage cot outside the cell. Initially there are no guards here, but two of them emerge on the second turn from underwater. The water surface in this wing does not have the [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) effect.
+- Southern wing (2): One prisoner is locked in a cell. Another one, [Santoria](../creatures/santoria.md), is tied to a lab triage cot outside the cell. Initially there are no guards here, but two of them emerge on the second turn from underwater. The water surface in this wing does not have the [Difficult Terrain: Deep Water](../conditions/difficult-terrain-deep-water.md) effect.
 - Eastern wing (2): Two prisoners are locked in a separate cell. Duke Ravengard may also be present here, depending earlier choices and events.
 - South-west: If Omeluum is present, he will be here. Accessible from the southern wing, or through a locked door from the western wing.
 
-Once freed, the hostages take no actions besides [Dash](../features/actions/dash.md) which, together with their [Glimpse of Freedom](https://bg3.wiki/wiki/Glimpse_of_Freedom) condition, allows them to move very quickly. They know the way to the ladder and need no guidance, though it is advisable to defend them as they possess no weapons and do not engage the Sahuagin, even if attacked.
+Once freed, the hostages take no actions besides [Dash](../features/actions/dash.md) which, together with their [Glimpse of Freedom](../conditions/glimpse-of-freedom.md) condition, allows them to move very quickly. They know the way to the ladder and need no guidance, though it is advisable to defend them as they possess no weapons and do not engage the Sahuagin, even if attacked.
 
 *As soon as a Gondian hostage reaches the ladder from the sluice chamber to the submersible, their portrait is removed from the Initiative Tracker. This can be somewhat misleading, as the animation resembles removing a portrait due to the character's death. Attached followers (if present) remain in the Tracker until the end of the mission.*
 
 ### Omeluum
 
-> See also: [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
+> See also: [Retrieve Omeluum](../quests/retrieve-omeluum.md)
 
 [Omeluum](../creatures/omeluum.md) is imprisoned in the Iron Throne only if [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md) quest in [Act One](../quests/acts/act-one.md) *was not* completed by giving the egg to [Lady Esther](../creatures/esther.md), and if it was not previously killed. Otherwise, its presence progresses their corresponding quest (if active).
 
@@ -110,21 +110,21 @@ Automated dialogue with Omeluum, if any occurs, launches the countdown after it 
 
 ### Duke Ravengard
 
-> See also: [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+> See also: [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
 
 [Grand Duke Ulder Ravengard](../creatures/ulder-ravengard.md) *can only be saved if the party attended Gortash's coronation in [Wyrm's Rock Fortress](wyrms-rock-fortress.md).*
 
-If [Wyll](../creatures/wyll.md) has been recruited, it is highly recommended to advance his [personal quest](https://bg3.wiki/wiki/The_Blade_of_Frontiers) to the point of [Mizora](../creatures/mizora.md) offering him a new pact at the [Campsite](campsite.md), otherwise the Duke would be [Dead](../conditions/dead.md). However, to save his father, Wyll does *not* have to accept this.
+If [Wyll](../creatures/wyll.md) has been recruited, it is highly recommended to advance his [personal quest](../quests/the-blade-of-frontiers.md) to the point of [Mizora](../creatures/mizora.md) offering him a new pact at the [Campsite](campsite.md), otherwise the Duke would be [Dead](../conditions/dead.md). However, to save his father, Wyll does *not* have to accept this.
 
 Depending on the duke's condition, Mizora offers Wyll to either reveal his location or to resurrect him in exchange for Wyll's soul, forever bound to her and Zariel, with the alternative remaining the same – to break the pact immediately.
 
-Duke Ravengard is kept in a separate cell in the eastern wing. If still alive, he has low HP, depending on the difficulty level (35 HP on *Explorer*, 29 HP on *Balanced*, 21 HP on *Tactician* and *Honour* modes[*verify*]). He has the [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) status if Wyll was recruited (regardless of whether the latter is in the active party). Upon opening the door to his cell, the Duke becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). By default, he is attached to the party leader, and not to the character who actually frees him. The same is true for Omeluum, if he is present and freed.
+Duke Ravengard is kept in a separate cell in the eastern wing. If still alive, he has low HP, depending on the difficulty level (35 HP on *Explorer*, 29 HP on *Balanced*, 21 HP on *Tactician* and *Honour* modes[*verify*]). He has the [Fiendish Obeisance](../conditions/fiendish-obeisance.md) status if Wyll was recruited (regardless of whether the latter is in the active party). Upon opening the door to his cell, the Duke becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). By default, he is attached to the party leader, and not to the character who actually frees him. The same is true for Omeluum, if he is present and freed.
 
-If Wyll broke his pact with Mizora, she appears here and attempts to kill the Duke: once he leaves the cell, she gives him the [Fiendish Obeisance: Kneel](https://bg3.wiki/wiki/Fiendish_Obeisance:_Kneel) status for one turn, preventing him from moving (including movement by force) and imposing [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md). She then summons six [Combustion Belly Spiderlings](https://bg3.wiki/wiki/Combustion_Belly_Spiderling) next to the Duke and teleports away. The Spiderlings use their self-destructive [Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst) ability on their turn or when killed, and hunt the Duke as primary target.
+If Wyll broke his pact with Mizora, she appears here and attempts to kill the Duke: once he leaves the cell, she gives him the [Fiendish Obeisance: Kneel](../conditions/fiendish-obeisance-kneel.md) status for one turn, preventing him from moving (including movement by force) and imposing [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md). She then summons six [Combustion Belly Spiderlings](../creatures/combustion-belly-spiderling.md) next to the Duke and teleports away. The Spiderlings use their self-destructive [Spiderling Burst](../features/actions/spiderling-burst.md) ability on their turn or when killed, and hunt the Duke as primary target.
 
 The party can help the Duke to survive or avoid the spiders by a variety of means:
 
-- Mizora cannot force the Duke to kneel if [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) is removed prior to her appearance with [Greater Restoration](../spells/level-5/greater-restoration.md), [Calm Emotions](../spells/level-2/calm-emotions.md) or similar means.
+- Mizora cannot force the Duke to kneel if [Fiendish Obeisance](../conditions/fiendish-obeisance.md) is removed prior to her appearance with [Greater Restoration](../spells/level-5/greater-restoration.md), [Calm Emotions](../spells/level-2/calm-emotions.md) or similar means.
 - Healing the Duke by a few dozen hit points will allow him to withstand the Spiderling Bursts.
 - Granting protective effects such as [Fire](../core-rules/damage-types/fire.md) resistance or [Shield of Thralls](../features/illithid-powers/shield-of-thralls.md) ([Sanctuary](../spells/level-1/sanctuary.md) does not protect against Spiderling Burst as the latter is an AoE attack, but it may be useful if there are still Sahuagin in the area)
 - Granting [Invisible](../conditions/invisible.md) so that the spiderlings do not chase him
@@ -134,7 +134,7 @@ Mizora does not appear if, for any reason, Wyll does not sign a new pact with he
 
 ### Northern wing
 
-The northern wing was apparently used by the prison staff. In the room behind the northern tunnel at X: -16 Y: 96 lies the corpse of [Waldemar Prinski](https://bg3.wiki/wiki/Waldemar_Prinski). The westward tunnel instead of cells has a room which apparently served a dwelling for Prinski, and a smaller storage room. Two opulent chests in these rooms (at X: -33 Y: 106 and X: -49 Y: 100) contain [High Security Vault nº6 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA6_Key) and three random elixirs, as well as gold and random [Valuables](../items/other/valuables.md).
+The northern wing was apparently used by the prison staff. In the room behind the northern tunnel at X: -16 Y: 96 lies the corpse of [Waldemar Prinski](../creatures/waldemar-prinski.md). The westward tunnel instead of cells has a room which apparently served a dwelling for Prinski, and a smaller storage room. Two opulent chests in these rooms (at X: -33 Y: 106 and X: -49 Y: 100) contain [High Security Vault nº6 Key](../items/other/high-security-vault-no6-key.md) and three random elixirs, as well as gold and random [Valuables](../items/other/valuables.md).
 
 The northeastern appendix of this wing does not contain any significant or useful items.
 
@@ -148,25 +148,25 @@ Due to the limited number of turns and a rather vast area to be explored, the pa
 
 ### Increasing mobility
 
-- Class actions such as [Cunning Action: Dash](../features/actions/cunning-action-dash.md), [Soul Branding](https://bg3.wiki/wiki/Soul_Branding), and [Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md) help to partially restore movement speed
+- Class actions such as [Cunning Action: Dash](../features/actions/cunning-action-dash.md), [Soul Branding](../features/actions/soul-branding.md), and [Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md) help to partially restore movement speed
   - For [Partial-Illithid](https://bg3.wiki/wiki/Partial-Illithid) characters, their [Fly](../features/illithid-powers/fly-illithid-power.md) ability is quite helpful, as it consumes movement speed at half cost; [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid) characters can use their [Levitate](../features/actions/levitate-illithid-power.md) ability
 - Abilities like [Rush Attack](../features/actions/rush-attack.md), [Force Tunnel](../features/illithid-powers/force-tunnel.md) or [Zephyr Flash](../features/actions/zephyr-flash.md) can be used if the movement speed has run out, but the party member still has an unused action
-- Items such as [Crusher's Ring](../equipment/rings/crushers-ring.md), [Arrows of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition), [Boots of Speed](../equipment/footwear/boots-of-speed.md) or [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md)
+- Items such as [Crusher's Ring](../equipment/rings/crushers-ring.md), [Arrows of Transposition](../items/consumables/arrow-of-transposition.md), [Boots of Speed](../equipment/footwear/boots-of-speed.md) or [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md)
 - Spells such as [Longstrider](../spells/level-1/longstrider.md), [Misty Step](../spells/level-2/misty-step.md), and [Dimension Door](../spells/level-4/dimension-door.md) can help; it is also recommended to have some amount of scrolls with the last two spells in the inventory, as well as use items, spells and abilities which enhance [jumping distance](../features/actions/jump.md)
 - Any items and abilities which protect party members from being [Restrained](../conditions/restrained.md) and nullify the effects of [Difficult Terrain](../conditions/difficult-terrain.md), if any appears due to the party's actions
-- [Conjured Elementals](../spells/level-5/conjure-elemental.md) have high mobility due to their [Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) ability
-  - Summons acquired via [Planar Ally](../spells/level-6/planar-ally.md) or [Sights of the Seelie: Summon Deva](../spells/level-6/sights-of-the-seelie-summon-deva.md) have useful abilities like [Fly](../disambiguation/fly.md) or [Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds) (Djinni)
+- [Conjured Elementals](../spells/level-5/conjure-elemental.md) have high mobility due to their [Elemental Warp](../features/actions/elemental-warp.md) ability
+  - Summons acquired via [Planar Ally](../spells/level-6/planar-ally.md) or [Sights of the Seelie: Summon Deva](../spells/level-6/sights-of-the-seelie-summon-deva.md) have useful abilities like [Fly](../disambiguation/fly.md) or [Shifting Winds](../features/actions/shifting-winds.md) (Djinni)
 - [Omeluum](../creatures/omeluum.md) can [teleport](../spells/level-5/teleport-to-submersible.md) itself and one ally back to the submersible once per round
 
 ### Increasing the number of actions
 
-- Using [Haste](../spells/level-3/haste.md), [Potions of Speed](../items/consumables/potion-of-speed.md), and [Terazul](https://bg3.wiki/wiki/Terazul) grant additional actions; the effect from Terazul can stack with the other two, and using it does *not* require an action or bonus action to apply
+- Using [Haste](../spells/level-3/haste.md), [Potions of Speed](../items/consumables/potion-of-speed.md), and [Terazul](../items/consumables/terazul.md) grant additional actions; the effect from Terazul can stack with the other two, and using it does *not* require an action or bonus action to apply
   - However, the [Lethargic](../conditions/lethargic.md) condition imposed on ending of any of these effects can prove problematic or – ultimately – fatal; if Haste is used, care should be taken to prevent the caster from losing concentration
   - [Haste Spore Grenades](../items/consumables/haste-spore-grenade.md) are *not recommended* due to buggy interactions with prisoners (taking an extra turn to apply)
 - [Elixirs of Bloodlust](../items/consumables/elixir-of-bloodlust.md) grants an additional action once per turn when an enemy is killed
 - [Action Surge](../features/actions/action-surge.md) can only be used once per character while in the Iron Throne, but is useful nonetheless
 - Attached followers can free up the actions of party members by opening or closing doors, protecting hostages, attacking guards or simply interposing themselves between threats and prisoners; many summons cannot interact with objects, but can still activate doors by attacking their levers
-  - [Scratch's](../creatures/scratch.md) ability to use the [Help](../features/actions/help.md) action is particularly useful when aiding [Ulder Ravengard](../creatures/ulder-ravengard.md), [Santoria](https://bg3.wiki/wiki/Santoria), and anyone who has been ensnared by a [Net](https://bg3.wiki/wiki/Net)
+  - [Scratch's](../creatures/scratch.md) ability to use the [Help](../features/actions/help.md) action is particularly useful when aiding [Ulder Ravengard](../creatures/ulder-ravengard.md), [Santoria](../creatures/santoria.md), and anyone who has been ensnared by a [Net](../features/actions/net.md)
 
 ### Operating cell levers and tunnel doors
 
@@ -189,22 +189,22 @@ Depending on the rescue mission outcome and on the party's previous choices, one
 
 ## Related locations
 
-- [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo)
+- [Flymm Cargo](flymm-cargo.md)
 - [Steel Watch Foundry](steel-watch-foundry.md)
-- [Submersible](https://bg3.wiki/wiki/Submersible)
+- [Submersible](submersible.md)
 
 ## Related quests
 
-- [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Avenge the Drowned](../quests/avenge-the-drowned.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
-- [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone)
-  - [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash's_Bargain)
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-  - [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)[5]
-- [The Blade of Frontiers (Origin)](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(Origin))
+- [Get Gortash's Netherstone](../quests/get-gortashs-netherstone.md)
+  - [Consider Gortash's Bargain](../quests/consider-gortashs-bargain.md)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Retrieve Omeluum](../quests/retrieve-omeluum.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+  - [The Grand Duke](../quests/the-grand-duke.md)[5]
+- [The Blade of Frontiers (Origin)](../quests/the-blade-of-frontiers-origin.md)
 
 ## Characters
 
@@ -213,68 +213,68 @@ Depending on the rescue mission outcome and on the party's previous choices, one
 - [Enver Gortash](../creatures/enver-gortash.md)[6]
 - [Mizora](../creatures/mizora.md) – conditional, flees before combat
 - [Omeluum](../creatures/omeluum.md) – conditional
-- [Redhammer the Deviser](https://bg3.wiki/wiki/Redhammer) – conditional, stays in the submersible
+- [Redhammer the Deviser](../creatures/redhammer.md) – conditional, stays in the submersible
 - [Ulder Ravengard](../creatures/ulder-ravengard.md) – conditional
-- [Waldemar Prinski](https://bg3.wiki/wiki/Waldemar_Prinski) – deceased
+- [Waldemar Prinski](../creatures/waldemar-prinski.md) – deceased
 
 ### Prisoners
 
-- [Caralee Grollo](https://bg3.wiki/wiki/Caralee_Grollo)
-- [Ceres Olsin](https://bg3.wiki/wiki/Ceres_Olsin)
-- [Civilian](https://bg3.wiki/wiki/Civilian_(Gnome,_Iron_Throne)) – deceased
-- [Civilian](https://bg3.wiki/wiki/Civilian_(Human,_Iron_Throne)) – deceased
-- [Deedle Ofran](https://bg3.wiki/wiki/Deedle_Ofran)
-- [Featherweight Falson](https://bg3.wiki/wiki/Featherweight_Falson)
-- [Flansy Thornwhist](https://bg3.wiki/wiki/Flansy_Thornwhist)
-- [Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs)
-- [Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)
-- [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin)
-- [Ogro Nettles](https://bg3.wiki/wiki/Ogro_Nettles)
-- [Phoenix Lubbins](https://bg3.wiki/wiki/Phoenix_Lubbins)
-- [Santoria](https://bg3.wiki/wiki/Santoria)
-- [Thindo Vintervur](https://bg3.wiki/wiki/Thindo_Vintervur)
-- [Zumbo Pumbo](https://bg3.wiki/wiki/Zumbo_Pumbo)
+- [Caralee Grollo](../creatures/caralee-grollo.md)
+- [Ceres Olsin](../creatures/ceres-olsin.md)
+- [Civilian](../creatures/civilian-gnome-iron-throne.md) – deceased
+- [Civilian](../creatures/civilian-human-iron-throne.md) – deceased
+- [Deedle Ofran](../creatures/deedle-ofran.md)
+- [Featherweight Falson](../creatures/featherweight-falson.md)
+- [Flansy Thornwhist](../creatures/flansy-thornwhist.md)
+- [Hastar Biggs](../creatures/hastar-biggs.md)
+- [Marlono Rhandle](../creatures/marlono-rhandle.md)
+- [Obelia Toobin](../creatures/obelia-toobin.md)
+- [Ogro Nettles](../creatures/ogro-nettles.md)
+- [Phoenix Lubbins](../creatures/phoenix-lubbins.md)
+- [Santoria](../creatures/santoria.md)
+- [Thindo Vintervur](../creatures/thindo-vintervur.md)
+- [Zumbo Pumbo](../creatures/zumbo-pumbo.md)
 
 ### Creatures
 
-- [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling) – 6x
-- [Sahuagin Champion](https://bg3.wiki/wiki/Sahuagin_Champion) – 4x initially + 4x afterwards
-- [Sahuagin Hunter](https://bg3.wiki/wiki/Sahuagin_Hunter) – 4x initially + 4x afterwards
+- [Combustion Belly Spiderling](../creatures/combustion-belly-spiderling.md) – 6x
+- [Sahuagin Champion](../creatures/sahuagin-champion.md) – 4x initially + 4x afterwards
+- [Sahuagin Hunter](../creatures/sahuagin-hunter.md) – 4x initially + 4x afterwards
 - [Sahuagin](../creatures/sahuagin.md) – 1x initially + 3x afterwards
 
 ## Loot
 
 Notable items obtained in this location, whether looted, purchased, or obtained as a quest reward:
 
-- [High Security Vault nº6 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA6_Key)
+- [High Security Vault nº6 Key](../items/other/high-security-vault-no6-key.md)
 - [Infernal Iron](../items/other/infernal-iron.md)
 - [Mace +1](../equipment/weapons/mace-plus-1.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 
 ## Related literature
 
-- [Aquatic Labour](https://bg3.wiki/wiki/Aquatic_Labour)
-- [A Negotiation](https://bg3.wiki/wiki/A_Negotiation)
-- [Downfall of the Iron Throne](https://bg3.wiki/wiki/Downfall_of_the_Iron_Throne)
-- [Guard Rotation](https://bg3.wiki/wiki/Guard_Rotation)
-- [Hostage Census](https://bg3.wiki/wiki/Hostage_Census)
-- [Iron Throne - Windup and Shutdown](https://bg3.wiki/wiki/Iron_Throne_-_Windup_and_Shutdown)
-- [Manipulations and Motivations: Amputation](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Amputation)
-- [Manipulations and Motivations: Illusion](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Illusion)
-- [Manipulations and Motivations: Sacrifice](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Sacrifice)
-- [Missive to Prinski](https://bg3.wiki/wiki/Missive_to_Prinski)
-- [Parchment](https://bg3.wiki/wiki/Parchment_(Steel_Watch_Foundry))
-- [Redhammer's Journal](https://bg3.wiki/wiki/Redhammer's_Journal)
-- [Shipment Ledger](https://bg3.wiki/wiki/Shipment_Ledger)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
-- [Underwater Facility Plans](https://bg3.wiki/wiki/Underwater_Facility_Plans)
-- [U. R.: For the Absolute's Glory](https://bg3.wiki/wiki/U._R._:_For_the_Absolute's_Glory)
-- [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified)
+- [Aquatic Labour](../items/books/aquatic-labour.md)
+- [A Negotiation](../items/books/a-negotiation.md)
+- [Downfall of the Iron Throne](../items/books/downfall-of-the-iron-throne.md)
+- [Guard Rotation](../items/books/guard-rotation.md)
+- [Hostage Census](../items/books/hostage-census.md)
+- [Iron Throne - Windup and Shutdown](../items/books/iron-throne-windup-and-shutdown.md)
+- [Manipulations and Motivations: Amputation](../items/books/manipulations-and-motivations-amputation.md)
+- [Manipulations and Motivations: Illusion](../items/books/manipulations-and-motivations-illusion.md)
+- [Manipulations and Motivations: Sacrifice](../items/books/manipulations-and-motivations-sacrifice.md)
+- [Missive to Prinski](../items/books/missive-to-prinski.md)
+- [Parchment](../items/books/parchment-steel-watch-foundry.md)
+- [Redhammer's Journal](../items/books/redhammers-journal.md)
+- [Shipment Ledger](../items/books/shipment-ledger.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)
+- [Underwater Facility Plans](../items/books/underwater-facility-plans.md)
+- [U. R.: For the Absolute's Glory](../items/books/u-r-for-the-absolutes-glory.md)
+- [Vessel Identified](../items/books/vessel-identified.md)
 
 ## Notes and references
 
-1. ↑ As stated in [Downfall of the Iron Throne](https://bg3.wiki/wiki/Downfall_of_the_Iron_Throne).
-2. ↑ As stated in [Aquatic Labour](https://bg3.wiki/wiki/Aquatic_Labour).
+1. ↑ As stated in [Downfall of the Iron Throne](../items/books/downfall-of-the-iron-throne.md).
+2. ↑ As stated in [Aquatic Labour](../items/books/aquatic-labour.md).
 3. ↑ The two corpses are those of a rock gnome and a human. Presumably, it is they who can be seen through the Scrying screen in the Security Office of the [Steel Watch Foundry](steel-watch-foundry.md).
 4. ↑ The backpack may contain items the party sold to Omeluum in [Act One](../quests/acts/act-one.md). Looting it does not cause any reproach from the illithid, and the items can be sold again to any merchant.
 5. ↑ This is also the subquest for [Wyll's](../creatures/wyll.md) quest as an Origin.

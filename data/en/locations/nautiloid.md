@@ -13,7 +13,7 @@ wiki_categories:
 
 # Nautiloid
 
-The **Nautiloid** is a [region](https://bg3.wiki/wiki/Region) in the [Prologue](../quests/escape-the-nautiloid.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the first area in the game.
+The **Nautiloid** is a [region](region.md) in the [Prologue](../quests/escape-the-nautiloid.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the first area in the game.
 
 > “ Hells - I need to get to the helm before this ship falls apart. „
 
@@ -21,7 +21,7 @@ The **Nautiloid** is a [region](https://bg3.wiki/wiki/Region) in the [Prologue](
 
 ## Overview
 
-The player character starts on the Nautiloid immediately after character creation and must escape from it before the ship crashes in [Avernus](https://bg3.wiki/wiki/Avernus). Unlike most areas in-game, the Nautiloid has a linear layout where the party can only progress in one direction.
+The player character starts on the Nautiloid immediately after character creation and must escape from it before the ship crashes in [Avernus](avernus.md). Unlike most areas in-game, the Nautiloid has a linear layout where the party can only progress in one direction.
 
 *A full description on how to escape can be found at the related quest [Escape the Nautiloid](../quests/escape-the-nautiloid.md).*
 
@@ -33,7 +33,7 @@ The nursery is the initial area where the player characters awakens. The room co
 
 ### Surgery room
 
-In the adjacent room, [Myrnath](https://bg3.wiki/wiki/Myrnath) is on an elevated platform. His surgery was interrupted before the player character escaped their pod. The [Intellect Devourer](../creatures/intellect-devourer.md) [Us](../creatures/us.md) can be recruited as a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) by removing it from Myrnath's exposed skull. Interacting with one of the three [Rune Slates](https://bg3.wiki/wiki/Rune_Slate) laying on the table at X: 3 Y: -414 unlocks a unique option for a future dialogue with [Omeluum](../creatures/omeluum.md). Leaving the surgery room triggers a cutscene with [Lae'zel](../creatures/laezel.md), who joins the party to escape the Nautiloid. If Lae'zel is chosen as [origin](../character-creation/origins.md), [Losiir](https://bg3.wiki/wiki/Losiir) joins the party instead.[1]
+In the adjacent room, [Myrnath](../creatures/myrnath.md) is on an elevated platform. His surgery was interrupted before the player character escaped their pod. The [Intellect Devourer](../creatures/intellect-devourer.md) [Us](../creatures/us.md) can be recruited as a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) by removing it from Myrnath's exposed skull. Interacting with one of the three [Rune Slates](../items/other/rune-slate.md) laying on the table at X: 3 Y: -414 unlocks a unique option for a future dialogue with [Omeluum](../creatures/omeluum.md). Leaving the surgery room triggers a cutscene with [Lae'zel](../creatures/laezel.md), who joins the party to escape the Nautiloid. If Lae'zel is chosen as [origin](../character-creation/origins.md), [Losiir](../creatures/losiir.md) joins the party instead.[1]
 
 ### Imp battle room
 
@@ -43,17 +43,17 @@ After the cutscene with either Lae'zel or Losiir, the party automatically moves 
 
 The ceremorphosis chambers consist of two adjoining rooms on the northern side of the Nautiloid. In the first room, at the centre are two unconscious victims of the mind flayers. The control panel adjacent to them has three sigils and buttons. The left panel is 'Unleash', the middle is 'Aggression', and the right is 'Annihilate'. 'Unleash' causes psionic energy to radiate from the cultists while 'Aggression' causes them to become hostile, initiating combat. 'Annihilate' kills both instantly.
 
-In a mind flayer pod nearby [Shadowheart](../creatures/shadowheart.md) is trapped, rescuing her completes [Rescue the Illithids' Captive](https://bg3.wiki/wiki/Rescue_the_Illithids'_Captive). The pod can be opened in a few ways:
+In a mind flayer pod nearby [Shadowheart](../creatures/shadowheart.md) is trapped, rescuing her completes [Rescue the Illithids' Captive](../quests/rescue-the-illithids-captive.md). The pod can be opened in a few ways:
 
 - [Warlocks](../classes/warlock.md), [wizards](../classes/wizard.md), and [sorcerers](../classes/sorcerer.md) can free her by passing DC 7 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md)
 - [Barbarians](../classes/barbarian.md) can free her through passing a DC 10 [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md)
-- With a [slate](https://bg3.wiki/wiki/Eldritch_Rune) on a corpse in the second room
+- With a [slate](../items/other/eldritch-rune.md) on a corpse in the second room
 
 In the second ceremorphosis chamber, adjacent to Shadowheart's room, an unresponsive woman is trapped in a mind flayer pod. The console behind her contains a button with the label 'Perfect'. Pressing the button causes her to undergo [ceremorphosis](../features/actions/ceremorphosis.md).
 
 ### Helm
 
-The ship's helm is past the ceremorphosis chambers. In the chamber before the entrance is another [Restoration](../world/restoration.md) pod. Inside the next room a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(prologue)) battles [Commander Zhalk](../creatures/zhalk.md). Upon entering this area, combat immediately commences, and the party have a maximum of 15 turns to reach the transponder before the ship crashes. After several turns, two [cambions](https://bg3.wiki/wiki/Cambion_(creature)) spawn at the entrance of the helm. If Zhalk is defeated along with his [imps](../races/imp.md) and [hellsboars](../creatures/lesser-hellsboar.md), the Mind Flayer attacks the party. Interacting with the transponder ends the prologue regardless of the remaining foes and party members' status.[2]
+The ship's helm is past the ceremorphosis chambers. In the chamber before the entrance is another [Restoration](../world/restoration.md) pod. Inside the next room a [Mind Flayer](../creatures/mind-flayer-prologue.md) battles [Commander Zhalk](../creatures/zhalk.md). Upon entering this area, combat immediately commences, and the party have a maximum of 15 turns to reach the transponder before the ship crashes. After several turns, two [cambions](../creatures/cambion-creature.md) spawn at the entrance of the helm. If Zhalk is defeated along with his [imps](../races/imp.md) and [hellsboars](../creatures/lesser-hellsboar.md), the Mind Flayer attacks the party. Interacting with the transponder ends the prologue regardless of the remaining foes and party members' status.[2]
 
 ## Related locations
 
@@ -62,36 +62,36 @@ The ship's helm is past the ceremorphosis chambers. In the chamber before the en
 ## Related quests
 
 - [Escape the Nautiloid](../quests/escape-the-nautiloid.md)
-- [Rescue the Illithids' Captive](https://bg3.wiki/wiki/Rescue_the_Illithids'_Captive)
+- [Rescue the Illithids' Captive](../quests/rescue-the-illithids-captive.md)
 
 ## Characters
 
 - [Lae'zel](../creatures/laezel.md)
-- [Losiir](https://bg3.wiki/wiki/Losiir)
-- [Mind Flayer (prologue)](https://bg3.wiki/wiki/Mind_Flayer_(prologue))
-- [Myrnath](https://bg3.wiki/wiki/Myrnath)
-- [Sacrificed Cultist (high Elf)](https://bg3.wiki/wiki/Sacrificed_Cultist_(high_elf))
-- [Sacrificed Cultist (human)](https://bg3.wiki/wiki/Sacrificed_Cultist_(human))
+- [Losiir](../creatures/losiir.md)
+- [Mind Flayer (prologue)](../creatures/mind-flayer-prologue.md)
+- [Myrnath](../creatures/myrnath.md)
+- [Sacrificed Cultist (high Elf)](../creatures/sacrificed-cultist-high-elf.md)
+- [Sacrificed Cultist (human)](../creatures/sacrificed-cultist-human.md)
 - [Shadowheart](../creatures/shadowheart.md)
 - [Us](../creatures/us.md)
 - [Zhalk](../creatures/zhalk.md)
 
 ## Creatures
 
-- [Cambion](https://bg3.wiki/wiki/Cambion_(creature))
+- [Cambion](../creatures/cambion-creature.md)
 - [Intellect Devourer](../creatures/intellect-devourer.md)
 - [Lesser Hellsboar](../creatures/lesser-hellsboar.md)
 - [Lesser Imp](../creatures/lesser-imp.md)
-- [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature))
+- [Mind Flayer (creature)](../creatures/mind-flayer-creature.md)
 
 ## Loot
 
-- [Dark Mind](https://bg3.wiki/wiki/Dark_Mind)
-- [Eldritch Rune](https://bg3.wiki/wiki/Eldritch_Rune)
+- [Dark Mind](../items/other/dark-mind.md)
+- [Eldritch Rune](../items/other/eldritch-rune.md)
 - [Everburn Blade](../equipment/weapons/everburn-blade.md)[3]
-- [Gold Key (Elaborate Reliquary)](https://bg3.wiki/wiki/Gold_Key_(Elaborate_Reliquary))
-- [Rune Slate](https://bg3.wiki/wiki/Rune_Slate)
-- [Slave Mind](https://bg3.wiki/wiki/Slave_Mind)
+- [Gold Key (Elaborate Reliquary)](../items/other/gold-key-elaborate-reliquary.md)
+- [Rune Slate](../items/other/rune-slate.md)
+- [Slave Mind](../items/other/slave-mind.md)
 
 ## Achievements
 

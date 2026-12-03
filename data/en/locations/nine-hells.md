@@ -19,22 +19,22 @@ The Nine Hells are locked into a never-ending [Blood War](https://forgottenrealm
 
 ## Layers of Hell
 
-1. [Avernus](https://bg3.wiki/wiki/Avernus), ruled by Archduchess [Zariel](../creatures/zariel.md)
+1. [Avernus](avernus.md), ruled by Archduchess [Zariel](../creatures/zariel.md)
 2. [Dis](https://forgottenrealms.fandom.com/wiki/Dis), ruled by Archduke [Dispater](https://forgottenrealms.fandom.com/wiki/Dispater)
 3. [Minauros](https://forgottenrealms.fandom.com/wiki/Minauros), ruled by Archduke [Mammon](https://forgottenrealms.fandom.com/wiki/Mammon)[1]
 4. [Phlegethos](https://forgottenrealms.fandom.com/wiki/Phlegethos), ruled by Archduchess [Fierna](https://forgottenrealms.fandom.com/wiki/Fierna) and her father, Archduke [Belial](https://forgottenrealms.fandom.com/wiki/Belial)
 5. [Stygia](https://forgottenrealms.fandom.com/wiki/Stygia), ruled by Archduke [Levistus](https://forgottenrealms.fandom.com/wiki/Levistus)
 6. [Malbolge](https://forgottenrealms.fandom.com/wiki/Malbolge), ruled by Archduchess [Glasya](https://forgottenrealms.fandom.com/wiki/Glasya)
 7. [Maladomini](https://forgottenrealms.fandom.com/wiki/Maladomini), ruled by Archduke [Baalzebul](https://forgottenrealms.fandom.com/wiki/Baalzebul)
-8. [Cania](https://forgottenrealms.fandom.com/wiki/Cania), ruled by Archduke [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles)
+8. [Cania](https://forgottenrealms.fandom.com/wiki/Cania), ruled by Archduke [Mephistopheles](../creatures/mephistopheles.md)
 9. [Nessus](https://forgottenrealms.fandom.com/wiki/Nessus), ruled by Lord [Asmodeus](https://forgottenrealms.fandom.com/wiki/Asmodeus)[2]
 
 ## Related literature
 
-- [As Per My Last Letter](https://bg3.wiki/wiki/As_Per_My_Last_Letter)
-- [Infernal Contracts And Bargains](https://bg3.wiki/wiki/Infernal_Contracts_And_Bargains)
-- [The Blood War](https://bg3.wiki/wiki/The_Blood_War)
-- [The Hells Unleashed](https://bg3.wiki/wiki/The_Hells_Unleashed)
+- [As Per My Last Letter](../items/books/as-per-my-last-letter.md)
+- [Infernal Contracts And Bargains](../items/books/infernal-contracts-and-bargains.md)
+- [The Blood War](../items/books/the-blood-war.md)
+- [The Hells Unleashed](../items/books/the-hells-unleashed.md)
 
 ## Notes and references
 

@@ -14,25 +14,25 @@ wiki_categories:
 
 # Golbraith's Cellar
 
-| [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) |
+| [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) |  |  |
+|  |  | [Bloomridge Park](bloomridge-park.md) |  |  |
 |  |  | ↑ |  |  |
-| [The Glitter Gala](https://bg3.wiki/wiki/The_Glitter_Gala) | ← | **Golbraith's Cellar** | → | [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) |
+| [The Glitter Gala](the-glitter-gala.md) | ← | **Golbraith's Cellar** | → | [Bloomridge Park](bloomridge-park.md) |
 |  |  | ↓ |  |  |
-|  |  | [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) |  |  |
+|  |  | [The Blushing Mermaid](the-blushing-mermaid.md) |  |  |
 
-**Golbraith's Cellar** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Golbraith's Cellar** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “...before or after you thundered into my home like a wounded umber hulk? Make no mistake - you're here because I allow it. „
 
-— [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), after party advised him to worry about himself
+— [Golbraith Stredivas](../creatures/golbraith-stredivas.md), after party advised him to worry about himself
 
 ## Overview
 
-**Golbraith's Cellar**[1] is a small private house located directly across from the main gate to [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) and north of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid). Though it seemingly consists of two adjacent dwellings, the door to the second one (with a separate mailbox) is blocked. The only entrance is at X: -154 Y: -55. The building is two-storied and has a spacious basement.
+**Golbraith's Cellar**[1] is a small private house located directly across from the main gate to [Bloomridge Park](bloomridge-park.md) and north of [The Blushing Mermaid](the-blushing-mermaid.md). Though it seemingly consists of two adjacent dwellings, the door to the second one (with a separate mailbox) is blocked. The only entrance is at X: -154 Y: -55. The building is two-storied and has a spacious basement.
 
-On a triangular ground outside Golbraith's Cellar three children, [Cinnamon](https://bg3.wiki/wiki/Cinnamon), [Punkins](https://bg3.wiki/wiki/Punkins) and [Slow-Butt](https://bg3.wiki/wiki/Slow-Butt) are playing a game, imitating citizens being detained and scanned by a Steel Watcher. The party can talk to them and participate in the game.
+On a triangular ground outside Golbraith's Cellar three children, [Cinnamon](../creatures/cinnamon.md), [Punkins](../creatures/punkins.md) and [Slow-Butt](../creatures/slow-butt.md) are playing a game, imitating citizens being detained and scanned by a Steel Watcher. The party can talk to them and participate in the game.
 
 ## Layout
 
@@ -42,47 +42,47 @@ The ground floor features a hatch leading to the basement (see below) and the la
 
 ### First floor
 
-The first floor room can also be accessed by using the ladder or via jumping onto the balcony. The upper bookshelf at X: -154 Y: -62 contains a [key](https://bg3.wiki/wiki/Golbraith%27s_Chest_Key). The nearby locked rustic chest, however, must be lockpicked (DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) to be opened. It contains a book of letters between Golbraith and his son, some gold and a set of [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools).
+The first floor room can also be accessed by using the ladder or via jumping onto the balcony. The upper bookshelf at X: -154 Y: -62 contains a [key](../items/other/golbraiths-chest-key.md). The nearby locked rustic chest, however, must be lockpicked (DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) to be opened. It contains a book of letters between Golbraith and his son, some gold and a set of [Thieves' Tools](../items/consumables/thieves-tools.md).
 
-The house owner [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas) is on the first floor. He is a retired monster hunter and an expert in countering [mind flayers](https://bg3.wiki/wiki/Mind_flayer). He taught his son everything he knew about his metier, but is now concerned about him. Easing his mind about the mind flayers in the city and about his son's mettle as well grants approval from most companions (the formulation depends on the interacting character's [Class](https://bg3.wiki/wiki/Class) and [Race](https://bg3.wiki/wiki/Race)). If the party choose a friendly course when speaking with Golbraith, he awards them with [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield). Otherwise, the shield can be pickpocketed from him, along with the [Golbraith's Hatch Key](https://bg3.wiki/wiki/Golbraith%27s_Hatch_Key).
+The house owner [Golbraith Stredivas](../creatures/golbraith-stredivas.md) is on the first floor. He is a retired monster hunter and an expert in countering [mind flayers](../races/mind-flayer.md). He taught his son everything he knew about his metier, but is now concerned about him. Easing his mind about the mind flayers in the city and about his son's mettle as well grants approval from most companions (the formulation depends on the interacting character's [Class](../classes/classes.md) and [Race](../races/races.md)). If the party choose a friendly course when speaking with Golbraith, he awards them with [Abdel's Trusted Shield](../equipment/shields/abdels-trusted-shield.md). Otherwise, the shield can be pickpocketed from him, along with the [Golbraith's Hatch Key](../items/other/golbraiths-hatch-key.md).
 
 ### Basement
 
-In the north-eastern corner of the room is a locked hatch which leads to the basement. It requires DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) or aforementioned hatch key stolen from Golbraith.
+In the north-eastern corner of the room is a locked hatch which leads to the basement. It requires DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) or aforementioned hatch key stolen from Golbraith.
 
-Descending through the hatch, the party first find themselves in a small cellar, where some containers may keep [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) or health potions of various grade. The western wall is movable; it is initially marked as a door and does not require any ability checks to detect.
+Descending through the hatch, the party first find themselves in a small cellar, where some containers may keep [Camp Supplies](../items/consumables/camp-supplies.md) or health potions of various grade. The western wall is movable; it is initially marked as a door and does not require any ability checks to detect.
 
-Behind the wall is the main part of the basement: a spacious hall with a study, a training ground, and multiple hunting trophies along the walls. The middle part of the hall is crossed with four [Marble Plates](https://bg3.wiki/wiki/Marble_Plate) which set off the [vents](https://bg3.wiki/wiki/Vent) emanating [Cloudkill](https://bg3.wiki/wiki/Cloudkill) vapors. Each marble plate requires DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to find and DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to disarm. Also, a button on the wall at X: -2342 Y: 834 disables all traps.
+Behind the wall is the main part of the basement: a spacious hall with a study, a training ground, and multiple hunting trophies along the walls. The middle part of the hall is crossed with four [Marble Plates](../world/marble-plate.md) which set off the [vents](../world/vent.md) emanating [Cloudkill](../spells/level-5/cloudkill.md) vapors. Each marble plate requires DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to find and DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm. Also, a button on the wall at X: -2342 Y: 834 disables all traps.
 
-Containers around the room (including various vases) may keep gold, [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies), common weapons, random arrows, various potions and elixirs. The southern side of the room is a makeshift training ground. A [Katana](https://bg3.wiki/wiki/Katana) lies on a cupboard under a stuffed hyena head.
+Containers around the room (including various vases) may keep gold, [Camp Supplies](../items/consumables/camp-supplies.md), common weapons, random arrows, various potions and elixirs. The southern side of the room is a makeshift training ground. A [Katana](../equipment/weapons/katana.md) lies on a cupboard under a stuffed hyena head.
 
-The northern side has a small study with several books on [Illithids](https://bg3.wiki/wiki/Illithid) and ways to track and fight them. In the far end of the hall, on a weapon stand and on the table are some common and Uncommon weapons. A locked gilded chest which can be opened with [Golbraith's Chest Key](https://bg3.wiki/wiki/Golbraith%27s_Chest_Key) contains gold and rare [alchemical](https://bg3.wiki/wiki/Alchemy) ingredients.
+The northern side has a small study with several books on [Illithids](../races/mind-flayer.md) and ways to track and fight them. In the far end of the hall, on a weapon stand and on the table are some common and Uncommon weapons. A locked gilded chest which can be opened with [Golbraith's Chest Key](../items/other/golbraiths-chest-key.md) contains gold and rare [alchemical](../core-rules/alchemy.md) ingredients.
 
 ## Characters
 
-- [Cinnamon](https://bg3.wiki/wiki/Cinnamon)
-- [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas)
-- [Punkins](https://bg3.wiki/wiki/Punkins)
-- [Slow-Butt](https://bg3.wiki/wiki/Slow-Butt)
+- [Cinnamon](../creatures/cinnamon.md)
+- [Golbraith Stredivas](../creatures/golbraith-stredivas.md)
+- [Punkins](../creatures/punkins.md)
+- [Slow-Butt](../creatures/slow-butt.md)
 
 ## Loot
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield)
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Katana](https://bg3.wiki/wiki/Katana)
-- [Light Crossbow +1](https://bg3.wiki/wiki/Light_Crossbow_%2B1)
+- [Abdel's Trusted Shield](../equipment/shields/abdels-trusted-shield.md)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Katana](../equipment/weapons/katana.md)
+- [Light Crossbow +1](../equipment/weapons/light-crossbow-plus-1.md)
 
 ## Related literature
 
-- [A Sprinter's Guide to Goblins](https://bg3.wiki/wiki/A_Sprinter%27s_Guide_to_Goblins)
-- [Bundle of Letters](https://bg3.wiki/wiki/Bundle_of_Letters_(book))
-- [Concerning the Future of Baldur's Gate](https://bg3.wiki/wiki/Concerning_the_Future_of_Baldur%27s_Gate)
-- [Confidant of a Duke](https://bg3.wiki/wiki/Confidant_of_a_Duke)
-- [How to Track an Illithid](https://bg3.wiki/wiki/How_to_Track_an_Illithid)
-- [Letter of Thanks](https://bg3.wiki/wiki/Letter_of_Thanks)
-- [Notes on Mind Flayer Anatomy](https://bg3.wiki/wiki/Notes_on_Mind_Flayer_Anatomy)
-- [On Psionic Manipulations and Countermeasures](https://bg3.wiki/wiki/On_Psionic_Manipulations_and_Countermeasures)
-- [Wish Me Luck, Old Man](https://bg3.wiki/wiki/Wish_Me_Luck,_Old_Man)
+- [A Sprinter's Guide to Goblins](../items/books/a-sprinters-guide-to-goblins.md)
+- [Bundle of Letters](../items/books/bundle-of-letters-book.md)
+- [Concerning the Future of Baldur's Gate](../items/books/concerning-the-future-of-baldurs-gate.md)
+- [Confidant of a Duke](../items/books/confidant-of-a-duke.md)
+- [How to Track an Illithid](../items/books/how-to-track-an-illithid.md)
+- [Letter of Thanks](../items/books/letter-of-thanks.md)
+- [Notes on Mind Flayer Anatomy](../items/books/notes-on-mind-flayer-anatomy.md)
+- [On Psionic Manipulations and Countermeasures](../items/books/on-psionic-manipulations-and-countermeasures.md)
+- [Wish Me Luck, Old Man](../items/books/wish-me-luck-old-man.md)
 
 ## Notes and references
 

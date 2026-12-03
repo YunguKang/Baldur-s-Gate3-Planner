@@ -16,15 +16,15 @@ wiki_categories:
 
 | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) |  |  |
+|  |  | [Lady Jannath's Estate](lady-jannaths-estate.md) |  |  |
 |  |  | ↑ |  |  |
-|  |  | **Steel Watch Foundry** | → | [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) |
+|  |  | **Steel Watch Foundry** | → | [Grey Harbour Docks](grey-harbour-docks.md) |
 |  |  | ↓ |  |  |
-|  |  | [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) |  |  |
+|  |  | [Water Queen's House](water-queens-house.md) |  |  |
 
 The **Steel Watch Foundry** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
-It is a massive industrial setting bordering the western edge of the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), situated between the stone stairway leading to the Steeps district and the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House).
+It is a massive industrial setting bordering the western edge of the [Grey Harbour Docks](grey-harbour-docks.md), situated between the stone stairway leading to the Steeps district and the [Water Queen's House](water-queens-house.md).
 
 > “ Eliminate the threat. In this case - the foundry where these atrocities are produced.<...> It is in the Lower City, down by the docks. Beautiful building, belching smoke into the sky day and night. „
 
@@ -32,7 +32,7 @@ It is a massive industrial setting bordering the western edge of the [Grey Harbo
 
 ## Overview
 
-The Steel Watch Foundry is a factory responsible for the full [Steel Watcher](../races/steel-watcher.md) production cycle – one of the key elements in [Enver Gortash's](../creatures/enver-gortash.md) plan to seize and maintain control of the city of Baldur's Gate. The Steel Watch is not, however, entirely the invention of the Archduke nominee's. The prototype of a bipedal automaton was developed by [Gondians](https://bg3.wiki/wiki/Gondian) in the [Hall of Wonders](https://forgottenrealms.fandom.com/wiki/Hall_of_Wonders)[1] in the [Upper City](https://bg3.wiki/wiki/Upper_City), while Gortash refined the concept with an "Infernal Power Supply" and a method to control the Watchers remotely from a central hub.[2]
+The Steel Watch Foundry is a factory responsible for the full [Steel Watcher](../races/steel-watcher.md) production cycle – one of the key elements in [Enver Gortash's](../creatures/enver-gortash.md) plan to seize and maintain control of the city of Baldur's Gate. The Steel Watch is not, however, entirely the invention of the Archduke nominee's. The prototype of a bipedal automaton was developed by [Gondians](https://bg3.wiki/wiki/Gondian) in the [Hall of Wonders](https://forgottenrealms.fandom.com/wiki/Hall_of_Wonders)[1] in the [Upper City](upper-city.md), while Gortash refined the concept with an "Infernal Power Supply" and a method to control the Watchers remotely from a central hub.[2]
 
 The foundry represents a single point of failure for the entire steel watch and, by extension, Gortash's plans. Consequently it has become one of the most heavily guarded locations in Baldur's Gate.
 
@@ -40,11 +40,11 @@ The foundry represents a single point of failure for the entire steel watch and,
 
 The area around the foundry is separated from the docks with an iron fence with two gates at X: -234 Y: -149 and X: -234 Y: -180. Both gates are locked, each requiring DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick, and are red-outlined. The fence runs around the whole eastern side of the foundry territory, save from the small corner near the staircase to the main city, where a vent shaft ends.
 
-The southern side of the surrounding area comes onto a rocky cliff and is fenced only to the half of the length. Beyond the fence is a small wooden berth with a single moored boat. In the boat is an unlocked heavy chest with three [Gold Ingots](https://bg3.wiki/wiki/Gold_Ingot) inside.
+The southern side of the surrounding area comes onto a rocky cliff and is fenced only to the half of the length. Beyond the fence is a small wooden berth with a single moored boat. In the boat is an unlocked heavy chest with three [Gold Ingots](../items/other/gold-ingot.md) inside.
 
-This part of the foundry territory can be accessed with a series of jumps from the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) porch approximately at X: -240 Y: -202 (spells like [Misty Step](../spells/level-2/misty-step.md) or [Feather Fall](../spells/level-1/feather-fall.md) help to avoid falling damage).
+This part of the foundry territory can be accessed with a series of jumps from the [Water Queen's House](water-queens-house.md) porch approximately at X: -240 Y: -202 (spells like [Misty Step](../spells/level-2/misty-step.md) or [Feather Fall](../spells/level-1/feather-fall.md) help to avoid falling damage).
 
-The surrounding area is constantly patrolled by two [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) (one along the fence and another guarding the berth), while a third Watcher patrols the roof of the foundry. An encounter with any of them can be avoided through concealment or [invisibility](../conditions/invisible.md), though it may also prove helpful to do this in turn-based mode. However, destroying a Steel Watcher grants one or both of the following inspirations, if they were not earned earlier in the playthrough:
+The surrounding area is constantly patrolled by two [Steel Watchers](../creatures/steel-watcher-creature.md) (one along the fence and another guarding the berth), while a third Watcher patrols the roof of the foundry. An encounter with any of them can be avoided through concealment or [invisibility](../conditions/invisible.md), though it may also prove helpful to do this in turn-based mode. However, destroying a Steel Watcher grants one or both of the following inspirations, if they were not earned earlier in the playthrough:
 
 - [Down with the Steel Oppressors!](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) backgrounds)
 - [Kicking the Rust Bucket](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) backgrounds)
@@ -64,11 +64,11 @@ While the party are inside the foundry building proper, they cannot fast travel 
 
 ### Main Floor
 
-When the party enter the foundry from the main entrance, they find themselves in a small antechamber, presumably meant for routine maintenance of the automatons. To the right from the entrance [Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks) and [Iron Consul Chadd](https://bg3.wiki/wiki/Chadd) are talking. Their sight cones end far from the doors. One of the wooden crates near them contains three [Bronze Ingots](https://bg3.wiki/wiki/Bronze_Ingot).
+When the party enter the foundry from the main entrance, they find themselves in a small antechamber, presumably meant for routine maintenance of the automatons. To the right from the entrance [Gasper Throaks](../creatures/gasper-throaks.md) and [Iron Consul Chadd](../creatures/chadd.md) are talking. Their sight cones end far from the doors. One of the wooden crates near them contains three [Bronze Ingots](../items/other/bronze-ingot.md).
 
 The production process goes from the foundry depths to the surface. Thus, the main floor behind the next double doors is the foundry conveyor floor where final assembly of Steel Watchers takes place. Several partially completed watchers can be found in various states, hanging from the ceiling or lying around on tables.
 
-The guard inside the foundry are all followers of the Cult of [Bane](https://bg3.wiki/wiki/Bane_(deity)), holding various positions within its ranks. In the middle gallery several [Gondians](https://bg3.wiki/wiki/Gondian) are toiling, coerced to work by [Black Gauntlet Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt), the head of security on this level of the foundry. When the party approach, a cutscene plays, showing the true means of the Gondians' compliance: [Motivator](https://bg3.wiki/wiki/Motivator) devices, connected to the explosive collars on each worker. Witnessing this scene grants [The Means of Coercion](../backgrounds/noble.md) inspiration to characters with [Noble](../backgrounds/noble.md) background.
+The guard inside the foundry are all followers of the Cult of [Bane](../creatures/bane-deity.md), holding various positions within its ranks. In the middle gallery several [Gondians](https://bg3.wiki/wiki/Gondian) are toiling, coerced to work by [Black Gauntlet Tamia Holzt](../creatures/tamia-holzt.md), the head of security on this level of the foundry. When the party approach, a cutscene plays, showing the true means of the Gondians' compliance: [Motivator](../items/other/motivator.md) devices, connected to the explosive collars on each worker. Witnessing this scene grants [The Means of Coercion](../backgrounds/noble.md) inspiration to characters with [Noble](../backgrounds/noble.md) background.
 
 The party can sneak around to cross the hall (possibly using the gallery above it, accessible by the stairs near the main entrance or the ladder at X: -307 Y: -163), or approach the guards openly. In the latter case, Tamia Holzt initiates a conversation on sight. Throughout it, a passive DC 7 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) is rolled. If the interacting party member succeeds, the party gain an additional option to pretend to be the relief crew via a DC 15 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). Otherwise, they have no other option than fight the Banites, but can sway the Gondians to their side.
 
@@ -78,20 +78,20 @@ If the party successfully convince Tamia, they are free to wander around the mai
 
 At the gallery around the conveyor band are several workbenches which offer a sort of exhibition, prepared for Gortash's inspection of the foundry. There are eight items on show, depicting parts of a Watcher, of which four can be useful (though all are red-outlined):
 
-- At X: -280 Y: -165 a [Steel Watcher Arm](https://bg3.wiki/wiki/Steel_Watcher_Arm) unit
+- At X: -280 Y: -165 a [Steel Watcher Arm](../items/other/steel-watcher-arm.md) unit
 - At X: -287 Y: -166 a [Watcher Greatsword](../equipment/weapons/watcher-greatsword.md)
-- At X: -307 Y: -157 a [Targeting Module](https://bg3.wiki/wiki/Targeting_Module)
+- At X: -307 Y: -157 a [Targeting Module](../items/other/targeting-module.md)
 - At X: -275 Y: -135 a [Steelwatcher Helmet](../equipment/headwear/steelwatcher-helmet.md)
 
 The central conveyor band butts into the elevator door at X: -303 Y: -149. The door is locked and cannot be lockpicked. However, it can be opened with a lever in the Security Office. The elevator cabin leads to the subterranean Lab level of the foundry (see below).
 
-In the rear part of the building is the Security Office. It can be accessed through the double doors at X: -316 Y: -163 or from the doors on the upper gallery at X: -316 Y: -134. Both doors are locked, require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or can be opened with the [key](https://bg3.wiki/wiki/Security_Office_Key) carried by Tamia Holzt.
+In the rear part of the building is the Security Office. It can be accessed through the double doors at X: -316 Y: -163 or from the doors on the upper gallery at X: -316 Y: -134. Both doors are locked, require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or can be opened with the [key](../items/other/security-office-key.md) carried by Tamia Holzt.
 
-Inside the office Gondian artificer [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin) wanders back and forth. He is [blind](../conditions/blinded.md) and non-hostile, so the party can walk freely within the room. At X: -331 Y: -156 on the desk lies the [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint). The workbench in the opposite side of the office at X: -325 Y: -134 allows party members to combine the blueprint with the Watcher's Arm and Targeting Module (from the exhibition mentioned above) and create a [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md).
+Inside the office Gondian artificer [Zanner Toobin](../creatures/zanner-toobin.md) wanders back and forth. He is [blind](../conditions/blinded.md) and non-hostile, so the party can walk freely within the room. At X: -331 Y: -156 on the desk lies the [Watcher Crossbow Blueprint](../items/books/watcher-crossbow-blueprint.md). The workbench in the opposite side of the office at X: -325 Y: -134 allows party members to combine the blueprint with the Watcher's Arm and Targeting Module (from the exhibition mentioned above) and create a [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md).
 
-If the party speak to Zanner Toobin, he turns out to be the unspoken leader of the Gondians. He reveals that his brethren were coerced to produce the automatons. Their relatives are imprisoned elsewhere as hostages, but Toobin claims he and his ill-fated fellows are ready to riot should they know their families are safe. Agreeing to help Toobin starts the [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) quest. Toobin explains that the clues to where the hostages are kept are deeper in the foundry.
+If the party speak to Zanner Toobin, he turns out to be the unspoken leader of the Gondians. He reveals that his brethren were coerced to produce the automatons. Their relatives are imprisoned elsewhere as hostages, but Toobin claims he and his ill-fated fellows are ready to riot should they know their families are safe. Agreeing to help Toobin starts the [Save the Gondians](../quests/save-the-gondians.md) quest. Toobin explains that the clues to where the hostages are kept are deeper in the foundry.
 
-Toobin also relates that the key element of the whole Steel Watch project is a *Neurocitor*, constructed by him – and he has taken the precaution of building in the means to destroy it as well. Alternatively, he can be pickpocketed for the [notebook](https://bg3.wiki/wiki/Property_of_Zanner_Toobin), which describes another way to break the Neurocitor (a codeword to overload the system).
+Toobin also relates that the key element of the whole Steel Watch project is a *Neurocitor*, constructed by him – and he has taken the precaution of building in the means to destroy it as well. Alternatively, he can be pickpocketed for the [notebook](../items/books/property-of-zanner-toobin.md), which describes another way to break the Neurocitor (a codeword to overload the system).
 
 On the upper gallery inside this room at X: -318 Y: -149 is a lever which calls up the aforementioned elevator, opening the gate to its cabin at the same time.
 
@@ -109,51 +109,51 @@ The Lab Level is a large subterranean split-levelled hall where various parts of
 
 The elevator opens to the conveyor belt running through southern half of this level from a forge, with several Steel Watcher torsos on it. The door from the Security office leads to the landing of a small staircase in northern half of the hall. The landing extends to a narrow balcony at X: -1969 Y: 420, from which a character with enough [Strength](../core-rules/abilities/strength.md) can jump up to the pipes winding under the ceiling. These pipes allow party members to reach most parts of the Lab Level and can be useful in a fight. Using means of spatial movement like [Misty Step](../spells/level-2/misty-step.md) or [Grant Flight](../spells/level-3/grant-flight.md) can also be helpful to reach them.
 
-In the Lab Level more Gondians and Banites can be found, along with two [Hellfire Watchers](https://bg3.wiki/wiki/Hellfire_Watcher). The Banites and the automatons are hostile to the party on sight; if no means of concealment or [invisibility](../conditions/invisible.md) are used, the battle starts immediately. Unless the hostages throughout the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) were already saved, the Gondian workers will be hostile as well.
+In the Lab Level more Gondians and Banites can be found, along with two [Hellfire Watchers](../creatures/hellfire-watcher.md). The Banites and the automatons are hostile to the party on sight; if no means of concealment or [invisibility](../conditions/invisible.md) are used, the battle starts immediately. Unless the hostages throughout the quest [Save the Gondians](../quests/save-the-gondians.md) were already saved, the Gondian workers will be hostile as well.
 
-At the far end of the Lab Level is higher ground with a study with a small library and two operating beds with beheaded zombies on them. An inscription on the wooden crate nearby claims that the zombies were provided by [Balthazar](../creatures/balthazar.md) from [Moonrise Towers](moonrise-towers.md). On a table at X: -1941 Y: 442 is a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md). One of the bookcases in the library contains the book titled [The Many Faces of Gond](https://bg3.wiki/wiki/The_Many_Faces_of_Gond), which in turn contains the codeword able to destroy the Neurocitor: the gnomish name of Gond, *"Nebelun"*.
+At the far end of the Lab Level is higher ground with a study with a small library and two operating beds with beheaded zombies on them. An inscription on the wooden crate nearby claims that the zombies were provided by [Balthazar](../creatures/balthazar.md) from [Moonrise Towers](moonrise-towers.md). On a table at X: -1941 Y: 442 is a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md). One of the bookcases in the library contains the book titled [The Many Faces of Gond](../items/books/the-many-faces-of-gond.md), which in turn contains the codeword able to destroy the Neurocitor: the gnomish name of Gond, *"Nebelun"*.
 
-*This book is not marked as a Story Item, and is destroyable. Destroying it locks the party out of using this way to complete the [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) quest. Thus, it is recommended to avoid using AoE spells close to the study, as they can possibly destroy the bookcases.*
+*This book is not marked as a Story Item, and is destroyable. Destroying it locks the party out of using this way to complete the [Disable the Steel Watch](../quests/disable-the-steel-watch.md) quest. Thus, it is recommended to avoid using AoE spells close to the study, as they can possibly destroy the bookcases.*
 
-At X: -1972 Y: 445 is a locked metal crate with a [Potion of Supreme Healing](../items/consumables/potion-of-supreme-healing.md) and an [Elixir of Radiant Resistance](https://bg3.wiki/wiki/Elixir_of_Radiant_Resistance). It can be lockpicked with DC 18 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) or opened with the [key](https://bg3.wiki/wiki/Metal_Crate_Key) carried by [Black Gauntlet Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston). A metal trunk near the elevator requires DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) and contains 2-4 random arrows and a [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb).
+At X: -1972 Y: 445 is a locked metal crate with a [Potion of Supreme Healing](../items/consumables/potion-of-supreme-healing.md) and an [Elixir of Radiant Resistance](../items/consumables/elixir-of-radiant-resistance.md). It can be lockpicked with DC 18 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) or opened with the [key](../items/other/metal-crate-key.md) carried by [Black Gauntlet Indora Ralston](../creatures/indora-ralston.md). A metal trunk near the elevator requires DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) and contains 2-4 random arrows and a [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md).
 
-In the corner at X: -1956 Y: 416 is a shrine to [Bane](https://bg3.wiki/wiki/Bane_(deity)). The portrait over it is the same as that in the belfry of [Wyrm's Rock Fortress](wyrms-rock-fortress.md), in the Archduke's chambers.
+In the corner at X: -1956 Y: 416 is a shrine to [Bane](../creatures/bane-deity.md). The portrait over it is the same as that in the belfry of [Wyrm's Rock Fortress](wyrms-rock-fortress.md), in the Archduke's chambers.
 
-The quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) can be progressed by reading one of the following documents, scattered around the Lab Level:
+The quest [Save the Gondians](../quests/save-the-gondians.md) can be progressed by reading one of the following documents, scattered around the Lab Level:
 
-- [Guard Rotation](https://bg3.wiki/wiki/Guard_Rotation) - on a barrel at X: -1982 Y: 433
-- [Submersible Maintenance](https://bg3.wiki/wiki/Submersible_Maintenance) - on a small table at X: -1972 Y: 432
-- [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified) - on a shelf at the upper gallery at X: -1968 Y: 459
+- [Guard Rotation](../items/books/guard-rotation.md) - on a barrel at X: -1982 Y: 433
+- [Submersible Maintenance](../items/books/submersible-maintenance.md) - on a small table at X: -1972 Y: 432
+- [Vessel Identified](../items/books/vessel-identified.md) - on a shelf at the upper gallery at X: -1968 Y: 459
 
-Each of these three documents mentions the [Iron Throne](iron-throne.md) and / or a submarine hidden in [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) as a method to reach it. There are several other documents with similar contents which *do not* change the quest state. Some of these documents are *destructible*.
+Each of these three documents mentions the [Iron Throne](iron-throne.md) and / or a submarine hidden in [Flymm Cargo](flymm-cargo.md) as a method to reach it. There are several other documents with similar contents which *do not* change the quest state. Some of these documents are *destructible*.
 
-Also, it is possible to pick up the corpse of [Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs) at X: -1948 Y: 422, bring it to a safe place (like Security Office outside) and interrogate him via [Speak with Dead](../spells/level-3/speak-with-dead.md). Asking the corpse about the circumstances of his death, and then of eavesdropping, gives the necessary information and progresses the quest. Reading the note on the corpse does not assist with this.
+Also, it is possible to pick up the corpse of [Lanpos Biggs](../creatures/lanpos-biggs.md) at X: -1948 Y: 422, bring it to a safe place (like Security Office outside) and interrogate him via [Speak with Dead](../spells/level-3/speak-with-dead.md). Asking the corpse about the circumstances of his death, and then of eavesdropping, gives the necessary information and progresses the quest. Reading the note on the corpse does not assist with this.
 
-At X: -1960 Y: 461 are the doors to the heart of the foundry: the Control Centre. The doors are locked, requiring DC 30 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or the [key](https://bg3.wiki/wiki/Control_Level_Key) owned by the Lab Level's head of security [Black Gauntlet Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives).
+At X: -1960 Y: 461 are the doors to the heart of the foundry: the Control Centre. The doors are locked, requiring DC 30 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or the [key](../items/other/control-level-key.md) owned by the Lab Level's head of security [Black Gauntlet Hahns Rives](../creatures/hahns-rives.md).
 
-If the party have already been to the [Iron Throne](iron-throne.md) and saved at least several Gondians (notably Zanner's daughter [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin)), then upon entering the Lab Level the Gondians are already fighting against the Banites. If the party engages in the fight as well, Gondians ally with them. Saving all the Gondians enslaved in the Steel Watch Foundry grants the [In Need of a Hero](../backgrounds/folk-hero.md) inspiration to characters with the [Folk Hero](../backgrounds/folk-hero.md) background.[4]
+If the party have already been to the [Iron Throne](iron-throne.md) and saved at least several Gondians (notably Zanner's daughter [Obelia Toobin](../creatures/obelia-toobin.md)), then upon entering the Lab Level the Gondians are already fighting against the Banites. If the party engages in the fight as well, Gondians ally with them. Saving all the Gondians enslaved in the Steel Watch Foundry grants the [In Need of a Hero](../backgrounds/folk-hero.md) inspiration to characters with the [Folk Hero](../backgrounds/folk-hero.md) background.[4]
 
 ### Control Centre
 
 Before the main area is a small antechamber with several interactable brains in jars. Each one can be 'connected' to with the charcter's tadpole to view and possibly control a particular Steel Watcher. When interacting, it prompts a dialogue describing the Watcher's actions, mostly aggressive and / or unnecessarily cruel towards their "objects". It is necessary to pass a DC 25 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) (or DC 2 [Wisdom (Illithid)](../features/illithid-powers/illithid-powers.md) check) for each Watcher to stop them from hurting someone.[5]
 
-In the antechamber lies the decapitated body of another Gondian artificer [Lu La Forza](https://bg3.wiki/wiki/Lu_La_Forza). A book describing the full process of stuffing the Steel Watchers can be taken from him. If Zanner Toobin survives to this point, he refuses to follow the party to the next room and stays in the antechamber.
+In the antechamber lies the decapitated body of another Gondian artificer [Lu La Forza](../creatures/lu-la-forza.md). A book describing the full process of stuffing the Steel Watchers can be taken from him. If Zanner Toobin survives to this point, he refuses to follow the party to the next room and stays in the antechamber.
 
-Following the corridor is a large split-levelled room with massive wires intertwined with thick threads of pink tissue resembling the fleshy walls of the [Mind Flayer Colony](mind-flayer-colony.md). Here are three upgraded Hellfire Watchers,[6] and a [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) (on Honour mode it is replaced with Hellfire Steel Watcher Titan), which is initially hidden under the moving platform with metal barrels. If the party approach the platform without means of concealment or invisibility, the Titan comes up, and the fight starts. When defeated, the Steel Watcher Titan drops the Legendary weapon: the [Gontr Mael](../equipment/weapons/gontr-mael.md) longbow.
+Following the corridor is a large split-levelled room with massive wires intertwined with thick threads of pink tissue resembling the fleshy walls of the [Mind Flayer Colony](mind-flayer-colony.md). Here are three upgraded Hellfire Watchers,[6] and a [Steel Watcher Titan](../creatures/steel-watcher-titan.md) (on Honour mode it is replaced with Hellfire Steel Watcher Titan), which is initially hidden under the moving platform with metal barrels. If the party approach the platform without means of concealment or invisibility, the Titan comes up, and the fight starts. When defeated, the Steel Watcher Titan drops the Legendary weapon: the [Gontr Mael](../equipment/weapons/gontr-mael.md) longbow.
 
 *Feats and abilities of the Steel Watcher Titan and the Hellfire Steel Watcher Titan, as well as tactics on fighting them are listed on the creature's page.*
 
-On a table in this room lies an [Automaton Component](https://bg3.wiki/wiki/Automaton_Component) with a [note](https://bg3.wiki/wiki/Your_Kind_of_Curiosity) from [Ketheric Thorm](../creatures/ketheric-thorm.md) addressed to Gortash. It turns out to be the head of [Bernard](https://bg3.wiki/wiki/Bernard) from the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](underdark.md).[7]
+On a table in this room lies an [Automaton Component](../items/other/automaton-component.md) with a [note](../items/books/your-kind-of-curiosity.md) from [Ketheric Thorm](../creatures/ketheric-thorm.md) addressed to Gortash. It turns out to be the head of [Bernard](../creatures/bernard.md) from the [Arcane Tower](arcane-tower.md) in the [Underdark](underdark.md).[7]
 
-At the back of the room is the Neurocitor, a large fusion of electronics and brain matter which allows the [Elder Brain](../creatures/the-netherbrain.md) to connect to and control the Steel Watchers throughout Baldur's Gate. In front of it at X: -1929 Y: 206 is the interactive Neural Switchboard. There are three ways to complete the [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) quest:
+At the back of the room is the Neurocitor, a large fusion of electronics and brain matter which allows the [Elder Brain](../creatures/the-netherbrain.md) to connect to and control the Steel Watchers throughout Baldur's Gate. In front of it at X: -1929 Y: 206 is the interactive Neural Switchboard. There are three ways to complete the [Disable the Steel Watch](../quests/disable-the-steel-watch.md) quest:
 
-- Interact with the Neural Switchboard and place the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) inside (the dialogue option)
+- Interact with the Neural Switchboard and place the [Runepowder Bomb](../items/consumables/runepowder-bomb.md) inside (the dialogue option)
 - Interact with the Neural Switchboard, pass the DC 7 [Intelligence](../core-rules/abilities/intelligence.md) [Check](../core-rules/abilities.md) and use the codeword obtained from the aforementioned books (the dialogue option)
 - If Zanner Toobin survived to this point, and the party defeated the automatons in the Control Centre, he can initiate the self-destruction protocol. He appears in the room after the fight is resolved.
 
 It is entirely possible to use invisibility to sneak to the Neural Switch and interact with it without engaging in a fight with the watchers in the room.
 
-Using the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) may grant one or several of the following inspirations:
+Using the [Runepowder Bomb](../items/consumables/runepowder-bomb.md) may grant one or several of the following inspirations:
 
 - [A Foul and Awesome Display](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) backgrounds)[8]
 - [A Massacre Beyond Imagining](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) backgrounds)
@@ -169,9 +169,9 @@ Destroying the Steel Watch Foundry by any available method (planting the bomb in
 
 ## Outcome
 
-After destroying the foundry by any available method the party find themselves on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) embankment. Depending on which of the relevant quests are active at this moment (e.g, [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch), [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) and [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)) a scripted dialogue follows between Zanner Toobin (or his replacement character [Menalda](https://bg3.wiki/wiki/Menalda)) and / or [Wulbren Bongle](../creatures/wulbren-bongle.md) and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot). The party's choices in it may result into another fight.
+After destroying the foundry by any available method the party find themselves on the [Grey Harbour Docks](grey-harbour-docks.md) embankment. Depending on which of the relevant quests are active at this moment (e.g, [Disable the Steel Watch](../quests/disable-the-steel-watch.md), [Save the Gondians](../quests/save-the-gondians.md) and [Avenge the Ironhands](../quests/avenge-the-ironhands.md)) a scripted dialogue follows between Zanner Toobin (or his replacement character [Menalda](../creatures/menalda.md)) and / or [Wulbren Bongle](../creatures/wulbren-bongle.md) and [Barcus Wroot](../creatures/barcus-wroot.md). The party's choices in it may result into another fight.
 
-The Steel Watch Foundry is destroyed and inaccessible after events there are completed. If party somehow lose one or more [Netherstones](https://bg3.wiki/wiki/Netherstone) while exploring it, a failsafe option is provided.[9] In this case, near the burning debris appear three [Kobold Looters](https://bg3.wiki/wiki/Kobold_Looter) clad in unique white armour. The [Emperor](../creatures/the-emperor.md) attracts the party's attention to them. These Kobolds are hostile to the party on sight, but have only 20 HP each. The Netherstone(s) can be looted from any of them.
+The Steel Watch Foundry is destroyed and inaccessible after events there are completed. If party somehow lose one or more [Netherstones](https://bg3.wiki/wiki/Netherstone) while exploring it, a failsafe option is provided.[9] In this case, near the burning debris appear three [Kobold Looters](../creatures/kobold-looter.md) clad in unique white armour. The [Emperor](../creatures/the-emperor.md) attracts the party's attention to them. These Kobolds are hostile to the party on sight, but have only 20 HP each. The Netherstone(s) can be looted from any of them.
 
 ## Waypoints
 
@@ -181,81 +181,81 @@ This location has the following [Waypoint](https://bg3.wiki/wiki/Waypoint) nearb
 
 ## Related Locations
 
-- [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
+- [Grey Harbour Docks](grey-harbour-docks.md)
 - [Iron Throne](iron-throne.md)
-- [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo)
+- [Flymm Cargo](flymm-cargo.md)
 - [Lower City](lower-city.md)
 - [Angleiron's Cellar](rivington-general.md)
 
 ## Related Quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone)
-  - [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Get Gortash's Netherstone](../quests/get-gortashs-netherstone.md)
+  - [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Characters
 
 ### Gondians
 
-- [Bala Ofran](https://bg3.wiki/wiki/Bala_Ofran)
-- [Clore Falson](https://bg3.wiki/wiki/Clore_Falson)
-- [Droo Falbo](https://bg3.wiki/wiki/Droo_Falbo)
-- [Frell Olsin](https://bg3.wiki/wiki/Frell_Olsin)
-- [Genshu Ofran](https://bg3.wiki/wiki/Genshu_Ofran)
-- [Grindo Biggs](https://bg3.wiki/wiki/Grindo_Biggs)
-- [Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs) - deceased
-- [Lowa](https://bg3.wiki/wiki/Lowa)
-- [Lu La Forza](https://bg3.wiki/wiki/Lu_La_Forza) - deceased
-- [Manser Biggs](https://bg3.wiki/wiki/Manser_Biggs)
-- [Menalda](https://bg3.wiki/wiki/Menalda) - replacement character[10]
-- [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Bala Ofran](../creatures/bala-ofran.md)
+- [Clore Falson](../creatures/clore-falson.md)
+- [Droo Falbo](../creatures/droo-falbo.md)
+- [Frell Olsin](../creatures/frell-olsin.md)
+- [Genshu Ofran](../creatures/genshu-ofran.md)
+- [Grindo Biggs](../creatures/grindo-biggs.md)
+- [Lanpos Biggs](../creatures/lanpos-biggs.md) - deceased
+- [Lowa](../creatures/lowa.md)
+- [Lu La Forza](../creatures/lu-la-forza.md) - deceased
+- [Manser Biggs](../creatures/manser-biggs.md)
+- [Menalda](../creatures/menalda.md) - replacement character[10]
+- [Zanner Toobin](../creatures/zanner-toobin.md)
 
 ### Clan Ironhand gnomes
 
 *These characters appear only if the Ironhand gnomes have survived the previous events of the current playthrough.*
 
-- [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
-- [Brounce](https://bg3.wiki/wiki/Brounce)
-- [Fulguro](https://bg3.wiki/wiki/Fulguro)
+- [Barcus Wroot](../creatures/barcus-wroot.md)
+- [Brounce](../creatures/brounce.md)
+- [Fulguro](../creatures/fulguro.md)
 - [Wulbren Bongle](../creatures/wulbren-bongle.md)
 
 ### Cult of Bane
 
 #### Black Gauntlets
 
-- [Borri Paver](https://bg3.wiki/wiki/Borri_Paver)
-- [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston)
-- [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives)
-- [Ifran](https://bg3.wiki/wiki/Ifran)
-- [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
+- [Borri Paver](../creatures/borri-paver.md)
+- [Indora Ralston](../creatures/indora-ralston.md)
+- [Hahns Rives](../creatures/hahns-rives.md)
+- [Ifran](../creatures/ifran.md)
+- [Tamia Holzt](../creatures/tamia-holzt.md)
 
 #### Iron Consuls
 
-- [Chadd](https://bg3.wiki/wiki/Chadd)
-- [Malik](https://bg3.wiki/wiki/Malik_(iron_consul))
-- [Marten the Hammer](https://bg3.wiki/wiki/Marten_(Dead_Toll_Collector))
-- [Moosk](https://bg3.wiki/wiki/Moosk)
-- [Underbite Yoonce](https://bg3.wiki/wiki/Yoonce)
+- [Chadd](../creatures/chadd.md)
+- [Malik](../creatures/malik-iron-consul.md)
+- [Marten the Hammer](../creatures/marten-dead-toll-collector.md)
+- [Moosk](../creatures/moosk.md)
+- [Underbite Yoonce](../creatures/yoonce.md)
 
 #### Fists of Bane
 
-- [Aminah](https://bg3.wiki/wiki/Aminah)
-- [Anouk](https://bg3.wiki/wiki/Anouk)
-- [Bagdog](https://bg3.wiki/wiki/Bagdog)
-- [Gudrun](https://bg3.wiki/wiki/Gudrun)
-- [Frode](https://bg3.wiki/wiki/Frode)
-- [Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks)
-- [Polandulus](https://bg3.wiki/wiki/Polandulus)
-- [Zana Hade](https://bg3.wiki/wiki/Zana_Hade)
+- [Aminah](../creatures/aminah.md)
+- [Anouk](../creatures/anouk.md)
+- [Bagdog](../creatures/bagdog.md)
+- [Gudrun](../creatures/gudrun.md)
+- [Frode](../creatures/frode.md)
+- [Gasper Throaks](../creatures/gasper-throaks.md)
+- [Polandulus](../creatures/polandulus.md)
+- [Zana Hade](../creatures/zana-hade.md)
 
 ### Creatures
 
-- [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher)
-- [Hellfire Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)[11]
-- [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter) - 3x[12]
-- [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature))
-- [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+- [Hellfire Watcher](../creatures/hellfire-watcher.md)
+- [Hellfire Steel Watcher Titan](../creatures/steel-watcher-titan.md)[11]
+- [Kobold Looter](../creatures/kobold-looter.md) - 3x[12]
+- [Steel Watcher](../creatures/steel-watcher-creature.md)
+- [Steel Watcher Titan](../creatures/steel-watcher-titan.md)
 
 ## Loot
 
@@ -268,49 +268,49 @@ This location has the following [Waypoint](https://bg3.wiki/wiki/Waypoint) nearb
 
 ## Related literature
 
-- [A Tenday's Prayers to Gond](https://bg3.wiki/wiki/A_Tenday's_Prayers_to_Gond)
-- [Bane's Book of Admonitions](https://bg3.wiki/wiki/Bane's_Book_of_Admonitions)
-- [Banite Request Form](https://bg3.wiki/wiki/Banite_Request_Form)
-- [Brainchant](https://bg3.wiki/wiki/Brainchant)
-- [Control Centre Guards](https://bg3.wiki/wiki/Control_Centre_Guards)
-- [Efficacious Brain Removal](https://bg3.wiki/wiki/Efficacious_Brain_Removal)
-- [Evading the Elder Brain](https://bg3.wiki/wiki/Evading_the_Elder_Brain)
-- [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion)
-- [Guard Rotation](https://bg3.wiki/wiki/Guard_Rotation)
-- [Hostage Census](https://bg3.wiki/wiki/Hostage_Census)
-- [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher)
-- [Immiscibility of Fluids](https://bg3.wiki/wiki/Immiscibility_of_Fluids)
-- [Kill Switch Protocol](https://bg3.wiki/wiki/Kill_Switch_Protocol)
-- [Mechanical Diagrams](https://bg3.wiki/wiki/Mechanical_Diagrams)
-- [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives)
-- [Parchment](https://bg3.wiki/wiki/Parchment_(Steel_Watch_Foundry))
-- [Property of Zanner Toobin](https://bg3.wiki/wiki/Property_of_Zanner_Toobin)
-- [Regarding the Gondian Gnomes](https://bg3.wiki/wiki/Regarding_the_Gondian_Gnomes)
-- [Rives' Failures as a Banite](https://bg3.wiki/wiki/Rives'_Failures_as_a_Banite)
-- [Shipment Ledger](https://bg3.wiki/wiki/Shipment_Ledger)
-- [STOP - Do Not Open](https://bg3.wiki/wiki/STOP_-_Do_Not_Open)
-- [Submersible Maintenance](https://bg3.wiki/wiki/Submersible_Maintenance)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
-- [Talis Losers' List](https://bg3.wiki/wiki/Talis_Losers'_List)
-- [Talis Tactics - Ultimate Trick Book](https://bg3.wiki/wiki/Talis_Tactics_-_Ultimate_Trick_Book)
-- [Tamia Domina](https://bg3.wiki/wiki/Tamia_Domina)
-- [The House of Wonders](https://bg3.wiki/wiki/The_House_of_Wonders)
-- [The Many Faces of Gond](https://bg3.wiki/wiki/The_Many_Faces_of_Gond)
-- [To Bendobrus](https://bg3.wiki/wiki/To_Bendobrus)
-- [To Clotilda](https://bg3.wiki/wiki/To_Clotilda)
-- [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified)
-- [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint)
-- [Your Kind of Curiosity](https://bg3.wiki/wiki/Your_Kind_of_Curiosity)
+- [A Tenday's Prayers to Gond](../items/books/a-tendays-prayers-to-gond.md)
+- [Bane's Book of Admonitions](../items/books/banes-book-of-admonitions.md)
+- [Banite Request Form](../items/books/banite-request-form.md)
+- [Brainchant](../items/books/brainchant.md)
+- [Control Centre Guards](../items/books/control-centre-guards.md)
+- [Efficacious Brain Removal](../items/books/efficacious-brain-removal.md)
+- [Evading the Elder Brain](../items/books/evading-the-elder-brain.md)
+- [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md)
+- [Guard Rotation](../items/books/guard-rotation.md)
+- [Hostage Census](../items/books/hostage-census.md)
+- [How to Build a Watcher](../items/books/how-to-build-a-watcher.md)
+- [Immiscibility of Fluids](../items/books/immiscibility-of-fluids.md)
+- [Kill Switch Protocol](../items/books/kill-switch-protocol.md)
+- [Mechanical Diagrams](../items/books/mechanical-diagrams.md)
+- [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md)
+- [Parchment](../items/books/parchment-steel-watch-foundry.md)
+- [Property of Zanner Toobin](../items/books/property-of-zanner-toobin.md)
+- [Regarding the Gondian Gnomes](../items/books/regarding-the-gondian-gnomes.md)
+- [Rives' Failures as a Banite](../items/books/rives-failures-as-a-banite.md)
+- [Shipment Ledger](../items/books/shipment-ledger.md)
+- [STOP - Do Not Open](../items/books/stop-do-not-open.md)
+- [Submersible Maintenance](../items/books/submersible-maintenance.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)
+- [Talis Losers' List](../items/books/talis-losers-list.md)
+- [Talis Tactics - Ultimate Trick Book](../items/books/talis-tactics-ultimate-trick-book.md)
+- [Tamia Domina](../items/books/tamia-domina.md)
+- [The House of Wonders](../items/books/the-house-of-wonders.md)
+- [The Many Faces of Gond](../items/books/the-many-faces-of-gond.md)
+- [To Bendobrus](../items/books/to-bendobrus.md)
+- [To Clotilda](../items/books/to-clotilda.md)
+- [Vessel Identified](../items/books/vessel-identified.md)
+- [Watcher Crossbow Blueprint](../items/books/watcher-crossbow-blueprint.md)
+- [Your Kind of Curiosity](../items/books/your-kind-of-curiosity.md)
 
 ## Notes and references
 
 1. ↑ Not implemented in the game playthrough.
-2. ↑ As stated in [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion) and in [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher).
+2. ↑ As stated in [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md) and in [How to Build a Watcher](../items/books/how-to-build-a-watcher.md).
 3. ↑ Gasper Throaks and Chadd later return to the main area and join Tamia and other Banites when the party return to the foundry after visiting the Iron Throne.
 4. ↑ There are four Gondians in the Main floor (including Zanner Toobin) and five in the Lab level. If the party dealt with Wulbren Bongle about destroying the foundry, they must also defend Toobin against the Ironhand gnomes afterwards to get the inspiration.
 5. ↑ As each party member can only use the Illithid power once in a Long Rest, rotating between members may be helpful. However, stopping Watchers from their actions brings neither approval nor inspirations. Also, destroying a brain does not disable the Watcher connected to it.
 6. ↑ Unlike those in the Lab Level, these Watchers are armed not only with Watcher Greatswords, but also with Watcher Crossbows.[*verify*]
-7. ↑ The component's description reads: *"Still, you can make out two sets of initials embossed into the copper: LDH and YTS."* LDH and YTS presumably stand for [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) and [Yrre the Sparkstruck](https://bg3.wiki/wiki/Yrre_the_Sparkstruck); the Arcane Tower's owner and their partner respectively. The head's visual appearance matches Bernard, but not any of the [Animated Armours](https://bg3.wiki/wiki/Animated_Armour_(creature)) that accompany him.
+7. ↑ The component's description reads: *"Still, you can make out two sets of initials embossed into the copper: LDH and YTS."* LDH and YTS presumably stand for [Lenore De Hurst](../characters/lenore-de-hurst.md) and [Yrre the Sparkstruck](https://bg3.wiki/wiki/Yrre_the_Sparkstruck); the Arcane Tower's owner and their partner respectively. The head's visual appearance matches Bernard, but not any of the [Animated Armours](../creatures/animated-armour-creature.md) that accompany him.
 8. ↑ This inspiration, unlike two others, is gained as well if the Runepowder Bomb is simply used in any of the fights, not only in the Foundry, and even if it would explode as a collateral damage.
 9. ↑ [Finding the Hidden Netherstone Fail-safes in Baldur's Gate 3](https://www.youtube.com/watch?v=01YNFAdcqRg&t=214) – Proxy Gate Tactician
 10. ↑ Menalda only appears if Zanner Toobin did not survive.

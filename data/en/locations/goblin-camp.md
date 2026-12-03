@@ -15,15 +15,15 @@ wiki_categories:
 
 # Goblin Camp
 
-| [Wilderness](https://bg3.wiki/wiki/Wilderness) | [Wilderness](https://bg3.wiki/wiki/Wilderness) | [Wilderness](https://bg3.wiki/wiki/Wilderness) | [Wilderness](https://bg3.wiki/wiki/Wilderness) | [Wilderness](https://bg3.wiki/wiki/Wilderness) |
+| [Wilderness](wilderness.md) | [Wilderness](wilderness.md) | [Wilderness](wilderness.md) | [Wilderness](wilderness.md) | [Wilderness](wilderness.md) |
 |---|---|---|---|---|
 |  |  | [Shattered Sanctum](shattered-sanctum.md) |  |  |
 |  |  | ↑ |  |  |
-| [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) | ← | **Goblin Camp** | → | [Blighted Village](../meta/blighted-village.md) |
+| [Rosymorn Monastery Trail](rosymorn-monastery-trail.md) | ← | **Goblin Camp** | → | [Blighted Village](../meta/blighted-village.md) |
 |  |  | ↓ |  |  |
 |  |  | [Sunlit Wetlands](sunlit-wetlands.md) |  |  |
 
-The **Goblin Camp** is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](https://bg3.wiki/wiki/Wilderness) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the exterior area of the former temple of Selûne, adjacent to the [Shattered Sanctum](shattered-sanctum.md).
+The **Goblin Camp** is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](wilderness.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the exterior area of the former temple of Selûne, adjacent to the [Shattered Sanctum](shattered-sanctum.md).
 
 > “ Laugh if you dare! Recoil, as you must!
 >  A new age is dawning, with goblins atrust! „
@@ -42,7 +42,7 @@ The main camp layout consists of the central square and two lesser squares both 
 
 Approaching the main territory of the goblin camp for the first time triggers a cutscene, where the party members for the first time feel the overwhelming psionic power of the [Absolute](../unsorted/absolute.md), and receive a vague vision of its Chosen. Eventually, the [Mysterious Artefact](../items/other/mysterious-artefact.md) manifests itself and quells the voice of the Absolute.
 
-The narration within the cutscene changes slightly depending on whether the player character has already exerted the illithid powers on any character in a dialogue, and also depending on whether [Shadowheart](../creatures/shadowheart.md) was recruited and / or is present. In the end of the cutscene, if Shadowheart is not present, the player character receives the Mysterious Artefact into their inventory and becomes [Bound](https://bg3.wiki/wiki/Bound) to it.[1] If this happens, the Artefact's transfer can be later discussed with Shadowheart, and she asks the character in question to keep it to themselves until the party reaches Baldur's Gate.
+The narration within the cutscene changes slightly depending on whether the player character has already exerted the illithid powers on any character in a dialogue, and also depending on whether [Shadowheart](../creatures/shadowheart.md) was recruited and / or is present. In the end of the cutscene, if Shadowheart is not present, the player character receives the Mysterious Artefact into their inventory and becomes [Bound](../conditions/bound.md) to it.[1] If this happens, the Artefact's transfer can be later discussed with Shadowheart, and she asks the character in question to keep it to themselves until the party reaches Baldur's Gate.
 
 ## Access
 
@@ -52,7 +52,7 @@ There are several ways to enter the Goblin camp:
 - Jumping down the cliff at X: -17 Y: 327, from a road running around the [Blighted Village](../meta/blighted-village.md), then crossing the fallen log. Using [Feather Fall](../spells/level-1/feather-fall.md) (spell or potion) is recommended.
 - Leaping off the cliff west of the windmill in the [Blighted Village](../meta/blighted-village.md) at X: -29 Y: 437, behind the broken statue of [Selûne](../creatures/selune.md), then crossing the narrow stone bridge to reach the upper tier of the camp. Using [Feather Fall](../spells/level-1/feather-fall.md) is recommended.
 
-The Goblin Camp is also connected to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) (labelled as Mountain Pass) at X: -160 Y: 332. Also, at X: -121 Y: 470 it is possible to climb up two stone cliffs one by one and jump over the chasm at X: -134 Y: 512 to reach the the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) where the [Githyanki](../races/githyanki.md) patrol can be found. To go this way, means of spatial movement such as [Misty Step](../spells/level-2/misty-step.md), [Grant Flight](../spells/level-3/grant-flight.md), [Enhance Leap](../spells/level-1/enhance-leap.md) and / or sufficient [Strength](../core-rules/abilities/strength.md) to jump up the cliffs is required.
+The Goblin Camp is also connected to the [Rosymorn Monastery Trail](rosymorn-monastery-trail.md) (labelled as Mountain Pass) at X: -160 Y: 332. Also, at X: -121 Y: 470 it is possible to climb up two stone cliffs one by one and jump over the chasm at X: -134 Y: 512 to reach the the [Mountain Pass](mountain-pass.md) where the [Githyanki](../races/githyanki.md) patrol can be found. To go this way, means of spatial movement such as [Misty Step](../spells/level-2/misty-step.md), [Grant Flight](../spells/level-3/grant-flight.md), [Enhance Leap](../spells/level-1/enhance-leap.md) and / or sufficient [Strength](../core-rules/abilities/strength.md) to jump up the cliffs is required.
 
 Reaching the territory of the Goblin Camp for the first time by any method normally rewards about 15 [xp](../core-rules/experience.md).
 
@@ -60,11 +60,11 @@ Reaching the territory of the Goblin Camp for the first time by any method norma
 
 ### Olak
 
-To reach the camp via this entrance point, the guard post along the main road must be passed. A passive DC 10 [Intelligence](../core-rules/abilities/intelligence.md) [Check](../core-rules/abilities.md) reveals that this is a goblin outpost and highlights a [War Drum](https://bg3.wiki/wiki/War_Drum) on a cliff.
+To reach the camp via this entrance point, the guard post along the main road must be passed. A passive DC 10 [Intelligence](../core-rules/abilities/intelligence.md) [Check](../core-rules/abilities.md) reveals that this is a goblin outpost and highlights a [War Drum](../meta/war-drum.md) on a cliff.
 
-At the outpost there are several goblin guards led by [Sentinel Olak](https://bg3.wiki/wiki/Olak) and accompanied by two worgs, [Klaw](https://bg3.wiki/wiki/Klaw) and [Small Klaw](https://bg3.wiki/wiki/Small_Klaw). When approaching, Olak automatically starts a dialogue to stop and threaten the party. There are a few ways to bypass him without fighting through passing various skill checks.
+At the outpost there are several goblin guards led by [Sentinel Olak](../creatures/olak.md) and accompanied by two worgs, [Klaw](../creatures/klaw.md) and [Small Klaw](../creatures/small-klaw.md). When approaching, Olak automatically starts a dialogue to stop and threaten the party. There are a few ways to bypass him without fighting through passing various skill checks.
 
-If [Sazza](https://bg3.wiki/wiki/Sazza) is freed from the [Emerald Grove](emerald-grove.md) as part of the [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza), she awaits the party at the far end of the bridge and vouches for them at the outpost.
+If [Sazza](../creatures/sazza.md) is freed from the [Emerald Grove](emerald-grove.md) as part of the [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md), she awaits the party at the far end of the bridge and vouches for them at the outpost.
 
 [Drow](../races/drow.md) and [Drow Half-Elf](../races/half-elf.md) characters, as well as those [disguised](../spells/level-1/disguise-self.md) as such, are allowed passage without issue.
 
@@ -74,7 +74,7 @@ If failing any of the checks (or picking certain ones), Olak tries to goad the p
 
 ### War Drum
 
-> Main article: [War Drum](https://bg3.wiki/wiki/War_Drum)
+> Main article: [War Drum](../meta/war-drum.md)
 
 The war drum is an interactable environmantal object located on the rocky cliff at the outpost. If combat occurs, one of the goblins at the checkpoint tries to reach the War Drum on their first turn and call for help. However, this alerts only three goblins who are feasting at the table westward of the checkpoint; the goblins in the main camp are not alerted.
 
@@ -93,17 +93,17 @@ Succeeding the Performance check on the War Drum grants the [Feel the Beat](../b
 
 ### Boulder trap
 
-On the southern rocky hill is a barricade which, if destroyed, causes a large boulder to roll across the checkpoint. It causes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) with a chance to hit multiple times if someone is in an unfortunate position. [Tracker Rindle](https://bg3.wiki/wiki/Rindle) or [Tracker Bal](https://bg3.wiki/wiki/Bal) are likely to target the boulder if none of their allies are threatened by the trap.
+On the southern rocky hill is a barricade which, if destroyed, causes a large boulder to roll across the checkpoint. It causes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) with a chance to hit multiple times if someone is in an unfortunate position. [Tracker Rindle](../creatures/rindle.md) or [Tracker Bal](../creatures/bal.md) are likely to target the boulder if none of their allies are threatened by the trap.
 
 ### Trapped tunnel
 
-To bypass the check point, or if entering via the fallen log bridge, the party can use a tunnel to the south rigged with [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), planted under the web surface. The closest mine to the checkpoint requires a passive DC 17 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to detect, while all others require DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). Travelling around the checkpoint requires jumping over a small chasm. The path right beyond the chasm is also trapped with mines. It is possible to sneak past all the guards using precise timing.
+To bypass the check point, or if entering via the fallen log bridge, the party can use a tunnel to the south rigged with [Blast Mines](../world/blast-mine.md), planted under the web surface. The closest mine to the checkpoint requires a passive DC 17 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to detect, while all others require DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). Travelling around the checkpoint requires jumping over a small chasm. The path right beyond the chasm is also trapped with mines. It is possible to sneak past all the guards using precise timing.
 
-If approaching the checkpoint from the the other side without stealth or invisibility, the party members are spotted by [Tracker Rindle](https://bg3.wiki/wiki/Rindle). The party can attack or try to talk their way out of combat. Again, Drow characters can walk away without any further questions. Unlike talking to Olak, here the player character can appeal to hail from [Moonrise Towers](moonrise-towers.md), if they already know of it.
+If approaching the checkpoint from the the other side without stealth or invisibility, the party members are spotted by [Tracker Rindle](../creatures/rindle.md). The party can attack or try to talk their way out of combat. Again, Drow characters can walk away without any further questions. Unlike talking to Olak, here the player character can appeal to hail from [Moonrise Towers](moonrise-towers.md), if they already know of it.
 
 ### Checkpoint reinforcement
 
-[Sharp-eye Sluck](https://bg3.wiki/wiki/Sluck), [Devout Wasp](https://bg3.wiki/wiki/Wasp) and [Warlock Tud](https://bg3.wiki/wiki/Tud) hang out at the table westward of the checkpoint. They are not hostile, even if the party snuck around the other goblins, but attack if a fight at the checkpoint starts. The road further to the west leads to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) (though labelled as [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)). If exploring this part of the Goblin Camp before anything else, the aforementioned cutscene with the Absolute's voice occurs here.
+[Sharp-eye Sluck](../creatures/sluck.md), [Devout Wasp](../creatures/wasp.md) and [Warlock Tud](../creatures/tud.md) hang out at the table westward of the checkpoint. They are not hostile, even if the party snuck around the other goblins, but attack if a fight at the checkpoint starts. The road further to the west leads to the [Rosymorn Monastery Trail](rosymorn-monastery-trail.md) (though labelled as [Mountain Pass](mountain-pass.md)). If exploring this part of the Goblin Camp before anything else, the aforementioned cutscene with the Absolute's voice occurs here.
 
 Travelling towards the Rosymorn Monastery Trail from here automatically progresses certain quests, causing some to fail or remain incomplete.
 
@@ -121,21 +121,21 @@ If [Shadowheart](../creatures/shadowheart.md) has not been recruited to the part
 
 ### Goblin tunnels
 
-Scattered around the camp are tunnels, which are usable only by goblins. They link the ground level areas of the camp to the upper level areas, which are primarily the ramparts and terrace. They look like ground holes, but cannot be interacted with by summons or [Small](../core-rules/creature-size.md) or [reduced](https://bg3.wiki/wiki/Reduce) characters. The goblins use these tunnels during combat to quickly move between areas. Usage of these tunnels can be prevented by placing sufficiently large items on top of them, such as barrels or crates.
+Scattered around the camp are tunnels, which are usable only by goblins. They link the ground level areas of the camp to the upper level areas, which are primarily the ramparts and terrace. They look like ground holes, but cannot be interacted with by summons or [Small](../core-rules/creature-size.md) or [reduced](../spells/level-2/reduce.md) characters. The goblins use these tunnels during combat to quickly move between areas. Usage of these tunnels can be prevented by placing sufficiently large items on top of them, such as barrels or crates.
 
 ### Centre courtyard
 
-The central courtyard contains several scattered tables set before a crude stage where [Volo](../creatures/volo.md) struggles to entertain the goblins through his performance, under the watchful eye of [Gribbo](https://bg3.wiki/wiki/Gribbo). Volo continues singing, mixing lines with unexisting but seemingly rousing words, until speaking with him. Whatever course of dialogue is chosen, Gribbo ultimately drags Volo into the [Shattered Sanctum](shattered-sanctum.md). This initiates [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo) quest. [Bards](../classes/bard.md) can attempt to continue Volo's song, which requires passing a [Performance](../core-rules/skills/performance.md) check, and may grant the party additional 15 XP.
+The central courtyard contains several scattered tables set before a crude stage where [Volo](../creatures/volo.md) struggles to entertain the goblins through his performance, under the watchful eye of [Gribbo](../creatures/gribbo.md). Volo continues singing, mixing lines with unexisting but seemingly rousing words, until speaking with him. Whatever course of dialogue is chosen, Gribbo ultimately drags Volo into the [Shattered Sanctum](shattered-sanctum.md). This initiates [Rescue Volo](../quests/rescue-volo.md) quest. [Bards](../classes/bard.md) can attempt to continue Volo's song, which requires passing a [Performance](../core-rules/skills/performance.md) check, and may grant the party additional 15 XP.
 
-Most of the goblins are gathered at the courtyard, walking between the tables, the Booze Tub (see below) and the cooking pit. If [Andrick](https://bg3.wiki/wiki/Andrick) and [Brynna](https://bg3.wiki/wiki/Brynna) survived, they are also here, trying to blend in the raiders' company but feeling uneasy about it. If the encounter with them ended peacefully, both recognize the player character and greet them. Should the party start a fight, both side with goblins.
+Most of the goblins are gathered at the courtyard, walking between the tables, the Booze Tub (see below) and the cooking pit. If [Andrick](../creatures/andrick.md) and [Brynna](../creatures/brynna.md) survived, they are also here, trying to blend in the raiders' company but feeling uneasy about it. If the encounter with them ended peacefully, both recognize the player character and greet them. Should the party start a fight, both side with goblins.
 
-Also in the central courtyard is the cooking pit where the remains of the dwarf [Brian](https://bg3.wiki/wiki/Brian), an ill-fated fellow of [Aradin's](../creatures/aradin-beno.md) are roasted on the fire. The [Dark Urge](../creatures/the-dark-urge-origin.md) can eat the [Roasted Dwarf Belly](https://bg3.wiki/wiki/Roasted_Dwarf_Belly), earning the [Good Ol' Long Pig](../backgrounds/haunted-one.md) inspiration.[3]
+Also in the central courtyard is the cooking pit where the remains of the dwarf [Brian](../characters/brian.md), an ill-fated fellow of [Aradin's](../creatures/aradin-beno.md) are roasted on the fire. The [Dark Urge](../creatures/the-dark-urge-origin.md) can eat the [Roasted Dwarf Belly](../items/other/roasted-dwarf-belly.md), earning the [Good Ol' Long Pig](../backgrounds/haunted-one.md) inspiration.[3]
 
-Speaking with [Tracker Grikka](https://bg3.wiki/wiki/Grikka), [Tracker Klagga](https://bg3.wiki/wiki/Klagga) and [Warlock Gurk](https://bg3.wiki/wiki/Gurk) reveals details about Aradin's group. This also grants some information about [Halsin](../creatures/halsin.md) and other secrets hidden within the temple. Klagga carries a [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem), which he found while looting Brian, and the player character can obtain it from the goblin passing various skill checks. Reading the poem updates the quest [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), giving a hint on the way to get below the temple.
+Speaking with [Tracker Grikka](../creatures/grikka.md), [Tracker Klagga](../creatures/klagga.md) and [Warlock Gurk](../creatures/gurk.md) reveals details about Aradin's group. This also grants some information about [Halsin](../creatures/halsin.md) and other secrets hidden within the temple. Klagga carries a [Dwarf's Poem](../items/books/dwarfs-poem.md), which he found while looting Brian, and the player character can obtain it from the goblin passing various skill checks. Reading the poem updates the quest [Find the Nightsong](../quests/find-the-nightsong.md), giving a hint on the way to get below the temple.
 
-In the south-eastern corner is [Grat the Trader](https://bg3.wiki/wiki/Grat) who sells a small yet useful selection of magic items and supplies, including the [Boots of Aid and Comfort](../equipment/footwear/boots-of-aid-and-comfort.md), the [Doom Hammer](../equipment/weapons/doom-hammer.md) and the [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery). Like all other goblins, Grat is very servile to [Drow](../races/drow.md) or [Drow Half-Elf](../races/half-elf.md) characters or those disguised as such.
+In the south-eastern corner is [Grat the Trader](../creatures/grat.md) who sells a small yet useful selection of magic items and supplies, including the [Boots of Aid and Comfort](../equipment/footwear/boots-of-aid-and-comfort.md), the [Doom Hammer](../equipment/weapons/doom-hammer.md) and the [Gloves of Archery](../equipment/handwear/gloves-of-archery.md). Like all other goblins, Grat is very servile to [Drow](../races/drow.md) or [Drow Half-Elf](../races/half-elf.md) characters or those disguised as such.
 
-In the far northern end of the courtyard is a Heavy Oak Door guarded by the [Ogre](../races/ogre.md) [Guard Gurgon](https://bg3.wiki/wiki/Gurgon), which leads into the [Shattered Sanctum](shattered-sanctum.md).
+In the far northern end of the courtyard is a Heavy Oak Door guarded by the [Ogre](../races/ogre.md) [Guard Gurgon](../creatures/gurgon.md), which leads into the [Shattered Sanctum](shattered-sanctum.md).
 
 #### Booze Tub
 
@@ -143,15 +143,15 @@ In the far northern end of the courtyard is a Heavy Oak Door guarded by the [Ogr
 
 Northeast of the cooking spit is a large, upside down skull at X: -95 Y: 442 that the goblins use as Booze Tub. If interacted with, the party can spike it with a vial of [Basic Poison](../items/consumables/basic-poison.md), [Wyvern Toxin](../items/consumables/wyvern-toxin.md), [Drow Poison](../items/consumables/drow-poison.md), or with the [Ray of Sickness](../spells/level-1/ray-of-sickness.md) spell.
 
-As soon as the booze is spiked, [Mirg](https://bg3.wiki/wiki/Mirg) declares a toast, and all goblins gather around a wooden dais nearby. Any party members who happens to stand close enough are pushed to join. The party can either drink the beer, or distract the goblins to avoid suspicion.
+As soon as the booze is spiked, [Mirg](../creatures/mirg.md) declares a toast, and all goblins gather around a wooden dais nearby. Any party members who happens to stand close enough are pushed to join. The party can either drink the beer, or distract the goblins to avoid suspicion.
 
 If raising suspicion, there is another chance to down the beer or persuade/deceive the goblins.
 
-If successfully avoiding suspicion, the goblins all drink up, causing Mirg, [Grikka](https://bg3.wiki/wiki/Grikka), [Sul](https://bg3.wiki/wiki/Sul_(goblin)), [Puli](https://bg3.wiki/wiki/Puli), [Aggy](https://bg3.wiki/wiki/Aggy), [Gurk](https://bg3.wiki/wiki/Gurk) and [Breg](https://bg3.wiki/wiki/Breg) to quickly die from the poison. A few other goblins also have their health halved.
+If successfully avoiding suspicion, the goblins all drink up, causing Mirg, [Grikka](../creatures/grikka.md), [Sul](../creatures/sul-goblin.md), [Puli](../creatures/puli.md), [Aggy](../creatures/aggy.md), [Gurk](../creatures/gurk.md) and [Breg](../creatures/breg.md) to quickly die from the poison. A few other goblins also have their health halved.
 
 After the goblins die, the party gain experience as if killing them. The survivors swiftly accuse the party for the poisoning, but if convinced otherwise they take defensive positions around camp, believing they are under attack. Each party member may be questioned by any goblin and has to pass the checks separately. The booze tub is destroyed to prevent further incidents. However, there is enough time to walk far from the scene (even to reach the Shattered Sanctum) to avoid accusations at all.
 
-All interactions with the goblins in the outer camp the player character wishes to enact must be done **before** tampering with the beer in the booze tub. After the toasting goblins die, the surviving goblins are dismissive in their dialogue, so it is recommend to interact with them before (e.g. [Grat the Trader](https://bg3.wiki/wiki/Grat) does no longer trade then).
+All interactions with the goblins in the outer camp the player character wishes to enact must be done **before** tampering with the beer in the booze tub. After the toasting goblins die, the surviving goblins are dismissive in their dialogue, so it is recommend to interact with them before (e.g. [Grat the Trader](../creatures/grat.md) does no longer trade then).
 
 Participating in the toast raised by Mirg grants the [Life of the Party](../backgrounds/entertainer.md) inspiration for characters with [Entertainer](../backgrounds/entertainer.md) background.
 
@@ -163,9 +163,9 @@ Successfully poisoning the booze tub grants the following inspirations:
 
 ### Western courtyard
 
-This area is dedicated to the *chicken chasing* game organized by [Krolla](https://bg3.wiki/wiki/Krolla), though she does not start any games until Volo is imprisoned after his performance.
+This area is dedicated to the *chicken chasing* game organized by [Krolla](../creatures/krolla.md), though she does not start any games until Volo is imprisoned after his performance.
 
-The game is a mix of tag and trim-trail, with the participant trying to corner the [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken) towards the finish posts. However, if the [Owlbear Nest](owlbear-nest.md) was explored before and the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) survived, he is here instead of the chicken, as he ate the poultry. Playing the game is an easy way to earn 300 [Gold](../items/other/gold.md) if passing the right skill checks; see Krolla's page for the full details on how to succeed.
+The game is a mix of tag and trim-trail, with the participant trying to corner the [Dishevelled Chicken](../creatures/dishevelled-chicken.md) towards the finish posts. However, if the [Owlbear Nest](owlbear-nest.md) was explored before and the [Owlbear Cub](../creatures/owlbear-cub.md) survived, he is here instead of the chicken, as he ate the poultry. Playing the game is an easy way to earn 300 [Gold](../items/other/gold.md) if passing the right skill checks; see Krolla's page for the full details on how to succeed.
 
 To get the Owlbear Cub as a camp follower, he must be invited to the campsite by letting him sniff the player character's hand or by using [Speak with Animals](../spells/level-1/speak-with-animals.md) on him, and convince Krolla to let him go with the party. Also, the player character *should not* set him on the goblins if they chose to play the game. Freeing the cub grants immediately the [Born Innocent](../backgrounds/urchin.md) inspiration for characters with [Urchin](../backgrounds/urchin.md) background, and also sets the conditions to earn the [Cub Tamer](../backgrounds/outlander.md) inspiration for party members with [Outlander](../backgrounds/outlander.md) background, but the latter inspiration is actually granted when the cub fully joins the camp.
 
@@ -188,13 +188,13 @@ Degrading themselves to kneel and kiss Crusher's feet grants the player characte
 
 On the north side of the eastern courtyard are knotted roots that lead to the ledge above the waypoint. Unlike the western courtyard, the stairs further to the upper tier of the camp are ruined and blocked, and jumping or any spatial movement means is needed to proceed. However, behind the stage is a ladder which leads up on the wall and allows to bypass the ruined area. The small grassy ground adjacent to the top of the wall is the point approached by the party if they choose to reach the goblin camp from the [Blighted Village](../meta/blighted-village.md) outskirts behind the windmill.
 
-The area under the stone bridge is trapped with three [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), two of them leaving a [Poison Cloud](../core-rules/surfaces/poison-cloud.md) if triggered. At the end of this path is a locked chest containing the [Glowing Shield](https://bg3.wiki/wiki/Glowing_Shield). Also, at X: -51 Y: 476 is a Hidden Passage. It leads to the Torture Chamber in the Shattered Sanctum and can only be opened from within, but once explored, it provides an additional covert way to enter or leave the former temple.
+The area under the stone bridge is trapped with three [Blast Mines](../world/blast-mine.md), two of them leaving a [Poison Cloud](../core-rules/surfaces/poison-cloud.md) if triggered. At the end of this path is a locked chest containing the [Glowing Shield](../equipment/shields/glowing-shield.md). Also, at X: -51 Y: 476 is a Hidden Passage. It leads to the Torture Chamber in the Shattered Sanctum and can only be opened from within, but once explored, it provides an additional covert way to enter or leave the former temple.
 
 ### Eastern cliffs
 
-The south-eastern section of the wall is breached, opening onto a riverside cliff. Three goblin kids [Four](https://bg3.wiki/wiki/Four), [Five](https://bg3.wiki/wiki/Five) and [Eight](https://bg3.wiki/wiki/Eight) argue over the corpse of a dead adventurer. A locked chest nearby them can be looted without any hindrance. [Brawler Rancer](https://bg3.wiki/wiki/Rancer) can be encountered a bit farther, wandering between a campfire and the cliff end to piss or puke down.
+The south-eastern section of the wall is breached, opening onto a riverside cliff. Three goblin kids [Four](../creatures/four.md), [Five](../creatures/five.md) and [Eight](../creatures/eight.md) argue over the corpse of a dead adventurer. A locked chest nearby them can be looted without any hindrance. [Brawler Rancer](../creatures/rancer.md) can be encountered a bit farther, wandering between a campfire and the cliff end to piss or puke down.
 
-A ladder leads down the cliff to a fane to the Absolute under the bridge, hidden behind the waterfall. The way to reach it is trapped with a [Tripwire](https://bg3.wiki/wiki/Tripwire). A locked Crude Chest here contains some [alchemical ingredients](../core-rules/alchemy.md) and gold. Also, scattered around are several love letter drafts addressed from Klagga to [Minthara](../creatures/minthara.md).
+A ladder leads down the cliff to a fane to the Absolute under the bridge, hidden behind the waterfall. The way to reach it is trapped with a [Tripwire](../world/tripwire.md). A locked Crude Chest here contains some [alchemical ingredients](../core-rules/alchemy.md) and gold. Also, scattered around are several love letter drafts addressed from Klagga to [Minthara](../creatures/minthara.md).
 
 This area can also be reached if venturing northward from the forest checkpoint to X: -65 Y: 373 and climbing down the knotted roots. It is yet another way to try and reach the camp bypassing the main entrance.
 
@@ -204,9 +204,9 @@ This part of the camp lies above the entrance to the [Shattered Sanctum](shatter
 
 Just above the main entrance is an open ground with a fountain. Several drunk goblins and bugbears sleep around it. They can wake up from any loud sound, including throwing an item or jumping close to them. If waked, they start an automated dialogue threatening the player character and must be placated by passing any skill check or by giving them a bottle of any wine. Waking them for the second time make them hostile, unless they were quelled with an illithid Wisdom skill check.
 
-The wall at X: -104 Y: 479 can be destroyed; to detect it a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is required. However, it is [Sturdy](https://bg3.wiki/wiki/Sturdy), and the noise from hitting it by any means wakes the drunken goblins nearby with guarantee. Once destroyed, a Collapsed Corridor is opened which allows to enter the "attic" of the [Shattered Sanctum](shattered-sanctum.md). This corridor cannot be opened from inside.
+The wall at X: -104 Y: 479 can be destroyed; to detect it a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is required. However, it is [Sturdy](../conditions/sturdy.md), and the noise from hitting it by any means wakes the drunken goblins nearby with guarantee. Once destroyed, a Collapsed Corridor is opened which allows to enter the "attic" of the [Shattered Sanctum](shattered-sanctum.md). This corridor cannot be opened from inside.
 
-From the upper tier it is possible to reach two courtyard towers. In the eastern one the party can find [Booyahg Piddle](https://bg3.wiki/wiki/Piddle), who does not take part in the feast, wishing to read [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host) he has recently obtained from Volo. While speaking with Piddle, the party may find additional information on [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo), [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) / [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin) and [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). Also, they can convince him to give them the book he is reading by passing various skill-checks (including illithid Wisdom check). Reading the book afterwards grants the [Secrets of the High Chieftain](../backgrounds/sage.md) inspiration for characters with [Sage](../backgrounds/sage.md) background.
+From the upper tier it is possible to reach two courtyard towers. In the eastern one the party can find [Booyahg Piddle](../creatures/piddle.md), who does not take part in the feast, wishing to read [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md) he has recently obtained from Volo. While speaking with Piddle, the party may find additional information on [Rescue Volo](../quests/rescue-volo.md), [Save the First Druid](../quests/save-the-first-druid.md) / [Rescue the Druid Halsin](../quests/rescue-the-druid-halsin.md) and [Defeat the Goblins](../quests/defeat-the-goblins.md). Also, they can convince him to give them the book he is reading by passing various skill-checks (including illithid Wisdom check). Reading the book afterwards grants the [Secrets of the High Chieftain](../backgrounds/sage.md) inspiration for characters with [Sage](../backgrounds/sage.md) background.
 
 Piddle is arguably unique amoungst the goblin Absolute followers in that he is not eager to fight for its cause. If still alive while the party is fighting the whole goblin camp, he makes his escape, running away to disappear permanently. In this case, he leaves the book near the garbage heap in his tower, and the inspiration point can still be earned.
 
@@ -221,20 +221,20 @@ This location contains the following [Waypoints](https://bg3.wiki/wiki/Waypoints
 ## Related locations
 
 - [Shattered Sanctum](shattered-sanctum.md)
-  - [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple)
-  - [Worg Pens](https://bg3.wiki/wiki/Worg_Pens)
+  - [Defiled Temple](defiled-temple.md)
+  - [Worg Pens](worg-pens.md)
 
 ## Related quests
 
-- [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure)
-  - [Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help)
-  - [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
-- [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
-  - [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-  - [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid)
+- [Find a Cure](../quests/find-a-cure.md)
+  - [Ask the Goblin Priestess for Help](../quests/ask-the-goblin-priestess-for-help.md)
+  - [Rescue the Druid Halsin](../quests/rescue-the-druid-halsin.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
+- [Rescue Volo](../quests/rescue-volo.md)
+- [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
+  - [Defeat the Goblins](../quests/defeat-the-goblins.md)
+  - [Save the First Druid](../quests/save-the-first-druid.md)
 
 ## Characters
 
@@ -242,7 +242,7 @@ The characters in this location may vary based on storyline choices and progress
 
 ### Goblin leaders
 
-> See also: [Killing the Goblin leaders](https://bg3.wiki/wiki/Defeat_the_Goblins#Killing_the_Goblin_leaders)
+> See also: [Killing the Goblin leaders](../quests/defeat-the-goblins.md)
 
 - [Dror Ragzlin](../creatures/dror-ragzlin.md)
 - [Gut](../creatures/gut.md)
@@ -250,82 +250,82 @@ The characters in this location may vary based on storyline choices and progress
 
 ### Notable characters
 
-- [Andrick](https://bg3.wiki/wiki/Andrick) - optional
-- [Brynna](https://bg3.wiki/wiki/Brynna) - optional
+- [Andrick](../creatures/andrick.md) - optional
+- [Brynna](../creatures/brynna.md) - optional
 - [Crusher](../creatures/crusher.md)
-- [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken) - optional
-- [Gribbo](https://bg3.wiki/wiki/Gribbo)
-- [Krolla](https://bg3.wiki/wiki/Krolla)
-- [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) - optional
-- [Sazza](https://bg3.wiki/wiki/Sazza) - optional
+- [Dishevelled Chicken](../creatures/dishevelled-chicken.md) - optional
+- [Gribbo](../creatures/gribbo.md)
+- [Krolla](../creatures/krolla.md)
+- [Owlbear Cub](../creatures/owlbear-cub.md) - optional
+- [Sazza](../creatures/sazza.md) - optional
 - [Volo](../creatures/volo.md)
 
 ### Merchants
 
-- [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Grat the Trader](../creatures/grat.md)
 
 ### Bugbears
 
-- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao'ek'nuk)
-- [Stimk](https://bg3.wiki/wiki/Stimk)
-- [Teghun](https://bg3.wiki/wiki/Teghun)
+- [Bao'ek'nuk](../creatures/baoeknuk.md)
+- [Stimk](../creatures/stimk.md)
+- [Teghun](../creatures/teghun.md)
 
 ### Goblins
 
-- [Booyahg Culk](https://bg3.wiki/wiki/Culk)
-- [Booyahg Gnat](https://bg3.wiki/wiki/Gnat)
-- [Booyahg Piddle](https://bg3.wiki/wiki/Piddle)
-- [Brawler Gurd](https://bg3.wiki/wiki/Gurd)
-- [Brawler Rancer](https://bg3.wiki/wiki/Rancer)
-- [Brawler Rot](https://bg3.wiki/wiki/Rot)
-- [Brawler Tiny](https://bg3.wiki/wiki/Tiny_(Goblin))
-- [Devout Cry](https://bg3.wiki/wiki/Cry)
-- [Devout Mezzka](https://bg3.wiki/wiki/Mezzka)
-- [Devout Wasp](https://bg3.wiki/wiki/Wasp)
-- [Sentinel Olak](https://bg3.wiki/wiki/Olak)
-- [Sharp-eye Aggy](https://bg3.wiki/wiki/Aggy)
-- [Sharp-eye Breg](https://bg3.wiki/wiki/Breg)
-- [Sharp-eye Crub](https://bg3.wiki/wiki/Crub)
-- [Sharp-eye Mirg](https://bg3.wiki/wiki/Mirg)
-- [Sharp-eye Raagg](https://bg3.wiki/wiki/Raagg)
-- [Sharp-eye Roo](https://bg3.wiki/wiki/Roo)
-- [Sharp-eye Sluck](https://bg3.wiki/wiki/Sluck)
-- [Sharp-eye Snurd](https://bg3.wiki/wiki/Snurd)
-- [Sharp-eye Zami](https://bg3.wiki/wiki/Zami)
-- [Tracker Bal](https://bg3.wiki/wiki/Bal)
-- [Tracker Dullwill](https://bg3.wiki/wiki/Dullwill)
-- [Tracker Grikka](https://bg3.wiki/wiki/Grikka)
-- [Tracker Kirz](https://bg3.wiki/wiki/Kirz)
-- [Tracker Klagga](https://bg3.wiki/wiki/Klagga)
-- [Tracker Nik-Nuk](https://bg3.wiki/wiki/Nik-Nuk)
-- [Tracker Puli](https://bg3.wiki/wiki/Puli)
-- [Tracker Rindle](https://bg3.wiki/wiki/Rindle)
-- [Tracker Tak](https://bg3.wiki/wiki/Tak)
-- [Warlock Bolt](https://bg3.wiki/wiki/Bolt)
-- [Warlock Tud](https://bg3.wiki/wiki/Tud)
-- [Warlock Gurk](https://bg3.wiki/wiki/Gurk)
-- [Warrior Bez](https://bg3.wiki/wiki/Bez)
-- [Warrior Clack](https://bg3.wiki/wiki/Clack)
-- [Warrior Druk](https://bg3.wiki/wiki/Druk)
-- [Warrior Huk](https://bg3.wiki/wiki/Huk)
-- [Warrior Plagg](https://bg3.wiki/wiki/Plagg)
-- [Warrior Puce](https://bg3.wiki/wiki/Puce)
-- [Warrior Sul](https://bg3.wiki/wiki/Sul_(goblin))
+- [Booyahg Culk](../creatures/culk.md)
+- [Booyahg Gnat](../creatures/gnat.md)
+- [Booyahg Piddle](../creatures/piddle.md)
+- [Brawler Gurd](../creatures/gurd.md)
+- [Brawler Rancer](../creatures/rancer.md)
+- [Brawler Rot](../creatures/rot.md)
+- [Brawler Tiny](../creatures/tiny-goblin.md)
+- [Devout Cry](../creatures/cry.md)
+- [Devout Mezzka](../creatures/mezzka.md)
+- [Devout Wasp](../creatures/wasp.md)
+- [Sentinel Olak](../creatures/olak.md)
+- [Sharp-eye Aggy](../creatures/aggy.md)
+- [Sharp-eye Breg](../creatures/breg.md)
+- [Sharp-eye Crub](../creatures/crub.md)
+- [Sharp-eye Mirg](../creatures/mirg.md)
+- [Sharp-eye Raagg](../creatures/raagg.md)
+- [Sharp-eye Roo](../creatures/roo.md)
+- [Sharp-eye Sluck](../creatures/sluck.md)
+- [Sharp-eye Snurd](../creatures/snurd.md)
+- [Sharp-eye Zami](../creatures/zami.md)
+- [Tracker Bal](../creatures/bal.md)
+- [Tracker Dullwill](../creatures/dullwill.md)
+- [Tracker Grikka](../creatures/grikka.md)
+- [Tracker Kirz](../creatures/kirz.md)
+- [Tracker Klagga](../creatures/klagga.md)
+- [Tracker Nik-Nuk](../creatures/nik-nuk.md)
+- [Tracker Puli](../creatures/puli.md)
+- [Tracker Rindle](../creatures/rindle.md)
+- [Tracker Tak](../creatures/tak.md)
+- [Warlock Bolt](../creatures/bolt.md)
+- [Warlock Tud](../creatures/tud.md)
+- [Warlock Gurk](../creatures/gurk.md)
+- [Warrior Bez](../creatures/bez.md)
+- [Warrior Clack](../creatures/clack.md)
+- [Warrior Druk](../creatures/druk.md)
+- [Warrior Huk](../creatures/huk.md)
+- [Warrior Plagg](../creatures/plagg.md)
+- [Warrior Puce](../creatures/puce.md)
+- [Warrior Sul](../creatures/sul-goblin.md)
 
 ### Goblin Children
 
-- [Eight](https://bg3.wiki/wiki/Eight)
-- [Five](https://bg3.wiki/wiki/Five)
-- [Four](https://bg3.wiki/wiki/Four)
+- [Eight](../creatures/eight.md)
+- [Five](../creatures/five.md)
+- [Four](../creatures/four.md)
 
 ### Ogres
 
-- [Gurgon](https://bg3.wiki/wiki/Gurgon)
+- [Gurgon](../creatures/gurgon.md)
 
 ### Creatures
 
-- [Klaw](https://bg3.wiki/wiki/Klaw)
-- [Small Klaw](https://bg3.wiki/wiki/Small_Klaw)
+- [Klaw](../creatures/klaw.md)
+- [Small Klaw](../creatures/small-klaw.md)
 
 ## Items
 
@@ -337,7 +337,7 @@ Notable items obtained in this location, whether looted, purchased, or obtained 
 - [Doom Hammer](../equipment/weapons/doom-hammer.md)
 - [Greatclub +1](../equipment/weapons/greatclub-plus-1.md)
 - [Greatsword +1](../equipment/weapons/greatsword-plus-1.md)
-- [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+- [Gloves of Archery](../equipment/handwear/gloves-of-archery.md)
 - [Hide Armour +2](../equipment/armour/hide-armour-plus-2.md)
 - [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 - [Returning Pike](../equipment/weapons/returning-pike.md)
@@ -348,28 +348,28 @@ Notable items obtained in this location, whether looted, purchased, or obtained 
 ### Looted
 
 - [Crusher's Ring](../equipment/rings/crushers-ring.md) - looted from [Crusher](../creatures/crusher.md) or stolen from him through dialogue
-- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem) - looted from [Klagga](https://bg3.wiki/wiki/Klagga) or obtained from him through dialogue
-- [Glowing Shield](https://bg3.wiki/wiki/Glowing_Shield) - in a locked chest at X: -57 Y: 467
-- [Klagga's Pants](https://bg3.wiki/wiki/Klagga's_Pants) - looted from [Klagga](https://bg3.wiki/wiki/Klagga)
+- [Dwarf's Poem](../items/books/dwarfs-poem.md) - looted from [Klagga](../creatures/klagga.md) or obtained from him through dialogue
+- [Glowing Shield](../equipment/shields/glowing-shield.md) - in a locked chest at X: -57 Y: 467
+- [Klagga's Pants](../items/other/klaggas-pants.md) - looted from [Klagga](../creatures/klagga.md)
 
 ## Hidden treasures
 
 - Buried chest on the ledge south of the chicken chasing arena, containing some scrolls at X: -136 Y: 424
-- Buried chest on the northeastern ledge, overlooking the sleeping [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) on the upper level, requiring a DC 10 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to locate at X: -77 Y: 466. Not far away from it, a [Backpack](https://bg3.wiki/wiki/Backpack) is leaned against the tree trunk, with several sets of [Thieves' Tools](../items/consumables/thieves-tools.md) and [Trap Disarm Toolkits](../items/consumables/trap-disarm-toolkit.md) inside.
-- Buried chest on the east road leading to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), requiring a DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to locate at X: -154 Y: 329
+- Buried chest on the northeastern ledge, overlooking the sleeping [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) on the upper level, requiring a DC 10 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to locate at X: -77 Y: 466. Not far away from it, a [Backpack](../items/other/backpack.md) is leaned against the tree trunk, with several sets of [Thieves' Tools](../items/consumables/thieves-tools.md) and [Trap Disarm Toolkits](../items/consumables/trap-disarm-toolkit.md) inside.
+- Buried chest on the east road leading to the [Rosymorn Monastery Trail](rosymorn-monastery-trail.md), requiring a DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to locate at X: -154 Y: 329
 - Buried chest on a ledge below Rancer, requiring a DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to locate at X: -76 Y: 402
 - Buried chest up on the rock cliff leading to the githyanki patrol meeting at X: -147 Y: 476, available only by the means of spatial movement
-- Heavy chest in the southeastern tower of the camp entrance, which can be reached with [Jump](../features/actions/jump.md) and contains a [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) at X: -99 Y: 416
-- Locked chest along the cliffs in the northeastern corner at X: -57 Y: 467, requiring a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) and guarded by blast and poison mines. Contains the [Glowing Shield](https://bg3.wiki/wiki/Glowing_Shield)
+- Heavy chest in the southeastern tower of the camp entrance, which can be reached with [Jump](../features/actions/jump.md) and contains a [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) at X: -99 Y: 416
+- Locked chest along the cliffs in the northeastern corner at X: -57 Y: 467, requiring a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) and guarded by blast and poison mines. Contains the [Glowing Shield](../equipment/shields/glowing-shield.md)
 
 ## Related literature
 
-- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem)
-- [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes) ("Scrawled Notes" before reading)
-- [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host)
-- [Parchment (Goblin Camp)](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
-- [Theskan Anthology of Goblin Poetry](https://bg3.wiki/wiki/Theskan_Anthology_of_Goblin_Poetry)
-- [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter) ("Smelly Note" before reading)
+- [Dwarf's Poem](../items/books/dwarfs-poem.md)
+- [Love Letter Notes](../items/books/love-letter-notes.md) ("Scrawled Notes" before reading)
+- [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md)
+- [Parchment (Goblin Camp)](../items/books/parchment-goblin-camp.md)
+- [Theskan Anthology of Goblin Poetry](../items/books/theskan-anthology-of-goblin-poetry.md)
+- [Unfinished Love Letter](../items/books/unfinished-love-letter.md) ("Smelly Note" before reading)
 
 ## Notes and references
 

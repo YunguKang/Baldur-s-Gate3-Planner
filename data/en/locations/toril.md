@@ -14,8 +14,8 @@ wiki_categories:
 
 # Toril
 
-**Toril** is the planet on which [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn) is situated.
+**Toril** is the planet on which [Faerûn](faerun.md) is situated.
 
 ## Overview
 
-Toril is a planet in the Realmspace, similar to Earth in our own solar system. [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn) is one of the continents situated on it. Originally Toril was a larger planet called Abeir-Toril but it was sundered in two by Overgod [Ao](https://bg3.wiki/wiki/Ao). Toril's twin planet is called [Abeir](https://bg3.wiki/wiki/Abeir).
+Toril is a planet in the Realmspace, similar to Earth in our own solar system. [Faerûn](faerun.md) is one of the continents situated on it. Originally Toril was a larger planet called Abeir-Toril but it was sundered in two by Overgod [Ao](../lore/deities/ao.md). Toril's twin planet is called [Abeir](../lore/abeir.md).

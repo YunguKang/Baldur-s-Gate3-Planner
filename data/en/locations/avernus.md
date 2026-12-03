@@ -13,86 +13,86 @@ wiki_categories:
 
 # Avernus
 
-**Avernus** is the first layer of the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells), in both the setting of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), as well as the *Forgotten Realms* universe the game sources its setting from.
+**Avernus** is the first layer of the [Nine Hells](nine-hells.md), in both the setting of [Baldur's Gate 3](../meta/baldurs-gate-3.md), as well as the *Forgotten Realms* universe the game sources its setting from.
 
 | “ | Trundling, mashing, mincing, crushing, grinding, blasting, biting! Hear their peeling thunder, their roaring flames, their clicking, whirring, metallic melody, and know that the hellfire engines of Avernus are on the move! | „ |
 |---|---|---|
-|  | — **Edict in [Elturel](https://bg3.wiki/wiki/Elturel)** |  |
+|  | — **Edict in [Elturel](../lore/elturel.md)** |  |
 
 ## Overview
 
-Avernus is ruled by Archduchess [Zariel](https://bg3.wiki/wiki/Zariel). Avernus has been the primary battleground of the Blood War, the war between the Demons of the Abyss, and the Devils of the Nine Hells.
+Avernus is ruled by Archduchess [Zariel](../creatures/zariel.md). Avernus has been the primary battleground of the Blood War, the war between the Demons of the Abyss, and the Devils of the Nine Hells.
 
-During the [Prologue](https://bg3.wiki/wiki/Prologue) sequence of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), the player character *technically* starts the game in Avernus because by the time the player character awakes, the Nautiloid ship they are on is travelling through that plane. Parts of the Avernus landscape can be seen through specific "openings" in the ship walls.
+During the [Prologue](../quests/escape-the-nautiloid.md) sequence of [Baldur's Gate 3](../meta/baldurs-gate-3.md), the player character *technically* starts the game in Avernus because by the time the player character awakes, the Nautiloid ship they are on is travelling through that plane. Parts of the Avernus landscape can be seen through specific "openings" in the ship walls.
 
-Later on, in [Act Three](https://bg3.wiki/wiki/Act_Three) the party can travel to [Raphael's](https://bg3.wiki/wiki/Raphael) home in Avernus, the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+Later on, in [Act Three](../quests/acts/act-three.md) the party can travel to [Raphael's](../creatures/raphael.md) home in Avernus, the [House of Hope](house-of-hope.md).
 
 ## Related locations
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- [House of Hope](house-of-hope.md)
 
 ## Characters
 
-- [Anders](https://bg3.wiki/wiki/Anders)
-- [Archivist](https://bg3.wiki/wiki/Archivist)
-- [Carixim](https://bg3.wiki/wiki/Carixim)
-- [Cirrus](https://bg3.wiki/wiki/Cirrus)
-- [Feena](https://bg3.wiki/wiki/Feena)
-- [Haarlep](https://bg3.wiki/wiki/Haarlep)
-- [Hope](https://bg3.wiki/wiki/Hope)
-- [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
-- [Karlach](https://bg3.wiki/wiki/Karlach)
-- [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
-- [Mizora](https://bg3.wiki/wiki/Mizora)
-- [Nubaldin](https://bg3.wiki/wiki/Nubaldin)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
-- [Yurgir](https://bg3.wiki/wiki/Yurgir)
-- [Zariel](https://bg3.wiki/wiki/Zariel)
-- [Zhalk](https://bg3.wiki/wiki/Zhalk)
+- [Anders](../creatures/anders.md)
+- [Archivist](../creatures/archivist.md)
+- [Carixim](../characters/carixim.md)
+- [Cirrus](../creatures/cirrus.md)
+- [Feena](../creatures/feena.md)
+- [Haarlep](../creatures/haarlep.md)
+- [Hope](../creatures/hope.md)
+- [Infernal Mason](../creatures/infernal-mason.md)
+- [Karlach](../creatures/karlach.md)
+- [Korrilla](../creatures/korrilla-hearthflame.md)
+- [Mizora](../creatures/mizora.md)
+- [Nubaldin](../creatures/nubaldin.md)
+- [Raphael](../creatures/raphael.md)
+- [Yurgir](../creatures/yurgir.md)
+- [Zariel](../creatures/zariel.md)
+- [Zhalk](../creatures/zhalk.md)
 
 ## Creatures
 
-- [Cambion](https://bg3.wiki/wiki/Cambion_(creature))
-- [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
-- [Spectator](https://bg3.wiki/wiki/Spectator)
-- [Vengeful Cambion](https://bg3.wiki/wiki/Vengeful_Cambion)
-- [Vengeful Imp](https://bg3.wiki/wiki/Vengeful_Imp_(creature))
-- [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon)
+- [Cambion](../creatures/cambion-creature.md)
+- [Eternal Debtor](../creatures/eternal-debtor.md)
+- [Spectator](../creatures/spectator.md)
+- [Vengeful Cambion](../creatures/vengeful-cambion.md)
+- [Vengeful Imp](../creatures/vengeful-imp-creature.md)
+- [Vengeful Merregon](../creatures/vengeful-merregon.md)
 
 ## Related items
 
-- [Contract: Mol](https://bg3.wiki/wiki/Contract:_Mol)
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
-- [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots)
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves)
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
-- [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
-- [Hellfire Hand Crossbow](https://bg3.wiki/wiki/Hellfire_Hand_Crossbow)
-- [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer)
-- [Singing Sword](https://bg3.wiki/wiki/Singing_Sword)
-- [Soul Coin](https://bg3.wiki/wiki/Soul_Coin)
-- [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract)
+- [Contract: Mol](../items/books/contract-mol.md)
+- [Helldusk Armour](../equipment/armour/helldusk-armour.md)
+- [Helldusk Boots](../equipment/footwear/helldusk-boots.md)
+- [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md)
+- [Helldusk Helmet](../equipment/headwear/helldusk-helmet.md)
+- [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)
+- [Hellfire Hand Crossbow](../equipment/weapons/hellfire-hand-crossbow.md)
+- [Orphic Hammer](../equipment/weapons/orphic-hammer.md)
+- [Singing Sword](../equipment/weapons/singing-sword.md)
+- [Soul Coin](../items/other/soul-coin.md)
+- [Soul-Sworn Contract](../world/soul-sworn-contract.md)
 
 ## Related literature
 
-- [A Guide to Avernus - One Hellish Holiday](https://bg3.wiki/wiki/A_Guide_to_Avernus_-_One_Hellish_Holiday)
-- [As Per My Last Letter](https://bg3.wiki/wiki/As_Per_My_Last_Letter)
-- [Avernus Survival Guide](https://bg3.wiki/wiki/Avernus_Survival_Guide)
-- [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation)
-- [Fiendish Alchemy](https://bg3.wiki/wiki/Fiendish_Alchemy)
-- [Fiendish Bestiary](https://bg3.wiki/wiki/Fiendish_Bestiary)
-- [Infernal Armoury](https://bg3.wiki/wiki/Infernal_Armoury)
-- [Infernal Contracts And Bargains](https://bg3.wiki/wiki/Infernal_Contracts_And_Bargains)
-- [Lessons for Sensible Living XII: Zariel's Fall](https://bg3.wiki/wiki/Lessons_for_Sensible_Living_XII:_Zariel%27s_Fall)
-- [The Hells Unleashed](https://bg3.wiki/wiki/The_Hells_Unleashed)
+- [A Guide to Avernus - One Hellish Holiday](../items/books/a-guide-to-avernus-one-hellish-holiday.md)
+- [As Per My Last Letter](../items/books/as-per-my-last-letter.md)
+- [Avernus Survival Guide](../items/books/avernus-survival-guide.md)
+- [Boudoir Invitation](../items/books/boudoir-invitation.md)
+- [Fiendish Alchemy](../items/books/fiendish-alchemy.md)
+- [Fiendish Bestiary](../items/books/fiendish-bestiary.md)
+- [Infernal Armoury](../items/books/infernal-armoury.md)
+- [Infernal Contracts And Bargains](../items/books/infernal-contracts-and-bargains.md)
+- [Lessons for Sensible Living XII: Zariel's Fall](../items/books/lessons-for-sensible-living-xii-zariels-fall.md)
+- [The Hells Unleashed](../items/books/the-hells-unleashed.md)
 
 ## Related quests
 
-- [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik)
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-- [Escape the Nautiloid](https://bg3.wiki/wiki/Escape_the_Nautiloid)
-- [Find Mol](https://bg3.wiki/wiki/Find_Mol)
-- [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus)
-- [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith%27rak_Voss)
-- [Save Hope](https://bg3.wiki/wiki/Save_Hope)
-- [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
+- [Acquire the Gauntlets for Helsik](../quests/acquire-the-gauntlets-for-helsik.md)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+- [Escape the Nautiloid](../quests/escape-the-nautiloid.md)
+- [Find Mol](../quests/find-mol.md)
+- [Free Orpheus](../quests/free-orpheus.md)
+- [Help Kith'rak Voss](../quests/help-kithrak-voss.md)
+- [Save Hope](../quests/save-hope.md)
+- [The Githyanki Warrior](../quests/the-githyanki-warrior.md)

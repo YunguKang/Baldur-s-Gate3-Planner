@@ -38,9 +38,9 @@ Also, having Shadowheart present allows access to the hidden area without any ch
 
 ### Training areas
 
-After descending down through the exposed passageway, the party first comes to what seems to be the House of Grief cellar. It consists of a small antechamber adorned with Sharran symbols, and two medium-sized locked rooms, called *Infiltration Training* and *Interrogation Training*. The doors to both open with a [key](https://bg3.wiki/wiki/Lost_Training_Hall_Key) carried by [Sentinel Fredrichk](https://bg3.wiki/wiki/Fredrichk) (who is deeper in the Cloister), or require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick.
+After descending down through the exposed passageway, the party first comes to what seems to be the House of Grief cellar. It consists of a small antechamber adorned with Sharran symbols, and two medium-sized locked rooms, called *Infiltration Training* and *Interrogation Training*. The doors to both open with a [key](../items/other/lost-training-hall-key.md) carried by [Sentinel Fredrichk](../creatures/fredrichk.md) (who is deeper in the Cloister), or require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick.
 
-The *Infiltration Training* area is filled with various disguises on mannequins and shelves. [Shadowheart](../creatures/shadowheart.md), if present, can reveal the true purpose of the outfits through a passive DC 20 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) for each one. On the desk is a [note](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash), which gives a hint on getting access to the [House of Hope](house-of-hope.md) (and thus updates any active quests regarding it), and a book which sheds some light on Shadowheart's initial mission of retrieving the [Mysterious Artefact](../items/other/mysterious-artefact.md). In the corner are two chests prepared for practicing lockpicking skills; both require DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick. The one made in a githyanki-style contains random minor loot, while the illithid-styled one keeps gold and [alchemical](../core-rules/alchemy.md) ingredients. Around the room is a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) and two sets of [Thieves' Tools](../items/consumables/thieves-tools.md).
+The *Infiltration Training* area is filled with various disguises on mannequins and shelves. [Shadowheart](../creatures/shadowheart.md), if present, can reveal the true purpose of the outfits through a passive DC 20 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) for each one. On the desk is a [note](../items/books/report-on-activities-of-enver-gortash.md), which gives a hint on getting access to the [House of Hope](house-of-hope.md) (and thus updates any active quests regarding it), and a book which sheds some light on Shadowheart's initial mission of retrieving the [Mysterious Artefact](../items/other/mysterious-artefact.md). In the corner are two chests prepared for practicing lockpicking skills; both require DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick. The one made in a githyanki-style contains random minor loot, while the illithid-styled one keeps gold and [alchemical](../core-rules/alchemy.md) ingredients. Around the room is a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) and two sets of [Thieves' Tools](../items/consumables/thieves-tools.md).
 
 The *Interrogation Training* room is a torture chamber. It does not keep any remarkable loot except several pieces of [Fire Amber](../items/other/fire-amber.md).
 
@@ -52,9 +52,9 @@ Past the training rooms, a massive cavern starts. In its middle, a long path lea
 
 The main chamber features a deep sunken area in the center, surrounded by a gallery with a steeped climb. From the gallery three lesser rooms are available: the dormitories to the north, the library to the south and the armoury to the south-east.
 
-The doors to dormitories are initially closed. Inside, [Nocturne](https://bg3.wiki/wiki/Nocturne) awaits. She does not take part in the battle unless attacked. If Shadowheart is present, speaking with Nocturne completes the [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face) quest. Afterwards, Nocturne then acts as a trader, offering potions and alchemical ingredients. She informs the party of her departure the next morning.[2]
+The doors to dormitories are initially closed. Inside, [Nocturne](../creatures/nocturne.md) awaits. She does not take part in the battle unless attacked. If Shadowheart is present, speaking with Nocturne completes the [A Familiar Face](../quests/a-familiar-face.md) quest. Afterwards, Nocturne then acts as a trader, offering potions and alchemical ingredients. She informs the party of her departure the next morning.[2]
 
-The farmost part of the dormitories is Viconia's private quarters. At X: -398 Y: -1591 is a Jewellery Box, unlocked with [Viconia's Personal Chest Key](https://bg3.wiki/wiki/Viconia's_Personal_Chest_Key). It contains [High Security Vault nº8 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA8_Key), as well as random precious gem and [Valuables](../items/other/valuables.md).
+The farmost part of the dormitories is Viconia's private quarters. At X: -398 Y: -1591 is a Jewellery Box, unlocked with [Viconia's Personal Chest Key](../items/other/viconias-personal-chest-key.md). It contains [High Security Vault nº8 Key](../items/other/high-security-vault-no8-key.md), as well as random precious gem and [Valuables](../items/other/valuables.md).
 
 At X: -406 Y: -1595 is a bookcase with several tomes containing background information on Shadowheart's upbringing up in the cloister, recorded by Viconia herself.
 
@@ -68,9 +68,9 @@ On the lake shore is an abandoned picnic site, supposedly left by Shadowheart as
 
 ### Threshold of Loss
 
-At X: -420 Y: -1651 a large locked door called the *Threshold of Loss* blocks the entry to the rest of the temple. If Shadowheart remains loyal to Shar, the door opens on its own. Otherwise, it can be lockpicked (requires DC 30 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)), opened by casting [Knock](../spells/level-2/knock.md), or opened by placing 1000 gp worth of items on the altar in front of the statue of Shar, which consumes the items when the Pyre of Loss at the top of the altar is lit. Initially, a [Black Diamond](https://bg3.wiki/wiki/Black_Diamond) lies on the altar already.
+At X: -420 Y: -1651 a large locked door called the *Threshold of Loss* blocks the entry to the rest of the temple. If Shadowheart remains loyal to Shar, the door opens on its own. Otherwise, it can be lockpicked (requires DC 30 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)), opened by casting [Knock](../spells/level-2/knock.md), or opened by placing 1000 gp worth of items on the altar in front of the statue of Shar, which consumes the items when the Pyre of Loss at the top of the altar is lit. Initially, a [Black Diamond](../items/other/black-diamond.md) lies on the altar already.
 
-In the center of Chamber of Loss are two large discs, each one with a prisoner chained to it. Interacting with any of them starts a cutscene which completes the [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness), with the outcome depending on the party's previous choices (see below).
+In the center of Chamber of Loss are two large discs, each one with a prisoner chained to it. Interacting with any of them starts a cutscene which completes the [Daughter of Darkness](../quests/daughter-of-darkness.md), with the outcome depending on the party's previous choices (see below).
 
 On the northern side of the chamber are several prison cells. In the only one available to explore lies a decapitated githyanki corpse. Aside it a DC 15 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) reveals a pile of Conspicious Rubble, which hides a log of the cloister's devotees wresting information about the Mysterious Artefact from a gith captive after days of torturing.[4]
 
@@ -78,13 +78,13 @@ An intact [Mirror of Loss](../meta/mirror-of-loss.md) is at the far western end 
 
 *The mechanics of obtaining this boost, as well as all necessary checks and special features, are listed on the [object's](../meta/mirror-of-loss.md) page.*
 
-In the ruins along the southern edge of the cave at X: -453 Y: -1674 lies a skeleton with a [Note](https://bg3.wiki/wiki/Baron_Bormul's_Will) on it. Its contents might be connected to one of possible results of interacting with the Mirror of Loss, which mentions a patriar heiress, who surrendered a safe code in exchange for *unburdening*.
+In the ruins along the southern edge of the cave at X: -453 Y: -1674 lies a skeleton with a [Note](../items/books/baron-bormuls-will.md) on it. Its contents might be connected to one of possible results of interacting with the Mirror of Loss, which mentions a patriar heiress, who surrendered a safe code in exchange for *unburdening*.
 
 ## Companion interactions
 
-The Cloister of Sombre Embrace is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)) and [companion](https://bg3.wiki/wiki/Daughter_of_Darkness). Thus, all interactions within the cloister depend heavily on Shadowheart's ultimate choice between [Shar](../creatures/shar.md) and [Selûne](../creatures/selune.md) in the end of [Act Two](../quests/acts/act-two.md). Shadowheart's passing comments uttered along exploring various areas within the cloister differ as well.
+The Cloister of Sombre Embrace is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](../quests/daughter-of-darkness-origin.md) and [companion](../quests/daughter-of-darkness.md). Thus, all interactions within the cloister depend heavily on Shadowheart's ultimate choice between [Shar](../creatures/shar.md) and [Selûne](../creatures/selune.md) in the end of [Act Two](../quests/acts/act-two.md). Shadowheart's passing comments uttered along exploring various areas within the cloister differ as well.
 
-If the party gain access into the cloister without Shadowheart present, they meet no hostility (unless they killed the staff in the House of Grief). However, some areas will remain inaccessible for them. Once they reach Viconia de Vir in the main chamber, a cut-scene starts. In this scene, Viconia demands the party bring Shadowheart to the Cloister, which starts the [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia) quest.
+If the party gain access into the cloister without Shadowheart present, they meet no hostility (unless they killed the staff in the House of Grief). However, some areas will remain inaccessible for them. Once they reach Viconia de Vir in the main chamber, a cut-scene starts. In this scene, Viconia demands the party bring Shadowheart to the Cloister, which starts the [Surrender Shadowheart to Viconia](../quests/surrender-shadowheart-to-viconia.md) quest.
 
 If Shadowheart is present, her dialogue with Viconia depends on her choice between the two rivaling deities. Regardless, it inevitably spills in a fight against Viconia. The main difference between two paths is that if Shadowheart remained loyal to Shar, she has an option to expose Viconia's disobedience to their goddess, and sway some of the cloister clergy to her side. If Shadowheart succeeds, most Sharrans ally with her and the party in the upcoming battle.[5] Regardless of initial conditions, surviving the battle against Viconia grants the [Knives in the Dark](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background.
 
@@ -92,34 +92,34 @@ The party can also choose to surrender Shadowheart to Viconia and thus earn the 
 
 If the party defeat Viconia, knocking her out in the end, they have an option to kill her or to allow her to leave the cloister. The latter choice is considered an [oathbreaking action](../classes/paladin.md) for [Vengeance Paladins](../classes/subclasses/oath-of-vengeance.md) and [Ancients' Paladins](../classes/subclasses/oath-of-the-ancients.md).
 
-After the battle is resolved, Shadowheart must cross the Threshold of Loss and finish her personal quest. The prisoners chained to the discs in the Chamber of Loss are revealed to be Shadowheart's parents, [Arnell](https://bg3.wiki/wiki/Arnell_Hallowleaf) and [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf). The layout of interactions with them and possible options depend once more on her chosen faith.
+After the battle is resolved, Shadowheart must cross the Threshold of Loss and finish her personal quest. The prisoners chained to the discs in the Chamber of Loss are revealed to be Shadowheart's parents, [Arnell](../creatures/arnell-hallowleaf.md) and [Emmeline Hallowleaf](../creatures/emmeline-hallowleaf.md). The layout of interactions with them and possible options depend once more on her chosen faith.
 
 If she remains loyal to Shar, completing the quest also updates the [Gather Your Allies](../quests/gather-your-allies-quest.md) quest, adding an entry about the help from the Church of Shar – as in this case the leadership in it passes to Shadowheart.
 
-Regardless of the outcome, Shadowheart can find [Nocturne](https://bg3.wiki/wiki/Nocturne) in the dormitories and speak to her, completing the [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face) quest if it was active.
+Regardless of the outcome, Shadowheart can find [Nocturne](../creatures/nocturne.md) in the dormitories and speak to her, completing the [A Familiar Face](../quests/a-familiar-face.md) quest if it was active.
 
 ## Related locations
 
 - [House of Grief](house-of-grief.md)
 - [Lower City](lower-city.md)
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- [Shadowfell](shadowfell.md)
 
 ## Related Quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-  - [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face)
-- [Daughter of Darkness (Origin)](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin))
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+  - [A Familiar Face](../quests/a-familiar-face.md)
+- [Daughter of Darkness (Origin)](../quests/daughter-of-darkness-origin.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
-  - [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
+  - [Surrender Shadowheart to Viconia](../quests/surrender-shadowheart-to-viconia.md)
 
 ## Characters
 
 ### Notable
 
-- [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
-- [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
-- [Nocturne](https://bg3.wiki/wiki/Nocturne)
+- [Arnell Hallowleaf](../creatures/arnell-hallowleaf.md)
+- [Emmeline Hallowleaf](../creatures/emmeline-hallowleaf.md)
+- [Nocturne](../creatures/nocturne.md)
 - [Shar](../creatures/shar.md)
 - [Viconia DeVir](../creatures/viconia-devir.md)
 
@@ -127,77 +127,77 @@ Regardless of the outcome, Shadowheart can find [Nocturne](https://bg3.wiki/wiki
 
 #### Justiciar Crusaders
 
-- [Nightmist](https://bg3.wiki/wiki/Nightmist)
-- [Owltalon](https://bg3.wiki/wiki/Owltalon)
+- [Nightmist](../creatures/nightmist.md)
+- [Owltalon](../creatures/owltalon.md)
 
 #### Sharran Fidelians
 
-- [Gloommask](https://bg3.wiki/wiki/Gloommask)
-- [Gydd](https://bg3.wiki/wiki/Gydd)
-- [Hyrald](https://bg3.wiki/wiki/Hyrald)
-- [Lamona](https://bg3.wiki/wiki/Lamona)
-- [Uttermask](https://bg3.wiki/wiki/Uttermask)
+- [Gloommask](../creatures/gloommask.md)
+- [Gydd](../creatures/gydd.md)
+- [Hyrald](../creatures/hyrald.md)
+- [Lamona](../creatures/lamona.md)
+- [Uttermask](../creatures/uttermask.md)
 
 #### Sharran Sentries
 
-- [Baxta](https://bg3.wiki/wiki/Baxta)
-- [Fredrichk](https://bg3.wiki/wiki/Fredrichk)
-- [Hendly](https://bg3.wiki/wiki/Hendly)
-- [Imwise](https://bg3.wiki/wiki/Imwise)
+- [Baxta](../creatures/baxta.md)
+- [Fredrichk](../creatures/fredrichk.md)
+- [Hendly](../creatures/hendly.md)
+- [Imwise](../creatures/imwise.md)
 
 #### Sharran Novices
 
-- [Bluenail](https://bg3.wiki/wiki/Bluenail)
-- [Dohna](https://bg3.wiki/wiki/Dohna)
-- [Dollay](https://bg3.wiki/wiki/Dollay)
-- [Garrigan](https://bg3.wiki/wiki/Garrigan)
-- [Greymask](https://bg3.wiki/wiki/Greymask)
-- [Humboldt](https://bg3.wiki/wiki/Humboldt)
-- [Monteith](https://bg3.wiki/wiki/Monteith)
-- [Tylda](https://bg3.wiki/wiki/Tylda)
+- [Bluenail](../creatures/bluenail.md)
+- [Dohna](../creatures/dohna.md)
+- [Dollay](../creatures/dollay.md)
+- [Garrigan](../creatures/garrigan.md)
+- [Greymask](../creatures/greymask.md)
+- [Humboldt](../creatures/humboldt.md)
+- [Monteith](../creatures/monteith.md)
+- [Tylda](../creatures/tylda.md)
 
 ## Loot
 
-- [Black Diamond](https://bg3.wiki/wiki/Black_Diamond)
+- [Black Diamond](../items/other/black-diamond.md)
 - [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md)
-- [High Security Vault nº8 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA8_Key)
+- [High Security Vault nº8 Key](../items/other/high-security-vault-no8-key.md)
 - [Viconia's Priestess Robe](../equipment/armour/viconias-priestess-robe.md)
-- [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia's_Walking_Fortress)
+- [Viconia's Walking Fortress](../equipment/shields/viconias-walking-fortress.md)
 
 ## Related literature
 
-- [Artefact Mission: Challenges](https://bg3.wiki/wiki/Artefact_Mission:_Challenges)
-- [Artefact Mission: Agent Roster](https://bg3.wiki/wiki/Artefact_Mission:_Agent_Roster)
-- [Balduran Founds a City](https://bg3.wiki/wiki/Balduran_Founds_a_City)
-- [Baron Bormul's Will](https://bg3.wiki/wiki/Baron_Bormul's_Will)
-- [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar)
-- [Consolation of the Dark](https://bg3.wiki/wiki/Consolation_of_the_Dark)
-- [Crimes of the Moonmaiden](https://bg3.wiki/wiki/Crimes_of_the_Moonmaiden)
-- [Dear Mam](https://bg3.wiki/wiki/Dear_Mam)
-- [Exciting News!](https://bg3.wiki/wiki/Exciting_News!)
-- [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note_(Night_Orchid_Cave))
-- [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night)
-- [Interrogation in Three Levels](https://bg3.wiki/wiki/Interrogation_in_Three_Levels)
-- [Interrogation Log](https://bg3.wiki/wiki/Interrogation_Log)
-- [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
-- [Map of Faerûn](https://bg3.wiki/wiki/Map_of_Faer%C3%BBn)
-- [Martial Catechism](https://bg3.wiki/wiki/Martial_Catechism)
-- [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High)
-- [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne's_Journal)
-- [Note to Self (Bloodstains)](https://bg3.wiki/wiki/Note_to_Self_(Bloodstains))
-- [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
-- [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [Stained Book](https://bg3.wiki/wiki/Stained_Book_(Night_Orchid_Cave))
-- [Stone Inscription](https://bg3.wiki/wiki/Stone_Inscription)
-- [Subject Mapping Results: Githyanki No. 7](https://bg3.wiki/wiki/Subject_Mapping_Results:_Githyanki_No._7)
-- [The Blood War](https://bg3.wiki/wiki/The_Blood_War)
-- [The Glories of the Nightsinger](https://bg3.wiki/wiki/The_Glories_of_the_Nightsinger)
-- [The Unburdening](https://bg3.wiki/wiki/The_Unburdening)
+- [Artefact Mission: Challenges](../items/books/artefact-mission-challenges.md)
+- [Artefact Mission: Agent Roster](../items/books/artefact-mission-agent-roster.md)
+- [Balduran Founds a City](../items/books/balduran-founds-a-city.md)
+- [Baron Bormul's Will](../items/books/baron-bormuls-will.md)
+- [Captives of Shar](../items/books/captives-of-shar.md)
+- [Consolation of the Dark](../items/books/consolation-of-the-dark.md)
+- [Crimes of the Moonmaiden](../items/books/crimes-of-the-moonmaiden.md)
+- [Dear Mam](../items/books/dear-mam.md)
+- [Exciting News!](../items/books/exciting-news.md)
+- [Hastily Written Note](../items/books/hastily-written-note-night-orchid-cave.md)
+- [In Service of the Night](../items/books/in-service-of-the-night.md)
+- [Interrogation in Three Levels](../items/books/interrogation-in-three-levels.md)
+- [Interrogation Log](../items/other/interrogation-log.md)
+- [Lunar Dark Lies](../items/books/lunar-dark-lies.md)
+- [Map of Faerûn](../items/books/map-of-faerun.md)
+- [Martial Catechism](../items/books/martial-catechism.md)
+- [No Price Too High](../items/books/no-price-too-high.md)
+- [Nocturne's Journal](../items/books/nocturnes-journal.md)
+- [Note to Self (Bloodstains)](../items/books/note-to-self-bloodstains.md)
+- [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
+- [Skeletons in Patriar Closets](../items/books/skeletons-in-patriar-closets.md)
+- [Stained Book](../items/books/stained-book-night-orchid-cave.md)
+- [Stone Inscription](../items/other/stone-inscription.md)
+- [Subject Mapping Results: Githyanki No. 7](../items/books/subject-mapping-results-githyanki-no-7.md)
+- [The Blood War](../items/books/the-blood-war.md)
+- [The Glories of the Nightsinger](../items/books/the-glories-of-the-nightsinger.md)
+- [The Unburdening](../items/books/the-unburdening.md)
 
 ## Notes and references
 
 1. ↑ Exploring various interactive items anywhere further around the cloister has the same priority. Shadowheart's comments vary depending on her loyalty either to [Shar](../creatures/shar.md) or [Selûne](../creatures/selune.md).
 2. ↑ If Shadowheart swayed to Selûne, Nocturne indeed disappears after a long rest. If she remains loyal to Shar, Nocturne stays in the dormitories and can be traded with until the endgame.
 3. ↑ This is the only place where the party can pick up no less than eight flowers for free.
-4. ↑ The [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar) journal at the chamber entrance mentions a githyanki "T'reshk Lir". However, this might be a name or misspelled words for *"Crèche K'liir"*
-5. ↑ Only six Followers of Shar will remain loyal to Viconia: Fidelians [Hyrald](https://bg3.wiki/wiki/Hyrald) and [Lamona](https://bg3.wiki/wiki/Lamona), and sentries [Baxta](https://bg3.wiki/wiki/Baxta), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Hendly](https://bg3.wiki/wiki/Hendly) and [Imwise](https://bg3.wiki/wiki/Imwise).
+4. ↑ The [Captives of Shar](../items/books/captives-of-shar.md) journal at the chamber entrance mentions a githyanki "T'reshk Lir". However, this might be a name or misspelled words for *"Crèche K'liir"*
+5. ↑ Only six Followers of Shar will remain loyal to Viconia: Fidelians [Hyrald](../creatures/hyrald.md) and [Lamona](../creatures/lamona.md), and sentries [Baxta](../creatures/baxta.md), [Fredrichk](../creatures/fredrichk.md), [Hendly](../creatures/hendly.md) and [Imwise](../creatures/imwise.md).

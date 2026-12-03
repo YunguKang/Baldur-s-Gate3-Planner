@@ -14,13 +14,13 @@ wiki_categories:
 
 # Ancient Temple
 
-The **Ancient Temple** is a [Location](https://bg3.wiki/wiki/Location) within [Grymforge](https://bg3.wiki/wiki/Grymforge) in [Act One](https://bg3.wiki/wiki/Act_One) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). A location discoverable in [Act One](https://bg3.wiki/wiki/Act_One), but without immediate access beyond some overlooking cliffs.
+The **Ancient Temple** is a [Location](https://bg3.wiki/wiki/Location) within [Grymforge](grymforge.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). A location discoverable in [Act One](../quests/acts/act-one.md), but without immediate access beyond some overlooking cliffs.
 
 ## Overview
 
-This is the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), which can be reached only after travelling to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+This is the [Gauntlet of Shar](gauntlet-of-shar.md), which can be reached only after travelling to the [Shadow-Cursed Lands](shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md).
 
 ## Related Locations
 
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- [Abandoned Refuge](abandoned-refuge.md)
+- [Grymforge](grymforge.md)

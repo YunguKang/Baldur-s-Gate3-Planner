@@ -14,48 +14,48 @@ wiki_categories:
 
 # Wyrm's Rock Prison
 
-| [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) |
+| [Wyrm's Rock Fortress](wyrms-rock-fortress.md) | [Wyrm's Rock Fortress](wyrms-rock-fortress.md) | [Wyrm's Rock Fortress](wyrms-rock-fortress.md) | [Wyrm's Rock Fortress](wyrms-rock-fortress.md) | [Wyrm's Rock Fortress](wyrms-rock-fortress.md) |
 |---|---|---|---|---|
-| [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) | ← | **Wyrm's Rock Prison** |  |  |
+| [The Wyrmway](the-wyrmway.md) | ← | **Wyrm's Rock Prison** |  |  |
 
-**Wyrm's Rock Prison** is a [Location](https://bg3.wiki/wiki/Location) within [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Wyrm's Rock Prison** is a [Location](https://bg3.wiki/wiki/Location) within [Wyrm's Rock Fortress](wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
-The prison occupies the fortress's basement. While inside, the party cannot fast-travel to a [Waypoint](https://bg3.wiki/wiki/Waypoint) or go to [camp](https://bg3.wiki/wiki/Campsite).
+The prison occupies the fortress's basement. While inside, the party cannot fast-travel to a [Waypoint](https://bg3.wiki/wiki/Waypoint) or go to [camp](campsite.md).
 
 > “ Welcome to Wyrm's Rock Prison - the Fist nail, we jail. What's your business? „
 
-— [Breva Brightmoon](https://bg3.wiki/wiki/Breva_Brightmoon), greeting the player
+— [Breva Brightmoon](../creatures/breva-brightmoon.md), greeting the player
 
 ## Overview
 
 ### Main corridor
 
-The main corridor has a rough T-junction form, with the main enfilade[1] connecting the cells' part and the entrance from the Wyrm's Rock Fortress. The side corridor connects it to the Storage Room, while through its short western appendix that grants the access to [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway). Both the main and side corridors are constantly patrolled by [Fist Ivarus](https://bg3.wiki/wiki/Ivarus).
+The main corridor has a rough T-junction form, with the main enfilade[1] connecting the cells' part and the entrance from the Wyrm's Rock Fortress. The side corridor connects it to the Storage Room, while through its short western appendix that grants the access to [The Wyrmway](the-wyrmway.md). Both the main and side corridors are constantly patrolled by [Fist Ivarus](../creatures/ivarus.md).
 
-Along the left row of the cells stand the Evidence Chest and the Equipment Chest, where all the inventory belongings of an arrested party member can be found. If multiple items are confiscated and stored, picking out *each one* of them prompts a single [Stealth](https://bg3.wiki/wiki/Stealth) check. It is recommended to exercise care if using [invisibility](https://bg3.wiki/wiki/Invisible) here.
+Along the left row of the cells stand the Evidence Chest and the Equipment Chest, where all the inventory belongings of an arrested party member can be found. If multiple items are confiscated and stored, picking out *each one* of them prompts a single [Stealth](../core-rules/skills/stealth.md) check. It is recommended to exercise care if using [invisibility](../conditions/invisible.md) here.
 
-A bug with possessing the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay) has been reported several times: as the book is bound to the character who read it and cannot be removed from their inventory, it may disappear when the character in question is arrested and all their belongings are placed in prison chests. This effectively deprives the character from completing the [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome) quest.
+A bug with possessing the [Necromancy of Thay](../items/books/necromancy-of-thay.md) has been reported several times: as the book is bound to the character who read it and cannot be removed from their inventory, it may disappear when the character in question is arrested and all their belongings are placed in prison chests. This effectively deprives the character from completing the [Unlock the Ancient Tome](../quests/unlock-the-ancient-tome.md) quest.
 
 ### Cells
 
 There are five cells in the prison, located in the far end of the main corridor. They might be occupied as described below:
 
 - Western cell: (empty)
-- Northwestern cell: occupied by [Counsellor Florrick](https://bg3.wiki/wiki/Florrick). She is imprisoned here upon initiating [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick), and after that, for five days more (counted down by long rests), unless the party help her escape.
-- Northern cell: cell is occupied by [Arfur Gregorio's](https://bg3.wiki/wiki/Arfur_Gregorio) corpse. His corpse is here if the player character convinced the toymaker to turn himself in.
-- Northeastern cell: occupied by [Otto Ott](https://bg3.wiki/wiki/Otto_Ott), an elderly man who got into the habit of being jailed to have a guaranteed meal and place for sleep. The player character may call him their father to get access into the prison through the main entrance.
-- Eastern cell: occupied by any party member should they commit a crime in Rivington, in Wyrm's Crossing or within Wyrm's Rock Fortress itself. Alternatively a party member can end up here if they drink [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch) which results in [Hoots' Hooch: Blackout](https://bg3.wiki/wiki/Hoots%27_Hooch:_Blackout) in which case [Fist Ivarus](https://bg3.wiki/wiki/Ivarus) wakes them up and mocks them. A skeleton chained to the wall inside it can be looted for [The True Life of 'Lord' Gortash](https://bg3.wiki/wiki/The_True_Life_of_%27Lord%27_Gortash) note.
+- Northwestern cell: occupied by [Counsellor Florrick](../creatures/florrick.md). She is imprisoned here upon initiating [Free Counsellor Florrick](../quests/free-counsellor-florrick.md), and after that, for five days more (counted down by long rests), unless the party help her escape.
+- Northern cell: cell is occupied by [Arfur Gregorio's](../creatures/arfur-gregorio.md) corpse. His corpse is here if the player character convinced the toymaker to turn himself in.
+- Northeastern cell: occupied by [Otto Ott](../creatures/otto-ott.md), an elderly man who got into the habit of being jailed to have a guaranteed meal and place for sleep. The player character may call him their father to get access into the prison through the main entrance.
+- Eastern cell: occupied by any party member should they commit a crime in Rivington, in Wyrm's Crossing or within Wyrm's Rock Fortress itself. Alternatively a party member can end up here if they drink [Hoots' Hooch](../items/consumables/hoots-hooch.md) which results in [Hoots' Hooch: Blackout](../conditions/hoots-hooch-blackout.md) in which case [Fist Ivarus](../creatures/ivarus.md) wakes them up and mocks them. A skeleton chained to the wall inside it can be looted for [The True Life of 'Lord' Gortash](../items/books/the-true-life-of-lord-gortash.md) note.
 
-- Also, Marvin the [Unusual Skull](https://bg3.wiki/wiki/Unusual_Skull) can be found in this cell (see below).
+- Also, Marvin the [Unusual Skull](../meta/unusual-skull.md) can be found in this cell (see below).
 
-Getting arrested and escaping the prison is one of the ways to get inside the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). If the party enters the fortress this way, they may earn one or both of the following inspirations:
+Getting arrested and escaping the prison is one of the ways to get inside the [Wyrm's Rock Fortress](wyrms-rock-fortress.md). If the party enters the fortress this way, they may earn one or both of the following inspirations:
 
-- [Procedures be Damned](https://bg3.wiki/wiki/Noble#Procedures_be_Damned) ([Noble](https://bg3.wiki/wiki/Noble) background)
-- [Through Nooks and Crannies](https://bg3.wiki/wiki/Urchin#Through_Nooks_and_Crannies) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Procedures be Damned](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
+- [Through Nooks and Crannies](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 ### Guardroom
 
-The guardroom is actually an empty cell which the guards ([Fist Saunder](https://bg3.wiki/wiki/Saunder), [Fist Creekrider](https://bg3.wiki/wiki/Creekrider) and [Fist Jagic](https://bg3.wiki/wiki/Jagic)) occupy to while away the time of their duties. If a party member enters the prison by peaceful means, or makes their way inside stealthily, or convinces the guards that they have any plausible reason to be there, the guards will remain inside the guardroom, sitting and chatting around the table.
+The guardroom is actually an empty cell which the guards ([Fist Saunder](../creatures/saunder.md), [Fist Creekrider](../creatures/creekrider.md) and [Fist Jagic](../creatures/jagic.md)) occupy to while away the time of their duties. If a party member enters the prison by peaceful means, or makes their way inside stealthily, or convinces the guards that they have any plausible reason to be there, the guards will remain inside the guardroom, sitting and chatting around the table.
 
 ### Storeroom
 
@@ -65,7 +65,7 @@ At the northern wall of the storeroom is a weak wall, which can be breached by w
 
 ### Western block
 
-This is the short extension of the side corridor, laden with various barrels and boxes. On its southern wall are two dragon head torches. Lighting them anew with any [lightning damage](https://bg3.wiki/wiki/Lightning) allows the party to enter The Wyrmway, but casting spells or shooting arrows to do so is berated by Ivarus if he notices. However, he does not mind if the party walk through the wall (and back if needed) after successfully opening the way.
+This is the short extension of the side corridor, laden with various barrels and boxes. On its southern wall are two dragon head torches. Lighting them anew with any [lightning damage](../core-rules/damage-types/lightning.md) allows the party to enter The Wyrmway, but casting spells or shooting arrows to do so is berated by Ivarus if he notices. However, he does not mind if the party walk through the wall (and back if needed) after successfully opening the way.
 
 ### Dealing with the unusual Skull
 
@@ -73,13 +73,13 @@ This is the short extension of the side corridor, laden with various barrels and
 
 #### Meeting the skull
 
-If any party member commits a crime in [Rivington](https://bg3.wiki/wiki/Rivington), [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) or within the walls of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) and consents to arrest, they will find themselves in a cell of the Wyrm's Rock Prison.
+If any party member commits a crime in [Rivington](rivington.md), [Wyrm's Crossing](wyrms-crossing.md) or within the walls of [Wyrm's Rock Fortress](wyrms-rock-fortress.md) and consents to arrest, they will find themselves in a cell of the Wyrm's Rock Prison.
 
-On the back wall of the cell are broken shelves, where the arrested party member can find the [Unusual Skull](https://bg3.wiki/wiki/Unusual_Skull). Even if not noticed at once, the skull attracts their attention with a cheerful greeting.
+On the back wall of the cell are broken shelves, where the arrested party member can find the [Unusual Skull](../meta/unusual-skull.md). Even if not noticed at once, the skull attracts their attention with a cheerful greeting.
 
-If spoken to, the skull identifies itself as Marvin (called such hereafter) and explains it is imbued by a spirit of a wizard who was occupying this very cell "after a night of bacchanalian debauchery" somewhere far, far in the past. A successful DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) sheds some light on this peculiar enchantment.
+If spoken to, the skull identifies itself as Marvin (called such hereafter) and explains it is imbued by a spirit of a wizard who was occupying this very cell "after a night of bacchanalian debauchery" somewhere far, far in the past. A successful DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) sheds some light on this peculiar enchantment.
 
-By default, Marvin uses florid speech with an abundance of archaic words that may be difficult to understand. However, he can be persuaded to speak more plainly (this option requires DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check)).
+By default, Marvin uses florid speech with an abundance of archaic words that may be difficult to understand. However, he can be persuaded to speak more plainly (this option requires DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md)).
 
 Marvin suggests the imprisoned party member a deal of sorts: for solving two riddles correctly it helps them escape. However, if they answer any of the riddles wrong, the skull plays a trick on them, though it warns them of this honestly.
 
@@ -99,11 +99,11 @@ If the party member agrees to solve the riddles, Marvin asks them one after anot
 
 Possible outcomes of dealing with Marvin are as following:
 
-- **Both riddles solved.** Marvin teleports the imprisoned party member out of the cell, placing them next to the Evidence chests, and casts [Haste](https://bg3.wiki/wiki/Haste) *and* [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) on them for 10 turns.
-- **Only one riddle solved correctly.** Marvin teleports the imprisoned party member out of the cell, next to the entrance to the guardroom, and casts [Haste](https://bg3.wiki/wiki/Haste) *and* [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) on them for 10 turns.
-- **None of the riddles solved.** Marvin teleports the imprisoned party member out of the cell, next to the entrance to the guardroom, and casts on [Haste](https://bg3.wiki/wiki/Haste) on them for 10 turns.
+- **Both riddles solved.** Marvin teleports the imprisoned party member out of the cell, placing them next to the Evidence chests, and casts [Haste](../spells/level-3/haste.md) *and* [Greater Invisibility](../spells/level-4/greater-invisibility.md) on them for 10 turns.
+- **Only one riddle solved correctly.** Marvin teleports the imprisoned party member out of the cell, next to the entrance to the guardroom, and casts [Haste](../spells/level-3/haste.md) *and* [Mirror Image](../spells/level-2/mirror-image.md) on them for 10 turns.
+- **None of the riddles solved.** Marvin teleports the imprisoned party member out of the cell, next to the entrance to the guardroom, and casts on [Haste](../spells/level-3/haste.md) on them for 10 turns.
 
-However, regardless of their shrewdness, the party member also automatically receives the [Fugitive](https://bg3.wiki/wiki/Fugitive) condition for 20 turns (like any other jailbreaker). After teleporting, turn-based mode *is not* launched automatically.
+However, regardless of their shrewdness, the party member also automatically receives the [Fugitive](../conditions/fugitive.md) condition for 20 turns (like any other jailbreaker). After teleporting, turn-based mode *is not* launched automatically.
 
 Should the imprisoned party member refuse to play the game at all, or choose to stop guessing once the first riddle has been asked, Marvin considers this as if *both* given answers are wrong, with consequences described above.
 
@@ -113,39 +113,39 @@ Should the imprisoned party member refuse to play the game at all, or choose to 
 
 - The whole plot with escaping the prison in exchange for solving riddles occurs only if and when a party member is arrested for a crime. Entering the prison by any other means (e.g., sneaking through the wall breach from outside) *does not* result in the above interactions with Marvin - it instead shoos them off in the same refined manner of speech.
 
-- Successful solving each of the riddles, as well as successful persuading Marvin to speak in common language, grants a point of [approval](https://bg3.wiki/wiki/Approval) from all companions (up to three points total).
+- Successful solving each of the riddles, as well as successful persuading Marvin to speak in common language, grants a point of [approval](../core-rules/approval.md) from all companions (up to three points total).
 
 ## Related locations
 
-- [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway)
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+- [The Wyrmway](the-wyrmway.md)
+- [Wyrm's Rock Fortress](wyrms-rock-fortress.md)
 
 ## Related quests
 
-- [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-  - [Wyrmway](https://bg3.wiki/wiki/Wyrmway)
+- [Free Counsellor Florrick](../quests/free-counsellor-florrick.md)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+  - [Wyrmway](../quests/wyrmway.md)
 
 ## Characters
 
-- [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) - deceased[2]
-- [Breva Brightmoon](https://bg3.wiki/wiki/Breva_Brightmoon)
-- [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)
-- [Fist Creekrider](https://bg3.wiki/wiki/Creekrider)
-- [Fist Ivarus](https://bg3.wiki/wiki/Ivarus)
-- [Fist Jagic](https://bg3.wiki/wiki/Jagic)
-- [Fist Saunder](https://bg3.wiki/wiki/Saunder)
-- [Otto Ott](https://bg3.wiki/wiki/Otto_Ott)
-- [Unusual Skull](https://bg3.wiki/wiki/Unusual_Skull)
+- [Arfur Gregorio](../creatures/arfur-gregorio.md) - deceased[2]
+- [Breva Brightmoon](../creatures/breva-brightmoon.md)
+- [Counsellor Florrick](../creatures/florrick.md)
+- [Fist Creekrider](../creatures/creekrider.md)
+- [Fist Ivarus](../creatures/ivarus.md)
+- [Fist Jagic](../creatures/jagic.md)
+- [Fist Saunder](../creatures/saunder.md)
+- [Otto Ott](../creatures/otto-ott.md)
+- [Unusual Skull](../meta/unusual-skull.md)
 
 ## Related Literature
 
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
-- [The True Life of 'Lord' Gortash](https://bg3.wiki/wiki/The_True_Life_of_%27Lord%27_Gortash)
+- [Prison Log](../items/books/prison-log.md)
+- [The True Life of 'Lord' Gortash](../items/books/the-true-life-of-lord-gortash.md)
 
 ## Notes and references
 
 1. ↑ An enfilade (pronounced en-fuh-LAD) is a suite of rooms with doorways perfectly aligned along a single axis.
-2. ↑ Arfur's corpse only appears if the party convinced him to turn himself in after they exposed him during the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+2. ↑ Arfur's corpse only appears if the party convinced him to turn himself in after they exposed him during the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).

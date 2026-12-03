@@ -15,6 +15,6 @@ wiki_categories:
 
 # Shadow-Cursed Lands (Map)
 
-[The Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+[The Shadow-Cursed Lands](shadow-cursed-lands.md)
 
 Map markers link to related pages

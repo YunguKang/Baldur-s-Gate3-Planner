@@ -14,7 +14,7 @@ wiki_categories:
 
 # House of Hope
 
-The **House of Hope** is a [Location](https://bg3.wiki/wiki/Location) within [Avernus](https://bg3.wiki/wiki/Avernus) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **House of Hope** is a [Location](https://bg3.wiki/wiki/Location) within [Avernus](avernus.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Flock to me, all who are burdened, and I will give you hope, for my house is yours, and the door is always open. „
 
@@ -22,11 +22,11 @@ The **House of Hope** is a [Location](https://bg3.wiki/wiki/Location) within [Av
 
 ## Overview
 
-The House of Hope is a giant building floating high above the ground somewhere in [Avernus](https://bg3.wiki/wiki/Avernus), the First layer of The Nine Hells. It is made of elaborately hammered metal and placed onto a huge piece of rock kept up in the atmosphere with the help of complicated mechanisms.
+The House of Hope is a giant building floating high above the ground somewhere in [Avernus](avernus.md), the First layer of The Nine Hells. It is made of elaborately hammered metal and placed onto a huge piece of rock kept up in the atmosphere with the help of complicated mechanisms.
 
 Inside the house is lavishly decorated and furbished, with marble mosaic floor and interiors sustained in bloody red and gold, which contrasts with otherwordly greenish flashes of some of its 'inhabitants'. Multiple golden devilish busts have plaques on their pedestals with Raphael's pompous dictums.[2]
 
-The House of Hope is the home to the devil [Raphael](https://bg3.wiki/wiki/Raphael) and his small retinue, and also a prison to the many [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) who made the mistake of contracting him. Being a progeny of the archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles), the lord of Cania,[3] Raphael seemingly prefers to dwell into another realm to obtain some measure of freedom to forge and conduct his plans for greatness.
+The House of Hope is the home to the devil [Raphael](../creatures/raphael.md) and his small retinue, and also a prison to the many [Eternal Debtors](../creatures/eternal-debtor.md) who made the mistake of contracting him. Being a progeny of the archdevil [Mephistopheles](../creatures/mephistopheles.md), the lord of Cania,[3] Raphael seemingly prefers to dwell into another realm to obtain some measure of freedom to forge and conduct his plans for greatness.
 
 ## Access
 
@@ -36,15 +36,15 @@ The deliberate journey to this location, though, is not available until the part
 
 ### Dealing with the diabolist
 
-To get access to Raphael's demesne, the party must first find hints onto who in Baldur's Gate is able to help them. This is eventually revealed as [Helsik](../creatures/helsik.md), the proprietor of a curio shop named the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) in the northern-central part of the [Lower City](lower-city.md), at X: -37 Y: -10. Information of her services can be obtained in several ways:
+To get access to Raphael's demesne, the party must first find hints onto who in Baldur's Gate is able to help them. This is eventually revealed as [Helsik](../creatures/helsik.md), the proprietor of a curio shop named the [Devil's Fee](devils-fee.md) in the northern-central part of the [Lower City](lower-city.md), at X: -37 Y: -10. Information of her services can be obtained in several ways:
 
-- Finding and reading the [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) or the [File Under Diabolist](https://bg3.wiki/wiki/File_Under_Diabolist) in [Bruc and Pishe's Emporium](https://bg3.wiki/wiki/Bruc_and_Pishe's_Emporium) basement
-- Stealing or looting the [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik) from [Enver Gortash](../creatures/enver-gortash.md) or finding the [Note from Director Gortash](https://bg3.wiki/wiki/Note_from_Director_Gortash) in Helsik's bedroom
-- Finding and reading the [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash) in the Infiltration Room of [Cloister of Sombre Embrace](cloister-of-sombre-embrace.md)
-- Finding and reading the [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters) in a chest on the first floor of [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers)
-- Helping the orthon [Yurgir](https://bg3.wiki/wiki/Yurgir) to break his contract with Raphael in [Act Two](../quests/acts/act-two.md); in this case he appears in the camp and directly tells the party of Helsik's services
+- Finding and reading the [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md) in the [Guildhall](guildhall.md) or the [File Under Diabolist](../items/books/file-under-diabolist.md) in [Bruc and Pishe's Emporium](bruc-and-pishes-emporium.md) basement
+- Stealing or looting the [Note from Helsik](../items/books/note-from-helsik.md) from [Enver Gortash](../creatures/enver-gortash.md) or finding the [Note from Director Gortash](../items/books/note-from-director-gortash.md) in Helsik's bedroom
+- Finding and reading the [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md) in the Infiltration Room of [Cloister of Sombre Embrace](cloister-of-sombre-embrace.md)
+- Finding and reading the [Scrapbook of Letters](../items/books/scrapbook-of-letters.md) in a chest on the first floor of [Flymm's Cobblers](flymms-cobblers.md)
+- Helping the orthon [Yurgir](../creatures/yurgir.md) to break his contract with Raphael in [Act Two](../quests/acts/act-two.md); in this case he appears in the camp and directly tells the party of Helsik's services
 - Successfully identifying at least two of the hellish curios displayed in the trade hall of Devil's Fee[4]
-- Looting either a [Coin of Mammon](https://bg3.wiki/wiki/Coin_of_Mammon) or a piece of [Infernal Marble](https://bg3.wiki/wiki/Infernal_Marble) on the first floor of Helsik's shop
+- Looting either a [Coin of Mammon](../items/other/coin-of-mammon.md) or a piece of [Infernal Marble](../items/other/infernal-marble.md) on the first floor of Helsik's shop
 
 The party can either negotiate with Helsik to provide them with a portal to the House of Hope, or break in to the first floor of the Devil's Fee, where the ritual room with the teleporting heptagram[5] is, and open the portal themselves. Either way, the party need a set of specific components to open the way to Avernus, and an instruction on how to place them correctly.
 
@@ -53,9 +53,9 @@ Helsik provides the components to open a portal if the party meet one of the fol
 - Paying 20,000 gp
 - Succeeding a DC 25 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) and paying 10,000 gp
   - [Warlocks](../classes/warlock.md) can instead succeed a DC 25 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) with [Advantage](../core-rules/advantage.md) to lower the price to 10,000 gp
-- Passing a DC 20 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to gain access in exchange for retrieving the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) from the House of Hope
+- Passing a DC 20 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to gain access in exchange for retrieving the [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md) from the House of Hope
 
-Otherwise, the necessary ingredients can be found in various containers upstairs or pickpocketed from Helsik, together with the [instruction](https://bg3.wiki/wiki/Grimoire_Bound_in_Imp_Skin) on opening the portal. Refer to the [the shop description](https://bg3.wiki/wiki/Devil's_Fee#Involvement) to learn the components' whereabouts.
+Otherwise, the necessary ingredients can be found in various containers upstairs or pickpocketed from Helsik, together with the [instruction](../items/books/grimoire-bound-in-imp-skin.md) on opening the portal. Refer to the [the shop description](devils-fee.md) to learn the components' whereabouts.
 
 ### Opening the portal
 
@@ -71,7 +71,7 @@ Placing the ingredients on the correct locations makes them stick to the point a
 
 After the last ingredient is placed, the bloody lines start to burn brightly, and the central circle becomes interactive. Using it transports the party to the House of Hope. Throughout the opening process, the [Emperor](../creatures/the-emperor.md) chimes in several times and tries to convince the party to reconsider their decision.
 
-Entering the House of Hope causes Raphael to disappear from [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress); he then becomes inaccessible until the party tries to leave the Hells. Upon arrival to the House of Hope, one or both of the following inspirations is granted:
+Entering the House of Hope causes Raphael to disappear from [Sharess' Caress](sharess-caress.md); he then becomes inaccessible until the party tries to leave the Hells. Upon arrival to the House of Hope, one or both of the following inspirations is granted:
 
 - [An Exotic Charter](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 - [Horizon Walker](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background)
@@ -82,19 +82,19 @@ Fast travel and returning to the [Campsite](campsite.md) are not possible inside
 
 ### Foyer
 
-The portal exits into the House's foyer, which has a large door labelled "Iron Doors to Hope" and four [Pillars of Souls](https://bg3.wiki/wiki/Pillar_of_Souls). The pillars remain inactive and cannot be destroyed until the party attempt to leave.
+The portal exits into the House's foyer, which has a large door labelled "Iron Doors to Hope" and four [Pillars of Souls](../world/pillar-of-souls.md). The pillars remain inactive and cannot be destroyed until the party attempt to leave.
 
 Upon arrival, any party member can comment on not hearing the [Emperor](../creatures/the-emperor.md) here, mostly with relief. Another comment, this time on the Avernus' landscape, is uttered when any of them come closer to the large stainglass window in the far end of the room, opposite from the door.
 
-Approaching the door summons a projection of [Hope](../creatures/hope.md), which behaves strangely and sometimes flickers, as if losing concentration from pain. The party can offer her help or call her mad. In the former case, she gives the party four sets of [Debtor's Attire](https://bg3.wiki/wiki/Debtor's_Attire), which disguise them from the [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) while in the house. Otherwise, the party must obtain the masking attire themselves (there are plenty in the wardrobes around the main corridor). Wearing the attire is recommended as it makes traversing the area much easier. *If any party member meets an inhabitant of the House without this attire, the whole house becomes hostile to the party.*
+Approaching the door summons a projection of [Hope](../creatures/hope.md), which behaves strangely and sometimes flickers, as if losing concentration from pain. The party can offer her help or call her mad. In the former case, she gives the party four sets of [Debtor's Attire](../items/other/debtors-attire.md), which disguise them from the [Eternal Debtors](../creatures/eternal-debtor.md) while in the house. Otherwise, the party must obtain the masking attire themselves (there are plenty in the wardrobes around the main corridor). Wearing the attire is recommended as it makes traversing the area much easier. *If any party member meets an inhabitant of the House without this attire, the whole house becomes hostile to the party.*
 
 Past the Iron Doors to Hope is the Feast Hall, where the party might have already been – briefly – in [Act One](../quests/acts/act-one.md).
 
 ### Feast Hall
 
-Unlike the first meeting with Raphael, the lavish displays of food and ordered furniture are gone; the party can now see the reality of Raphael's illusory temptations as they truly are: rotting food, disorder and the [trapped souls](https://bg3.wiki/wiki/Errant_Soul) who appear from time to time, some with warnings, some with complaints. These souls are harmless and non-hostile; they disappear once they deliver their message.
+Unlike the first meeting with Raphael, the lavish displays of food and ordered furniture are gone; the party can now see the reality of Raphael's illusory temptations as they truly are: rotting food, disorder and the [trapped souls](../creatures/errant-soul.md) who appear from time to time, some with warnings, some with complaints. These souls are harmless and non-hostile; they disappear once they deliver their message.
 
-Cleaning the hall is the lone [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason). If the party speak to him, he introduces himself as the architect who built [Moonrise Towers](moonrise-towers.md) for [Ketheric Thorm](../creatures/ketheric-thorm.md). He can fill in the gaps in the story of Ketheric's turning to serve [Shar](../creatures/shar.md), as well as confess it was he who bargained with Raphael to eliminate Ketheric's Dark Justiciars in the [Gauntlet of Shar](gauntlet-of-shar.md). The party can tell him about the consequences of his deal, aggrieving the Mason or setting his burden at ease.
+Cleaning the hall is the lone [Infernal Mason](../creatures/infernal-mason.md). If the party speak to him, he introduces himself as the architect who built [Moonrise Towers](moonrise-towers.md) for [Ketheric Thorm](../creatures/ketheric-thorm.md). He can fill in the gaps in the story of Ketheric's turning to serve [Shar](../creatures/shar.md), as well as confess it was he who bargained with Raphael to eliminate Ketheric's Dark Justiciars in the [Gauntlet of Shar](gauntlet-of-shar.md). The party can tell him about the consequences of his deal, aggrieving the Mason or setting his burden at ease.
 
 Two iron doors lead from the Feast Hall into the Main Corridor. The eastern door is unlocked, while the western one requires DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or pulling the lever from the other side. Despite the implied correct direction for exploring the House, there are no fatal consequences for doing otherwise.
 
@@ -102,14 +102,14 @@ The descriptions of rooms given below are in the order of their appearance if th
 
 ### Main Corridor
 
-The semicircular Main Corridor can be accessed from the east and west exits from the Feast Hall. It connects all rooms of the House and is populated by several Eternal Debtors. While moving about the corridor, more [Errant Souls](https://bg3.wiki/wiki/Errant_Soul) spawn from time to time. Several Mahogany Wardrobes in the corridor contain sets of Debtor's Attire, needed if the party fail to convince Hope to help them in the Foyer.
+The semicircular Main Corridor can be accessed from the east and west exits from the Feast Hall. It connects all rooms of the House and is populated by several Eternal Debtors. While moving about the corridor, more [Errant Souls](../creatures/errant-soul.md) spawn from time to time. Several Mahogany Wardrobes in the corridor contain sets of Debtor's Attire, needed if the party fail to convince Hope to help them in the Foyer.
 
 At X: -6450 Y: 2910 is the Prison Hatchway, which leads to Hope's prison. An opulent chest nearby requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick and contains a random scroll, valuables and potions.
 
 Also along the corridor are more containers with treasure:
 
 - At X: -6495 Y: 2952 a gilded chest - requires DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick, contains two [Potions of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md), gold, and a book on the history of creating the Orphic Hammer
-- At X: -6518 Y: 2913 a rosewood desk - requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick, or a [key](https://bg3.wiki/wiki/Rosewood_Desk_Key) carried by [Theologist Eternal Debtor](https://bg3.wiki/wiki/Theologist_Eternal_Debtor); it contains a [Potion of Angelic Reprieve](../items/consumables/potion-of-angelic-reprieve.md) and a random [very rare](https://bg3.wiki/wiki/Very_rare) spell scroll
+- At X: -6518 Y: 2913 a rosewood desk - requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick, or a [key](../items/other/rosewood-desk-key.md) carried by [Theologist Eternal Debtor](../creatures/theologist-eternal-debtor.md); it contains a [Potion of Angelic Reprieve](../items/consumables/potion-of-angelic-reprieve.md) and a random [very rare](https://bg3.wiki/wiki/Very_rare) spell scroll
 - At X: -6512 Y: 2905 an unlocked chest with gold and a random arrow
 
 Near the latter chest a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) highlights a wine glass with poisoned wine on a low table.
@@ -120,7 +120,7 @@ The Chamber of Egress at X: -6442 Y: 2920 is a large room with seven portals lea
 
 The floor of the Chamber of Egress is actually a large bas-relief depicting a map of the Sword Coast and adjacent areas of the interior Faerûn.
 
-Scrubbing the floor of the room is its boorish keeper [Nubaldin](https://bg3.wiki/wiki/Nubaldin). If the party ask him about his tasks, he relates that he was a prison overseer, but was lowered in rank after letting a ["blot of a boy named Gortash"](../creatures/enver-gortash.md) escape. Asking Nubaldin further, the party can convince him through DC 15 [Persuasion](../core-rules/skills/persuasion.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) to give additional information regarding Gortash and also reveal Hope's physical location. Alternatively, for the latter, the interacting party member can [read](../spells/level-2/detect-thoughts.md) Nubaldin's thoughts.
+Scrubbing the floor of the room is its boorish keeper [Nubaldin](../creatures/nubaldin.md). If the party ask him about his tasks, he relates that he was a prison overseer, but was lowered in rank after letting a ["blot of a boy named Gortash"](../creatures/enver-gortash.md) escape. Asking Nubaldin further, the party can convince him through DC 15 [Persuasion](../core-rules/skills/persuasion.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) to give additional information regarding Gortash and also reveal Hope's physical location. Alternatively, for the latter, the interacting party member can [read](../spells/level-2/detect-thoughts.md) Nubaldin's thoughts.
 
 However, if the party has already defeated Gortash and tells Nubaldin about it, he gloats over the archduke's demise and offers the same information without any checks. In this case, he also provides the party with a side route to Raphael's Boudoir through the breach in the balcony. There is no way to deceive Nubaldin about the victory over Gortash.
 
@@ -132,51 +132,51 @@ At X: -6447 Y: 2936 is the entrance to the eastern balcony where the party can g
 
 On the rocky cliff just below from the balcony is a Passageway to Hope's Prison. To the west are a series of small platforms along the House of Hope's outer wall. Jumping on them, the party can reach the balcony of the Boudoir. The final gap is high enough to be available to characters with a [Strength](../core-rules/abilities/strength.md) of 10 or higher. The platforms are rather narrow, so it is recommended to split the party and jump along the route one by one to avoid party members inadvertantly falling to their deaths.
 
-Almost across it, at X: -6464 Y: 2938 is a stairway to the inner balcony, looking over the Feast Hall. On the table is a [note](https://bg3.wiki/wiki/Security_Breach) which also hints on a way to the boudoir from the outer balcony, if the party did not learn this from Nubaldin.
+Almost across it, at X: -6464 Y: 2938 is a stairway to the inner balcony, looking over the Feast Hall. On the table is a [note](../items/books/security-breach.md) which also hints on a way to the boudoir from the outer balcony, if the party did not learn this from Nubaldin.
 
 ### Boudoir
 
-The Boudoir is the northernmost room in the House with the entrance at X: -6481 Y: 2956. Initially it is closed with the Mystic Force Curtain – an energy barrier, interacting with which prompts a message *"Show your invitation"*. This [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation) can be obtained further in the archive. Otherwise, the Boudoir can be infiltrated via the aforementioned platforms from the Eastern Balcony. In the latter case, the curtain can be removed later by pulling a lever inside, near the doorway.
+The Boudoir is the northernmost room in the House with the entrance at X: -6481 Y: 2956. Initially it is closed with the Mystic Force Curtain – an energy barrier, interacting with which prompts a message *"Show your invitation"*. This [Boudoir Invitation](../items/books/boudoir-invitation.md) can be obtained further in the archive. Otherwise, the Boudoir can be infiltrated via the aforementioned platforms from the Eastern Balcony. In the latter case, the curtain can be removed later by pulling a lever inside, near the doorway.
 
 If the party approach the boudoir door, Hope's projection appears again, but, as with the Chamber of Egress, she does not relate any useful information except that inside Raphael keeps his "favourite things".
 
 The boudoir features an octagonal bathing pool in the centre, filled through two [Restoration Faucets](../world/restoration.md). Upon approach each is typically highlighted (DC 0 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md)). If used, any of these faucet restores the party's resources as if they took a long rest, but *only for those party members who stand in the pool water at the moment*.
 
-The faucets do *not* restore the party's ability to take additional short rests, but *do* restore a bard's related [Song of Rest](../features/actions/song-of-rest.md) ability. The faucets have infinite uses, including on honour mode, though they do not work during a fight with Rapael or after he is defeated. A copy of [The Quarta Sune](https://bg3.wiki/wiki/The_Quarta_Sune) lies on the pool's edge.
+The faucets do *not* restore the party's ability to take additional short rests, but *do* restore a bard's related [Song of Rest](../features/actions/song-of-rest.md) ability. The faucets have infinite uses, including on honour mode, though they do not work during a fight with Rapael or after he is defeated. A copy of [The Quarta Sune](../items/books/the-quarta-sune.md) lies on the pool's edge.
 
 The pool is surronded by two small galleries, where there are several wardrobes with random rich [Camp Clothing](../equipment/other/camp-clothing.md) and two locked opulent chests, each requiring DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick. They contain gold, random valuables, potions (including a [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md)) and random [very rare](https://bg3.wiki/wiki/Very_rare) spell scroll.
 
-Both galleries eventually lead to a luxurious bed, where the succubus [Haarlep](https://bg3.wiki/wiki/Haarlep) lounges about. When the party approach from any direction (including the balcony), a conversation automatically starts. A party member can "play a game" with Haarlep to obtain the [Key From Raphael's Safe](https://bg3.wiki/wiki/Key_From_Raphael's_Safe), or pickpocket it from them.
+Both galleries eventually lead to a luxurious bed, where the succubus [Haarlep](../creatures/haarlep.md) lounges about. When the party approach from any direction (including the balcony), a conversation automatically starts. A party member can "play a game" with Haarlep to obtain the [Key From Raphael's Safe](../items/other/key-from-raphaels-safe.md), or pickpocket it from them.
 
 Haarlep's key opens a safe hidden under a large portrait of Raphael west of the bed (revealed with a button below). Without interacting with Haarlep, a successful DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is needed to notice the portrait is trapped and DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm it. Trying to use the button without disarming results in the portrait casting 2d6 [Fire](../core-rules/damage-types/fire.md) attack on the party and immediately makes Haarlep hostile.
 
-Lockpicking the safe under the picture requires DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Inside are five [Soul Coins](../items/other/soul-coin.md) and a [note](https://bg3.wiki/wiki/Raphael's_Notes) which contains the password to remove the otherwise impenetrable shield around the Archive treasure.[6]
+Lockpicking the safe under the picture requires DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Inside are five [Soul Coins](../items/other/soul-coin.md) and a [note](../items/books/raphaels-notes.md) which contains the password to remove the otherwise impenetrable shield around the Archive treasure.[6]
 
-Alternatively, the party can deny the conditions offered by the succubus, which inevitably spills into a fight with them and six [Vengeful Imps](../creatures/vengeful-imp-creature.md). After Haarlep is defeated, his corpse can be looted for the [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md), which are impossible to obtain otherwise, and a unique set of [underwear](https://bg3.wiki/wiki/Underwear/Incubus).
+Alternatively, the party can deny the conditions offered by the succubus, which inevitably spills into a fight with them and six [Vengeful Imps](../creatures/vengeful-imp-creature.md). After Haarlep is defeated, his corpse can be looted for the [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md), which are impossible to obtain otherwise, and a unique set of [underwear](../items/other/underwear-incubus.md).
 
 ### Raphael's vault
 
 The entrance to Raphael's Vault is directly south of the entrance to the Boudoir, at X: -6481 Y: 2942. To enter, the party must first succeed in a DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to spot the Infernal Gem on the door, then interact with the gem by passing a DC 10 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md), followed by a DC 20 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) to open the vault. A failed check pushes the party back from the door similar to the effect of the [Thunderwave](../spells/level-1/thunderwave.md) spell, but without [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-Inside is pile of crates with the [Helldusk Helmet](../equipment/headwear/helldusk-helmet.md) and 666 gp; on small pedestals to each side are the [Staff of Spellpower](../equipment/weapons/staff-of-spellpower.md) and [Mol's contract](https://bg3.wiki/wiki/Contract:_Mol) if she survived the events of [Act One](../quests/acts/act-one.md). The contract cannot be read but taken and shown to [Mol](https://bg3.wiki/wiki/Mol) in the [Guildhall](https://bg3.wiki/wiki/Guildhall).
+Inside is pile of crates with the [Helldusk Helmet](../equipment/headwear/helldusk-helmet.md) and 666 gp; on small pedestals to each side are the [Staff of Spellpower](../equipment/weapons/staff-of-spellpower.md) and [Mol's contract](../items/books/contract-mol.md) if she survived the events of [Act One](../quests/acts/act-one.md). The contract cannot be read but taken and shown to [Mol](../creatures/mol.md) in the [Guildhall](guildhall.md).
 
 ### Western balcony
 
-The western balcony is located at X: -6499 Y: 2938, along with the [Eternal Rat](https://bg3.wiki/wiki/Eternal_Rat). This is the only one of Raphael's debtors who does not turn hostile if the House of Hope inhabitants become alarmed.
+The western balcony is located at X: -6499 Y: 2938, along with the [Eternal Rat](../creatures/eternal-rat.md). This is the only one of Raphael's debtors who does not turn hostile if the House of Hope inhabitants become alarmed.
 
-Almost across it at X: -6500 Y: 2939 is another inner balcony where a part of Korrilla's [records](https://bg3.wiki/wiki/Taming_Hope:_Part_Two) on Raphael interrogating, mocking and victimising Hope can be found. The first part is in the Archive, and the third one on the boudoir balcony.[7]
+Almost across it at X: -6500 Y: 2939 is another inner balcony where a part of Korrilla's [records](../items/books/taming-hope-part-two.md) on Raphael interrogating, mocking and victimising Hope can be found. The first part is in the Archive, and the third one on the boudoir balcony.[7]
 
 ### Archive
 
-The Archive is the westernmost room of the House of Hope with its entrance at X: -6520 Y: 2920. When the party approach, Hope's projection appears once more. This time, the party can offer her help once more, passing a DC 15 [Charisma](../core-rules/abilities/charisma.md), [Intelligence](../core-rules/abilities/intelligence.md), or [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) check. Passing further (and harder) checks, the party can learn how to deal with the Archive's keeper – the [Archivist](https://bg3.wiki/wiki/Archivist) to obtain the desired item.
+The Archive is the westernmost room of the House of Hope with its entrance at X: -6520 Y: 2920. When the party approach, Hope's projection appears once more. This time, the party can offer her help once more, passing a DC 15 [Charisma](../core-rules/abilities/charisma.md), [Intelligence](../core-rules/abilities/intelligence.md), or [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) check. Passing further (and harder) checks, the party can learn how to deal with the Archive's keeper – the [Archivist](../creatures/archivist.md) to obtain the desired item.
 
-Inside the Archive are several books with information related to the House, the [Crown of Karsus](../items/other/crown-of-karsus.md), and the party's progress throughout the game. Inside the Archive is the [Archivist](https://bg3.wiki/wiki/Archivist) and four [Librarian Eternal Debtors](https://bg3.wiki/wiki/Librarian_Eternal_Debtor). They can raise the alarm like any other House inhabitants, but instead of fighting simply teleport away.
+Inside the Archive are several books with information related to the House, the [Crown of Karsus](../items/other/crown-of-karsus.md), and the party's progress throughout the game. Inside the Archive is the [Archivist](../creatures/archivist.md) and four [Librarian Eternal Debtors](../creatures/librarian-eternal-debtor.md). They can raise the alarm like any other House inhabitants, but instead of fighting simply teleport away.
 
-Of note are three pedestals with rare equipment. The northern pedestal holds the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength), while the southern has the [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md). The central pedestal contains either the Orphic Hammer or the Soul-Sworn Contract, placed under a shield; a DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) allows the observer to understand that only a codeword can remove it (namely, the password from the Boudoir). The side pedestals each have a pressure plate (DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to detect and DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm) which alerts the House of Hope if the item is removed, making every entity in the House hostile.
+Of note are three pedestals with rare equipment. The northern pedestal holds the [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md), while the southern has the [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md). The central pedestal contains either the Orphic Hammer or the Soul-Sworn Contract, placed under a shield; a DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) allows the observer to understand that only a codeword can remove it (namely, the password from the Boudoir). The side pedestals each have a pressure plate (DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to detect and DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm) which alerts the House of Hope if the item is removed, making every entity in the House hostile.
 
 Around the Archive are several locked display cases, each red-outlined and requiring DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick. They contain precious gems, valuables, and a [Potion of Superior Healing](../items/consumables/potion-of-superior-healing.md). In the southmost corner in the desk is a [Remedial Potion](../items/consumables/remedial-potion.md).
 
-The Archivist possesses the [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation), which removes the energy barrier from the Boudoir entrance. It can be obtained from him through several ability checks with DC from 20 to 25, or simply pickpocketed. He starts following the party after they first speak with him, which allows party members to lead him out of the field of view of the skeletal debtors.
+The Archivist possesses the [Boudoir Invitation](../items/books/boudoir-invitation.md), which removes the energy barrier from the Boudoir entrance. It can be obtained from him through several ability checks with DC from 20 to 25, or simply pickpocketed. He starts following the party after they first speak with him, which allows party members to lead him out of the field of view of the skeletal debtors.
 
 Across the Archive entrance is a lever which opens a shortcut back to the feast hall.
 
@@ -186,11 +186,11 @@ At the eastern end of the Main Corridor (X: -6450 Y: 2910) is the Prison Hatchwa
 
 The prison can also be reached through the Passageway, which is found outside just below of the Eastern Balcony. In this case, escaping the prison through the door requires lowering the ladder by use of a lever in the antechamber.
 
-The prison consists of several platforms made of wrought-iron lattice. [Hope](../creatures/hope.md) is on the central platform, bound by chains to the two red-crystalline rocks on both edge platforms. The rocks are similar to those holding [Prince Orpheus](https://bg3.wiki/wiki/Prince_Orpheus) within the [Astral Prism](https://bg3.wiki/wiki/Astral_Prism) and can only be broken with the Orphic Hammer.
+The prison consists of several platforms made of wrought-iron lattice. [Hope](../creatures/hope.md) is on the central platform, bound by chains to the two red-crystalline rocks on both edge platforms. The rocks are similar to those holding [Prince Orpheus](https://bg3.wiki/wiki/Prince_Orpheus) within the [Astral Prism](../disambiguation/astral-prism.md) and can only be broken with the Orphic Hammer.
 
 The prison is patrolled by two [Spectators](../creatures/spectator.md) and five [Vengeful Imps](../creatures/vengeful-imp-creature.md), which are hostile on sight. Fighting them requires careful planning of party's movement, because the combination of the enemies' abilities ([Paralyzing Ray](../spells/level-3/paralyzing-ray.md) and [Repelling Blast](../features/passive/repelling-blast.md)) can easily push party members down from the platforms. One possible sound strategy is to keep at least part of the party in the prison antechamber, allowing opponents to move closer, though this can be hard to arrange if the party enter the prison through the aforementioned passageway.
 
-Also, although Hope is a level 10 Cleric with remarkable healing abilities, freeing her before defeating her guards might be an imprudent decision, as she clings to the party member who breaks her chains as an attached follower and is considered an opponent by her jailors. If she dies in the prison the [Save Hope](https://bg3.wiki/wiki/Save_Hope) ends prematurely. While she remains chained, neither the spectators nor the imps pay her any attention at all. Breaking her chains grants the inspiration [Freeing the Preyed](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background).
+Also, although Hope is a level 10 Cleric with remarkable healing abilities, freeing her before defeating her guards might be an imprudent decision, as she clings to the party member who breaks her chains as an attached follower and is considered an opponent by her jailors. If she dies in the prison the [Save Hope](../quests/save-hope.md) ends prematurely. While she remains chained, neither the spectators nor the imps pay her any attention at all. Breaking her chains grants the inspiration [Freeing the Preyed](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background).
 
 One of Spectators drops the [Burnished Ring](../equipment/rings/burnished-ring.md) after being defeated.
 
@@ -219,27 +219,27 @@ The House of Hope is exited through the same portal the party used to enter. Thi
 
 The alarm is raised when any of the following conditions are met:
 
-- Being spotted by someone (except [Errant Souls](https://bg3.wiki/wiki/Errant_Soul)) while any party member is not wearing a [Debtor's Attire](https://bg3.wiki/wiki/Debtor's_Attire)
-- Attacking any of the debtors, the [Archivist](https://bg3.wiki/wiki/Archivist) or [Nubaldin](https://bg3.wiki/wiki/Nubaldin)
-- Stealing the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) or destroying the [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract)
-- Being caught stealing either the [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) or the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) and triggering the pressure plate[9]
+- Being spotted by someone (except [Errant Souls](../creatures/errant-soul.md)) while any party member is not wearing a [Debtor's Attire](../items/other/debtors-attire.md)
+- Attacking any of the debtors, the [Archivist](../creatures/archivist.md) or [Nubaldin](../creatures/nubaldin.md)
+- Stealing the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) or destroying the [Soul-Sworn Contract](../world/soul-sworn-contract.md)
+- Being caught stealing either the [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) or the [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md) and triggering the pressure plate[9]
 - Freeing [Hope](../creatures/hope.md)[10]
 
 Fighting Haarlep *does not* raise the alarm, even if it is brought out of the boudoir and into the main corridor.
 
-When the alarm is raised, all [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) gain the [Alarmed Debtor](https://bg3.wiki/wiki/Alarmed_Debtor) condition, except the Librarian Debtors, who simply disappear. They stop their current activities and wait for the party, emanating a reddish glow, but do not actually [ambush](../conditions/ambushing.md) them. Six of them gather in the Feast Hall, while others remain at the places where alarm caught them. The only one unaffected by the alarm is the [Eternal Rat](https://bg3.wiki/wiki/Eternal_Rat), who stays neutral to the party.
+When the alarm is raised, all [Eternal Debtors](../creatures/eternal-debtor.md) gain the [Alarmed Debtor](../conditions/alarmed-debtor.md) condition, except the Librarian Debtors, who simply disappear. They stop their current activities and wait for the party, emanating a reddish glow, but do not actually [ambush](../conditions/ambushing.md) them. Six of them gather in the Feast Hall, while others remain at the places where alarm caught them. The only one unaffected by the alarm is the [Eternal Rat](../creatures/eternal-rat.md), who stays neutral to the party.
 
 Two hostile [Hell Spheres](../creatures/hell-sphere.md) also separately appear at random points in the main corridor and start chasing the party.
 
 ### The way out
 
-Once the alarm is triggered, attempting to use the portal causes [Raphael](https://bg3.wiki/wiki/Raphael) to inevitably appear and confront the party, accompanied by six [Vengeful Cambions](../creatures/vengeful-cambion.md), Hope's sister [Korrilla Hearthflame](../creatures/korrilla-hearthflame.md) and the orthon [Yurgir](https://bg3.wiki/wiki/Yurgir) (if the party killed him in the [Gauntlet of Shar](gauntlet-of-shar.md)). However, Yurgir can be convinced to swap sides via a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).*[See: Bugs]*
+Once the alarm is triggered, attempting to use the portal causes [Raphael](../creatures/raphael.md) to inevitably appear and confront the party, accompanied by six [Vengeful Cambions](../creatures/vengeful-cambion.md), Hope's sister [Korrilla Hearthflame](../creatures/korrilla-hearthflame.md) and the orthon [Yurgir](../creatures/yurgir.md) (if the party killed him in the [Gauntlet of Shar](gauntlet-of-shar.md)). However, Yurgir can be convinced to swap sides via a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).*[See: Bugs]*
 
-*Other details of the fight, as well as Raphael's abilities, weaknesses and possible strategies to fight him can be found on his page in [combat](https://bg3.wiki/wiki/Raphael/Combat) subsection.*
+*Other details of the fight, as well as Raphael's abilities, weaknesses and possible strategies to fight him can be found on his page in [combat](../creatures/raphael-combat.md) subsection.*
 
-Raising the alarm and attempting to exit while Raphael is still in the possession of the player character's Soul-Sworn Contract (if so signed) results in an instant, automatic [Game Over](https://bg3.wiki/wiki/Game_Over_screens).
+Raising the alarm and attempting to exit while Raphael is still in the possession of the player character's Soul-Sworn Contract (if so signed) results in an instant, automatic [Game Over](../core-rules/game-over-screens.md).
 
-During the confrontation with Raphael the portal is closed and opens again afterwards. The portal brings the party back to the ritual room of the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee). Upon arriving, a dialogue with the [Emperor](../creatures/the-emperor.md) starts immediately. The illithid instantly gains all information of the party's progress and berates them, apparently concerned more with possible ruination of its own plans than anything else. It also accuses the player character of actions which can cause it to lose a certain measure of trust towards the party. The layout of the dialogue depends on the party's previous choices concerning Raphael's deal.
+During the confrontation with Raphael the portal is closed and opens again afterwards. The portal brings the party back to the ritual room of the [Devil's Fee](devils-fee.md). Upon arriving, a dialogue with the [Emperor](../creatures/the-emperor.md) starts immediately. The illithid instantly gains all information of the party's progress and berates them, apparently concerned more with possible ruination of its own plans than anything else. It also accuses the player character of actions which can cause it to lose a certain measure of trust towards the party. The layout of the dialogue depends on the party's previous choices concerning Raphael's deal.
 
 After successfully escaping the House of Hope, one or both of the following inspirations is granted:
 
@@ -248,53 +248,53 @@ After successfully escaping the House of Hope, one or both of the following insp
 
 ## Related locations
 
-- [Astral Prism](https://bg3.wiki/wiki/Astral_Prism)
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
-- [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
+- [Astral Prism](../disambiguation/astral-prism.md)
+- [Devil's Fee](devils-fee.md)
+- [Sharess' Caress](sharess-caress.md)
 
 ## Related quests
 
-- [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik)
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-- [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus)
-- [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith'rak_Voss)
-- [Save Hope](https://bg3.wiki/wiki/Save_Hope)
-- [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
-- [The Githyanki Warrior (Origin)](https://bg3.wiki/wiki/The_Githyanki_Warrior_(Origin))
+- [Acquire the Gauntlets for Helsik](../quests/acquire-the-gauntlets-for-helsik.md)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+- [Free Orpheus](../quests/free-orpheus.md)
+- [Help Kith'rak Voss](../quests/help-kithrak-voss.md)
+- [Save Hope](../quests/save-hope.md)
+- [The Githyanki Warrior](../quests/the-githyanki-warrior.md)
+- [The Githyanki Warrior (Origin)](../quests/the-githyanki-warrior-origin.md)
 
 ## Characters
 
 ### Notable
 
-- [Archivist](https://bg3.wiki/wiki/Archivist)
-- [Haarlep](https://bg3.wiki/wiki/Haarlep)
+- [Archivist](../creatures/archivist.md)
+- [Haarlep](../creatures/haarlep.md)
 - [Hope](../creatures/hope.md)
-- [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
+- [Infernal Mason](../creatures/infernal-mason.md)
 - [Korrilla](../creatures/korrilla-hearthflame.md)
-- [Nubaldin](https://bg3.wiki/wiki/Nubaldin)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
-- [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Nubaldin](../creatures/nubaldin.md)
+- [Raphael](../creatures/raphael.md)
+- [Yurgir](../creatures/yurgir.md)
 
 ### Eternal Debtors
 
-- [Devoured Eternal Debtor](https://bg3.wiki/wiki/Devoured_Eternal_Debtor)
-- [Eternal Rat](https://bg3.wiki/wiki/Eternal_Rat)[11]
-- [Immortal Eternal Debtor](https://bg3.wiki/wiki/Immortal_Eternal_Debtor)
-- [Librarian Eternal Debtor](https://bg3.wiki/wiki/Librarian_Eternal_Debtor)[12]
-- [Loyal Eternal Debtor](https://bg3.wiki/wiki/Loyal_Eternal_Debtor)
-- [Mocking Eternal Debtor](https://bg3.wiki/wiki/Mocking_Eternal_Debtor)
-- [Perfect Eternal Debtor](https://bg3.wiki/wiki/Perfect_Eternal_Debtor)
-- [Shameful Eternal Debtor](https://bg3.wiki/wiki/Shameful_Eternal_Debtor)
-- [Smouldering Eternal Debtor](https://bg3.wiki/wiki/Smouldering_Eternal_Debtor)
-- [Theologist Eternal Debtor](https://bg3.wiki/wiki/Theologist_Eternal_Debtor)
-- [Unclean Eternal Debtor](https://bg3.wiki/wiki/Unclean_Eternal_Debtor)
-- [Visionary Eternal Debtor](https://bg3.wiki/wiki/Visionary_Eternal_Debtor)
-- [Voyeur Eternal Debtor](https://bg3.wiki/wiki/Voyeur_Eternal_Debtor)
-- [Waltzing Eternal Debtor](https://bg3.wiki/wiki/Waltzing_Eternal_Debtor)
+- [Devoured Eternal Debtor](../creatures/devoured-eternal-debtor.md)
+- [Eternal Rat](../creatures/eternal-rat.md)[11]
+- [Immortal Eternal Debtor](../creatures/immortal-eternal-debtor.md)
+- [Librarian Eternal Debtor](../creatures/librarian-eternal-debtor.md)[12]
+- [Loyal Eternal Debtor](../creatures/loyal-eternal-debtor.md)
+- [Mocking Eternal Debtor](../creatures/mocking-eternal-debtor.md)
+- [Perfect Eternal Debtor](../creatures/perfect-eternal-debtor.md)
+- [Shameful Eternal Debtor](../creatures/shameful-eternal-debtor.md)
+- [Smouldering Eternal Debtor](../creatures/smouldering-eternal-debtor.md)
+- [Theologist Eternal Debtor](../creatures/theologist-eternal-debtor.md)
+- [Unclean Eternal Debtor](../creatures/unclean-eternal-debtor.md)
+- [Visionary Eternal Debtor](../creatures/visionary-eternal-debtor.md)
+- [Voyeur Eternal Debtor](../creatures/voyeur-eternal-debtor.md)
+- [Waltzing Eternal Debtor](../creatures/waltzing-eternal-debtor.md)
 
 ### Creatures
 
-- [Errant Soul](https://bg3.wiki/wiki/Errant_Soul)
+- [Errant Soul](../creatures/errant-soul.md)
 - [Hell Sphere](../creatures/hell-sphere.md) - 2x
 - [Spectator](../creatures/spectator.md) - 2x
 - [Vengeful Boar](../creatures/vengeful-boar-creature.md) - 4x[13]
@@ -307,9 +307,9 @@ After successfully escaping the House of Hope, one or both of the following insp
 - [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md)
 - [Amulet of Elemental Torment](../equipment/amulets/amulet-of-elemental-torment.md)[15]
 - [Burnished Ring](../equipment/rings/burnished-ring.md)
-- [Contract: Mol](https://bg3.wiki/wiki/Contract:_Mol)
-- [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching)
+- [Contract: Mol](../items/books/contract-mol.md)
+- [Gauntlets of Hill Giant Strength](../equipment/handwear/gauntlets-of-hill-giant-strength.md)
+- [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md)
 - [Helldusk Armour](../equipment/armour/helldusk-armour.md)
 - [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md)
 - [Helldusk Helmet](../equipment/headwear/helldusk-helmet.md)
@@ -319,47 +319,47 @@ After successfully escaping the House of Hope, one or both of the following insp
 
 ## Related literature
 
-- [A Fall of Netheril](https://bg3.wiki/wiki/A_Fall_of_Netheril)
-- [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
-- [About Creation of Orphic Hammer](https://bg3.wiki/wiki/About_Creation_of_Orphic_Hammer)
-- [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation)
-- [Debt Consolidation](https://bg3.wiki/wiki/Debt_Consolidation)
-- [Downfall of the Iron Throne](https://bg3.wiki/wiki/Downfall_of_the_Iron_Throne)
-- [Guest Book](https://bg3.wiki/wiki/Guest_Book)
-- [List of Debtors](https://bg3.wiki/wiki/List_of_Debtors)
-- [Orders for Archivist](https://bg3.wiki/wiki/Orders_for_Archivist)
-- [Raphael's Diary - Chapter 1](https://bg3.wiki/wiki/Raphael's_Diary_-_Chapter_1)
-- [Raphael's Diary - Chapter 2](https://bg3.wiki/wiki/Raphael's_Diary_-_Chapter_2)
-- [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael's_Diary_-_Chapter_3)
-- [Raphael's Notes](https://bg3.wiki/wiki/Raphael's_Notes)
-- [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-- [Security Breach](https://bg3.wiki/wiki/Security_Breach)
-- [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract)
-- [Sword Coast Songbook](https://bg3.wiki/wiki/Sword_Coast_Songbook)
-- [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-- [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
-- [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
-- [The Nautiloid Adventurers](https://bg3.wiki/wiki/The_Nautiloid_Adventurers)
-- [The Power of the Crown](https://bg3.wiki/wiki/The_Power_of_the_Crown)
-- [The Quarta Sune](https://bg3.wiki/wiki/The_Quarta_Sune)
+- [A Fall of Netheril](../items/books/a-fall-of-netheril.md)
+- [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
+- [About Creation of Orphic Hammer](../items/books/about-creation-of-orphic-hammer.md)
+- [Boudoir Invitation](../items/books/boudoir-invitation.md)
+- [Debt Consolidation](../items/books/debt-consolidation.md)
+- [Downfall of the Iron Throne](../items/books/downfall-of-the-iron-throne.md)
+- [Guest Book](../items/books/guest-book.md)
+- [List of Debtors](../lists/list-of-debtors.md)
+- [Orders for Archivist](../items/books/orders-for-archivist.md)
+- [Raphael's Diary - Chapter 1](../items/books/raphaels-diary-chapter-1.md)
+- [Raphael's Diary - Chapter 2](../items/books/raphaels-diary-chapter-2.md)
+- [Raphael's Diary - Chapter 3](../items/books/raphaels-diary-chapter-3.md)
+- [Raphael's Notes](../items/books/raphaels-notes.md)
+- [Report for Raphael](../items/books/report-for-raphael.md)
+- [Security Breach](../items/books/security-breach.md)
+- [Soul-Sworn Contract](../world/soul-sworn-contract.md)
+- [Sword Coast Songbook](../items/books/sword-coast-songbook.md)
+- [Taming Hope: Part One](../items/books/taming-hope-part-one.md)
+- [Taming Hope: Part Two](../items/books/taming-hope-part-two.md)
+- [Taming Hope: Part Three](../items/books/taming-hope-part-three.md)
+- [The Nautiloid Adventurers](../items/books/the-nautiloid-adventurers.md)
+- [The Power of the Crown](../items/books/the-power-of-the-crown.md)
+- [The Quarta Sune](../items/books/the-quarta-sune.md)
 
 ## Bugs
 
-- If the [Friends](../spells/level-0/friends.md) cantrip is cast when attempting the Persuasion check to convince Yurgir to fight against Raphael, the [Friends](https://bg3.wiki/wiki/Friends_(condition)) condition applies to Raphael instead of Yurgir. This means the cantrip can be used to gain [Advantage](../core-rules/advantage.md) without any downsides, even on Tactician difficulty and above, since Raphael attacks the party after the dialogue regardless.
+- If the [Friends](../spells/level-0/friends.md) cantrip is cast when attempting the Persuasion check to convince Yurgir to fight against Raphael, the [Friends](../conditions/friends-condition.md) condition applies to Raphael instead of Yurgir. This means the cantrip can be used to gain [Advantage](../core-rules/advantage.md) without any downsides, even on Tactician difficulty and above, since Raphael attacks the party after the dialogue regardless.
 
 ## Notes and references
 
 1. ↑ This phrase refers to the Biblical verse which runs as *"Come to me, all you who are weary and burdened, and I will give you rest."* (Matthew 11:28)
 2. ↑ The automated narration dialogues for these plaques are listed in game files as "LOW_HouseOfHope_AD_Raphael_Plaque#".
-3. ↑ One of Raphael's minions, the succubus [Haarlep](https://bg3.wiki/wiki/Haarlep), if killed and interrogated via [Speak with Dead](../spells/level-3/speak-with-dead.md), reveals that he was sent to Raphael by Mephistopheles "to distract a naughty son".
+3. ↑ One of Raphael's minions, the succubus [Haarlep](../creatures/haarlep.md), if killed and interrogated via [Speak with Dead](../spells/level-3/speak-with-dead.md), reveals that he was sent to Raphael by Mephistopheles "to distract a naughty son".
 4. ↑ The needed objects around the hall are highlighted with a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) and can be interacted to examine, prompting a DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md). Also, if [Karlach](../creatures/karlach.md) is in the party, she can interact with the objects to recognize them without a check.
 5. ↑ A [Heptagram](https://en.wikipedia.org/wiki/Heptagram) is a seven-point star drawn with seven straight strokes.
-6. ↑ Depending on the party's previous choices when dealing with Raphael in [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), the shield protects either the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) or the [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract).
+6. ↑ Depending on the party's previous choices when dealing with Raphael in [Sharess' Caress](sharess-caress.md), the shield protects either the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) or the [Soul-Sworn Contract](../world/soul-sworn-contract.md).
 7. ↑ Prior to one of the recent Hotfixes a copy of the second part was present instead of the third part.
-8. ↑ This dialogue option may or may not pop up depending on whether the party have already been to [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) in Lower City and spoken to [Sally Flymm](../creatures/sally-flymm.md).
+8. ↑ This dialogue option may or may not pop up depending on whether the party have already been to [Flymm's Cobblers](flymms-cobblers.md) in Lower City and spoken to [Sally Flymm](../creatures/sally-flymm.md).
 9. ↑ Disarming the pressure plates preemptively, without stealing the items, neither raises the alarm nor causes any reproach from the Archivist.
 10. ↑ This condition alarms the House inhabitants in case the party signed the contract with Raphael and thus are already in possession of the Orphic Hammer. Otherwise, stealing the Hammer raises the alarm before the party ever leave the Archive, let alone getting to the prison and freeing Hope.
-11. ↑ The rat can be spoken to without [Speak with Animals](../spells/level-1/speak-with-animals.md) effect active. In addition to basic attack, it can also [Bite](https://bg3.wiki/wiki/Bite) the opponent.
+11. ↑ The rat can be spoken to without [Speak with Animals](../spells/level-1/speak-with-animals.md) effect active. In addition to basic attack, it can also [Bite](../disambiguation/bite.md) the opponent.
 12. ↑ There are four Librarian Eternal Debtors in the Archive of the House of Hope. Unlike all other Raphael's indebted servants, they can also cast [Bone Chill](../spells/level-0/bone-chill.md) in combat.
 13. ↑ 13.0 13.1 Appear instead of alarmed Eternal Debtors, if they are reduced to 0 HP.
 14. ↑ Five Imps guard the Hope's Prison. Four more can appear instead of alarmed Eternal Debtors, if they are reduced to 0 HP. The other six are conjured by Haarlep if the party confronts them.

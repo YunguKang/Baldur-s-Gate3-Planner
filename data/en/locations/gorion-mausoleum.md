@@ -14,7 +14,7 @@ wiki_categories:
 
 # Gorion Mausoleum
 
-The **Gorion Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It can be accessed through the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) of the Lower City.
+The **Gorion Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It can be accessed through the [Graveyard](graveyard-lower-city.md) of the Lower City.
 
 > “ Here lies Lord Gregorion Gorion, First High Constable of Baldur's Gate, the city's protector. „
 
@@ -22,26 +22,26 @@ The **Gorion Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) within 
 
 ## Access
 
-It can be accessed through the Lower City's [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)), almost at its center at X: 10 Y: 33. It requires either [Gorion Mausoleum Key](https://bg3.wiki/wiki/Gorion_Mausoleum_Key) or DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to open the gate.
+It can be accessed through the Lower City's [Graveyard](graveyard-lower-city.md), almost at its center at X: 10 Y: 33. It requires either [Gorion Mausoleum Key](../items/other/gorion-mausoleum-key.md) or DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to open the gate.
 
 ## Overview
 
 The aboveground to the mausoleum is through a locked gate beneath the graveyard's willow tree. A sarcophagus holds the remains of Lord Gregorian Gorion, First High Constable of Baldur's Gate. Gorion was known for his heroism, sage mind, and kind heart.[2]
 
-The hole east of the sarcophagus is used to access [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum), while the crumbling wall on the west end can be destroyed to access [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum).
+The hole east of the sarcophagus is used to access [Durinbold Mausoleum](durinbold-mausoleum.md), while the crumbling wall on the west end can be destroyed to access [Hhune Mausoleum](hhune-mausoleum.md).
 
 ## Related locations
 
-- [Graveyard (Lower City)](https://bg3.wiki/wiki/Graveyard_(Lower_City))
+- [Graveyard (Lower City)](graveyard-lower-city.md)
 
 ## Loot
 
-- [A Plea for Freedom](https://bg3.wiki/wiki/A_Plea_for_Freedom)
-- [A Plea for Protection](https://bg3.wiki/wiki/A_Plea_for_Protection)
-- [A Plea to the Gods](https://bg3.wiki/wiki/A_Plea_to_the_Gods)
-- [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism)[3]
-- [Hymns for the Gone](https://bg3.wiki/wiki/Hymns_for_the_Gone)
-- [Patrons of our Hero](https://bg3.wiki/wiki/Patrons_of_our_Hero)
+- [A Plea for Freedom](../items/books/a-plea-for-freedom.md)
+- [A Plea for Protection](../items/books/a-plea-for-protection.md)
+- [A Plea to the Gods](../items/books/a-plea-to-the-gods.md)
+- [Elixir of Heroism](../items/consumables/elixir-of-heroism.md)[3]
+- [Hymns for the Gone](../items/books/hymns-for-the-gone.md)
+- [Patrons of our Hero](../items/books/patrons-of-our-hero.md)
 
 ## Notes and references
 

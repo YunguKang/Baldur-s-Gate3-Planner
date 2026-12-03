@@ -23,7 +23,7 @@ wiki_categories:
 |  |  | ↑ |  |  |
 |  |  | **Underground Passage** | → | [Enclave Library](inner-sanctum.md) |
 |  |  | ↓ |  |  |
-|  |  | [Forest](https://bg3.wiki/wiki/Forest) |  |  |
+|  |  | [Forest](forest.md) |  |  |
 
 The **Underground Passage** is a [Location](https://bg3.wiki/wiki/Location) within the [Emerald Grove](emerald-grove.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
@@ -33,13 +33,13 @@ The **Underground Passage** is a [Location](https://bg3.wiki/wiki/Location) with
 
 ## Overview
 
-The Underground Passage is a cavernous tunnel which runs roughly in parallel to the western side of the [Hollow](the-hollow.md), connecting certain parts of the [Emerald Grove](emerald-grove.md) with the [Forest](https://bg3.wiki/wiki/Forest). It is trapped with several guardian statues which hurl flames at any trespassers in sight that deal 2d6 [Fire](../core-rules/damage-types/fire.md) damage and inflict 3 turns of [Burning](../conditions/burning.md) on a failed [DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
+The Underground Passage is a cavernous tunnel which runs roughly in parallel to the western side of the [Hollow](the-hollow.md), connecting certain parts of the [Emerald Grove](emerald-grove.md) with the [Forest](forest.md). It is trapped with several guardian statues which hurl flames at any trespassers in sight that deal 2d6 [Fire](../core-rules/damage-types/fire.md) damage and inflict 3 turns of [Burning](../conditions/burning.md) on a failed [DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
 
 The Underground Passage can be accessed at several points, all of which are concealed by stone doors.
 
-- In the [Forest](https://bg3.wiki/wiki/Forest) at X: 172 Y: 423. This door requires a DC 10 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to find. It is located behind a mossy boulder and a fallen tree.
+- In the [Forest](forest.md) at X: 172 Y: 423. This door requires a DC 10 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to find. It is located behind a mossy boulder and a fallen tree.
 - In the [Hollow](the-hollow.md), on a rocky ledge behind the [Makeshift Prison](the-hollow.md) at X: 204 Y: 604. Detecting this door requires a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md).
-- In the [Enclave Library](inner-sanctum.md), opposite the other door, at X: -446 Y: -30. Noticing the door requires a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) check and to unlock it a [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md) must be equipped by one of the party members.[1] It also has a small antechamber trapped with [vents](https://bg3.wiki/wiki/Vent) spilling [poison clouds](../core-rules/surfaces/poison-cloud.md).
+- In the [Enclave Library](inner-sanctum.md), opposite the other door, at X: -446 Y: -30. Noticing the door requires a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) check and to unlock it a [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md) must be equipped by one of the party members.[1] It also has a small antechamber trapped with [vents](../world/vent.md) spilling [poison clouds](../core-rules/surfaces/poison-cloud.md).
 
 ## Guardian statues
 
@@ -57,32 +57,32 @@ Alternatively, the statues can be attacked and destroyed from a distance.
 
 ## Interactions
 
-If the party have not defeated the [Goblin Camp](goblin-camp.md), they find an unconscious [Findal](../creatures/findal.md) surrounded by several goblins. After defeating the goblins, the party can heal Findal or tell him they are going to finish the job. In the former case, he returns to the grove and can later be encountered in the [Inner Sanctum](inner-sanctum.md). Defeating the goblins and healing Findal grants the inspiration [A Timely Rescue](../backgrounds/folk-hero.md) for characters with the [Folk Hero](../backgrounds/folk-hero.md) background. However, if the party have [Sazza](https://bg3.wiki/wiki/Sazza) with them, Findal realises he has stumbled upon an escape attempt and may become hostile.[3]
+If the party have not defeated the [Goblin Camp](goblin-camp.md), they find an unconscious [Findal](../creatures/findal.md) surrounded by several goblins. After defeating the goblins, the party can heal Findal or tell him they are going to finish the job. In the former case, he returns to the grove and can later be encountered in the [Inner Sanctum](inner-sanctum.md). Defeating the goblins and healing Findal grants the inspiration [A Timely Rescue](../backgrounds/folk-hero.md) for characters with the [Folk Hero](../backgrounds/folk-hero.md) background. However, if the party have [Sazza](../creatures/sazza.md) with them, Findal realises he has stumbled upon an escape attempt and may become hostile.[3]
 
 While still unconscious, Findal can be freely pickpocketed for the [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md); he does not later accuse the party of theft upon waking up.
 
 If the party arrive in the Underground Passage after defeating the Goblin Camp without having saved Findal, his corpse can be found along the path.
 
-When reaching the Rune of the Wolf, at X: -450 Y: -180, a buried chest can be detected with a DC 12 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md). It contains an [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md), random [alchemical ingredients](../core-rules/alchemy.md), and gold. Near the rune itself, at X: -455 Y: -183, a [Charred Key](https://bg3.wiki/wiki/Charred_Key) and a [Potion of Healing](../items/consumables/potion-of-healing.md) can be found on a corpse.[4]
+When reaching the Rune of the Wolf, at X: -450 Y: -180, a buried chest can be detected with a DC 12 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md). It contains an [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md), random [alchemical ingredients](../core-rules/alchemy.md), and gold. Near the rune itself, at X: -455 Y: -183, a [Charred Key](../items/other/charred-key.md) and a [Potion of Healing](../items/consumables/potion-of-healing.md) can be found on a corpse.[4]
 
-At X: -425 Y: -200 is a trapped heavy chest. A DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is required to notice the trap, and the chest needs a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm and a DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to open. The lock can also be opened with the Charred Key. Inside is gold and the [Nature's Snare](../equipment/weapons/natures-snare.md). Two [Oil Barrels](https://bg3.wiki/wiki/Oil_Barrel) lie beside the chest, massively increasing the damage of the trap, if triggered. Therefore, It is advisable to pick up or move the barrels before attempting to disarm the trap. A clutter of crates and barrels nearby contain random potions, scrolls, [Thieves' Tools](../items/consumables/thieves-tools.md), and [Trap Disarm Toolkits](../items/consumables/trap-disarm-toolkit.md).
+At X: -425 Y: -200 is a trapped heavy chest. A DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is required to notice the trap, and the chest needs a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm and a DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to open. The lock can also be opened with the Charred Key. Inside is gold and the [Nature's Snare](../equipment/weapons/natures-snare.md). Two [Oil Barrels](../items/consumables/oil-barrel.md) lie beside the chest, massively increasing the damage of the trap, if triggered. Therefore, It is advisable to pick up or move the barrels before attempting to disarm the trap. A clutter of crates and barrels nearby contain random potions, scrolls, [Thieves' Tools](../items/consumables/thieves-tools.md), and [Trap Disarm Toolkits](../items/consumables/trap-disarm-toolkit.md).
 
 In front of the Forest entrance, a backpack hidden at X: 167 Y: 418, behind a log, contains a [Grease Bottle](../items/consumables/grease-bottle.md), a [Potion of Healing](../items/consumables/potion-of-healing.md), and a set of [Thieves' Tools](../items/consumables/thieves-tools.md).
 
 ## Related quests
 
 - [Raid the Grove](../quests/raid-the-emerald-grove.md)
-- [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Characters
 
 - [Findal](../creatures/findal.md)
-- [Gresh](https://bg3.wiki/wiki/Gresh)
-- [Gurza](https://bg3.wiki/wiki/Gurza)
-- [Sazza](https://bg3.wiki/wiki/Sazza) - conditional
-- [Torrack](https://bg3.wiki/wiki/Torrack)
-- [Worm](https://bg3.wiki/wiki/Worm)
+- [Gresh](../creatures/gresh.md)
+- [Gurza](../creatures/gurza.md)
+- [Sazza](../creatures/sazza.md) - conditional
+- [Torrack](../creatures/torrack.md)
+- [Worm](../creatures/worm.md)
 
 ## Loot
 

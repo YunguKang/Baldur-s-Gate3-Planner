@@ -13,12 +13,12 @@ wiki_categories:
 
 # Sword Coast
 
-The **Sword Coast** is a region of [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn) along its northwestern coast. It is where the majority of the events of *Baldur's Gate III* take place, more specifically along the north bank of the [Chionthar](https://bg3.wiki/wiki/Chionthar) river between the cities of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and [Elturel](https://bg3.wiki/wiki/Elturel).
+The **Sword Coast** is a region of [Faerûn](faerun.md) along its northwestern coast. It is where the majority of the events of *Baldur's Gate III* take place, more specifically along the north bank of the [Chionthar](https://bg3.wiki/wiki/Chionthar) river between the cities of [Baldur's Gate](baldurs-gate.md) and [Elturel](../lore/elturel.md).
 
-The dimensions of the Sword Coast are somewhat subjective (both in- and out-of-universe), and overlap with other regional concepts such as "the Western Heartlands" and "the North". The Sword Coast's southern border is generally agreed to be the [Cloud Peaks](https://forgottenrealms.fandom.com/wiki/Cloud_Peaks), which separate it from [Amn](https://bg3.wiki/wiki/Amn). The northern border is usually given as [Waterdeep](https://bg3.wiki/wiki/Waterdeep), but some sources go further up to [Neverwinter](https://forgottenrealms.fandom.com/wiki/Neverwinter) or [Luskan](https://forgottenrealms.fandom.com/wiki/Luskan). The eastern (inland) border is the vaguest, with different sources placing it anywhere from the [Misty Forest](https://forgottenrealms.fandom.com/wiki/Misty_Forest) and [Wood of Sharp Teeth](https://forgottenrealms.fandom.com/wiki/Wood_of_Sharp_Teeth) to the [Sunset Mountains](https://forgottenrealms.fandom.com/wiki/Sunset_Mountains) and [Anauroch](https://forgottenrealms.fandom.com/wiki/Anauroch) desert.
+The dimensions of the Sword Coast are somewhat subjective (both in- and out-of-universe), and overlap with other regional concepts such as "the Western Heartlands" and "the North". The Sword Coast's southern border is generally agreed to be the [Cloud Peaks](https://forgottenrealms.fandom.com/wiki/Cloud_Peaks), which separate it from [Amn](../lore/amn.md). The northern border is usually given as [Waterdeep](waterdeep.md), but some sources go further up to [Neverwinter](https://forgottenrealms.fandom.com/wiki/Neverwinter) or [Luskan](https://forgottenrealms.fandom.com/wiki/Luskan). The eastern (inland) border is the vaguest, with different sources placing it anywhere from the [Misty Forest](https://forgottenrealms.fandom.com/wiki/Misty_Forest) and [Wood of Sharp Teeth](https://forgottenrealms.fandom.com/wiki/Wood_of_Sharp_Teeth) to the [Sunset Mountains](https://forgottenrealms.fandom.com/wiki/Sunset_Mountains) and [Anauroch](https://forgottenrealms.fandom.com/wiki/Anauroch) desert.
 
 ## Notable Locations
 
-- [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-- [Elturel](https://bg3.wiki/wiki/Elturel)
-- [Waterdeep](https://bg3.wiki/wiki/Waterdeep)
+- [Baldur's Gate](baldurs-gate.md)
+- [Elturel](../lore/elturel.md)
+- [Waterdeep](waterdeep.md)

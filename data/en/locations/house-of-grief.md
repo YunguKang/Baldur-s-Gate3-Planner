@@ -16,19 +16,19 @@ wiki_categories:
 
 | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | **House of Grief** | → | [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint) |
+|  |  | **House of Grief** | → | [Upper City Gate Checkpoint](upper-city-gate-checkpoint.md) |
 |  |  | ↓ |  |  |
-|  |  | [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) |  |  |
+|  |  | [Lady Jannath's Estate](lady-jannaths-estate.md) |  |  |
 
 The **House of Grief** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Originally we sought to help those who found themselves consumed by the loss of a loved one, but there are so many others who need our help. We unburden people of the suffering in their hearts „
 
-— [Mirie](https://bg3.wiki/wiki/Mirie), explaining the name of the House
+— [Mirie](../creatures/mirie.md), explaining the name of the House
 
 ## Overview
 
-The **House of Grief** is a small building in the farmost corner of the Steeps disctrict of Baldur's Gate. It stands detached from the other city areas, divided by a water stream. A bridge starting between the [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) and [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) leads to its porch. The building is one-storied and has a small garden surrounding it. The only entrance is at X: -264 Y: -10.
+The **House of Grief** is a small building in the farmost corner of the Steeps disctrict of Baldur's Gate. It stands detached from the other city areas, divided by a water stream. A bridge starting between the [Elerrathin's Home](elerrathins-home.md) and [Lady Jannath's Estate](lady-jannaths-estate.md) leads to its porch. The building is one-storied and has a small garden surrounding it. The only entrance is at X: -264 Y: -10.
 
 The House of Grief positions itself as a healing establishment, dedicated to lifting the plummet of cares which may burden their clients' hearts. To this end, the "Attendant of Grief" inside offers them to undergo the procedures of *"mapping of the heart"* and then the *"unburdening"*. This is the top of the iceberg.
 
@@ -36,15 +36,15 @@ Rather, the House of Grief acts as cover for the regional base of operations for
 
 ## Building layout
 
-Inside, at the front desk is [Mirie](https://bg3.wiki/wiki/Mirie), the Attendant of Grief. Three other members of staff act as guards (uniquely named *"Griefguards"*). Mirie offers the party to partake in a [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart). If they agree and pay the fee (1000 [gold](../items/other/gold.md)), Mirie escorts everyone through the initially locked double doors to the *Mapping Room*. The doors require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), or can be opened with the [Grief Key](https://bg3.wiki/wiki/Grief_Key) carried by Mirie or the guard [Morann](https://bg3.wiki/wiki/Morann).
+Inside, at the front desk is [Mirie](../creatures/mirie.md), the Attendant of Grief. Three other members of staff act as guards (uniquely named *"Griefguards"*). Mirie offers the party to partake in a [Mapping of the Heart](mapping-of-the-heart.md). If they agree and pay the fee (1000 [gold](../items/other/gold.md)), Mirie escorts everyone through the initially locked double doors to the *Mapping Room*. The doors require DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), or can be opened with the [Grief Key](../items/other/grief-key.md) carried by Mirie or the guard [Morann](../creatures/morann.md).
 
 Mirie also acts as a trader, selling the unique books on dealing with various 'heartforms', corresponding to the Mapping results (see Involvement section below).
 
-The Mapping Room is empty and features a stone bench at X: -272 Y: 9. A passive DC 20 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) near the wall across the bench exposes a button to open the secret passage which leads deeper, into the Cloister. The button reveals itself without a check if the party kills Mirie and her guards, but this turns everyone within the Cloister of Sombre Embrace permanently hostile.[1] The entrance porch leads also to the small garden behind the building, where several unique flowers can be picked up, like [Bixa Root](https://bg3.wiki/wiki/Bixa_Root), [Poppy Flower](https://bg3.wiki/wiki/Poppy_Flower), and [Valerian Flower](https://bg3.wiki/wiki/Valerian_Flower). All these, though, are renamed copies of [Mergrass](../items/other/mergrass.md), and can be mixed with it to obtain the usual extract.
+The Mapping Room is empty and features a stone bench at X: -272 Y: 9. A passive DC 20 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) near the wall across the bench exposes a button to open the secret passage which leads deeper, into the Cloister. The button reveals itself without a check if the party kills Mirie and her guards, but this turns everyone within the Cloister of Sombre Embrace permanently hostile.[1] The entrance porch leads also to the small garden behind the building, where several unique flowers can be picked up, like [Bixa Root](../items/other/bixa-root.md), [Poppy Flower](../items/other/poppy-flower.md), and [Valerian Flower](../items/other/valerian-flower.md). All these, though, are renamed copies of [Mergrass](../items/other/mergrass.md), and can be mixed with it to obtain the usual extract.
 
-Near the outside of the building is [Arves](https://bg3.wiki/wiki/Arves), a wealthy-looking elderly man who seems to have lost at least part of his memory. Choosing certain options when speaking to him may bring the party some gold, and approval changes for certain companions as well. His name is on the [Client List](https://bg3.wiki/wiki/Client_List) of the House of Grief.
+Near the outside of the building is [Arves](../creatures/arves.md), a wealthy-looking elderly man who seems to have lost at least part of his memory. Choosing certain options when speaking to him may bring the party some gold, and approval changes for certain companions as well. His name is on the [Client List](../items/books/client-list.md) of the House of Grief.
 
-On the bridge leading to the building stands [Lug](https://bg3.wiki/wiki/Lug), constantly singing a catchy lullaby. Though her mental condition somewhat resembles Arves', she is not mentioned anywhere in the documents within the House of Grief.
+On the bridge leading to the building stands [Lug](../creatures/lug.md), constantly singing a catchy lullaby. Though her mental condition somewhat resembles Arves', she is not mentioned anywhere in the documents within the House of Grief.
 
 ## Involvement
 
@@ -58,9 +58,9 @@ Completing the Mapping of the Heart grants the [Rites of Loss](../backgrounds/ac
 
 ## Companion interactions
 
-The House of Grief is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)) and [companion](https://bg3.wiki/wiki/Daughter_of_Darkness).
+The House of Grief is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](../quests/daughter-of-darkness-origin.md) and [companion](../quests/daughter-of-darkness.md).
 
-All interactions with the House of Grief staff (notably, with [Mirie](https://bg3.wiki/wiki/Mirie)) depend heavily on Shadowheart's ultimate choice between [Shar](../creatures/shar.md) and [Selûne](../creatures/selune.md) in the end of [Act Two](../quests/acts/act-two.md). If Shadowheart is present, Mirie lets them into the Mapping Room anyway; Shadowheart's choice defines only Mirie's demeanor towards her and the party.[2]
+All interactions with the House of Grief staff (notably, with [Mirie](../creatures/mirie.md)) depend heavily on Shadowheart's ultimate choice between [Shar](../creatures/shar.md) and [Selûne](../creatures/selune.md) in the end of [Act Two](../quests/acts/act-two.md). If Shadowheart is present, Mirie lets them into the Mapping Room anyway; Shadowheart's choice defines only Mirie's demeanor towards her and the party.[2]
 
 In the Mapping Room, if any party member except Shadowheart sits on the stone bench, she chimes in asking to go first. Refusing her earns -5 disapproval.
 
@@ -72,53 +72,53 @@ If the mapping is conducted without Shadowheart present, Viconia reveals her ide
 
 - [Cloister of Sombre Embrace](cloister-of-sombre-embrace.md)
 - [Lower City](lower-city.md)
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- [Shadowfell](shadowfell.md)
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Daughter of Darkness (Origin)](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin))
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Daughter of Darkness (Origin)](../quests/daughter-of-darkness-origin.md)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
 ## Characters
 
-- [Afara](https://bg3.wiki/wiki/Afara)
-- [Mirie](https://bg3.wiki/wiki/Mirie)
-- [Morann](https://bg3.wiki/wiki/Morann)
+- [Afara](../creatures/afara.md)
+- [Mirie](../creatures/mirie.md)
+- [Morann](../creatures/morann.md)
 - [Viconia DeVir](../creatures/viconia-devir.md)
-- [Wilbur](https://bg3.wiki/wiki/Wilbur)
+- [Wilbur](../creatures/wilbur.md)
 
 ### Outside, near the building
 
-- [Arves](https://bg3.wiki/wiki/Arves)
-- [Lug](https://bg3.wiki/wiki/Lug)
+- [Arves](../creatures/arves.md)
+- [Lug](../creatures/lug.md)
 
 ## Loot
 
-The only container in the House of Grief is the Collections Lockbox standing on the cupboard behind Mirie. It cannot be lockpicked, but opens with the [Lockbox Key](https://bg3.wiki/wiki/Lockbox_Key), carried by Mirie. [4] Contains assorted [Valuables](../items/other/valuables.md), gold, and random Rare potions.
+The only container in the House of Grief is the Collections Lockbox standing on the cupboard behind Mirie. It cannot be lockpicked, but opens with the [Lockbox Key](../items/other/lockbox-key.md), carried by Mirie. [4] Contains assorted [Valuables](../items/other/valuables.md), gold, and random Rare potions.
 
 ## Related literature
 
-- [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
-- [Become Our Friend](https://bg3.wiki/wiki/Become_Our_Friend)
-- [Client List](https://bg3.wiki/wiki/Client_List)
-- [Cloister Budget](https://bg3.wiki/wiki/Cloister_Budget)
-- [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
-- [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
-- [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
-- [Forging Success](https://bg3.wiki/wiki/Forging_Success)
-- [Habits of Patriars](https://bg3.wiki/wiki/Habits_of_Patriars)
-- [Inner Peace: The Path to Perfection](https://bg3.wiki/wiki/Inner_Peace:_The_Path_to_Perfection)
-- [Lower City and Upper City](https://bg3.wiki/wiki/Lower_City_and_Upper_City)
-- [Reconciling the Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
-- [Security Guidelines](https://bg3.wiki/wiki/Security_Guidelines)
-- [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
-- [Speak your Loss](https://bg3.wiki/wiki/Speak_your_Loss)
-- [The Mountain Is You](https://bg3.wiki/wiki/The_Mountain_Is_You)
-- [The Surprising Habits of Kara-Turian Warlords](https://bg3.wiki/wiki/The_Surprising_Habits_of_Kara-Turian_Warlords)
-- [The Ways of the Heart: An Introduction](https://bg3.wiki/wiki/The_Ways_of_the_Heart:_An_Introduction)
-- [Unpublished Portents](https://bg3.wiki/wiki/Unpublished_Portents)
-- [Warming the Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+- [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
+- [Become Our Friend](../items/books/become-our-friend.md)
+- [Client List](../items/books/client-list.md)
+- [Cloister Budget](../items/books/cloister-budget.md)
+- [Confronting the False Heart](../items/books/confronting-the-false-heart.md)
+- [Denying the Prying Heart](../items/books/denying-the-prying-heart.md)
+- [Emboldening the Craven Heart](../items/books/emboldening-the-craven-heart.md)
+- [Forging Success](../items/books/forging-success.md)
+- [Habits of Patriars](../items/books/habits-of-patriars.md)
+- [Inner Peace: The Path to Perfection](../items/books/inner-peace-the-path-to-perfection.md)
+- [Lower City and Upper City](../items/books/lower-city-and-upper-city.md)
+- [Reconciling the Jealous Heart](../items/books/reconciling-the-jealous-heart.md)
+- [Security Guidelines](../items/books/security-guidelines.md)
+- [Soothing the Violent Heart](../items/books/soothing-the-violent-heart.md)
+- [Speak your Loss](../items/books/speak-your-loss.md)
+- [The Mountain Is You](../items/books/the-mountain-is-you.md)
+- [The Surprising Habits of Kara-Turian Warlords](../items/books/the-surprising-habits-of-kara-turian-warlords.md)
+- [The Ways of the Heart: An Introduction](../items/books/the-ways-of-the-heart-an-introduction.md)
+- [Unpublished Portents](../items/books/unpublished-portents.md)
+- [Warming the Melancholy Heart](../items/books/warming-the-melancholy-heart.md)
 
 ## Notes and references
 

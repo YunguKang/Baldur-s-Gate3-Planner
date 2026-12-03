@@ -31,11 +31,11 @@ Shockwave Trap
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -65,29 +65,29 @@ Shockwave Trap
 
 `OBJ_GenericImmutableObject`
 
-A **Dawnbreaker** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).
+A **Dawnbreaker** is a unique type of [Trap](../core-rules/trap.md) in [Crèche Y'llek](creche-yllek.md).
 
 ## Involvement
 
-A Dawnbreaker is an elaborate-looking defensive mechanism standing in plain sight in the beginning of the [Secret Chamber](https://bg3.wiki/wiki/Secret_Chamber). The chamber can be entered only from the [Inquisitor's Chamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Inquisitor's_Chamber) of the Crèche Y'llek. Two Dawnbreakers are planted separately in the neighboring parts of the passage, divided by energy barriers.
+A Dawnbreaker is an elaborate-looking defensive mechanism standing in plain sight in the beginning of the [Secret Chamber](secret-chamber.md). The chamber can be entered only from the [Inquisitor's Chamber](creche-yllek.md) of the Crèche Y'llek. Two Dawnbreakers are planted separately in the neighboring parts of the passage, divided by energy barriers.
 
-Upon walking past a Dawnbreaker, [Turn-based mode](https://bg3.wiki/wiki/Turn-based_mode) is started automatically with the trap (like any other part of environment) always having minimal initiative, which gives the party a chance to disarm it.
+Upon walking past a Dawnbreaker, [Turn-based mode](../core-rules/turn-based-mode.md) is started automatically with the trap (like any other part of environment) always having minimal initiative, which gives the party a chance to disarm it.
 
-On activation, the Dawnbreaker attacks once with a unique spell, dealing [Radiant](https://bg3.wiki/wiki/Radiant) damage to all targets in a cone, possibly making them fall [Prone](https://bg3.wiki/wiki/Prone) and pushing them away 20 m (67 ft) on a failed saving throw.
+On activation, the Dawnbreaker attacks once with a unique spell, dealing [Radiant](../core-rules/damage-types/radiant.md) damage to all targets in a cone, possibly making them fall [Prone](../conditions/prone.md) and pushing them away 20 m (67 ft) on a failed saving throw.
 
-[Break of Dawn](https://bg3.wiki/wiki/Break_of_Dawn) (Action)
+[Break of Dawn](../features/actions/break-of-dawn.md) (Action)
 
-Emit a pulse of energy and possibly push all nearby creatures and objects away and knock them [Prone](https://bg3.wiki/wiki/Prone).
+Emit a pulse of energy and possibly push all nearby creatures and objects away and knock them [Prone](../conditions/prone.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 20 m (67 ft) Cone
 - Pushes: 8 m (27 ft)
 
-The damage of the trap is not the real threat, but pushing party members into the nearby chasm almost always kills them. Dead party members appear nearby as [Soul Echoes](https://bg3.wiki/wiki/Soul_Echo_(condition)) and can be looted or resurrected through the use of [Scrolls of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify), or at camp by [Withers](https://bg3.wiki/wiki/Withers).
+The damage of the trap is not the real threat, but pushing party members into the nearby chasm almost always kills them. Dead party members appear nearby as [Soul Echoes](../conditions/soul-echo-condition.md) and can be looted or resurrected through the use of [Scrolls of Revivify](../items/consumables/scroll-of-revivify.md), or at camp by [Withers](../creatures/withers.md).
 
-Both Dawnbreakers can be disarmed with a DC 14 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), and a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit). Disarming a Dawnbreaker is not crucial for proceeding deeper into the Secret Chamber. The area of effect has a "blind spot" immediately to either side of the trap, and may be used to a party member's advantage in turn-based mode if they do not have the means to disarm the trap normally.
+Both Dawnbreakers can be disarmed with a DC 14 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), and a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md). Disarming a Dawnbreaker is not crucial for proceeding deeper into the Secret Chamber. The area of effect has a "blind spot" immediately to either side of the trap, and may be used to a party member's advantage in turn-based mode if they do not have the means to disarm the trap normally.
 
 ## Related quests
 
-- [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)
+- [Find the Blood of Lathander](../quests/find-the-blood-of-lathander.md)

@@ -14,11 +14,11 @@ wiki_categories:
 
 # Adamantine Forge (location)
 
-> This article is about the location. For the quest, see [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)).
+> This article is about the location. For the quest, see [Adamantine Forge (quest)](../quests/adamantine-forge-quest.md).
 
 | [Grymforge](grymforge.md) | [Grymforge](grymforge.md) | [Grymforge](grymforge.md) | [Grymforge](grymforge.md) | [Grymforge](grymforge.md) |
 |---|---|---|---|---|
-|  |  | [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) |  |  |
+|  |  | [Abandoned Refuge](abandoned-refuge.md) |  |  |
 |  |  | ↑ |  |  |
 |  |  | **Adamantine Forge** |  |  |
 
@@ -26,13 +26,13 @@ The **Adamantine Forge** is a [Location](https://bg3.wiki/wiki/Location) within 
 
 > “...somewhere deep, loud, and hot as the Hells themselves. Within the Underdark's bowels, beyond an ancient stronghold, hovers a giant hammer, waiting to fall. „
 
-— Reflections in [Dhourn's](https://bg3.wiki/wiki/Dhourn) [Memory Shard](https://bg3.wiki/wiki/Memory_Shard)
+— Reflections in [Dhourn's](../creatures/dhourn.md) [Memory Shard](../items/other/memory-shard.md)
 
 ## Overview
 
-The Adamantine Forge is an area inside [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge), adjacent to the [Grymforge](grymforge.md) area, and shares the same region. From the area where the waypoint is located, a rocky path descends to X: -568 Y: 243, to the forge mechanism.
+The Adamantine Forge is an area inside [Abandoned Refuge](abandoned-refuge.md), adjacent to the [Grymforge](grymforge.md) area, and shares the same region. From the area where the waypoint is located, a rocky path descends to X: -568 Y: 243, to the forge mechanism.
 
-The forge itself is a gargantuan round platform with four lesser round daises, curved paths between them with gaps for the lava to flow down, and a crucible in the middle. It has two positions: upper (initial) and lower, to which it must be moved during the forging process. From the upper position, at X: -570 Y: 229, the party can also jump onto a crumbled structure that leads to a lava lake with a [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature)) wandering about, where the quest [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md) can be started or progressed.
+The forge itself is a gargantuan round platform with four lesser round daises, curved paths between them with gaps for the lava to flow down, and a crucible in the middle. It has two positions: upper (initial) and lower, to which it must be moved during the forging process. From the upper position, at X: -570 Y: 229, the party can also jump onto a crumbled structure that leads to a lava lake with a [Lava Elemental (creature)](../creatures/lava-elemental-creature.md) wandering about, where the quest [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md) can be started or progressed.
 
 [Experience](../core-rules/experience.md) for discovering this medium-sized location is gained halfway down the broken staircase: 75XP, 150XP, or 180XP at character levels 4, 5, or 6, respectively.
 
@@ -42,16 +42,16 @@ The basic elements controlling the forging process are scattered around the plat
 
 When poured in, lava covers all the platform surface save for the four daises, curved paths between them, and the grates near the valve. The top of the crucible also remains uncovered - to receive the hammer's blow.
 
-Instructions for operating the forge can be found in a book obtained from [Xargrim's](https://bg3.wiki/wiki/Xargrim) corpse in the [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) in [Underdark](underdark.md):
+Instructions for operating the forge can be found in a book obtained from [Xargrim's](../creatures/xargrim.md) corpse in the [Ebonlake Grotto](ebonlake-grotto.md) in [Underdark](underdark.md):
 
 > “ [Place](../core-rules/combining.md) the ore and mould into their respective chambers.
 >  Pull the lever to lower the hammer and prepare the ore for smelting.
 >  Open the valve to allow lava into the crucible, and drop the hammer again to forge the product.
 >  „
 
-— [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge) tome
+— [The Great Furnace of Grymforge](../items/books/the-great-furnace-of-grymforge.md) tome
 
-Every recipe requires one [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore). However, there are only two pieces of ore available. One can be found southwest of the Ancient Forge Waypoint, following the path down to a lava flow. The vein is clearly visible on the opposite "shore" at X: -645 Y: 255. The other can be found in a library-resembling area located east from the path leading down to the Forge platform. The vein is bulging from the archway at X: -558 Y: 278.
+Every recipe requires one [Mithral Ore](../items/consumables/mithral-ore.md). However, there are only two pieces of ore available. One can be found southwest of the Ancient Forge Waypoint, following the path down to a lava flow. The vein is clearly visible on the opposite "shore" at X: -645 Y: 255. The other can be found in a library-resembling area located east from the path leading down to the Forge platform. The vein is bulging from the archway at X: -558 Y: 278.
 
 Therefore, the player character is able to craft any two items from the following list:
 
@@ -59,26 +59,26 @@ Therefore, the player character is able to craft any two items from the followin
 
 | Name | AC | Slot | Effect | Mould |
 |---|---|---|---|---|
-| <br>[Adamantine Scale Mail](../equipment/armour/adamantine-scale-mail.md) | 16 | [Armour](../equipment/armour/armour.md) ([Medium Armor](../equipment/armour/armour.md)) | • Attackers can't land [Critical Hits](../core-rules/critical-hit.md) on the wearer. [Magical Plate](../features/passive/magical-plate-1.md)All incoming damage is reduced by 1 [Adamantine Backlash](../features/passive/adamantine-backlash.md)When a melee attack hits you, the attacker is sent [Reeling](../conditions/reeling.md) for 2 turns. | [Scale Mail Mould](https://bg3.wiki/wiki/Scale_Mail_Mould) |
-| <br>[Adamantine Splint Armour](../equipment/armour/adamantine-splint-armour.md) | 18 | [Armour](../equipment/armour/armour.md) ([Heavy Armor](../equipment/armour/armour.md)) | • Attackers can't land [Critical Hits](../core-rules/critical-hit.md) on the wearer. [Magical Plate](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2. [Intense Adamantine Backlash](../features/passive/intense-adamantine-backlash.md)When a melee attack hits you, the Attacker is sent [Reeling](../conditions/reeling.md) for 3 turns. | [Splint Mould](https://bg3.wiki/wiki/Splint_Mould) |
+| <br>[Adamantine Scale Mail](../equipment/armour/adamantine-scale-mail.md) | 16 | [Armour](../equipment/armour/armour.md) ([Medium Armor](../equipment/armour/armour.md)) | • Attackers can't land [Critical Hits](../core-rules/critical-hit.md) on the wearer. [Magical Plate](../features/passive/magical-plate-1.md)All incoming damage is reduced by 1 [Adamantine Backlash](../features/passive/adamantine-backlash.md)When a melee attack hits you, the attacker is sent [Reeling](../conditions/reeling.md) for 2 turns. | [Scale Mail Mould](../items/other/scale-mail-mould.md) |
+| <br>[Adamantine Splint Armour](../equipment/armour/adamantine-splint-armour.md) | 18 | [Armour](../equipment/armour/armour.md) ([Heavy Armor](../equipment/armour/armour.md)) | • Attackers can't land [Critical Hits](../core-rules/critical-hit.md) on the wearer. [Magical Plate](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2. [Intense Adamantine Backlash](../features/passive/intense-adamantine-backlash.md)When a melee attack hits you, the Attacker is sent [Reeling](../conditions/reeling.md) for 3 turns. | [Splint Mould](../items/other/splint-mould.md) |
 
 ### Shields
 
 | Name | AC | Slot | Effect | Mould |
 |---|---|---|---|---|
-| <br>[Adamantine Shield](../equipment/shields/adamantine-shield.md) | +2 | [Off-Hand Melee](../equipment/weapons/weapons.md) ([Shield](../equipment/other/shields-equipment.md)) | • Attackers can't land [critical hits](../core-rules/critical-hit.md) on the wearer. [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) (Reaction) When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../core-rules/saving-throws.md) or fall [Prone](../conditions/prone.md). [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))When a melee attack misses you, the attacker is sent [Reeling](../conditions/reeling.md) for 2 turns. | [Shield Mould](https://bg3.wiki/wiki/Shield_Mould) |
+| <br>[Adamantine Shield](../equipment/shields/adamantine-shield.md) | +2 | [Off-Hand Melee](../equipment/weapons/weapons.md) ([Shield](../equipment/other/shields-equipment.md)) | • Attackers can't land [critical hits](../core-rules/critical-hit.md) on the wearer. [Shield Blow](../features/actions/shield-blow.md) (Reaction) When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../core-rules/saving-throws.md) or fall [Prone](../conditions/prone.md). [Adamantine Shield](../features/passive/adamantine-shield-passive-feature.md)When a melee attack misses you, the attacker is sent [Reeling](../conditions/reeling.md) for 2 turns. | [Shield Mould](../items/other/shield-mould.md) |
 
 ### Weapons
 
 | Name | Slot | Effect | Mould |
 |---|---|---|---|
-| <br>[Adamantine Longsword](../equipment/weapons/adamantine-longsword.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Longsword](../equipment/other/longswords.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage. | [Longsword Mould](https://bg3.wiki/wiki/Longsword_Mould) |
-| <br>[Adamantine Mace](../equipment/weapons/adamantine-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Mace](../equipment/other/maces.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-bludgeoning.md)This weapon ignores [resistance](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. | [Mace Mould](https://bg3.wiki/wiki/Mace_Mould) |
-| <br>[Adamantine Scimitar](../equipment/weapons/adamantine-scimitar.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Scimitar](../equipment/other/scimitars.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage. | [Scimitar Mould](https://bg3.wiki/wiki/Scimitar_Mould) |
+| <br>[Adamantine Longsword](../equipment/weapons/adamantine-longsword.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Longsword](../equipment/other/longswords.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage. | [Longsword Mould](../items/other/longsword-mould.md) |
+| <br>[Adamantine Mace](../equipment/weapons/adamantine-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Mace](../equipment/other/maces.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-bludgeoning.md)This weapon ignores [resistance](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. | [Mace Mould](../items/other/mace-mould.md) |
+| <br>[Adamantine Scimitar](../equipment/weapons/adamantine-scimitar.md) | [Main Hand Melee](../equipment/weapons/weapons.md) ([Scimitar](../equipment/other/scimitars.md)) | [Diamondsbane](../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage. | [Scimitar Mould](../items/other/scimitar-mould.md) |
 
 Any mould can be used twice to craft two identical items. To do this, the party must first eject the previously used mould from the Mould Chamber via the lever, pick it up and place it inside again, and repeat the whole cycle.
 
-The first time the Lava Valve is used, [Grym](https://bg3.wiki/wiki/Grym) appears to defend the forge. Also, during the fight with it, several [Magma Mephits](../creatures/magma-mephit.md) emerge from surrounding lava.
+The first time the Lava Valve is used, [Grym](../creatures/grym.md) appears to defend the forge. Also, during the fight with it, several [Magma Mephits](../creatures/magma-mephit.md) emerge from surrounding lava.
 
 To raise the platform, a button located behind the hammer-operating lever can be used. Raising the platform to its initial position makes the forge nonfunctional. Therefore, if the platform is raised before a second item is created, further crafting becomes impossible until it is re-lowered using the platform control button.
 
@@ -94,11 +94,11 @@ If the first crafted item was picked up without a Guild Artisan character in the
 
 Adamantine is an incredibly hard alloy, forged at very high temperatures by alloying an adamant ore with mithral. Due to the difficulty of creating it, adamantine is usually produced by dwarves.
 
-The Adamantine Forge was probably first constructed along with the Grymforge fortress in an unknown age by a group of Sharran followers. The inscription on the plaque at the entrance to the platform implies that the forge itself probably existed even before [Ketheric Thorm's](../creatures/ketheric-thorm.md) coming, as its wording melted away "several centuries" ago. After its take over by [Dark Justiciars](../races/dark-justiciar.md) of Shar, the forge was redesigned by [Silouv Yali](https://bg3.wiki/wiki/Silouv_Yali), a gnome well known for his talents for wizardry and converted to the Sharran faith by the Sharran priestess Sister Ansar. After a sequence of experiments, he managed to find a way to bring its temperatures high enough to produce adamantine.
+The Adamantine Forge was probably first constructed along with the Grymforge fortress in an unknown age by a group of Sharran followers. The inscription on the plaque at the entrance to the platform implies that the forge itself probably existed even before [Ketheric Thorm's](../creatures/ketheric-thorm.md) coming, as its wording melted away "several centuries" ago. After its take over by [Dark Justiciars](../races/dark-justiciar.md) of Shar, the forge was redesigned by [Silouv Yali](../characters/silouv-yali.md), a gnome well known for his talents for wizardry and converted to the Sharran faith by the Sharran priestess Sister Ansar. After a sequence of experiments, he managed to find a way to bring its temperatures high enough to produce adamantine.
 
-However, Silouv Yali's *magnum opus* was not the forge, but [Grym](https://bg3.wiki/wiki/Grym), a powerful construct said to be immune to both blades and spells, an eternal guard of the forge. Unfortunately for Dark Justiciars, Yali used most of the available adamantine for creating the automaton, and thus nearby veins became too scarce to provide enough metal for the Sharrans' armaments.[1]
+However, Silouv Yali's *magnum opus* was not the forge, but [Grym](../creatures/grym.md), a powerful construct said to be immune to both blades and spells, an eternal guard of the forge. Unfortunately for Dark Justiciars, Yali used most of the available adamantine for creating the automaton, and thus nearby veins became too scarce to provide enough metal for the Sharrans' armaments.[1]
 
-After all the Dark Justiciars were eliminated by an [Orthon](https://bg3.wiki/wiki/Yurgir), the Adamantine Forge sank into darkness once more.
+After all the Dark Justiciars were eliminated by an [Orthon](../creatures/yurgir.md), the Adamantine Forge sank into darkness once more.
 
 ## Waypoints
 
@@ -108,14 +108,14 @@ This location is adjacent to, but does *not* contain, the following Waypoint
 
 ## Related quests
 
-- [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest))
+- [The Adamantine Forge](../quests/adamantine-forge-quest.md)
 
 ## Characters
 
 ### Creatures
 
-- [Grym](https://bg3.wiki/wiki/Grym)
-- [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- [Grym](../creatures/grym.md)
+- [Lava Elemental (creature)](../creatures/lava-elemental-creature.md)
 - [Magma Mephit](../creatures/magma-mephit.md)
 
 ## Loot
@@ -127,11 +127,11 @@ Notable items obtained in this location, whether looted, purchased, or obtained 
 
 ## Related literature
 
-- [Forge Construction Log](https://bg3.wiki/wiki/Forge_Construction_Log)
-- [Memory Shard](https://bg3.wiki/wiki/Memory_Shard)
-- [Scribbled Note (Grymforge)](https://bg3.wiki/wiki/Scribbled_Note_(Grymforge))
-- [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge)
+- [Forge Construction Log](../items/books/forge-construction-log.md)
+- [Memory Shard](../items/other/memory-shard.md)
+- [Scribbled Note (Grymforge)](../items/books/scribbled-note-grymforge.md)
+- [The Great Furnace of Grymforge](../items/books/the-great-furnace-of-grymforge.md)
 
 ## Notes and references
 
-1. ↑ [Scribbled Note (Grymforge)](https://bg3.wiki/wiki/Scribbled_Note_(Grymforge)) by an unknown Sharran
+1. ↑ [Scribbled Note (Grymforge)](../items/books/scribbled-note-grymforge.md) by an unknown Sharran

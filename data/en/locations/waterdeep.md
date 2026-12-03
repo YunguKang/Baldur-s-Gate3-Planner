@@ -13,13 +13,13 @@ wiki_categories:
 
 # Waterdeep
 
-The city of **Waterdeep** is a cosmopolitan city on the [Sword Coast](https://bg3.wiki/wiki/Sword_Coast) in the Forgotten Realms.
+The city of **Waterdeep** is a cosmopolitan city on the [Sword Coast](sword-coast.md) in the Forgotten Realms.
 
 ## Involvement
 
-It is only possible to visit this [Location](https://bg3.wiki/wiki/Location) as an illusion created by [Gale](https://bg3.wiki/wiki/Gale) during his [Romance](https://bg3.wiki/wiki/Romance).[*verify*]
+It is only possible to visit this [Location](https://bg3.wiki/wiki/Location) as an illusion created by [Gale](../creatures/gale.md) during his [Romance](../world/romance.md).[*verify*]
 
 ## Notable Waterdhavians
 
-- [Gale](https://bg3.wiki/wiki/Gale)
-- [Tara](https://bg3.wiki/wiki/Tara)
+- [Gale](../creatures/gale.md)
+- [Tara](../creatures/tara.md)

@@ -14,13 +14,13 @@ wiki_categories:
 
 # Mapping of the Heart
 
-The **Mapping of the Heart** is a ritual carried out by the [Inquisitor of Shar](https://bg3.wiki/wiki/Viconia_DeVir) at the [House of Grief](https://bg3.wiki/wiki/House_of_Grief). The mapping is performed on whoever sits on the stone bench at X: -272 Y: 9. Only one character per run can undergo the Mapping of the Heart. [Shadowheart](https://bg3.wiki/wiki/Shadowheart) will have a unique interaction with the Inquisitor on the bench and will not complete a typical mapping.
+The **Mapping of the Heart** is a ritual carried out by the [Inquisitor of Shar](../creatures/viconia-devir.md) at the [House of Grief](house-of-grief.md). The mapping is performed on whoever sits on the stone bench at X: -272 Y: 9. Only one character per run can undergo the Mapping of the Heart. [Shadowheart](../creatures/shadowheart.md) will have a unique interaction with the Inquisitor on the bench and will not complete a typical mapping.
 
-The answers to the mapping affect the battle with the [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) by giving her specialized spells [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) and various Mapped Terror spells. The Mapping can be skipped entirely by passing a DC 20 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check) to find a button on the wall that opens the hidden passage to the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), or by initiating combat with at least three of the Sharrans in the above-ground part of House of Grief, at which point the button becomes visible.
+The answers to the mapping affect the battle with the [Viconia DeVir](../creatures/viconia-devir.md) by giving her specialized spells [Castigate Heartform](../spells/level-4/castigate-heartform.md) and various Mapped Terror spells. The Mapping can be skipped entirely by passing a DC 20 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) to find a button on the wall that opens the hidden passage to the [Cloister of Sombre Embrace](cloister-of-sombre-embrace.md), or by initiating combat with at least three of the Sharrans in the above-ground part of House of Grief, at which point the button becomes visible.
 
 ## Questions
 
-The questions are always asked in the same order. The answers provided to each question award a hidden value towards generating the Heartform, similar to how dialogue choices can improve or reduce [Approval](https://bg3.wiki/wiki/Approval) with companions.
+The questions are always asked in the same order. The answers provided to each question award a hidden value towards generating the Heartform, similar to how dialogue choices can improve or reduce [Approval](../core-rules/approval.md) with companions.
 
 - "What last caused you to shed a tear?"
   - Grief. (Craven -1)
@@ -29,7 +29,7 @@ The questions are always asked in the same order. The answers provided to each q
   - An onion. (Craven +1, False +2)
   - A beautiful sunset. (Jealous +1, Violent+2)
   - Never happened. (False +2)
-- A DC 18 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) is made before the next question. If successful, the character has the opportunity to cut the mapping short at this point and delivering the Heartform based only on the first answer.
+- A DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is made before the next question. If successful, the character has the opportunity to cut the mapping short at this point and delivering the Heartform based only on the first answer.
 
 - "What is your unspoken desire?"
   - To run away from it all. (Violent -1, Craven +2)
@@ -62,27 +62,27 @@ The questions are always asked in the same order. The answers provided to each q
 
 ## Outcomes
 
-The outcomes of the mapping affect the battle against Viconia in two ways. She applies a curse using [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform), the effect of which is altered by the heartform she decides for the party. Secondly, your answer to "your greatest fear" changes the effect of her [Mapped Terror](https://bg3.wiki/wiki/Mapped_Terror) ability.
+The outcomes of the mapping affect the battle against Viconia in two ways. She applies a curse using [Castigate Heartform](../spells/level-4/castigate-heartform.md), the effect of which is altered by the heartform she decides for the party. Secondly, your answer to "your greatest fear" changes the effect of her [Mapped Terror](../disambiguation/mapped-terror.md) ability.
 
-- [Craven Heart](https://bg3.wiki/wiki/Craven_Heart) - "You flee when you should fight, seek to soften every hard choice. You are untempered."
-- [False Heart](https://bg3.wiki/wiki/False_Heart) - "Deceiving as easily others breathe. You hide the truth even from yourself. But your true self is nothing to fear."
-- [Jealous Heart](https://bg3.wiki/wiki/Jealous_Heart) - "Your wants are endless. All others are undeserving of any boon next to you. Envy is a fire that will consume you, but we can help douse it."
-- [Melancholy Heart](https://bg3.wiki/wiki/Melancholy_Heart) - "You possess a melancholy heart. A smile is a stranger upon your lips. You do not know what you are missing, but you miss it nonetheless."
-- [Prying Heart](https://bg3.wiki/wiki/Prying_Heart) - "You crave insights and secrets that are not your own. You live through others, and neglect the self. We can help you rediscover you."
-- [Violent Heart](https://bg3.wiki/wiki/Violent_Heart) - "Rage grips you. Blood inflames you."
-- [Wayward Heart](https://bg3.wiki/wiki/Wayward_Heart) - Unique to Shadowheart if she sits on the bench.
+- [Craven Heart](../conditions/craven-heart.md) - "You flee when you should fight, seek to soften every hard choice. You are untempered."
+- [False Heart](../conditions/false-heart.md) - "Deceiving as easily others breathe. You hide the truth even from yourself. But your true self is nothing to fear."
+- [Jealous Heart](../conditions/jealous-heart.md) - "Your wants are endless. All others are undeserving of any boon next to you. Envy is a fire that will consume you, but we can help douse it."
+- [Melancholy Heart](../conditions/melancholy-heart.md) - "You possess a melancholy heart. A smile is a stranger upon your lips. You do not know what you are missing, but you miss it nonetheless."
+- [Prying Heart](../conditions/prying-heart.md) - "You crave insights and secrets that are not your own. You live through others, and neglect the self. We can help you rediscover you."
+- [Violent Heart](../conditions/violent-heart.md) - "Rage grips you. Blood inflames you."
+- [Wayward Heart](../conditions/wayward-heart.md) - Unique to Shadowheart if she sits on the bench.
 
-Party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background gain the inspiration [Rites of Loss](https://bg3.wiki/wiki/Acolyte#Rites_of_Loss).
+Party members with the [Acolyte](../backgrounds/acolyte.md) background gain the inspiration [Rites of Loss](../backgrounds/acolyte.md).
 
 ## Related Literature
 
-- [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
-- [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
-- [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
-- [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
-- [Forging Success](https://bg3.wiki/wiki/Forging_Success)
-- [Reconciling the Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
-- [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
-- [The Unburdening](https://bg3.wiki/wiki/The_Unburdening)
-- [The Ways of the Heart: An Introduction](https://bg3.wiki/wiki/The_Ways_of_the_Heart:_An_Introduction)
-- [Warming the Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+- [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
+- [Confronting the False Heart](../items/books/confronting-the-false-heart.md)
+- [Denying the Prying Heart](../items/books/denying-the-prying-heart.md)
+- [Emboldening the Craven Heart](../items/books/emboldening-the-craven-heart.md)
+- [Forging Success](../items/books/forging-success.md)
+- [Reconciling the Jealous Heart](../items/books/reconciling-the-jealous-heart.md)
+- [Soothing the Violent Heart](../items/books/soothing-the-violent-heart.md)
+- [The Unburdening](../items/books/the-unburdening.md)
+- [The Ways of the Heart: An Introduction](../items/books/the-ways-of-the-heart-an-introduction.md)
+- [Warming the Melancholy Heart](../items/books/warming-the-melancholy-heart.md)

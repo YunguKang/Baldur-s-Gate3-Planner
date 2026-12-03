@@ -14,41 +14,41 @@ wiki_categories:
 
 # Old Jol's
 
-| [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) |
+| [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) |  |  |
+|  |  | [Baldur's Mouth](baldurs-mouth.md) |  |  |
 |  |  | ↑ |  |  |
-| [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) | ← | **Old Jol's** |  |  |
+| [Sorcerous Sundries](sorcerous-sundries.md) | ← | **Old Jol's** |  |  |
 |  |  | ↓ |  |  |
 |  |  | [Guildhall Entrance](https://bg3.wiki/wiki/Guildhall_Entrance) |  |  |
 
-**Old Jol's** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Old Jol's** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
-> “ This is Jol's house. No letters, no clerics, no herb-sellers, no potion-peddlers and NO [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher). „
+> “ This is Jol's house. No letters, no clerics, no herb-sellers, no potion-peddlers and NO [Steel Watch](../races/steel-watcher.md). „
 
 — Plaque at the door of Old Jol's Home
 
 ## Overview
 
-**Old Jol's** is a small one-storied private building located in Eastway district of Baldur's Gate, south of across the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth).
+**Old Jol's** is a small one-storied private building located in Eastway district of Baldur's Gate, south of across the [Baldur's Mouth](baldurs-mouth.md).
 
-The only entrance is at X: 55 Y: -79. It is red-outlined, and breaking in without means of concealment inevitably draws the attention of the guards. One of them, [Fist Ernestus](https://bg3.wiki/wiki/Ernestus), stands constantly near the Baldur's Mouth corner, and the building is in his direct sight.
+The only entrance is at X: 55 Y: -79. It is red-outlined, and breaking in without means of concealment inevitably draws the attention of the guards. One of them, [Fist Ernestus](../creatures/ernestus.md), stands constantly near the Baldur's Mouth corner, and the building is in his direct sight.
 
-Inside the house is a locked wooden chest (requires DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to lockpick). Further exploring the only room, a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) highlights [Jol's Chest Key](https://bg3.wiki/wiki/Jol%27s_Chest_Key) under the wardrobe, though it does not work on the chest. Inside the chest is gold and minor random loot.
+Inside the house is a locked wooden chest (requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick). Further exploring the only room, a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) highlights [Jol's Chest Key](../items/other/jols-chest-key.md) under the wardrobe, though it does not work on the chest. Inside the chest is gold and minor random loot.
 
 ## Outside the building
 
-On the stairs ground to the east of the Old Jol's [Mama Falice](https://bg3.wiki/wiki/Mama_Falice) scolds [Hazelnut](https://bg3.wiki/wiki/Hazelnut) for running away from the place they both stay.
+On the stairs ground to the east of the Old Jol's [Mama Falice](../creatures/mama-falice.md) scolds [Hazelnut](../creatures/hazelnut.md) for running away from the place they both stay.
 
-On the stairs ground down the building are remnants of a destroyed [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). It cannot be looted, but upon interacting the Narrator prompts the following: *"Unit defective - return to the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at the West [Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)."*. This can help the party to locate the foundry if they do not have any hints on it yet.
+On the stairs ground down the building are remnants of a destroyed [Steel Watcher](../creatures/steel-watcher-creature.md). It cannot be looted, but upon interacting the Narrator prompts the following: *"Unit defective - return to the [Steel Watch Foundry](steel-watch-foundry.md) at the West [Docks](grey-harbour-docks.md)."*. This can help the party to locate the foundry if they do not have any hints on it yet.
 
 ## Characters
 
-- [Fist Ernestus](https://bg3.wiki/wiki/Ernestus)
-- [Hazelnut](https://bg3.wiki/wiki/Hazelnut)
-- [Mama Falice](https://bg3.wiki/wiki/Mama_Falice)
+- [Fist Ernestus](../creatures/ernestus.md)
+- [Hazelnut](../creatures/hazelnut.md)
+- [Mama Falice](../creatures/mama-falice.md)
 
 ## Related literature
 
-- [Letter from Sylai](https://bg3.wiki/wiki/Letter_from_Sylai)
-- [Mantras and Meditations of the Sun Soul](https://bg3.wiki/wiki/Mantras_and_Meditations_of_the_Sun_Soul)
+- [Letter from Sylai](../items/books/letter-from-sylai.md)
+- [Mantras and Meditations of the Sun Soul](../items/books/mantras-and-meditations-of-the-sun-soul.md)

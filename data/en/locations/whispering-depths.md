@@ -39,7 +39,7 @@ In the Whispering Depths one of four possible ways to reach the [Underdark](unde
 
 ### Arachnomancer's chamber
 
-The tunnel starting at X: -505 Y: -402 leads into a small workshop, which previously housed a [Lolth](../creatures/lolth.md) devotee named [Eliette](https://bg3.wiki/wiki/Eliette). She left four journals, which describe the story of her being captured by the drow, then enraptured with Lolth cult, and finally, her "transcendence". It is strongly implied that Eliette eventually became the [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md) (see below).
+The tunnel starting at X: -505 Y: -402 leads into a small workshop, which previously housed a [Lolth](../creatures/lolth.md) devotee named [Eliette](../characters/eliette.md). She left four journals, which describe the story of her being captured by the drow, then enraptured with Lolth cult, and finally, her "transcendence". It is strongly implied that Eliette eventually became the [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md) (see below).
 
 Eliette's journals are scattered around the cavern. Reading all four journals earns the [A Solitary Spider](../backgrounds/sage.md) inspirational event for the characters with [Sage](../backgrounds/sage.md) background.
 
@@ -47,17 +47,17 @@ A metal chest beside a writing desk contains [Spiderstep Boots](../equipment/foo
 
 ### Central caves
 
-North of the well is a section of caves guarded by two [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) and two [Ettercaps](https://bg3.wiki/wiki/Ettercap_(creature)). Both types of creatures are particularly sensitive to web disturbances, and proceed to the source as fast as they can.
+North of the well is a section of caves guarded by two [Phase Spiders](../creatures/phase-spider-creature.md) and two [Ettercaps](../creatures/ettercap-creature.md). Both types of creatures are particularly sensitive to web disturbances, and proceed to the source as fast as they can.
 
 Several cragged rocks at the east-most side of the cave system lead to an upper-level path. This in turn eventually leads to both ways into the Blighted Village smithy.
 
-When exploring the caves, the player character can find several old backpacks with various supplies, gold and potions, as well as goblin corpses and skeletons. Also, the party can loot the numerous [Spider Silk Cocoons](https://bg3.wiki/wiki/Spider_Silk_Cocoon) which can be found along the way; those hanging high enough must be destroyed by any means except [Fire](../core-rules/damage-types/fire.md). Most of them (especially human-shaped ones) yield potions, gold, and plain weapons and pieces of armour. While the spiders in the cave (including the Matriarch) are still alive, all cocoons are red-outlined and, if looted, emit sound waves which attract nearby Phase Spiders and Ettercaps.
+When exploring the caves, the player character can find several old backpacks with various supplies, gold and potions, as well as goblin corpses and skeletons. Also, the party can loot the numerous [Spider Silk Cocoons](../world/spider-silk-cocoon.md) which can be found along the way; those hanging high enough must be destroyed by any means except [Fire](../core-rules/damage-types/fire.md). Most of them (especially human-shaped ones) yield potions, gold, and plain weapons and pieces of armour. While the spiders in the cave (including the Matriarch) are still alive, all cocoons are red-outlined and, if looted, emit sound waves which attract nearby Phase Spiders and Ettercaps.
 
-At X: -494 Y: -364 lies the [Apprentice's Pack](https://bg3.wiki/wiki/Apprentice's_Pack), which contains the [Apprentice's Journal](https://bg3.wiki/wiki/Apprentice's_Journal), shedding some light on the story of [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth) and giving a hint where the keygem to the [Necromancy of Thay](../items/books/necromancy-of-thay.md) is hidden.
+At X: -494 Y: -364 lies the [Apprentice's Pack](../items/other/apprentices-pack.md), which contains the [Apprentice's Journal](../items/books/apprentices-journal.md), shedding some light on the story of [Ilyn Toth](../characters/ilyn-toth.md) and giving a hint where the keygem to the [Necromancy of Thay](../items/books/necromancy-of-thay.md) is hidden.
 
 ### Matriarch's den
 
-At the western end of the depths is a large, open section where the [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md) can be encountered, accompanied by two more [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)). The matriarch wanders along the cobweb "bridges", overlooking three clutches of eggs and hatches them out if attacked. Each clutch hatches into a pack of six [Phase Spiderlings](https://bg3.wiki/wiki/Phase_Spiderling).
+At the western end of the depths is a large, open section where the [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md) can be encountered, accompanied by two more [Phase Spiders](../creatures/phase-spider-creature.md). The matriarch wanders along the cobweb "bridges", overlooking three clutches of eggs and hatches them out if attacked. Each clutch hatches into a pack of six [Phase Spiderlings](../creatures/phase-spiderling.md).
 
 Two egg clutches are laid on the tops of rocky ridges, connected by the cobweb paths at X: -569 Y: -355 and X: -557 Y: -337, and the third one lies on the lower level of the cave at X: -549 Y: -375. Being caught when destroying any of them makes all three spiders hostile. However, it is possible to destroy all three clutches by using stealth and / or [Silence](../spells/level-2/silence.md). It is also possible to destroy them in a single combat turn before the Matriarch can hatch them into spiderlings by dividing the party and using area-covering spells, grenades or arrows.
 
@@ -65,21 +65,21 @@ At the feet of one of the rocky ridges at X: -565 Y: -356 lies the [Dark Amethys
 
 ## Waypoints
 
-This location contains the following [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle):
+This location contains the following [waypoint](../core-rules/ancient-sigil-circle.md):
 
 - Whispering Depths at X: -584 Y: -384
 
 ## Related quests
 
 - [Search the Cellar](../quests/search-the-cellar.md)
-- [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)
+- [Travel through the Underdark](../quests/travel-through-the-underdark.md)
 - [Unlock the Ancient Tome](../quests/unlock-the-ancient-tome.md)
 
 ## Creatures
 
-- [Ettercap (creature)s](https://bg3.wiki/wiki/Ettercap_(creature))
-- [Phase Spider (creature)s](https://bg3.wiki/wiki/Phase_Spider_(creature))
-- [Phase Spiderlings](https://bg3.wiki/wiki/Phase_Spiderling) - conditional
+- [Ettercap (creature)s](../creatures/ettercap-creature.md)
+- [Phase Spider (creature)s](../creatures/phase-spider-creature.md)
+- [Phase Spiderlings](../creatures/phase-spiderling.md) - conditional
 - [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md)
 
 ## Loot
@@ -91,16 +91,16 @@ Notable items obtained in this location, whether looted, purchased, or obtained 
 - [Spiderstep Boots](../equipment/footwear/spiderstep-boots.md)
 - [Spurred Band](../equipment/rings/spurred-band.md)
 
-The various [Spider Silk Cocoons](https://bg3.wiki/wiki/Spider_Silk_Cocoon) in the area contain random loot, corresponding to a [Treasure Table](https://bg3.wiki/wiki/Treasure_Table) with the UID `FOR_Spiders_Cocoon`.
+The various [Spider Silk Cocoons](../world/spider-silk-cocoon.md) in the area contain random loot, corresponding to a [Treasure Table](../items/tables/treasure-table.md) with the UID `FOR_Spiders_Cocoon`.
 
 ## Literature
 
-- [Apprentice's Journal](https://bg3.wiki/wiki/Apprentice's_Journal)
-- [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal)
-- [Burnt Journal](https://bg3.wiki/wiki/Burnt_Journal)
-- [Ritual Diagram](https://bg3.wiki/wiki/Ritual_Diagram)
-- [Tattered Journal](https://bg3.wiki/wiki/Tattered_Journal)
-- [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal)
+- [Apprentice's Journal](../items/books/apprentices-journal.md)
+- [Bloody Journal](../items/books/bloody-journal.md)
+- [Burnt Journal](../items/books/burnt-journal.md)
+- [Ritual Diagram](../items/books/ritual-diagram.md)
+- [Tattered Journal](../items/books/tattered-journal.md)
+- [Web-Covered Journal](../items/books/web-covered-journal.md)
 
 ## Achievements
 

@@ -14,19 +14,19 @@ wiki_categories:
 
 # River Chionthar
 
-The **River Chionthar** is a wide river that runs from Iriaebor to the Sword Coast. [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) runs parallel to the river.
+The **River Chionthar** is a wide river that runs from Iriaebor to the Sword Coast. [The Risen Road](the-risen-road.md) runs parallel to the river.
 
 ## Overview
 
-In *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*, the story winds west through the valleys of the river, culminating in the eponymous city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+In *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*, the story winds west through the valleys of the river, culminating in the eponymous city of [Baldur's Gate](baldurs-gate.md).
 
-Many cities and settlements are on or near the banks of the river. The citystate of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) has its harbour in the river's estuary. [Rivington](https://bg3.wiki/wiki/Rivington) is a small settlement on the eastern outskirts of Baldur's Gate. [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), a double bridged fortress, allows the Coast Way to cross the Chionthar into Baldur's Gate. Continuing eastward and upriver one can find [Moonhaven](https://bg3.wiki/wiki/Blighted_Village) and the city of [Elturel](https://bg3.wiki/wiki/Elturel), among others.
+Many cities and settlements are on or near the banks of the river. The citystate of [Baldur's Gate](baldurs-gate.md) has its harbour in the river's estuary. [Rivington](rivington.md) is a small settlement on the eastern outskirts of Baldur's Gate. [Wyrm's Crossing](wyrms-crossing.md), a double bridged fortress, allows the Coast Way to cross the Chionthar into Baldur's Gate. Continuing eastward and upriver one can find [Moonhaven](../meta/blighted-village.md) and the city of [Elturel](../lore/elturel.md), among others.
 
 ## Related items
 
-- [Fish](https://bg3.wiki/wiki/Fish)
-- [Sunmelon Piece](https://bg3.wiki/wiki/Sunmelon_Piece)
+- [Fish](../items/consumables/fish.md)
+- [Sunmelon Piece](../items/consumables/sunmelon-piece.md)
 
 ## Related literature
 
-- [Flow of the Chionthar](https://bg3.wiki/wiki/Flow_of_the_Chionthar)
+- [Flow of the Chionthar](../items/books/flow-of-the-chionthar.md)

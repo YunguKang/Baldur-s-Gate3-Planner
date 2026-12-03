@@ -14,7 +14,7 @@ wiki_categories:
 
 # Durinbold Mausoleum
 
-The **Durinbold Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+The **Durinbold Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Here lies the Houndmaster of the Durinbolds, surrounded by his loyal pack, good boys and girls all. „
 
@@ -22,15 +22,15 @@ The **Durinbold Mausoleum** is a [Location](https://bg3.wiki/wiki/Location) with
 
 ## Access
 
-The Durinbold Mausoleum can be accessed through the Lower City's [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)), just beside the mortuary at X: 32 Y: 18. It requires either the [Durinbold Mausoleum Key](https://bg3.wiki/wiki/Durinbold_Mausoleum_Key) or DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to open the gate.
+The Durinbold Mausoleum can be accessed through the Lower City's [Graveyard](graveyard-lower-city.md), just beside the mortuary at X: 32 Y: 18. It requires either the [Durinbold Mausoleum Key](../items/other/durinbold-mausoleum-key.md) or DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to open the gate.
 
 ## Overview
 
-The Durinbold Mausoleum is the final resting place of the Durinbold's [Houndmaster Pol](https://bg3.wiki/wiki/Pol). The four sarcophagi inside the mausoleum hold the remains of Pol and his three hounds, [Gordis](https://bg3.wiki/wiki/Gordis), [Rocky](https://bg3.wiki/wiki/Rocky) and [Zina](https://bg3.wiki/wiki/Zina). Opening any of them requires a DC 15 [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check) and summon the ghosts of the Houndmaster and his hounds. Looting the [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship) next to the broken wall, or the [Rusty Spear](https://bg3.wiki/wiki/Rusty_Spear) on top of Pol's Sarcophagus, also triggers a fight with them.
+The Durinbold Mausoleum is the final resting place of the Durinbold's [Houndmaster Pol](../creatures/pol.md). The four sarcophagi inside the mausoleum hold the remains of Pol and his three hounds, [Gordis](../creatures/gordis.md), [Rocky](../creatures/rocky.md) and [Zina](../creatures/zina.md). Opening any of them requires a DC 15 [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md) and summon the ghosts of the Houndmaster and his hounds. Looting the [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md) next to the broken wall, or the [Rusty Spear](../equipment/weapons/rusty-spear.md) on top of Pol's Sarcophagus, also triggers a fight with them.
 
-A [Stuffed Bear](https://bg3.wiki/wiki/Stuffed_Bear_(Big)) stands in the center of the room; interacting with it prompts unique dialogue from the party.
+A [Stuffed Bear](../world/stuffed-bear-big.md) stands in the center of the room; interacting with it prompts unique dialogue from the party.
 
-On the western side of the mausoleum is a section of broken wall which exposes a small cave. Inside is a skeleton holding the item [Feather Token](https://bg3.wiki/wiki/Feather_Token), and a hole that leads into the [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum).
+On the western side of the mausoleum is a section of broken wall which exposes a small cave. Inside is a skeleton holding the item [Feather Token](../items/other/feather-token.md), and a hole that leads into the [Gorion Mausoleum](gorion-mausoleum.md).
 
 ## Related locations
 
@@ -38,19 +38,19 @@ On the western side of the mausoleum is a section of broken wall which exposes a
 
 ## Creatures
 
-- [Houndmaster Pol](https://bg3.wiki/wiki/Pol)
-- [Gordis](https://bg3.wiki/wiki/Gordis)
-- [Rocky](https://bg3.wiki/wiki/Rocky)
-- [Zina](https://bg3.wiki/wiki/Zina)
+- [Houndmaster Pol](../creatures/pol.md)
+- [Gordis](../creatures/gordis.md)
+- [Rocky](../creatures/rocky.md)
+- [Zina](../creatures/zina.md)
 
 ## Loot
 
-- [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness)[1]
-- [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition)[1]
-- [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength)[2]
-- [Feather Token](https://bg3.wiki/wiki/Feather_Token)[3]
-- [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed)[4]
-- [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)[5]
+- [Arrow of Darkness](../items/consumables/arrow-of-darkness.md)[1]
+- [Arrow of Transposition](../items/consumables/arrow-of-transposition.md)[1]
+- [Elixir of Cloud Giant Strength](../items/consumables/elixir-of-cloud-giant-strength.md)[2]
+- [Feather Token](../items/other/feather-token.md)[3]
+- [Potion of Speed](../items/consumables/potion-of-speed.md)[4]
+- [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md)[5]
 
 ## Notes and references
 

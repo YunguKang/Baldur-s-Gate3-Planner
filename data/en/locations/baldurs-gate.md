@@ -17,28 +17,28 @@ wiki_categories:
 
 > This article is about the entire city. For the Region it's named as, see [Lower City](lower-city.md)
 
-The city of **Baldur's Gate** is a large [region](https://bg3.wiki/wiki/Region) within [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the setting of nearly all of Act Three, and contains many individual locations. It can be seen on the map of the [Over-world](https://bg3.wiki/wiki/Over-world). It was founded by [Balduran](https://bg3.wiki/wiki/Balduran) the seafarer and is located on the [Sword Coast](https://bg3.wiki/wiki/Sword_Coast) on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar).
+The city of **Baldur's Gate** is a large [region](region.md) within [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the setting of nearly all of Act Three, and contains many individual locations. It can be seen on the map of the [Over-world](https://bg3.wiki/wiki/Over-world). It was founded by [Balduran](../characters/balduran.md) the seafarer and is located on the [Sword Coast](sword-coast.md) on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar).
 
 ## Notable regions
 
 - [Lower City](lower-city.md)
-- [Undercity](https://bg3.wiki/wiki/Undercity)
-- [Upper City](https://bg3.wiki/wiki/Upper_City)
+- [Undercity](undercity.md)
+- [Upper City](upper-city.md)
 
 ## Notable locations
 
 - [Bhaal Temple](bhaal-temple.md)
 - [Blushing Mermaid](the-blushing-mermaid.md)
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
-- [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
-- [Guildhall](https://bg3.wiki/wiki/Guildhall)
+- [Elfsong Tavern](elfsong-tavern.md)
+- [Grey Harbour Docks](grey-harbour-docks.md)
+- [Guildhall](guildhall.md)
 - [High Hall](high-hall.md)
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
+- [Lower City Sewers](lower-city-sewers.md)
 - [Ramazith's Tower](ramaziths-tower.md)
 - [Sorcerous Sundries](sorcerous-sundries.md)
 - [Stormshore Tabernacle](stormshore-tabernacle.md)
 - [Szarr Palace](szarr-palace.md)
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House)
+- [Water Queen's House](water-queens-house.md)
 
 ## Quotes
 

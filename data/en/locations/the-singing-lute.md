@@ -18,7 +18,7 @@ wiki_categories:
 |---|---|---|---|---|
 |  |  | [The Blushing Mermaid](the-blushing-mermaid.md) |  |  |
 |  |  | ↑ |  |  |
-| [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) | ← | **Singing Lute** | → | [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) |
+| [Flymm Cargo](flymm-cargo.md) | ← | **Singing Lute** | → | [The Bibliophile](the-bibliophile.md) |
 |  |  | ↓ |  |  |
 |  |  | [The Counting House](the-counting-house.md) |  |  |
 
@@ -32,49 +32,49 @@ The **Singing Lute** is a [Location](https://bg3.wiki/wiki/Location) within the 
 
 **The Singing Lute** is a small restaurant in the Steeps district of Baldur's Gate. Unlike bustling and boisterous [Blushing Mermaid](the-blushing-mermaid.md) tavern across the street, this eatery seems to be somewhat of a romantic spot. Despite the modest size of the establishment, its cuisine is considered exquisite by some patrons.[1]
 
-The building has three stories, with several tables placed around, where the patrons can look upon the [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks) and the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar).
+The building has three stories, with several tables placed around, where the patrons can look upon the [Grey Harbour](grey-harbour-docks.md) and the [River Chionthar](river-chionthar.md).
 
 The entrance to the taproom is from the Stormshore street, at X: -133 Y: -137.
 
 ## Restaurant layout
 
-From the entrance, the first floor of the restaurant is available. Inside, the owner [Tender Henk](https://bg3.wiki/wiki/Henk) can be found. He sells [Camp Supplies](../items/consumables/camp-supplies.md) (only beverages - many sorts of wine, and beer and water as well). If he is killed, [Tender Honk](https://bg3.wiki/wiki/Honk) takes his place, but he does not act as a trader.
+From the entrance, the first floor of the restaurant is available. Inside, the owner [Tender Henk](../creatures/henk.md) can be found. He sells [Camp Supplies](../items/consumables/camp-supplies.md) (only beverages - many sorts of wine, and beer and water as well). If he is killed, [Tender Honk](../creatures/honk.md) takes his place, but he does not act as a trader.
 
 The ground floor with the separate red-outlined entrance from the harbour side is the restaurant's kitchen, where more [Camp Supplies](../items/consumables/camp-supplies.md) can be looted. The upper floor is Henk's dwelling, or *"HENKHOUSE"*, as the platter at the door says. Books and documents found in there, as well as in the mailbox, point out Henk's creativity and love for music.
 
 ## Involvement
 
-Under the first floor balcony [Manip Leythim](https://bg3.wiki/wiki/Leythim) can be found. He prepares himself to take a beating from some thugs whom the father of his secret fiancee, a daughter to a patriar [Hhune](https://bg3.wiki/wiki/Hhune) family, allegedly has set on his track. Thus, he asks the party to give him a health potion (any grade would do, but Leythim takes the least one possible). Sharing a potion to him can earn a small amount of approval from some companions.[2]
+Under the first floor balcony [Manip Leythim](../creatures/leythim.md) can be found. He prepares himself to take a beating from some thugs whom the father of his secret fiancee, a daughter to a patriar [Hhune](../disambiguation/hhune.md) family, allegedly has set on his track. Thus, he asks the party to give him a health potion (any grade would do, but Leythim takes the least one possible). Sharing a potion to him can earn a small amount of approval from some companions.[2]
 
 The Singing Lute is also the location where the romantic scene with [Karlach](../creatures/karlach.md) available in [Act Three](../quests/acts/act-three.md) takes place, if the player character is in a partnership with her. Unlike the second floor terrace where the couple's dinner is served, the room where the cutscene continues cannot be found in regular playthrough.
 
 The location also features several minor NPC vignettes.
 
-- [Flo Minsydel](https://bg3.wiki/wiki/Flo_Minsydel) is sitting by herself at a table. Upon interacting, she discards the party by mentioning that she is not looking for company.
-- [Fuschia Vineshoot](https://bg3.wiki/wiki/Fuschia_Vineshoot) and [Rodondo Logg](https://bg3.wiki/wiki/Rodondo_Logg) can be found on the first floor balcony enjoying the view of the docks. If the party interacts with any of them, they asks not to bother them.
+- [Flo Minsydel](../creatures/flo-minsydel.md) is sitting by herself at a table. Upon interacting, she discards the party by mentioning that she is not looking for company.
+- [Fuschia Vineshoot](../creatures/fuschia-vineshoot.md) and [Rodondo Logg](../creatures/rodondo-logg.md) can be found on the first floor balcony enjoying the view of the docks. If the party interacts with any of them, they asks not to bother them.
 
 ## Characters
 
-- [Flo Minsydel](https://bg3.wiki/wiki/Flo_Minsydel)
-- [Fuschia Vineshoot](https://bg3.wiki/wiki/Fuschia_Vineshoot)
-- [Manip Leythim](https://bg3.wiki/wiki/Leythim)
-- [Rodondo Logg](https://bg3.wiki/wiki/Rodondo_Logg)
-- [Tender Henk](https://bg3.wiki/wiki/Henk)
-- [Tender Honk](https://bg3.wiki/wiki/Honk)
+- [Flo Minsydel](../creatures/flo-minsydel.md)
+- [Fuschia Vineshoot](../creatures/fuschia-vineshoot.md)
+- [Manip Leythim](../creatures/leythim.md)
+- [Rodondo Logg](../creatures/rodondo-logg.md)
+- [Tender Henk](../creatures/henk.md)
+- [Tender Honk](../creatures/honk.md)
 
 ## Related literature
 
-- [A Modest Guide To Sword Coast Wine](https://bg3.wiki/wiki/A_Modest_Guide_To_Sword_Coast_Wine)
-- [Adopters of Culture](https://bg3.wiki/wiki/Adopters_of_Culture)
-- [Crumpled Letter](https://bg3.wiki/wiki/Crumpled_Letter)
-- [Employment Opportunities](https://bg3.wiki/wiki/Employment_Opportunities)
-- [Lyrical Draft](https://bg3.wiki/wiki/Lyrical_Draft)
-- [More food please!](https://bg3.wiki/wiki/More_food_please!)
-- [Moxy's Mixology Manual](https://bg3.wiki/wiki/Moxy's_Mixology_Manual)
-- [Music and Lyrics: 'Bard Dance'](https://bg3.wiki/wiki/Music_and_Lyrics:_'Bard_Dance')
-- [READ HENK](https://bg3.wiki/wiki/READ_HENK)
-- [Sheet Music](https://bg3.wiki/wiki/Sheet_Music_(The_Singing_Lute))
-- [The Gate's Pub Crawl Guide](https://bg3.wiki/wiki/The_Gate's_Pub_Crawl_Guide)
+- [A Modest Guide To Sword Coast Wine](../items/books/a-modest-guide-to-sword-coast-wine.md)
+- [Adopters of Culture](../items/books/adopters-of-culture.md)
+- [Crumpled Letter](../items/books/crumpled-letter.md)
+- [Employment Opportunities](../items/books/employment-opportunities.md)
+- [Lyrical Draft](../items/books/lyrical-draft.md)
+- [More food please!](../items/books/more-food-please.md)
+- [Moxy's Mixology Manual](../items/books/moxys-mixology-manual.md)
+- [Music and Lyrics: 'Bard Dance'](../items/books/music-and-lyrics-bard-dance.md)
+- [READ HENK](../items/books/read-henk.md)
+- [Sheet Music](../items/books/sheet-music-the-singing-lute.md)
+- [The Gate's Pub Crawl Guide](../items/books/the-gates-pub-crawl-guide.md)
 
 ## Achievement
 
@@ -82,5 +82,5 @@ The location also features several minor NPC vignettes.
 
 ## Notes and references
 
-1. ↑ [The letter with praises](https://bg3.wiki/wiki/More_food_please!) in the kitchen mailbox.
+1. ↑ [The letter with praises](../items/books/more-food-please.md) in the kitchen mailbox.
 2. ↑ The corresponding dialogue file is *LOW_Elfsong_Exterior_Patron_006*.

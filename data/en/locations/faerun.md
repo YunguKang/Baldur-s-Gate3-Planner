@@ -13,17 +13,17 @@ wiki_categories:
 
 # Faerûn
 
-**Faerûn** is a major continent on [Toril](https://bg3.wiki/wiki/Toril), and is the place where the vast majority of the events of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) happen.
+**Faerûn** is a major continent on [Toril](toril.md), and is the place where the vast majority of the events of [Baldur's Gate 3](../meta/baldurs-gate-3.md) happen.
 
-The word Faerûn is a modified version of the name of the homeland of the ancient [elves](https://bg3.wiki/wiki/Elf), "Faerie".
+The word Faerûn is a modified version of the name of the homeland of the ancient [elves](../races/elf.md), "Faerie".
 
 ## Notable Regions
 
-- [Sword Coast](https://bg3.wiki/wiki/Sword_Coast)
+- [Sword Coast](sword-coast.md)
 
 ## Notable Locations
 
-- [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-- [Elturel](https://bg3.wiki/wiki/Elturel)
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-- [Waterdeep](https://bg3.wiki/wiki/Waterdeep)
+- [Baldur's Gate](baldurs-gate.md)
+- [Elturel](../lore/elturel.md)
+- [Moonrise Towers](moonrise-towers.md)
+- [Waterdeep](waterdeep.md)

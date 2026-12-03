@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -70,19 +70,19 @@ wiki_categories:
 
 `OBJ_GenericImmutableObject`
 
-An **Alarm Machine** is a unique type of device functioning similar to a [Trap](https://bg3.wiki/wiki/Trap), encountered in the [Counting House](https://bg3.wiki/wiki/Counting_House) and its docks in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+An **Alarm Machine** is a unique type of device functioning similar to a [Trap](../core-rules/trap.md), encountered in the [Counting House](the-counting-house.md) and its docks in [Act Three](../quests/acts/act-three.md) of the game.
 
 ## Involvement
 
-Alarm Machines are signalling mechanisms, placed in plain sight inside the guarded halls of the Counting House, as well as in several points around its [docks](https://bg3.wiki/wiki/The_Counting_House#Counting_House_docks).
+Alarm Machines are signalling mechanisms, placed in plain sight inside the guarded halls of the Counting House, as well as in several points around its [docks](the-counting-house.md).
 
 Alarm Machines look like vertical stands with three trumpets turned in different directions, with a lamp on the top of the whole construction. In an armed condition, the lamp glows yellow, while triggered it glows bright-red. Disarmed, the Alarm Machine's lamp goes out.
 
-Once triggered, an Alarm Machine emits shrilling sound for three turns. This makes all guards in range approach them and become hostile to the party, and includes the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) that patrol the dock berths. While triggered, they keep all lured guards around for their activated duration, making them leave their posts or leave patrolled routs.
+Once triggered, an Alarm Machine emits shrilling sound for three turns. This makes all guards in range approach them and become hostile to the party, and includes the [Steel Watchers](../races/steel-watcher.md) that patrol the dock berths. While triggered, they keep all lured guards around for their activated duration, making them leave their posts or leave patrolled routs.
 
 Should the party wish to ransack the docks, if planned and conducted thoroughly, the functioning pattern of the Alarm Machines can be used to their advantage.
 
-Alarming Machines are not (hidden) traps, so they are not spotted and detected as such with [Investigation](https://bg3.wiki/wiki/Investigation) or [Perception](https://bg3.wiki/wiki/Perception) checks. However, they can still be disarmed with the help of a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) (DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)). Also, being a constantly active means of defence, Alarming Machines are considered restricted objects, and interacting with them openly can lead to unwanted attention from nearby guards.
+Alarming Machines are not (hidden) traps, so they are not spotted and detected as such with [Investigation](../core-rules/skills/investigation.md) or [Perception](../core-rules/skills/perception.md) checks. However, they can still be disarmed with the help of a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) (DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)). Also, being a constantly active means of defence, Alarming Machines are considered restricted objects, and interacting with them openly can lead to unwanted attention from nearby guards.
 
 ## At the Counting House
 

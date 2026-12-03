@@ -15,30 +15,30 @@ wiki_categories:
 
 # Zhentarim Basement
 
-The **Zhentarim Basement** (also known as the **Zhentarim Hideout**) is a [Location](https://bg3.wiki/wiki/Location) within [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Zhentarim Basement** (also known as the **Zhentarim Hideout**) is a [Location](https://bg3.wiki/wiki/Location) within [Waukeen's Rest](waukeens-rest.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Hells with this - I was promised steady coin, not some stlarning cave. „
 
-— [Karad](https://bg3.wiki/wiki/Karad)
+— [Karad](../creatures/karad.md)
 
 ## Overview
 
-The [Zhentarim](https://bg3.wiki/wiki/Zhentarim) Basement is a large subterranean cave beneath the [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) inn. It features deep basins spanned by stone arcs and bridges. Various levels of the paths are connected with wooden ladders and footways. In its far end is a descend to the [Underdark](underdark.md).
+The [Zhentarim](../lore/zhentarim.md) Basement is a large subterranean cave beneath the [Waukeen's Rest](waukeens-rest.md) inn. It features deep basins spanned by stone arcs and bridges. Various levels of the paths are connected with wooden ladders and footways. In its far end is a descend to the [Underdark](underdark.md).
 
-The cavern is occupied by the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), an association of traders and mercenaries with dubious morals, who are using it as a base of operations in the region. Prior to the game events, however, the inn above their hideout was ransacked by goblins and drow. The Zhentarim are concerned the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fists) might find the cavern while investigating, and are feverishly preparing to abandon and destroy the hideout in order to cover up any tracks of their activity. The cavern is already cluttered with [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel), oily paths connecting them, and laden with unique type of traps, [Proximity Explosives](https://bg3.wiki/wiki/Proximity_Explosive) (see below).
+The cavern is occupied by the [Zhentarim](../lore/zhentarim.md), an association of traders and mercenaries with dubious morals, who are using it as a base of operations in the region. Prior to the game events, however, the inn above their hideout was ransacked by goblins and drow. The Zhentarim are concerned the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fists) might find the cavern while investigating, and are feverishly preparing to abandon and destroy the hideout in order to cover up any tracks of their activity. The cavern is already cluttered with [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md), oily paths connecting them, and laden with unique type of traps, [Proximity Explosives](../world/proximity-explosive.md) (see below).
 
-However, the Zhentarim cannot leave until their recent business of transporting a certain valuable [cargo](https://bg3.wiki/wiki/Caravan_Strongbox) is concluded. Despite them actively packing, the party can freely long rest before the Zhentarim leave.
+However, the Zhentarim cannot leave until their recent business of transporting a certain valuable [cargo](../items/other/caravan-strongbox.md) is concluded. Despite them actively packing, the party can freely long rest before the Zhentarim leave.
 
 ### Access
 
 There are two ways to access the Zhentarim Basement:
 
-- Through a barn on the western side of Waukeen's Rest at X: -114 Y: 612. Upon approaching, party members passing a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) can detect movement inside. Behind the shelves, [Salazon](https://bg3.wiki/wiki/Salazon) is crouched. He asks for a password, threating to hurl a [Fire Bolt](../spells/level-0/fire-bolt.md). As there are several [Oil](https://bg3.wiki/wiki/Oil_Barrel) and [Firewine Barrels](https://bg3.wiki/wiki/Firewine_Barrel) stacked inside near the entrance, the consequences may be severe.
+- Through a barn on the western side of Waukeen's Rest at X: -114 Y: 612. Upon approaching, party members passing a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) can detect movement inside. Behind the shelves, [Salazon](../creatures/salazon.md) is crouched. He asks for a password, threating to hurl a [Fire Bolt](../spells/level-0/fire-bolt.md). As there are several [Oil](../items/consumables/oil-barrel.md) and [Firewine Barrels](../items/consumables/firewine-barrel.md) stacked inside near the entrance, the consequences may be severe.
 
 - Salazon lets the party pass if he hears the correct password, or if the player character succeeds a DC 15 [intimidation](../core-rules/skills/intimidation.md) or [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md). [Rogue](../classes/rogue.md) characters have an additional option: to show him a *"profit"* hand gesture, with earns approval from +1, +1, +5, and +1. The password can be obtained by using [Detect Thoughts](../spells/level-2/detect-thoughts.md) on Salazon. Otherwise, it can be learned from [Rugan](../creatures/rugan.md) - the Zhentarim agent escorting the long-awaited cargo - or wrested from his corpse via [Speak with Dead](../spells/level-3/speak-with-dead.md).
-- If placated, Salazon provides the party with the [Engraved Key (Dank Crypt)](https://bg3.wiki/wiki/Engraved_Key_(Dank_Crypt)) and tells them to use the hatch in the far corner of the barn. If the attempt to convince Salazon is not successful, he ignites the barrels and flees back to the hideout.
+- If placated, Salazon provides the party with the [Engraved Key (Dank Crypt)](../items/other/engraved-key-dank-crypt.md) and tells them to use the hatch in the far corner of the barn. If the attempt to convince Salazon is not successful, he ignites the barrels and flees back to the hideout.
 
-- The other entrance to the basement can be accessed from the [Underdark](underdark.md), but only if it has been opened from inside the hideout. In the northern end of the basement, behind [Istor](https://bg3.wiki/wiki/Istor), is an illusionary wall that requires a passive [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) to detect. Beyond it is an elevator which descends to the [Storehouse](underdark.md). The elevator pulley wheel must be unlocked by passing a DC 10 [Lockpick](https://bg3.wiki/wiki/Lockpick) [Check](../core-rules/abilities.md). After that, the party can then use it to go to and from the Underdark at will.
+- The other entrance to the basement can be accessed from the [Underdark](underdark.md), but only if it has been opened from inside the hideout. In the northern end of the basement, behind [Istor](../creatures/istor.md), is an illusionary wall that requires a passive [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) to detect. Beyond it is an elevator which descends to the [Storehouse](underdark.md). The elevator pulley wheel must be unlocked by passing a DC 10 [Lockpick](https://bg3.wiki/wiki/Lockpick) [Check](../core-rules/abilities.md). After that, the party can then use it to go to and from the Underdark at will.
 
 ### The Cellar
 
@@ -48,7 +48,7 @@ Down through the hatch, the party finds themselves in a vast cellar, cluttered w
 
 After descending into the hideout proper the first time, an automated dialogue is triggered approximately at X: 272 Y: -278 with [Zarys](../creatures/zarys.md), the leader of this particular Zhentarim group. She feels at liberty to decide the intruders' fates. The layout of the dialogue depends on several conditions:
 
-- Whether the party have already met the agents escorting the cargo: Rugan and [Olly](https://bg3.wiki/wiki/Olly)
+- Whether the party have already met the agents escorting the cargo: Rugan and [Olly](../creatures/olly.md)
 - Whether the party have saved them from [gnolls](../races/gnoll.md) and / or spared them afterwards
 - Whether the party have bargained with Rugan about selling the cargo
 
@@ -62,13 +62,13 @@ Successfully convincing Zarys to let them proceed grants the [The Importance of 
 
 ### The shipment of the Zhentarim
 
-In order to effectively interact with any character in the hideout, the party must first talk to Zarys. She is standing on a high cliff across the entrance to the hideout, barking orders from time to time to hasten the pace of her crew below - [Bellar](https://bg3.wiki/wiki/Bellar), [Brem](https://bg3.wiki/wiki/Brem) and [Garias](https://bg3.wiki/wiki/Garias).[1] If the [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) has not been started yet, Zarys tells them that she might use someone brave and bold enough to accomplish this mission. If the party agree, the quest starts. If the quest is already in progress, the cutscene goes respectively to the player character's choices throughout it.
+In order to effectively interact with any character in the hideout, the party must first talk to Zarys. She is standing on a high cliff across the entrance to the hideout, barking orders from time to time to hasten the pace of her crew below - [Bellar](../creatures/bellar.md), [Brem](../creatures/brem.md) and [Garias](../creatures/garias.md).[1] If the [Find the Missing Shipment](../quests/find-the-missing-shipment.md) has not been started yet, Zarys tells them that she might use someone brave and bold enough to accomplish this mission. If the party agree, the quest starts. If the quest is already in progress, the cutscene goes respectively to the player character's choices throughout it.
 
-- If the party saved Rugan and Olly (or at least retrieved the [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox)), Zarys thanks them, awarding gold and a rare crossbow [Harold](../equipment/weapons/harold.md). She also offers access to the special stock of [Brem](https://bg3.wiki/wiki/Brem) (see below). This outcome grants the [Friend of the Family](../backgrounds/criminal.md) inspiration to characters with the [Criminal](../backgrounds/criminal.md) background.
+- If the party saved Rugan and Olly (or at least retrieved the [Caravan Strongbox](../items/other/caravan-strongbox.md)), Zarys thanks them, awarding gold and a rare crossbow [Harold](../equipment/weapons/harold.md). She also offers access to the special stock of [Brem](../creatures/brem.md) (see below). This outcome grants the [Friend of the Family](../backgrounds/criminal.md) inspiration to characters with the [Criminal](../backgrounds/criminal.md) background.
 - If the party bargained with Rugan on splitting the profits from cargo, Zarys may still excuse the party's mistake. To this end, she demands the player character execute Rugan and then deliver the strongbox to Baldur's Gate.[2] If they agree, Brem's special stock is still available, unlike other possible awards.
-- If the party opened the strongbox and took the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) from it, Zarys and the other Zhentarim become hostile to the party.[3] Taking the flask grants the [Open for a Surprise](../backgrounds/criminal.md) inspiration to characters with the [Criminal](../backgrounds/criminal.md) background.[4]
+- If the party opened the strongbox and took the [Iron Flask](../items/consumables/iron-flask.md) from it, Zarys and the other Zhentarim become hostile to the party.[3] Taking the flask grants the [Open for a Surprise](../backgrounds/criminal.md) inspiration to characters with the [Criminal](../backgrounds/criminal.md) background.[4]
 
-- If the Zhentarim turn hostile to the party, the iron gate at the entrance is locked. It can be unlocked with the [Iron Key (Garias)](https://bg3.wiki/wiki/Iron_Key_(Garias)) held by Garias or with the aforementioned lever nearby.
+- If the Zhentarim turn hostile to the party, the iron gate at the entrance is locked. It can be unlocked with the [Iron Key (Garias)](../items/other/iron-key-garias.md) held by Garias or with the aforementioned lever nearby.
 
 Attacking Zarys and her crew after successfully delivering her the cargo is considered an [oathbreaking action](../classes/paladin.md) for [Paladins of the Crown](../classes/subclasses/oath-of-the-crown.md) and [Paladins of Devotion](../classes/subclasses/oath-of-devotion.md).
 
@@ -84,7 +84,7 @@ If the party convinces Rugan to cross the Zhents and let the party take the ship
 
 The only character initially present in the hideout who is not aligned with the Zhentarim is [Oskar Fevras](../creatures/oskar-fevras.md), an artist from Baldur's Gate captured by Brem. However, Brem still has not decided how to profit from his prisoner.
 
-If the party convinces Zarys to let them in, Oskar can then be spoken with. He begs to ransom him from the Zhentarim, so he can return to Baldur's Gate and his patron, [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath). If they agree, [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) is added to the journal. The party must then speak to Brem and have him free the artist. This can be done either by paying Brem 1000 gp (the price can be lowered to 500 gp by passing an ability check), or by convincing him that Oskar is more a liability than a source of profit. Possible dialogue options with companions' respective approval are as following:
+If the party convinces Zarys to let them in, Oskar can then be spoken with. He begs to ransom him from the Zhentarim, so he can return to Baldur's Gate and his patron, [Lady Jannath](../creatures/fireliia-jannath.md). If they agree, [Free the Artist](../quests/free-the-artist.md) is added to the journal. The party must then speak to Brem and have him free the artist. This can be done either by paying Brem 1000 gp (the price can be lowered to 500 gp by passing an ability check), or by convincing him that Oskar is more a liability than a source of profit. Possible dialogue options with companions' respective approval are as following:
 
 #### Buying Oskar
 
@@ -119,19 +119,19 @@ Convincing Brem to set Oskar loose grants one of the following inspirations:
 
 If freed, Oskar also asks for additional 200 gold "for the road". Giving him the money earns approval -1 +1 +1 -1 +1. On the contrary, calling him a slave **twice** provides +1 -5 +1 -5. [8]
 
-If a battle with Zhentarim starts, Oskar runs to the corner at X: 271 Y: -263 and cowers there until the fight is over. However, two Smokepowder barrels stand there, and if the party or the Zhentarim ignite them, he dies. Talking to him after defeating the Zhentarim adds the [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) quest to the journal and progresses it to its furthest available point in [Act One](../quests/acts/act-one.md).
+If a battle with Zhentarim starts, Oskar runs to the corner at X: 271 Y: -263 and cowers there until the fight is over. However, two Smokepowder barrels stand there, and if the party or the Zhentarim ignite them, he dies. Talking to him after defeating the Zhentarim adds the [Free the Artist](../quests/free-the-artist.md) quest to the journal and progresses it to its furthest available point in [Act One](../quests/acts/act-one.md).
 
 ### Basement office and storehouse
 
-At the far end of the vast cavern another group of Zhentarim can be encountered; [Jarg](https://bg3.wiki/wiki/Jarg), [Karad](https://bg3.wiki/wiki/Karad) and [Vol](https://bg3.wiki/wiki/Vol) are patrolling this part of the hideout, accompanied by three wolves [Isbeth](https://bg3.wiki/wiki/Isbeth), [Indra](https://bg3.wiki/wiki/Indra) and [Istor](https://bg3.wiki/wiki/Istor). If [Shadowheart](../creatures/shadowheart.md) is in the party, she rolls a passive [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) when approaching the wolves, provided this has not happened prior. If failed, she prompts a dialogue with the player character, which can progress her [companion quest](https://bg3.wiki/wiki/Daughter_of_Darkness).
+At the far end of the vast cavern another group of Zhentarim can be encountered; [Jarg](../creatures/jarg.md), [Karad](../creatures/karad.md) and [Vol](../creatures/vol.md) are patrolling this part of the hideout, accompanied by three wolves [Isbeth](../creatures/isbeth.md), [Indra](../creatures/indra.md) and [Istor](../creatures/istor.md). If [Shadowheart](../creatures/shadowheart.md) is in the party, she rolls a passive [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) when approaching the wolves, provided this has not happened prior. If failed, she prompts a dialogue with the player character, which can progress her [companion quest](../quests/daughter-of-darkness.md).
 
-This part of the hideout is laden thickly with [Proximity Explosives](https://bg3.wiki/wiki/Proximity_Explosive), planted in plain sight. Initially all these traps are inactive (glowing orange). They are connected in a system triggered by a button at X: 286 Y: -178. If the Zhentarim become hostile to the party, any of the guards mentioned above can activate the system. In this case, the mines become green and change color to yellow and red if a potential target comes close enough. A party member can also press the button to get a leverage in a fight with the Zhentarim, if such occurs. Pressing the button without any means of stealth is considered a transgression.
+This part of the hideout is laden thickly with [Proximity Explosives](../world/proximity-explosive.md), planted in plain sight. Initially all these traps are inactive (glowing orange). They are connected in a system triggered by a button at X: 286 Y: -178. If the Zhentarim become hostile to the party, any of the guards mentioned above can activate the system. In this case, the mines become green and change color to yellow and red if a potential target comes close enough. A party member can also press the button to get a leverage in a fight with the Zhentarim, if such occurs. Pressing the button without any means of stealth is considered a transgression.
 
-Two small rooms in the farmost part of the cavern are locked behind iron gates: the one at X: 304 Y: -177 is an office, and the other at X: 282 Y: -174 is storage. A burrow hole behind the crates at X: 272 Y: -176 allows [Small](../core-rules/creature-size.md) or [Tiny](https://bg3.wiki/wiki/Tiny) characters and summons of appropriate size to access the storage, but doing so (even by a [Mage Hand](../spells/level-0/mage-hand.md)) without any means of stealth causes the Zhentarim to become hostile. The gates to both rooms can be opened with certain [Zhentarim Keys](https://bg3.wiki/wiki/Zhentarim_Key). Two such keys kept by Zarys and Vol open the storage room, while Jarg's key opens the office.
+Two small rooms in the farmost part of the cavern are locked behind iron gates: the one at X: 304 Y: -177 is an office, and the other at X: 282 Y: -174 is storage. A burrow hole behind the crates at X: 272 Y: -176 allows [Small](../core-rules/creature-size.md) or [Tiny](https://bg3.wiki/wiki/Tiny) characters and summons of appropriate size to access the storage, but doing so (even by a [Mage Hand](../spells/level-0/mage-hand.md)) without any means of stealth causes the Zhentarim to become hostile. The gates to both rooms can be opened with certain [Zhentarim Keys](../items/other/zhentarim-key.md). Two such keys kept by Zarys and Vol open the storage room, while Jarg's key opens the office.
 
-In the storage room, two trapped chests contain gold, potions and a piece of [Infernal Iron](../items/other/infernal-iron.md). Each chest requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm, and both can be opened with the [Ornate Key](https://bg3.wiki/wiki/Ornate_Key) carried by Vol.
+In the storage room, two trapped chests contain gold, potions and a piece of [Infernal Iron](../items/other/infernal-iron.md). Each chest requires DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm, and both can be opened with the [Ornate Key](../items/other/ornate-key.md) carried by Vol.
 
-In the office a heavy chest can be found; it contains the [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners). It is neither locked nor trapped.
+In the office a heavy chest can be found; it contains the [Abyss Beckoners](../equipment/handwear/abyss-beckoners.md). It is neither locked nor trapped.
 
 Several crates around both iron gates contain random scrolls, arrows, potions, grenades and plain weapons. At X: 319 Y: -214 a chest is buried, containing random [Valuables](../items/other/valuables.md). It can be revealed with a DC 10 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) and, like all lootable items in the hideout, is red-outlined. However, it is located in the most shadowed part of the cavern, where none of the guards approach; it can be dug up and looted in relative safely.
 
@@ -139,7 +139,7 @@ Several crates around both iron gates contain random scrolls, arrows, potions, g
 
 The Zhentarim Basement is one of four entrances to the [Underdark](underdark.md). A secret elevator leads to there, hidden behind an illusionary wall at X: 268 Y: -190 and revealed by a DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md). Talking to Istor and to Indra via [Speak with Animals](../spells/level-1/speak-with-animals.md) can give the party hints the elevator's location and on where it leads as well.
 
-The elevator winch is initially locked. It can be unlocked with the [Mechanical Key](https://bg3.wiki/wiki/Mechanical_Key) held by [Karad](https://bg3.wiki/wiki/Karad) or lockpicked with a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Doing so in either way grants the [In Working Order](../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background. Passing through the wall and unlocking the winch does not cause anyone to become hostile.
+The elevator winch is initially locked. It can be unlocked with the [Mechanical Key](../items/other/mechanical-key.md) held by [Karad](../creatures/karad.md) or lockpicked with a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Doing so in either way grants the [In Working Order](../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background. Passing through the wall and unlocking the winch does not cause anyone to become hostile.
 
 ## Waypoints
 
@@ -151,50 +151,50 @@ This location contains the following [Waypoint](https://bg3.wiki/wiki/Waypoint)
 
 - [The Risen Road](the-risen-road.md)
 - [Underdark](underdark.md)
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest)
+- [Waukeen's Rest](waukeens-rest.md)
 
 ## Related quests
 
-- [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
-- [Travel to Moonrise Towers](https://bg3.wiki/wiki/Travel_to_Moonrise_Towers)
-- [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)
+- [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
+- [Free the Artist](../quests/free-the-artist.md)
+- [Travel to Moonrise Towers](../quests/travel-to-moonrise-towers.md)
+- [Travel through the Underdark](../quests/travel-through-the-underdark.md)
 
 ## Characters
 
-- [Bellar](https://bg3.wiki/wiki/Bellar)
-- [Brem](https://bg3.wiki/wiki/Brem) - trader
-- [Garias](https://bg3.wiki/wiki/Garias)
-- [Jarg](https://bg3.wiki/wiki/Jarg)
-- [Karad](https://bg3.wiki/wiki/Karad)
-- [Olly](https://bg3.wiki/wiki/Olly) - if rescued
+- [Bellar](../creatures/bellar.md)
+- [Brem](../creatures/brem.md) - trader
+- [Garias](../creatures/garias.md)
+- [Jarg](../creatures/jarg.md)
+- [Karad](../creatures/karad.md)
+- [Olly](../creatures/olly.md) - if rescued
 - [Oskar Fevras](../creatures/oskar-fevras.md)
 - [Rugan](../creatures/rugan.md) - if rescued
-- [Vol](https://bg3.wiki/wiki/Vol)
+- [Vol](../creatures/vol.md)
 - [Zarys](../creatures/zarys.md)
 
 ## Creatures
 
-- [Indra](https://bg3.wiki/wiki/Indra)
-- [Isbeth](https://bg3.wiki/wiki/Isbeth)
-- [Istor](https://bg3.wiki/wiki/Istor)
+- [Indra](../creatures/indra.md)
+- [Isbeth](../creatures/isbeth.md)
+- [Istor](../creatures/istor.md)
 
 ## Loot
 
-- [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners)
+- [Abyss Beckoners](../equipment/handwear/abyss-beckoners.md)
 - [Harold](../equipment/weapons/harold.md)
 - [Infernal Iron](../items/other/infernal-iron.md)
-- [Iron Flask](https://bg3.wiki/wiki/Iron_Flask)
-- [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) - x10
+- [Iron Flask](../items/consumables/iron-flask.md)
+- [Smokepowder Barrel](../items/consumables/smokepowder-barrel.md) - x10
 
 ### Brem's Store
 
-The following items are offered by [Brem](https://bg3.wiki/wiki/Brem) once gaining the trust of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim):
+The following items are offered by [Brem](../creatures/brem.md) once gaining the trust of the [Zhentarim](../lore/zhentarim.md):
 
 - [Giantbreaker](../equipment/weapons/giantbreaker.md)
-- [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns)
-- [Gloves of Thievery](https://bg3.wiki/wiki/Gloves_of_Thievery)
+- [Gloves of Hail of Thorns](../equipment/handwear/gloves-of-hail-of-thorns.md)
+- [Gloves of Thievery](../equipment/handwear/gloves-of-thievery.md)
 - [Rupturing Blade](../equipment/weapons/rupturing-blade.md)
 - [The Jolty Vest](../equipment/armour/the-jolty-vest.md)
 - [Titanstring Bow](../equipment/weapons/titanstring-bow.md)
@@ -207,16 +207,16 @@ The following items are offered by [Brem](https://bg3.wiki/wiki/Brem) once gaini
 
 *Listed here are only items which cannot be found or bought in any other location.*
 
-- [Toxin Recipe](https://bg3.wiki/wiki/Toxin_Recipe)
-- [Zhentarim Note](https://bg3.wiki/wiki/Zhentarim_Note)
+- [Toxin Recipe](../items/books/toxin-recipe.md)
+- [Zhentarim Note](../items/books/zhentarim-note.md)
 
 ## Notes and references
 
 1. ↑ If saved from the gnolls, both Rugan and Olly stand up on the cliff near Zarys.
 2. ↑ Despite the fact that Zarys stands up on the cliff, after the cutscene ends Rugan (or his body) can be found in the corner at X: 271 Y: -263.
-3. ↑ The [flask](https://bg3.wiki/wiki/Iron_Flask) can be a helpful asset in completing difficult tasks, primarily among them, the [early acquisition](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) of the [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md), but also any battle where a significant distraction is wanted. Therefore, it is advisable to either keep the strongbox or to steal it back from Zarys after delivering it to her.
+3. ↑ The [flask](../items/consumables/iron-flask.md) can be a helpful asset in completing difficult tasks, primarily among them, the [early acquisition](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) of the [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md), but also any battle where a significant distraction is wanted. Therefore, it is advisable to either keep the strongbox or to steal it back from Zarys after delivering it to her.
 4. ↑ This inspiration can also be earned by returning the strongbox to Zarys and pickpocketing her afterwards, or attacking the Zhentarim and looting Zarys for the flask afterwards.
 5. ↑ 5.0 5.1 Dialogue file: [Act1/Plains/PLA_ZhentDungeon_Zhent03](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentDungeon_Zhent03.html)
 6. ↑ This option is not available to [Berserker](../classes/subclasses/berserker.md) characters.
-7. ↑ The dialogue layout differs depending on whether the [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) quest has been started already.
+7. ↑ The dialogue layout differs depending on whether the [Free the Artist](../quests/free-the-artist.md) quest has been started already.
 8. ↑ The latter option is available only if the player character indeed paid Brem a ransom, not convinced him. Also, calling Oskar a slave ends the Free the Artist quest prematurely, though if Oskar successfully leaves the hideout, the quest events may be progressed in Act Three without updating the quest. All quest rewards in this case can be obtained regardless of the quest state.

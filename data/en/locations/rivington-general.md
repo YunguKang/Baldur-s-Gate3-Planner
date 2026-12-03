@@ -16,11 +16,11 @@ wiki_categories:
 
 | [Rivington](rivington.md) | [Rivington](rivington.md) | [Rivington](rivington.md) | [Rivington](rivington.md) | [Rivington](rivington.md) |
 |---|---|---|---|---|
-|  |  | [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) |  |  |
+|  |  | [Sword Coast Couriers](sword-coast-couriers.md) |  |  |
 |  |  | ↑ |  |  |
-| [Circus of the Last Days](circus-of-the-last-days.md) | ← | **Rivington General** | → | [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) |
+| [Circus of the Last Days](circus-of-the-last-days.md) | ← | **Rivington General** | → | [Abandoned Windmill](abandoned-windmill.md) |
 |  |  | ↓ |  |  |
-|  |  | [Arfur's Mansion](https://bg3.wiki/wiki/Arfur's_Mansion) |  |  |
+|  |  | [Arfur's Mansion](arfurs-mansion.md) |  |  |
 
 **Rivington General** is a [Location](https://bg3.wiki/wiki/Location) within [Rivington](rivington.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
@@ -30,9 +30,9 @@ wiki_categories:
 
 ## Overview
 
-The Rivington General is a weapons and armour store located across the [Circus of the Last Days](circus-of-the-last-days.md) with the main entrance at X: 3 Y: -31, to the north of [Arfur's Mansion](https://bg3.wiki/wiki/Arfur's_Mansion). The establishment actually consists of two buildings, connected by a large open-air forge on a high stone-paved dais, which accommodates the whole complex to the gradually raising level of the ground.
+The Rivington General is a weapons and armour store located across the [Circus of the Last Days](circus-of-the-last-days.md) with the main entrance at X: 3 Y: -31, to the north of [Arfur's Mansion](arfurs-mansion.md). The establishment actually consists of two buildings, connected by a large open-air forge on a high stone-paved dais, which accommodates the whole complex to the gradually raising level of the ground.
 
-The house of the proprietor and master smith, [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron), who can be found near the forge, is a one-storied building with a huge subterranean cellar (see below); its door to the forge is at X: -1 Y: -56. The shop, overseen by a cheerful dragonborn [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap), is a two-storied building with its upper floor opening into the forge at X: -4 Y: -42.
+The house of the proprietor and master smith, [Gyldro Angleiron](../creatures/gyldro-angleiron.md), who can be found near the forge, is a one-storied building with a huge subterranean cellar (see below); its door to the forge is at X: -1 Y: -56. The shop, overseen by a cheerful dragonborn [Exxvikyap](../creatures/exxvikyap.md), is a two-storied building with its upper floor opening into the forge at X: -4 Y: -42.
 
 Despite multiple laudatory blackboards placed inside the shop, most weapons on stands and in display cases are plain, save for several Uncommon items (all weapons are red-outlined). An unlocked wooden chest at X: 7 Y: -33 on the upper floor contains some gold.
 
@@ -44,125 +44,125 @@ Gyldro Angleiron is one of the characters who may be chosen by [Orin the Red](..
 
 Interactions with Gyldro Angleiron depend heavily on whether Orin has taken his place or not.
 
-- If Gyldro Angleiron is real, he is not talkative and rather rude, sending the party to trade to Exxvikyap. The only substantive question he is ready to discuss is the deep gnomes of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) whom he is deliberately sheltering in his cellar. If the party already know about it, Gyldro can explain his reasons to give refuge to the gnomes.
+- If Gyldro Angleiron is real, he is not talkative and rather rude, sending the party to trade to Exxvikyap. The only substantive question he is ready to discuss is the deep gnomes of the [Clan Ironhand](../lore/clan-ironhand.md) whom he is deliberately sheltering in his cellar. If the party already know about it, Gyldro can explain his reasons to give refuge to the gnomes.
 
 - If Gyldro is replaced by Orin, she asks the player character to describe their favourite weapon and the way they prefer to kill. Characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background can earn the [Dream Big](../backgrounds/guild-artisan.md) inspiration, if the correct sequence of answers is chosen.[2] After Orin threatens the party and disappears, they have to deal with the real Gyldro as well, using various ability checks to convince him they are not responsible for attacking him.
 
-- If convinced, Gyldro nevertheless disappears after the nearest Long Rest, and a [Bloody Message](https://bg3.wiki/wiki/Bloody_Message) is left behind in a puddle of blood.
+- If convinced, Gyldro nevertheless disappears after the nearest Long Rest, and a [Bloody Message](../items/books/bloody-message.md) is left behind in a puddle of blood.
 
 ### Angleiron's Cellar
 
-This large cellar has become a base of operations to the [Ironhand gnomes](https://bg3.wiki/wiki/Clan_Ironhand) led by [Wulbren Bongle](../creatures/wulbren-bongle.md), who were exiled from the city. The cellar can be explored only if the deep gnomes of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) survived the events of [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). If they were killed in [Grymforge](grymforge.md) or perished in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the cellar will be inaccessible.
+This large cellar has become a base of operations to the [Ironhand gnomes](../lore/clan-ironhand.md) led by [Wulbren Bongle](../creatures/wulbren-bongle.md), who were exiled from the city. The cellar can be explored only if the deep gnomes of the [Clan Ironhand](../lore/clan-ironhand.md) survived the events of [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). If they were killed in [Grymforge](grymforge.md) or perished in [Moonrise Towers Prison](moonrise-towers-prison.md), the cellar will be inaccessible.
 
 There are two possible points of access, but only one of them can be used initially: a cave mouth at X: 30 Y: 29. Inside the cellar there is an iron ladder leading to a hatch at X: -2 Y: -63 (it is blocked from within until a lever is pulled in the cellar beneath).
 
 When the party first approach the cave mouth, a passive DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) is made. Success results in noticing small footprints leading into the cave.[3]
 
-Once inside, the party is greeted by [Hogi Nuners](https://bg3.wiki/wiki/Hogi_Nuners), who sends them to talk to "the boss" (i.e. Wulbren). Most gnomes who may have been encountered by the party in earlier Acts and survived can be met here: [Thulla](https://bg3.wiki/wiki/Thulla), [Laridda](https://bg3.wiki/wiki/Laridda), [Philomeen](https://bg3.wiki/wiki/Philomeen), and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot).
+Once inside, the party is greeted by [Hogi Nuners](../creatures/hogi-nuners.md), who sends them to talk to "the boss" (i.e. Wulbren). Most gnomes who may have been encountered by the party in earlier Acts and survived can be met here: [Thulla](../creatures/thulla.md), [Laridda](../creatures/laridda.md), [Philomeen](../creatures/philomeen.md), and [Barcus Wroot](../creatures/barcus-wroot.md).
 
-Wulbren Bongle is in the farmost room of the cellar. He tells the party of his hatred towards the [Gondians](https://bg3.wiki/wiki/Gondians) and blames them for creating the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher_(creature)). He proposes to destroy the [Steel Watch Foundry](steel-watch-foundry.md), which starts the [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands) and [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) quests. If the party agree, Wulbren provides them with the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb). However, if Barcus Wroot survived to this moment, he is also here and chimes in, attempting to talk Wulbren down. If spoken to afterwards, Barcus suggests the party listen to the Gondians as well before resorting to drastic means.
+Wulbren Bongle is in the farmost room of the cellar. He tells the party of his hatred towards the [Gondians](https://bg3.wiki/wiki/Gondians) and blames them for creating the [Steel Watch](../creatures/steel-watcher-creature.md). He proposes to destroy the [Steel Watch Foundry](steel-watch-foundry.md), which starts the [Avenge the Ironhands](../quests/avenge-the-ironhands.md) and [Disable the Steel Watch](../quests/disable-the-steel-watch.md) quests. If the party agree, Wulbren provides them with the [Runepowder Bomb](../items/consumables/runepowder-bomb.md). However, if Barcus Wroot survived to this moment, he is also here and chimes in, attempting to talk Wulbren down. If spoken to afterwards, Barcus suggests the party listen to the Gondians as well before resorting to drastic means.
 
 The party's decision about taking the bomb grants one of the following mutually exclusive inspirations:
 
 - [Keeping Your Hands Clean](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - for refusing Wulbren
 - [Explosive Artistry](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for taking the bomb[4]
 
-Alternatively, if the party have already gained access to the [Wyrm's Crossing](wyrms-crossing.md) with the help of the gnomes and took up the [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes) quest, they can attack Wulbren to provide his [head](https://bg3.wiki/wiki/Wulbren's_Head) as a trophy to [Manip Falcäo](../creatures/falcao.md).
+Alternatively, if the party have already gained access to the [Wyrm's Crossing](wyrms-crossing.md) with the help of the gnomes and took up the [Deal with the Gnomes](../quests/deal-with-the-gnomes.md) quest, they can attack Wulbren to provide his [head](../items/other/wulbrens-head.md) as a trophy to [Manip Falcäo](../creatures/falcao.md).
 
-Near the fireplace the party can find the gnome trader [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel).
+Near the fireplace the party can find the gnome trader [Bumpnagel](../creatures/bumpnagel.md).
 
 ### Other encounters nearby
 
 There are several NPC vignettes placed around the armour shop and the smithy.
 
-- Two refugees, [Arne Jacobson](https://bg3.wiki/wiki/Arne_Jacobson) and [Belron Strongstep](https://bg3.wiki/wiki/Belron_Strongstep) are discussing possible options to get inside the Baldur's Gate. Belron complains about the guards demanding high bribes for allowing entrance, but nonetheless forbids Arno to pawn a ring which belonged to his wife (seemingly deceased) to scrape together the needed money.
-- Two Baldurians, [Gethin](https://bg3.wiki/wiki/Gethin) and [Iwan](https://bg3.wiki/wiki/Iwan) banter about the civilian militia which has been organized to keep the refugees in line. Iwan's child [Rhett](https://bg3.wiki/wiki/Rhett) is eager to take part in patrolling.
-- A halfling [Sylvie Summerworth](https://bg3.wiki/wiki/Sylvie_Summerworth) clearly states her disappointment and bewilderment with the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) for repeatedly losing her letters. Her counterparts [Randalf](https://bg3.wiki/wiki/Randalf) and [Balgor](https://bg3.wiki/wiki/Balgor) try to calm her down. Sylvie is certain the post office is simply taking advantage of its monopoly on the service, and that the approaching army does not actually pose a threat.
+- Two refugees, [Arne Jacobson](../creatures/arne-jacobson.md) and [Belron Strongstep](../creatures/belron-strongstep.md) are discussing possible options to get inside the Baldur's Gate. Belron complains about the guards demanding high bribes for allowing entrance, but nonetheless forbids Arno to pawn a ring which belonged to his wife (seemingly deceased) to scrape together the needed money.
+- Two Baldurians, [Gethin](../creatures/gethin.md) and [Iwan](../creatures/iwan.md) banter about the civilian militia which has been organized to keep the refugees in line. Iwan's child [Rhett](../creatures/rhett.md) is eager to take part in patrolling.
+- A halfling [Sylvie Summerworth](../creatures/sylvie-summerworth.md) clearly states her disappointment and bewilderment with the [Sword Coast Couriers](sword-coast-couriers.md) for repeatedly losing her letters. Her counterparts [Randalf](../creatures/randalf.md) and [Balgor](../creatures/balgor.md) try to calm her down. Sylvie is certain the post office is simply taking advantage of its monopoly on the service, and that the approaching army does not actually pose a threat.
 
 ## Related locations
 
-- [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint)
+- [South Span Checkpoint](south-span-checkpoint.md)
 - [Steel Watch Foundry](steel-watch-foundry.md)
 - [Wyrm's Crossing](wyrms-crossing.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone)
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
+- [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Get Gortash's Netherstone](../quests/get-gortashs-netherstone.md)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)
 
 ## Characters
 
-- [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) - trader
-- [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron)
+- [Exxvikyap](../creatures/exxvikyap.md) - trader
+- [Gyldro Angleiron](../creatures/gyldro-angleiron.md)
 - [Orin the Red](../creatures/orin.md) (optional)
 
 ### Deep Gnomes
 
-- [Apprentice Laridda](https://bg3.wiki/wiki/Laridda) (if alive)
-- [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) (optional)
-- [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) - trader
-- [Dulbers Frint](https://bg3.wiki/wiki/Dulbers_Frint)
-- [Fuffi Fuffers](https://bg3.wiki/wiki/Fuffi_Fuffers)[5]
-- [Gipkins Jared](https://bg3.wiki/wiki/Gipkins_Jared)[5]
-- [Hogi Nuners](https://bg3.wiki/wiki/Hogi_Nuners)
-- [Nickels](https://bg3.wiki/wiki/Nickels)
-- [Nimble](https://bg3.wiki/wiki/Nimble) (if alive)
-- [Philomeen](https://bg3.wiki/wiki/Philomeen) (optional)
-- [Thulla](https://bg3.wiki/wiki/Thulla) (optional)
+- [Apprentice Laridda](../creatures/laridda.md) (if alive)
+- [Barcus Wroot](../creatures/barcus-wroot.md) (optional)
+- [Bumpnagel](../creatures/bumpnagel.md) - trader
+- [Dulbers Frint](../creatures/dulbers-frint.md)
+- [Fuffi Fuffers](../creatures/fuffi-fuffers.md)[5]
+- [Gipkins Jared](../creatures/gipkins-jared.md)[5]
+- [Hogi Nuners](../creatures/hogi-nuners.md)
+- [Nickels](../creatures/nickels.md)
+- [Nimble](../creatures/nimble.md) (if alive)
+- [Philomeen](../creatures/philomeen.md) (optional)
+- [Thulla](../creatures/thulla.md) (optional)
 - [Wulbren Bongle](../creatures/wulbren-bongle.md)
 
 ### Outside, around the building
 
-- [Arne Jacobson](https://bg3.wiki/wiki/Arne_Jacobson)
-- [Balgor](https://bg3.wiki/wiki/Balgor)
-- [Belron Strongstep](https://bg3.wiki/wiki/Belron_Strongstep)
-- [Gethin](https://bg3.wiki/wiki/Gethin)
-- [Iwan](https://bg3.wiki/wiki/Iwan)
-- [Randalf](https://bg3.wiki/wiki/Randalf)
-- [Rhett](https://bg3.wiki/wiki/Rhett)
-- [Sylvie Summerworth](https://bg3.wiki/wiki/Sylvie_Summerworth)
+- [Arne Jacobson](../creatures/arne-jacobson.md)
+- [Balgor](../creatures/balgor.md)
+- [Belron Strongstep](../creatures/belron-strongstep.md)
+- [Gethin](../creatures/gethin.md)
+- [Iwan](../creatures/iwan.md)
+- [Randalf](../creatures/randalf.md)
+- [Rhett](../creatures/rhett.md)
+- [Sylvie Summerworth](../creatures/sylvie-summerworth.md)
 
 ## Loot
 
-- [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb)[6]
-- [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel)[7]
-- [Silver Ingot](https://bg3.wiki/wiki/Silver_Ingot)[8]
-- [Gold Ingot](https://bg3.wiki/wiki/Gold_Ingot)
+- [Runepowder Bomb](../items/consumables/runepowder-bomb.md)[6]
+- [Runepowder Barrel](../items/consumables/runepowder-barrel.md)[7]
+- [Silver Ingot](../items/other/silver-ingot.md)[8]
+- [Gold Ingot](../items/other/gold-ingot.md)
 - [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md)[9]
 - [Grease Bottle](../items/consumables/grease-bottle.md)[10]
 
-[Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) sells:
+[Bumpnagel](../creatures/bumpnagel.md) sells:
 
 - [Flashblinder](../items/consumables/flashblinder.md)
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves)
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves)
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers)
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md)
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md)
+- [Thunderpalm Strikers](../equipment/handwear/thunderpalm-strikers.md)
 
-[Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) sells:
+[Exxvikyap](../creatures/exxvikyap.md) sells:
 
 - [Ambusher](../equipment/weapons/ambusher.md)
 - [Bonespike Garb](../equipment/armour/bonespike-garb.md)
 - [Elven Chain](../equipment/armour/elven-chain.md)
 - [Stalker Gloves](../equipment/handwear/stalker-gloves.md)
-- [Swires' Sledboard](https://bg3.wiki/wiki/Swires'_Sledboard)
+- [Swires' Sledboard](../equipment/shields/swires-sledboard.md)
 - [The Dancing Breeze](../equipment/weapons/the-dancing-breeze.md)
 
 ## Related Literature
 
-- [Bloody Message](https://bg3.wiki/wiki/Bloody_Message)
-- [Dearest Gyldro](https://bg3.wiki/wiki/Dearest_Gyldro)
-- [Flyer advertising The Rivington General](https://bg3.wiki/wiki/Flyer_advertising_The_Rivington_General)
-- [Gyldro's Meister Certificate](https://bg3.wiki/wiki/Gyldro's_Meister_Certificate)
-- [Into the Feywild](https://bg3.wiki/wiki/Into_the_Feywild)
-- [Ironhand Gnomes: Our Grievances](https://bg3.wiki/wiki/Ironhand_Gnomes:_Our_Grievances)
-- [Journal of Gyldro Angleiron](https://bg3.wiki/wiki/Journal_of_Gyldro_Angleiron)
-- [Level Up Your Life](https://bg3.wiki/wiki/Level_Up_Your_Life)
-- [Letter from 'The Fulfilled Heart'](https://bg3.wiki/wiki/Letter_from_'The_Fulfilled_Heart')
-- [Runepowder and the Modern Gnome](https://bg3.wiki/wiki/Runepowder_and_the_Modern_Gnome)
-- [Writings of a Wroot](https://bg3.wiki/wiki/Writings_of_a_Wroot)
+- [Bloody Message](../items/books/bloody-message.md)
+- [Dearest Gyldro](../items/books/dearest-gyldro.md)
+- [Flyer advertising The Rivington General](../items/books/flyer-advertising-the-rivington-general.md)
+- [Gyldro's Meister Certificate](../items/books/gyldros-meister-certificate.md)
+- [Into the Feywild](../items/books/into-the-feywild.md)
+- [Ironhand Gnomes: Our Grievances](../items/books/ironhand-gnomes-our-grievances.md)
+- [Journal of Gyldro Angleiron](../items/books/journal-of-gyldro-angleiron.md)
+- [Level Up Your Life](../items/books/level-up-your-life.md)
+- [Letter from 'The Fulfilled Heart'](../items/books/letter-from-the-fulfilled-heart.md)
+- [Runepowder and the Modern Gnome](../items/books/runepowder-and-the-modern-gnome.md)
+- [Writings of a Wroot](../items/books/writings-of-a-wroot.md)
 
 ## Notes and references
 

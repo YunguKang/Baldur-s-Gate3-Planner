@@ -24,7 +24,7 @@ The **Festering Cove** is a [Location](https://bg3.wiki/wiki/Location) within th
 
 The Festering Cove is a separate large cavern in the Underdark located beneath the general level of the region. It features several waterfalls and rocky cliffs descending to the subterranean water stream, and is scattered with giant mushrooms and adorned with fishing nets and various shells and conches.
 
-The entrance to The Festering Cove is hidden at X: 70 Y: -240 northeast of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) and south-east of the [Decrepit Village](underdark.md). It requires the party to traverse a rift (e.g., by using two mushroom platforms) and then descend via a cragged rock. On the far end of the rift under a [Torchstalk](https://bg3.wiki/wiki/Torchstalk) lies a skeleton with the [Helmet of Autonomy](../equipment/headwear/helmet-of-autonomy.md) on it.
+The entrance to The Festering Cove is hidden at X: 70 Y: -240 northeast of the [Arcane Tower](arcane-tower.md) and south-east of the [Decrepit Village](underdark.md). It requires the party to traverse a rift (e.g., by using two mushroom platforms) and then descend via a cragged rock. On the far end of the rift under a [Torchstalk](../world/torchstalk.md) lies a skeleton with the [Helmet of Autonomy](../equipment/headwear/helmet-of-autonomy.md) on it.
 
 ### The Kuo-toa
 
@@ -36,13 +36,13 @@ When the party approach the altar, at approximately X: -421 Y: 284, where one of
 
 ### Exploring the cave
 
-The Festering Cove features several gilded chests in plain sight. Most are not locked and contain gold, [Valuables](../items/other/valuables.md), and miscellaneous sea-themed items like [Clamshells](https://bg3.wiki/wiki/Clamshell) or [Starfishes](https://bg3.wiki/wiki/Starfish).
+The Festering Cove features several gilded chests in plain sight. Most are not locked and contain gold, [Valuables](../items/other/valuables.md), and miscellaneous sea-themed items like [Clamshells](../items/other/clamshell.md) or [Starfishes](../items/other/starfish.md).
 
-There is one concealed chest, however, hidden on a rocky cliff. To approach it, the party must traverse (e.g., jump) several mushroom caps starting from X: -401 Y: 311, on which the [Torchstalks](https://bg3.wiki/wiki/Torchstalk) grow. The chest itself is trapped and locked (requires two subsequent DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Checks](../core-rules/abilities.md) to disarm and to lockpick), and contains the [Slippery Chain Shirt](../equipment/armour/slippery-chain-shirt.md). Under a Torchstalk nearby a [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) lies in plain sight, but with high probability of being destroyed if the mushrooms explode.
+There is one concealed chest, however, hidden on a rocky cliff. To approach it, the party must traverse (e.g., jump) several mushroom caps starting from X: -401 Y: 311, on which the [Torchstalks](../world/torchstalk.md) grow. The chest itself is trapped and locked (requires two subsequent DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Checks](../core-rules/abilities.md) to disarm and to lockpick), and contains the [Slippery Chain Shirt](../equipment/armour/slippery-chain-shirt.md). Under a Torchstalk nearby a [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) lies in plain sight, but with high probability of being destroyed if the mushrooms explode.
 
-On the beach at X: -395 Y: 240 a highlighted rock protrudes from the water. It seems to be used as a fane to BOOOAL by the Kuo-toa, as its foot is scattered with gold coins, bottles and other offerings. Also here lies [The Ecstasy of Murder](https://bg3.wiki/wiki/The_Ecstasy_of_Murder) - a scroll briefly describing [Bhaal's](../creatures/bhaal.md) doctrine. Behind this rock a wooden chest contains some [alchemical ingredients](../core-rules/alchemy.md).
+On the beach at X: -395 Y: 240 a highlighted rock protrudes from the water. It seems to be used as a fane to BOOOAL by the Kuo-toa, as its foot is scattered with gold coins, bottles and other offerings. Also here lies [The Ecstasy of Murder](../items/books/the-ecstasy-of-murder.md) - a scroll briefly describing [Bhaal's](../creatures/bhaal.md) doctrine. Behind this rock a wooden chest contains some [alchemical ingredients](../core-rules/alchemy.md).
 
-If the party explore the far end of the beach, at X: -394 Y: 264 a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) allows them to notice a *"Message in a bottle"*. Inside the bottle is a [Curled Paper](https://bg3.wiki/wiki/Curled_Paper) - a letter from [Doni](https://bg3.wiki/wiki/Doni), one of tiefling children from the [Emerald Grove](emerald-grove.md), to his father (probably deceased). A heavy chest nearby at X: -396 Y: 233 contains gold and random valuables.
+If the party explore the far end of the beach, at X: -394 Y: 264 a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) allows them to notice a *"Message in a bottle"*. Inside the bottle is a [Curled Paper](../items/books/curled-paper.md) - a letter from [Doni](../creatures/doni.md), one of tiefling children from the [Emerald Grove](emerald-grove.md), to his father (probably deceased). A heavy chest nearby at X: -396 Y: 233 contains gold and random valuables.
 
 ## Related quests
 
@@ -55,8 +55,8 @@ If the party explore the far end of the beach, at X: -394 Y: 264 a DC 5 [Percept
 
 ## Creatures
 
-- [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature))
-- [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter)
+- [Kuo-Toa](../creatures/kuo-toa-creature.md)
+- [Kuo-Toa Hunter](../creatures/kuo-toa-hunter.md)
 
 ## Loot
 
@@ -71,5 +71,5 @@ If the party explore the far end of the beach, at X: -394 Y: 264 a DC 5 [Percept
 
 ## Related literature
 
-- [Curled Paper](https://bg3.wiki/wiki/Curled_Paper)
-- [The Ecstasy of Murder](https://bg3.wiki/wiki/The_Ecstasy_of_Murder)
+- [Curled Paper](../items/books/curled-paper.md)
+- [The Ecstasy of Murder](../items/books/the-ecstasy-of-murder.md)
