@@ -1,0 +1,321 @@
+---
+id: vanja
+title_en: Vanja
+section: creatures
+source_url: https://bg3.wiki/wiki/Vanja
+source_revision: 433945
+source_lastmod: '2026-11-28T04:29:40Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Creatures Resistant to Non-Magical Bludgeoning
+- Creatures Resistant to Non-Magical Piercing
+- Creatures Resistant to Non-Magical Slashing
+- Creatures Resistant to all Necrotic
+- Transcripts
+- Vampire Spawn
+- Undead
+- Characters
+- Characters in Szarr Palace
+- Characters in Act Three
+- Gur
+- Children
+---
+
+# Vanja
+
+## Vanja
+
+- In-game
+- Model
+- Portrait
+
+### Identity
+
+Male
+
+### Voice / Actor
+
+- [Rosie Jones](https://www.imdb.com/name/nm4676915)
+
+### Faction
+
+[Gur](https://bg3.wiki/wiki/Gur)
+
+## Stats
+
+### Size
+
+[Medium](https://bg3.wiki/wiki/Medium)
+
+### Type
+
+[Undead](https://bg3.wiki/wiki/Undead)
+
+### Race
+
+[Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
+
+- Balanced
+- Explorer
+- Tactician
+
+## Balanced Difficulty Stats
+
+### Level
+
+1
+
+### HP
+
+82
+
+### AC
+
+18
+
+### Initiative
+
++3
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+16 m (53 ft)
+
+### XP reward
+
+400
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 16<br>(+3) | 16<br>(+3) | 16<br>(+3) | 11<br>(0) | 10<br>(0) | 12<br>(+1) |
+
+| STR | **DEX** | CON | INT | **WIS** | **CHA** |
+|---|---|---|---|---|---|
+| +3 | **+5** | +3 | 0 | **+2** | **+3** |
+
+## Conditions
+
+- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
+- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+
+## Explorer Difficulty Stats
+
+### Level
+
+1
+
+### HP
+
+57
+
+### AC
+
+18
+
+### Initiative
+
++3
+
+### Proficiency
+
++4
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+16 m (53 ft)
+
+### XP reward
+
+400
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 16<br>(+3) | 16<br>(+3) | 16<br>(+3) | 11<br>(0) | 10<br>(0) | 12<br>(+1) |
+
+| STR | **DEX** | CON | INT | **WIS** | **CHA** |
+|---|---|---|---|---|---|
+| +3 | **+7** | +3 | 0 | **+4** | **+5** |
+
+## Conditions
+
+- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
+- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+
+## Tactician Difficulty Stats
+
+### Level
+
+1
+
+### HP
+
+106
+
+### AC
+
+18
+
+### Initiative
+
++3
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+16 m (53 ft)
+
+### XP reward
+
+400
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 16<br>(+3) | 16<br>(+3) | 16<br>(+3) | 11<br>(0) | 10<br>(0) | 12<br>(+1) |
+
+| STR | **DEX** | CON | INT | **WIS** | **CHA** |
+|---|---|---|---|---|---|
+| +3 | **+5** | +3 | 0 | **+2** | **+3** |
+
+## Conditions
+
+- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
+- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+
+## Technical
+
+### UID
+
+`S_LOW_CazadorsPalace_Cells_Child_003`
+
+### UUID
+
+`19237587-8dad-447d-b532-3800418162b1`
+
+### Stats
+
+`Vampire_Spawn`
+
+### Eqp.
+
+`None`
+
+### Trs.
+
+`None`
+
+**Vanja** is an Undead Vampire Spawn imprisoned in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). He is one of the children recently kidnapped from the [Gur](https://bg3.wiki/wiki/Gur) by [Astarion](https://bg3.wiki/wiki/Astarion) and forcibly turned into a vampire spawn.
+
+> “ I just want to go home... „
+
+— Vanja
+
+## Involvement
+
+### Act Three
+
+Vanja is in a prison containing Vampire spawn children in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). Like [Chessa](https://bg3.wiki/wiki/Chessa), Vanja can either be consumed or set free depending on the choices made after defeating [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+
+## Combat
+
+### Attacks and actions
+
+[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+
+Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+
+Subsequent attacks that sap blood will further reduce the target's maximum hit points.
+
+- Melee: 1.5 m (5 ft)
+
+[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+
+Lash out with deadly claws.
+
+- Melee: 1.5 m (5 ft)
+
+[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+
+- Melee: 1.5 m (5 ft)
+- Recharge: Per turn
+
+## Related Quests
+
+- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
+- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+
+## Idle banter
+
+[1]
+
+-
+  - **Vanja**: Chess? I'm hungry, Chess.
+-
+  - **Chessa**: We're all hungry, Vanja.
+-
+  - **Vanja**: But I'm *really* hungry. It hurts.
+-
+  - **Chessa**: I know. Just - just try to hold on, all right? [My father](https://bg3.wiki/wiki/Gandrel) will come soon.
+
+[1]
+
+-
+  - **Vanja**: I don't feel good. Everything just feels... wrong.
+-
+  - **Chessa**: Shhh, it's all right. Our parents will come for us.
+-
+  - **Vanja**: Are you sure?
+-
+  - **Chessa**: Of course I'm sure. And once we're free, we'll make those monsters pay.
+
+## Notes and references
+
+1. ↑ 1.0 1.1 Dialogue file: [Act3/LowerCity/LOW_CazadorsPalace_Cells_AD_GurChildren](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_CazadorsPalace_Cells_AD_GurChildren.html)
