@@ -74,19 +74,23 @@ properties: { ... }     # 인포박스 속성 (영어 원문 유지)
 
 ## 진행 상황 (2026-12-03 기준)
 
-영어 원문: bg3.wiki 13,329개 문서 중 약 11,000개 수집·변환.
+영어 원문: bg3.wiki 13,329개 문서 수집 완료 (변환 13,326개, 없는 문서 3개). 분류되지 않은 문서는 11개(`unsorted/`).
 
 | 섹션 | 한국어 | 영어 |
 |---|---|---|
 | `backgrounds/` | 13 | 13 |
 | `character-creation/` | 2 | 2 |
 | `classes/` | 71 | 71 |
-| `conditions/` | 4 | 1624 |
-| `core-rules/` | 119 | 171 |
+| `conditions/` | 4 | 1683 |
+| `core-rules/` | 119 | 178 |
 | `feats/` | 1 | 1 |
-| `races/` | 91 | 95 |
-| `spells/` | 612 | 612 |
+| `races/` | 91 | 106 |
+| `spells/` | 612 | 665 |
+| `features/` | 0 | 2513 |
+| `equipment/` | 0 | 1188 |
+| 전체 | 913 | 13326 |
 
 - `feats/`는 모든 특기가 Feats 문서 한 곳에 정리되어 있어 1개 문서로 완료된다.
-- 다음 순서: 상태(conditions) → 특성(features) → 장비(equipment) → 그 밖의 섹션.
+- 수집이 끝나면서 새로 추가된 문서(주문 효과 범위 `spells/areas`, 주문 플래그 `spells/technical`, 소환체 종족 등)는 번역 대기열에 들어 있다.
+- 다음 순서: 상태(conditions) → 남은 기본 규칙·종족·주문 → 특성(features) → 장비(equipment) → 그 밖의 섹션.
 - 번역은 Fable 모델 사용 한도 안에서 진행한다.
