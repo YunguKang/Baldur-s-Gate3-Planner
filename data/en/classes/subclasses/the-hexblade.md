@@ -42,7 +42,7 @@ wiki_categories:
 
 ### Level 6
 
-- **[Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)) (Reaction)**: Raise an Accursed Spectre from the soul of a fallen [cursed](../../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](https://bg3.wiki/wiki/Feeble_Spectre), [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre), or [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre).
+- **[Accursed Spectre](../../features/actions/accursed-spectre-reaction.md) (Reaction)**: Raise an Accursed Spectre from the soul of a fallen [cursed](../../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](../../creatures/feeble-spectre.md), [Mundane Spectre](../../creatures/mundane-spectre.md), or [Primordial Spectre](../../creatures/primordial-spectre.md).
 
 ### Level 7
 

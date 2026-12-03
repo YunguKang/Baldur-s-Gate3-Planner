@@ -23,7 +23,7 @@ wiki_categories:
 
 ### Level 1
 
-- **[Oath of Devotion Tenets](https://bg3.wiki/wiki/Oath_of_Devotion_Tenets)**: Oath of Devotion paladins abide by the following tenets: **Courage.** Stride dauntlessly into action. **Compassion.** Show clemency when prudent, and lend your arm to those in need. **Duty.** Tend your responsibilities, obey just laws, and support those entrusted to your care.
+- **[Oath of Devotion Tenets](../../features/passive/oath-of-devotion-tenets.md)**: Oath of Devotion paladins abide by the following tenets: **Courage.** Stride dauntlessly into action. **Compassion.** Show clemency when prudent, and lend your arm to those in need. **Duty.** Tend your responsibilities, obey just laws, and support those entrusted to your care.
 
 - **[Holy Rebuke](../../features/actions/holy-rebuke.md) (Action + Channel Oath Charge)**: Call upon your Oath to grant a vengeful aura that deals 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage to anyone who hits them with a melee attack.
 
@@ -55,44 +55,44 @@ This section details known actions which cause Paladins to break their Oath of D
 
 [Roadside Cliffs](https://bg3.wiki/wiki/Roadside_Cliffs)
 
-- Attacking [Damays](https://bg3.wiki/wiki/Damays) and [Nymessa](https://bg3.wiki/wiki/Nymessa) (tieflings who guard trapped [Lae'zel](../../creatures/laezel.md)) by any means, including options that occur through the dialogue
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), chopping off [Gale](https://bg3.wiki/wiki/Gale)'s hand at the point of his possible recruitment
+- Attacking [Damays](../../creatures/damays.md) and [Nymessa](../../creatures/nymessa.md) (tieflings who guard trapped [Lae'zel](../../creatures/laezel.md)) by any means, including options that occur through the dialogue
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), chopping off [Gale](../../creatures/gale.md)'s hand at the point of his possible recruitment
 
 [Emerald Grove](../../locations/emerald-grove.md)/[The Hollow](../../locations/the-hollow.md)
 
 - When talking to [Zevlor](../../creatures/zevlor.md), choosing dialogue options that imply the player character will kill the goblin leaders because [Kagha](../../creatures/kagha.md) asked them to
   - OR Telling Zevlor that the player character is here to make sure the tieflings leave
-- When the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) reveal themselves, telling Kagha the player character won't stand in her way
+- When the [Shadow Druids](../../lore/shadow-druids.md) reveal themselves, telling Kagha the player character won't stand in her way
 - Prodding the wing of the [Exhausted Bird](https://bg3.wiki/wiki/Exhausted_Bird). As [The Dark Urge](../../creatures/the-dark-urge-origin.md), the option is "Tear her wings off"
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), break [Pandirna](https://bg3.wiki/wiki/Pandirna)'s legs
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), break [Pandirna](../../creatures/pandirna.md)'s legs
 
 [Sunlit Wetlands](../../locations/sunlit-wetlands.md)/[Putrid Bog](../../locations/sunlit-wetlands.md)
 
 - Succumbing to [Auntie Ethel](../../creatures/auntie-ethel.md)'s will while wearing a [Whispering Mask](../../equipment/headwear/whispering-mask.md)
-- Letting [Auntie Ethel](../../creatures/auntie-ethel.md) take [Mayrina](https://bg3.wiki/wiki/Mayrina) away when she tries to beg for mercy
+- Letting [Auntie Ethel](../../creatures/auntie-ethel.md) take [Mayrina](../../creatures/mayrina.md) away when she tries to beg for mercy
 
 [Goblin Camp](../../locations/goblin-camp.md)
 
 - In [Shattered Sanctum](../../locations/shattered-sanctum.md), repeatedly stabbing [Abdirak](../../creatures/abdirak.md) while he refuses to fight back.
-- Torturing [Liam](https://bg3.wiki/wiki/Liam)
+- Torturing [Liam](../../creatures/liam.md)
 - Revealing the location of the [Emerald Grove](../../locations/emerald-grove.md) to [Minthara](../../creatures/minthara.md), either showing her or allowing her to read your thoughts
 
 [Risen Road](../../locations/the-risen-road.md)
 
 - Killing [Anders](../../creatures/anders.md) without confirming first that he is hunting [Karlach](../../creatures/karlach.md) on the order of [Zariel](../../creatures/zariel.md)
-- Killing any of the Zhentarim in the [Zhentarim Basement](../../locations/zhentarim-basement.md), if [Zarys](../../creatures/zarys.md) has not tortured [Rugan](../../creatures/rugan.md) or if it was not revealed that the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) was opened.
+- Killing any of the Zhentarim in the [Zhentarim Basement](../../locations/zhentarim-basement.md), if [Zarys](../../creatures/zarys.md) has not tortured [Rugan](../../creatures/rugan.md) or if it was not revealed that the [Iron Flask](../../items/consumables/iron-flask.md) was opened.
 
 [Rosymorn Monastery](../../locations/rosymorn-monastery.md)/[Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek)
 
 - Killing any Githyanki in the [Infirmary](../../locations/creche-yllek.md) without being provoked
 - Killing [Varrl](../../creatures/varrl.md) when he refuses to spar with the player character, or failing the roll to stab him non-fatally
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), kicking the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) off the cliffside when talking to [Lady Esther](../../creatures/esther.md)
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), kicking the [Githyanki Egg](../../items/other/githyanki-egg.md) off the cliffside when talking to [Lady Esther](../../creatures/esther.md)
 
 [Underdark](../../locations/underdark.md)
 
 - Allowing [Nere](../../creatures/nere.md) to kill the enslaved deep gnomes after he is freed from the cave-in
 - Siding with Nere against [Elder Brithvar](../../creatures/brithvar.md) and duergar rebels
-- In [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md), siding with [Sovereign Glut](https://bg3.wiki/wiki/Glut) and helping it defeat [Sovereign Spaw](https://bg3.wiki/wiki/Spaw)
+- In [Ebonlake Grotto](../../locations/ebonlake-grotto.md), siding with [Sovereign Glut](../../creatures/glut.md) and helping it defeat [Sovereign Spaw](../../creatures/spaw.md)
 - Telling the duergar you will help them, then attacking them
 - As [The Dark Urge](../../creatures/the-dark-urge-origin.md), throwing [Baelen](../../creatures/baelen-bonecloak.md)'s bag in the midst of spores in the bibberbang field
 
@@ -104,33 +104,33 @@ This section details known actions which cause Paladins to break their Oath of D
 
 [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)
 
-- During the [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked) quest, ordering [Madeline](https://bg3.wiki/wiki/Madeline) to stab herself, or calling her a coward and denying her forgiveness
+- During the [Punish the Wicked](../../quests/punish-the-wicked.md) quest, ordering [Madeline](../../creatures/madeline.md) to stab herself, or calling her a coward and denying her forgiveness
 - As [The Dark Urge](../../creatures/the-dark-urge-origin.md), crushing [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Thrice) after releasing her from the [Moonlantern](../../equipment/weapons/moonlantern.md)
 
 [Last Light Inn](../../locations/last-light-inn.md)
 
-- Encouraging [Mol](https://bg3.wiki/wiki/Mol) to sign a contract with [Raphael](https://bg3.wiki/wiki/Raphael), or praising her ambitiousness
+- Encouraging [Mol](../../creatures/mol.md) to sign a contract with [Raphael](../../creatures/raphael.md), or praising her ambitiousness
 - Siding with [Marcus](../../creatures/marcus-falgor.md) when he attempts to kidnap [Isobel](../../creatures/isobel.md)
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](../../creatures/strange-ox.md)
 
 [Moonrise Towers](../../locations/moonrise-towers.md)
 
-- Letting Questioners [Jasin](https://bg3.wiki/wiki/Jasin) and [Sumera](https://bg3.wiki/wiki/Sumera) wipe [Minthara](../../creatures/minthara.md)'s mind
+- Letting Questioners [Jasin](../../creatures/jasin.md) and [Sumera](../../creatures/sumera.md) wipe [Minthara](../../creatures/minthara.md)'s mind
   - OR Taking part in the execution and erasing her (as [The Dark Urge](../../creatures/the-dark-urge-origin.md), the "Make her NOTHING" option)
-- Convincing [Acolyte Marls](https://bg3.wiki/wiki/Marls) to jump from the pier
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), speaking with [Steelclaw](https://bg3.wiki/wiki/Steelclaw) and trying to remember what the player character did previously
+- Convincing [Acolyte Marls](../../creatures/marls.md) to jump from the pier
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), speaking with [Steelclaw](../../creatures/steelclaw.md) and trying to remember what the player character did previously
 - Killing the Warden or Moonrise Guards unprovoked
 
 [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
 
-- Offering [Yurgir](https://bg3.wiki/wiki/Yurgir) help to complete his contract with [Raphael](https://bg3.wiki/wiki/Raphael)
-- As [Minthara](../../creatures/minthara.md), attacking [Balthazar](../../creatures/balthazar.md) and [Flesh](https://bg3.wiki/wiki/Flesh) unprovoked
-- In the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), letting [Balthazar](../../creatures/balthazar.md) take [Aylin](../../creatures/aylin.md) to deliver her to [Ketheric Thorm](../../creatures/ketheric-thorm.md)
+- Offering [Yurgir](../../creatures/yurgir.md) help to complete his contract with [Raphael](../../creatures/raphael.md)
+- As [Minthara](../../creatures/minthara.md), attacking [Balthazar](../../creatures/balthazar.md) and [Flesh](../../creatures/flesh.md) unprovoked
+- In the [Shadowfell](../../locations/shadowfell.md), letting [Balthazar](../../creatures/balthazar.md) take [Aylin](../../creatures/aylin.md) to deliver her to [Ketheric Thorm](../../creatures/ketheric-thorm.md)
   - *Or* Attacking and killing Aylin
 
 [Mind Flayer Colony](../../locations/mind-flayer-colony.md)
 
-- Killing the prisoners in the pods in the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre) rather than releasing them
+- Killing the prisoners in the pods in the [Tadpoling Centre](../../locations/tadpoling-centre.md) rather than releasing them
 
 [Camp](../../locations/campsite.md)
 
@@ -140,29 +140,29 @@ This section details known actions which cause Paladins to break their Oath of D
 
 [Rivington](../../locations/rivington.md)
 
-- Trying to intimidate [Ben Golewits](https://bg3.wiki/wiki/Ben_Golewits) and his family into leaving [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio)'s mansion (regardless of roll result)
-- Providing the newborn mind flayer in the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) basement with a dead body to feed
+- Trying to intimidate [Ben Golewits](../../creatures/ben-golewits.md) and his family into leaving [Arfur Gregorio](../../creatures/arfur-gregorio.md)'s mansion (regardless of roll result)
+- Providing the newborn mind flayer in the [Abandoned Windmill](../../locations/abandoned-windmill.md) basement with a dead body to feed
 - At the smugglers' cave, siding with [Farlin](../../creatures/farlin.md) against [Caïros](../../creatures/cairos.md)[1]
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](../../creatures/strange-ox.md)
 
 [Wyrm's Crossing](../../locations/wyrms-crossing.md)/[Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
 - Agreeing to take gold from Arfur Gregorio to 'forget' about rigged toys he donated for refugees
 - Accepting [Gortash](../../creatures/enver-gortash.md)'s proposal of alliance at the ordaining ceremony
 - Bringing [Wulbren](../../creatures/wulbren-bongle.md)'s head to [Manip Falcäo](../../creatures/falcao.md)
-- Killing the jailers in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison) if not having destroyed the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) or not having made Gortash's forces hostile through other means
+- Killing the jailers in [Wyrm's Rock Prison](../../locations/wyrms-rock-prison.md) if not having destroyed the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) or not having made Gortash's forces hostile through other means
 
 [Lower City](../../locations/lower-city.md)
 
 - In front of [Sorcerous Sundries](../../locations/sorcerous-sundries.md), inviting [Aradin](../../creatures/aradin-beno.md) to try and kidnap [Aylin](../../creatures/aylin.md) from the camp.
 - At Sorcerous Sundries, letting [Lorroakan](../../creatures/lorroakan.md) capture Aylin OR helping him do it
-- At the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern), allowing the [Emperor](../../creatures/the-emperor.md) to kill [Minsc](../../creatures/minsc.md), OR attack and kill Minsc directly
-- Placing the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) into the Neurocitor in order to blow up the [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
+- At the [Abandoned Cistern](../../locations/abandoned-cistern.md), allowing the [Emperor](../../creatures/the-emperor.md) to kill [Minsc](../../creatures/minsc.md), OR attack and kill Minsc directly
+- Placing the [Runepowder Bomb](../../items/consumables/runepowder-bomb.md) into the Neurocitor in order to blow up the [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
 - Letting [Churg Elvek](../../creatures/churg-elvek.md) and the crowd execute [Volo](../../creatures/volo.md)
-- Allowing [Astarion](../../creatures/astarion.md) to complete the [Rite of Profane Ascension](https://bg3.wiki/wiki/The_Pale_Elf#Outcomes)
+- Allowing [Astarion](../../creatures/astarion.md) to complete the [Rite of Profane Ascension](../../quests/the-pale-elf.md)
   - OR, Convincing him not to ascend, but then deciding to kill the imprisoned spawn
 - Becoming an Unholy Assassin of [Bhaal](../../creatures/bhaal.md)
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), at the [Graveyard](https://bg3.wiki/wiki/Graveyard) burying [Bugthimble](https://bg3.wiki/wiki/Bugthimble) alive
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), at the [Graveyard](https://bg3.wiki/wiki/Graveyard) burying [Bugthimble](../../creatures/bugthimble.md) alive
 - As [The Dark Urge](../../creatures/the-dark-urge-origin.md), accepting [Bhaal](../../creatures/bhaal.md)'s gift and blessings
 
 ## Notes and references

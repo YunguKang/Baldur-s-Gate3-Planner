@@ -386,7 +386,7 @@ Through experience, you acquire new power. You gain the following traits.
 - [Balthazar](../creatures/balthazar.md)
 - [Elminster](../creatures/elminster.md)
 - [Florrick](../creatures/florrick.md)
-- [Gale](https://bg3.wiki/wiki/Gale)
+- [Gale](../creatures/gale.md)
 - [Lorroakan](../creatures/lorroakan.md)
 - [Rolan](../creatures/rolan.md)
 - [Sir Fuzzalump](../creatures/sir-fuzzalump.md)

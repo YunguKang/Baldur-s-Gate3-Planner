@@ -53,4 +53,4 @@ Gain three toggleable passives that improve your unarmed damage. Only one of the
 
 ### Level 11
 
-- **[Tranquillity](../../features/passive/tranquillity.md)**: [Long Rests](../../core-rules/resting.md) surround you with an aura of peace, granting you [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) permanently until you attack.
+- **[Tranquillity](../../features/passive/tranquillity.md)**: [Long Rests](../../core-rules/resting.md) surround you with an aura of peace, granting you [Sanctuary](../../conditions/sanctuary-condition.md) permanently until you attack.

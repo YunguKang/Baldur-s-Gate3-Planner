@@ -34,7 +34,7 @@ Player selectable [Deities](../../lore/deities.md) associated with this domain: 
 
 ### Level 2
 
-- **[Touch of Death](https://bg3.wiki/wiki/Touch_of_Death) (Channel Divinity Charge)**: When hitting a creature with a melee attack, [Channel Divinity Charges](../../features/other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
+- **[Touch of Death](../../features/actions/touch-of-death.md) (Channel Divinity Charge)**: When hitting a creature with a melee attack, [Channel Divinity Charges](../../features/other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ### Level 3
 

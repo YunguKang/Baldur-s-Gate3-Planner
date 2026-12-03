@@ -65,5 +65,5 @@ wiki_categories:
 
 - [Balthazar](../../creatures/balthazar.md)
 - [Gekh Coal](../../creatures/gekh-coal.md)
-- [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)
-- [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Ilyn Toth](../../characters/ilyn-toth.md)
+- [Lucretious](../../creatures/lucretious.md)

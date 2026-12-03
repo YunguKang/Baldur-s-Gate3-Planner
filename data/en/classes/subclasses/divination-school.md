@@ -31,7 +31,7 @@ wiki_categories:
 
 ### Level 6
 
-- **[Expert Divination](../../features/passive/expert-divination.md)**: You gain an additional [Portent Die](../../features/passive/portent.md). When taking a [Short Rest](../../core-rules/resting.md) you receive a set of [Prophecies](https://bg3.wiki/wiki/Prophecy). Complete them to regain missing Portent Dice.
+- **[Expert Divination](../../features/passive/expert-divination.md)**: You gain an additional [Portent Die](../../features/passive/portent.md). When taking a [Short Rest](../../core-rules/resting.md) you receive a set of [Prophecies](../../features/other/prophecy.md). Complete them to regain missing Portent Dice.
 
 ### Level 10
 

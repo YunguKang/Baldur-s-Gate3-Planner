@@ -58,7 +58,7 @@ wiki_categories:
 
 The following are features not listed anywhere, but are nonetheless granted:
 
-- **[Land's Stride: Advantage](https://bg3.wiki/wiki/Land's_Stride:_Advantage)**: You have become an expert at moving through the wilderness. You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against plants that are magically created to impede your movement.*[[See Notes](https://bg3.wiki/wiki/Land's_Stride:_Advantage#Notes)]*
+- **[Land's Stride: Advantage](../../features/passive/lands-stride-advantage.md)**: You have become an expert at moving through the wilderness. You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against plants that are magically created to impede your movement.*[[See Notes](../../features/passive/lands-stride-advantage.md)]*
 
 - **[Land's Stride: Plants](../../features/passive/lands-stride-plants.md)**: You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
 

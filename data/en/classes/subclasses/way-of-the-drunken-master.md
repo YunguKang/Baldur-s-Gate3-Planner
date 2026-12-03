@@ -36,9 +36,9 @@ Flurry of Blows is replaced by Drunken Technique.
 
 - **[Intoxicating Strike](../../features/actions/intoxicating-strike.md) (Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](https://bg3.wiki/wiki/Drunk_(Condition)).
 
-- **[Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike_(Bonus_Action)) (Bonus Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](../../conditions/drunk.md).
+- **[Intoxicating Strike](../../features/actions/intoxicating-strike-bonus-action.md) (Bonus Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](../../conditions/drunk.md).
 
-- **[Life of the Party](../../features/passive/life-of-the-party.md)**: Every time [Intoxicating Strike](../../features/actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)), which increases [Armour Class](../../core-rules/armour-class.md) and [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
+- **[Life of the Party](../../features/passive/life-of-the-party.md)**: Every time [Intoxicating Strike](../../features/actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](../../conditions/life-of-the-party-condition.md), which increases [Armour Class](../../core-rules/armour-class.md) and [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
 
 ### Level 6
 
@@ -56,8 +56,8 @@ Flurry of Blows is replaced by Drunken Technique.
 
 ## Notes
 
-- This subclass synergies well with the [Drunk set](https://bg3.wiki/wiki/Drunk_set) equipment set.
-- [Wine Goblets](https://bg3.wiki/wiki/Wine_Goblet) can induce the [Alcohol](../../conditions/alcohol-condition.md) condition in combat without costing a bonus action.
+- This subclass synergies well with the [Drunk set](../../equipment/sets/drunk-set.md) equipment set.
+- [Wine Goblets](../../items/other/wine-goblet.md) can induce the [Alcohol](../../conditions/alcohol-condition.md) condition in combat without costing a bonus action.
 
 ## References
 

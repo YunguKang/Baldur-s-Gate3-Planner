@@ -30,7 +30,7 @@ This subclass obtains all the features from its base class, [Ranger](../ranger.m
 |---|---|---|
 | [Colossus Slayer](../../features/passive/colossus-slayer.md) | Once per turn, your weapon attack deals an extra **1d8** damage if the target is below its [Hit Point](../../core-rules/hit-points.md) maximum. | - |
 | [Giant Killer](../../features/passive/giant-killer.md) | If a [Large](https://bg3.wiki/wiki/Creature_Size) or bigger creature attacks you, you can use your [Reaction](../../core-rules/resources.md) to make a melee attack. | - |
-| [Horde Breaker](../../features/passive/horde-breaker.md) | Target two creatures standing close to each other, attacking them in quick succession. | • [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))<br>• [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged)) |
+| [Horde Breaker](../../features/passive/horde-breaker.md) | Target two creatures standing close to each other, attacking them in quick succession. | • [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md)<br>• [Horde Breaker (Ranged)](../../features/actions/horde-breaker-ranged.md) |
 
 ### Level 7
 

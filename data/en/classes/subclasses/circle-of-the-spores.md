@@ -45,7 +45,7 @@ Gain an additional [Cantrip](../../spells/lists/list-of-cantrips.md):
 
 [Fungal Infestation](../../features/actions/fungal-infestation.md) (Reaction + Fungal Infestation Charge) Raises a mildewed, mould-encrusted zombie from a corpse.
 
-- Target a Beast or Humanoid corpse and raise a [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) until next [Long Rest](../../core-rules/resting.md). Counts as a Reaction. [Fungal Infestation Charges](../../features/other/fungal-infestation-charge.md): 4 The number of times you can use Fungal Infestation. Replenished by [Long Rest](../../core-rules/resting.md).
+- Target a Beast or Humanoid corpse and raise a [Fungal Zombie](../../creatures/fungal-zombie.md) until next [Long Rest](../../core-rules/resting.md). Counts as a Reaction. [Fungal Infestation Charges](../../features/other/fungal-infestation-charge.md): 4 The number of times you can use Fungal Infestation. Replenished by [Long Rest](../../core-rules/resting.md).
 
 ### Level 7
 

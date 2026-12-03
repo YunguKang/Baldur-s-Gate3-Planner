@@ -14,7 +14,7 @@ wiki_categories:
 
 # Bladesinging
 
-> This article is about the subclass of Wizard. For the condition applied by [Bladesong](../../features/actions/bladesong.md), see [Bladesinging (condition)](https://bg3.wiki/wiki/Bladesinging_(condition)).
+> This article is about the subclass of Wizard. For the condition applied by [Bladesong](../../features/actions/bladesong.md), see [Bladesinging (condition)](../../conditions/bladesinging-condition.md).
 
 **Bladesinger** is one of the [subclasses](../wizard.md) of [Wizard](../wizard.md). It uses an elegant combination of sword and spell to defeat enemies. Released as part of Patch 8 in 2025.[url 1]
 

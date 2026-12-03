@@ -37,7 +37,7 @@ This subclass obtains all the features from its base class, [Monk](../monk.md), 
 
 ### Level 5
 
-- **[Cloak of Shadows](../../features/actions/cloak-of-shadows.md) (Action)**: Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md).
+- **[Cloak of Shadows](../../features/actions/cloak-of-shadows.md) (Action)**: Wrap yourself in shadows to become [Invisible](../../conditions/cloak-of-shadows-condition.md) if you are [obscured](../../core-rules/obscurity.md).
 
 ### Level 6
 

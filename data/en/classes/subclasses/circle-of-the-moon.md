@@ -27,11 +27,11 @@ wiki_categories:
 
 - **[Combat Wild Shape](../../features/actions/combat-wild-shape.md) (Bonus Action + Wild Shape Charge)**: As a bonus action, you can assume the form of a beast. You can transform twice per [Short Rest](../../core-rules/resting.md). This ability otherwise acts as [Wild Shape](../../features/actions/wild-shape.md).
 
-- **[Wild Shape: Bear](../../features/actions/wild-shape-bear.md) (Bonus Action + Wild Shape Charge)**: Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
+- **[Wild Shape: Bear](../../features/actions/wild-shape-bear.md) (Bonus Action + Wild Shape Charge)**: Assume the shape of a polar bear that can [Goad](../../features/actions/goading-roar.md) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
 ### Level 4
 
-- **[Wild Shape: Dire Raven](../../features/actions/wild-shape-dire-raven.md) (Bonus Action + Wild Shape Charge)**: Take the shape of a [Dire Raven](../../creatures/dire-raven.md) that can avoid attention and [Blind](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
+- **[Wild Shape: Dire Raven](../../features/actions/wild-shape-dire-raven.md) (Bonus Action + Wild Shape Charge)**: Take the shape of a [Dire Raven](../../creatures/dire-raven.md) that can avoid attention and [Blind](../../features/actions/rend-vision-dire-raven.md) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
 
 ### Level 6
 
@@ -39,19 +39,19 @@ wiki_categories:
 
 ### Level 8
 
-- **[Wild Shape: Sabre-Toothed Tiger](../../features/actions/wild-shape-sabre-toothed-tiger.md) (Bonus Action + Wild Shape Charge)**: Take the shape of a **Sabre-Toothed Tiger** that can [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) and [regenerate](https://bg3.wiki/wiki/Animalistic_Vitality_(Condition)) hit points.
+- **[Wild Shape: Sabre-Toothed Tiger](../../features/actions/wild-shape-sabre-toothed-tiger.md) (Bonus Action + Wild Shape Charge)**: Take the shape of a **Sabre-Toothed Tiger** that can [Shred Armour](../../features/actions/shred-armour.md) and [regenerate](https://bg3.wiki/wiki/Animalistic_Vitality_(Condition)) hit points.
 
 ### Level 10
 
 - **[Wild Shape: Air Myrmidon](../../features/actions/wild-shape-air-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)**
   - Take the shape of an Air Myrmidon.
-  - Your air myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), [Electrified Flail](../../features/actions/electrified-flail.md), and [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex).
+  - Your air myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Invisibility](../../features/actions/invisibility-air-myrmidon.md), [Electrified Flail](../../features/actions/electrified-flail.md), and [Raging Vortex](../../features/actions/raging-vortex.md).
 - **[Wild Shape: Earth Myrmidon](../../features/actions/wild-shape-earth-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)**
   - Take the shape of an Earth Myrmidon.
-  - Your earth myrmidon shape has a starting health of 103 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
+  - Your earth myrmidon shape has a starting health of 103 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](../../features/actions/muck-to-metal.md), [Sludgy Sling](../../features/actions/sludgy-sling.md), and [Burrow](../../features/actions/burrow-earth-myrmidon.md).
 - **[Wild Shape: Fire Myrmidon](../../features/actions/wild-shape-fire-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)**
   - Take the shape of a Fire Myrmidon.
-  - Your fire myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Scorching Strike](../../features/actions/scorching-strike.md), [Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon's_Immolation), and [Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe).
+  - Your fire myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Scorching Strike](../../features/actions/scorching-strike.md), [Myrmidon's Immolation](../../features/actions/myrmidons-immolation.md), and [Cinderous Swipe](../../features/actions/cinderous-swipe.md).
 - **[Wild Shape: Water Myrmidon](../../features/actions/wild-shape-water-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)**
   - Take the shape of a Water Myrmidon.
-  - Your water myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Hiemal Strike](../../features/actions/hiemal-strike.md), [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours), and [Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle).
+  - Your water myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Hiemal Strike](../../features/actions/hiemal-strike.md), [Healing Vapours](../../features/actions/healing-vapours.md), and [Explosive Icicle](../../features/actions/explosive-icicle.md).

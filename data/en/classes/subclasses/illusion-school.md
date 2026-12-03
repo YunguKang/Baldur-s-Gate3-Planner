@@ -27,7 +27,7 @@ wiki_categories:
 
 - **Illusion Savant**: Halves the cost to learn Illusion spells from [Scrolls](../../items/consumables/scrolls.md). Learning these spells will only cost **25 gp** per spell level.
 
-- **[Improved Minor Illusion](https://bg3.wiki/wiki/Improved_Minor_Illusion_(passive_feature))**: You can cast [Minor Illusion](../../spells/level-0/improved-minor-illusion.md) as a bonus action.
+- **[Improved Minor Illusion](../../features/passive/improved-minor-illusion-passive-feature.md)**: You can cast [Minor Illusion](../../spells/level-0/improved-minor-illusion.md) as a bonus action.
 
 ### Level 6
 

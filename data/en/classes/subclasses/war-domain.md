@@ -52,7 +52,7 @@ Player selectable [Deities](../../lore/deities.md) associated with this domain: 
 
 ### Level 6
 
-- **[War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) (Reaction + Channel Divinity Charge)**: Grant a nearby ally a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
+- **[War God's Blessing](../../features/actions/war-gods-blessing.md) (Reaction + Channel Divinity Charge)**: Grant a nearby ally a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
 
 ### Level 7
 

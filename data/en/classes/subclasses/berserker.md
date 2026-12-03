@@ -23,9 +23,9 @@ wiki_categories:
 
 ### Level 3
 
-- **[Rage Becomes Frenzy](https://bg3.wiki/wiki/Rage_Becomes_Frenzy)**: Your bloodthirst transforms your rage, making it stronger.
+- **[Rage Becomes Frenzy](../../features/passive/rage-becomes-frenzy.md)**: Your bloodthirst transforms your rage, making it stronger.
 
-[Frenzy](../../features/actions/frenzy.md) (Bonus Action + Rage Charge) Your [Rage](https://bg3.wiki/wiki/Rage_(Condition)) turns into a frenzy! You gain [Frenzied Strike](../../features/actions/frenzied-strike.md) and [Enraged Throw](../../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action. [Frenzied Strike](../../features/actions/frenzied-strike.md) (Bonus Action) As a bonus action, make a melee attack with your equipped weapon. (Recharge: Per turn.) [Enraged Throw](../../features/actions/enraged-throw.md) (Bonus Action) Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](../../conditions/prone.md).
+[Frenzy](../../features/actions/frenzy.md) (Bonus Action + Rage Charge) Your [Rage](https://bg3.wiki/wiki/Rage_(Condition)) turns into a frenzy! You gain [Frenzied Strike](../../features/actions/frenzied-strike.md) and [Enraged Throw](../../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action. [Frenzied Strike](../../features/actions/frenzied-strike.md) (Bonus Action) As a bonus action, make a melee attack with your equipped weapon. (Recharge: Per turn.) [Enraged Throw](../../features/actions/enraged-throw.md) (Bonus Action) Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](../../conditions/prone.md).
 
 ### Level 6
 
@@ -35,7 +35,7 @@ wiki_categories:
 
 - **[Intimidating Presence](../../features/actions/intimidating-presence.md) (Action)**
   - Menace an enemy and instil a terrible [Fear](../../conditions/fearful.md) within them.
-  - You can use [Maintain Intimidating Presence](https://bg3.wiki/wiki/Maintain_Intimidating_Presence) to prolong the target's fear.
+  - You can use [Maintain Intimidating Presence](../../features/actions/maintain-intimidating-presence.md) to prolong the target's fear.
 
 ## Notes
 

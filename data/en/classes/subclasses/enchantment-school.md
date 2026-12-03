@@ -29,7 +29,7 @@ wiki_categories:
 
 - **[Hypnotic Gaze](../../features/actions/hypnotic-gaze.md) (Action)**
   - [Charm](../../conditions/charmed.md) and [Incapacitates](https://bg3.wiki/wiki/Incapacitated_(Condition)) a creature. It cannot attack you. It cannot act. (Recharge: [Long rest](../../core-rules/resting.md).)
-  - You can [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) your Hypnotic Gaze each turn to extend its duration.
+  - You can [Maintain Hypnotic Gaze](../../features/actions/maintain-hypnotic-gaze.md) your Hypnotic Gaze each turn to extend its duration.
 
 ### Level 6
 

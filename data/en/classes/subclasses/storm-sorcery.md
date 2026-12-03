@@ -23,7 +23,7 @@ wiki_categories:
 
 ### Level 1
 
-- **[Tempestuous Magic](../../features/passive/tempestuous-magic.md)**: After you cast a Level 1 [Spell](../../spells/spells.md) or higher you can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a [Bonus Action](../../core-rules/resources.md) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](../../features/passive/opportunity-attack.md).
+- **[Tempestuous Magic](../../features/passive/tempestuous-magic.md)**: After you cast a Level 1 [Spell](../../spells/spells.md) or higher you can [Fly](../../features/actions/tempestuous-magic-flight.md) as a [Bonus Action](../../core-rules/resources.md) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](../../features/passive/opportunity-attack.md).
 
 ### Level 6
 

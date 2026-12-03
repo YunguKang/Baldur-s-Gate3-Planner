@@ -124,7 +124,7 @@ Through experience, you acquire new power. You gain the following traits.
 - [Vlaakith](../creatures/vlaakith.md)
 - [Yondalla](../lore/deities.md)
 
-A Cleric's choice of deity provides access to some unique conversation options throughout the game, but have few gameplay implications otherwise. The deities that trigger the most unique options are Selûne and Mystra, mostly due to interactions with [Shadowheart](../creatures/shadowheart.md) and [Gale](https://bg3.wiki/wiki/Gale) respectively. Some Cleric spells have visual effects that incorporate the chosen deity's symbol.
+A Cleric's choice of deity provides access to some unique conversation options throughout the game, but have few gameplay implications otherwise. The deities that trigger the most unique options are Selûne and Mystra, mostly due to interactions with [Shadowheart](../creatures/shadowheart.md) and [Gale](../creatures/gale.md) respectively. Some Cleric spells have visual effects that incorporate the chosen deity's symbol.
 
 Note that choice of deity is restricted by the race and subrace of the cleric. Only [Githyanki](../races/githyanki.md) have the option to choose Vlaakith as a deity, only [Duergar](../races/dwarf.md) have the option to choose Laduguer as a deity, [Lolth-Sworn](../races/drow.md) [Drow](../races/drow.md) may only choose Lolth as a deity, and [Seldarine](../races/drow.md) Drow cannot choose Lolth as a deity. The deity choice for [Shadowheart](../creatures/shadowheart.md) is fixed, and the deity choice screen will not show when selecting the Cleric class. She will have [Shar](../creatures/shar.md) as picked deity.
 

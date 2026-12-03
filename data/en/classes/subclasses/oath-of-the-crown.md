@@ -26,7 +26,7 @@ wiki_categories:
 
 A paladin must follow their sworn oaths or lose their divine power. For more details, see [Oaths and Oathbreaking](../paladin.md).
 
-- **[Oath of the Crown Tenets](https://bg3.wiki/wiki/Oath_of_the_Crown_Tenets)**: Oath of the Crown paladins abide by the following tenets: **Law.** Uphold civilisation and order. **Loyalty.** Your word is your bond; without loyalty, oaths and laws are meaningless. **Responsibility.** Deal with the consequences of your actions, and fulfil your duties and obligations.
+- **[Oath of the Crown Tenets](../../features/passive/oath-of-the-crown-tenets.md)**: Oath of the Crown paladins abide by the following tenets: **Law.** Uphold civilisation and order. **Loyalty.** Your word is your bond; without loyalty, oaths and laws are meaningless. **Responsibility.** Deal with the consequences of your actions, and fulfil your duties and obligations.
 
 - **[Righteous Clarity](../../features/actions/righteous-clarity.md) (Bonus Action + Channel Oath Charge)**: Target yourself or an ally to additionally grant the target's [proficiency bonus](../../core-rules/proficiency.md) to their [Attack Rolls](../../core-rules/attacks.md).
 
@@ -63,17 +63,17 @@ This section details known actions which cause Paladins to break their Oath of t
 
 [Roadside Cliffs](https://bg3.wiki/wiki/Roadside_Cliffs)
 
-- Attacking [Damays](https://bg3.wiki/wiki/Damays) and [Nymessa](https://bg3.wiki/wiki/Nymessa) (tieflings who guard trapped [Lae'zel](../../creatures/laezel.md)) by any means, including options that occur through the dialogue
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), chopping off [Gale's](https://bg3.wiki/wiki/Gale) hand at the point of his possible recruitment
+- Attacking [Damays](../../creatures/damays.md) and [Nymessa](../../creatures/nymessa.md) (tieflings who guard trapped [Lae'zel](../../creatures/laezel.md)) by any means, including options that occur through the dialogue
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), chopping off [Gale's](../../creatures/gale.md) hand at the point of his possible recruitment
 
 [Emerald Grove](../../locations/emerald-grove.md)/[The Hollow](../../locations/the-hollow.md)
 
-- Letting [Arka](https://bg3.wiki/wiki/Arka) shoot [Sazza](https://bg3.wiki/wiki/Sazza) (while in dialogue)
+- Letting [Arka](../../creatures/arka.md) shoot [Sazza](../../creatures/sazza.md) (while in dialogue)
   - Alternatively, helping Sazza escape from the Makeshift prison
-- Deceiving [Topaz](https://bg3.wiki/wiki/Topaz_(Blue_Jay)) in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) to make him throw the coin out of nest
-- When the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) reveal themselves, telling Kagha the player character won't stand in her way
+- Deceiving [Topaz](../../creatures/topaz-blue-jay.md) in the [Sacred Pool](../../locations/sacred-pool.md) to make him throw the coin out of nest
+- When the [Shadow Druids](../../lore/shadow-druids.md) reveal themselves, telling Kagha the player character won't stand in her way
 - Prodding the wing of the [Exhausted Bird](https://bg3.wiki/wiki/Exhausted_Bird). As [The Dark Urge](../../creatures/the-dark-urge-origin.md), the option is *"Tear her wings off"*.
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), break [Pandirna's](https://bg3.wiki/wiki/Pandirna) legs
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), break [Pandirna's](../../creatures/pandirna.md) legs
 - Betraying the tieflings and siding with [Minthara](../../creatures/minthara.md), when goblins raid the grove
   - OR Betraying Minthara, after promising to help her to assault the grove
 
@@ -83,21 +83,21 @@ This section details known actions which cause Paladins to break their Oath of t
 
 [Goblin Camp](../../locations/goblin-camp.md)
 
-- Torturing [Liam](https://bg3.wiki/wiki/Liam) in [Shattered Sanctum](../../locations/shattered-sanctum.md)
+- Torturing [Liam](../../creatures/liam.md) in [Shattered Sanctum](../../locations/shattered-sanctum.md)
 
 [Risen Road](../../locations/the-risen-road.md)
 
-- In [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), declining to help or leaving the conversation when [Counsellor Florrick](../../creatures/florrick.md) asks for help finding [Ulder Ravengard](../../creatures/ulder-ravengard.md)
-- Killing the Zhentarim in the [Zhentarim Basement](../../locations/zhentarim-basement.md) after completing the [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) quest
+- In [Waukeen's Rest](../../locations/waukeens-rest.md), declining to help or leaving the conversation when [Counsellor Florrick](../../creatures/florrick.md) asks for help finding [Ulder Ravengard](../../creatures/ulder-ravengard.md)
+- Killing the Zhentarim in the [Zhentarim Basement](../../locations/zhentarim-basement.md) after completing the [Find the Missing Shipment](../../quests/find-the-missing-shipment.md) quest
 
 [Rosymorn Monastery](../../locations/rosymorn-monastery.md)/[Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek)
 
 - Killing [Varrl](../../creatures/varrl.md) when he refuses to spar with the player character, or failing the roll to stab him non-fatally
-- Stealing the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) instead of persuading [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko'kuu) to give it to you
+- Stealing the [Githyanki Egg](../../items/other/githyanki-egg.md) instead of persuading [Varsh Ko'kuu](../../creatures/kokuu.md) to give it to you
 
 [Underdark](../../locations/underdark.md)
 
-- In [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md), siding with [Sovereign Glut](https://bg3.wiki/wiki/Glut) and helping it defeat [Sovereign Spaw](https://bg3.wiki/wiki/Spaw)
+- In [Ebonlake Grotto](../../locations/ebonlake-grotto.md), siding with [Sovereign Glut](../../creatures/glut.md) and helping it defeat [Sovereign Spaw](../../creatures/spaw.md)
 
 [Campsite](../../locations/campsite.md)
 
@@ -107,41 +107,41 @@ This section details known actions which cause Paladins to break their Oath of t
 
 [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)
 
-- During the [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked) quest, ordering [Madeline](https://bg3.wiki/wiki/Madeline) to stab herself, or calling her a coward and denying her forgiveness
+- During the [Punish the Wicked](../../quests/punish-the-wicked.md) quest, ordering [Madeline](../../creatures/madeline.md) to stab herself, or calling her a coward and denying her forgiveness
 - When first talking to [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Thrice), turning the mechanism of the [Moonlantern](../../equipment/weapons/moonlantern.md), causing her pain
 
 [Last Light Inn](../../locations/last-light-inn.md)
 
-- Encouraging [Mol](https://bg3.wiki/wiki/Mol) to sign a contract with [Raphael](https://bg3.wiki/wiki/Raphael), or praising her ambitiousness
+- Encouraging [Mol](../../creatures/mol.md) to sign a contract with [Raphael](../../creatures/raphael.md), or praising her ambitiousness
 - Siding with [Marcus](../../creatures/marcus-falgor.md) when he attempts to kidnap [Isobel](../../creatures/isobel.md)
   - OR Kidnapping Isobel yourself after [Jaheira](../../creatures/jaheira.md) already tasked the party with killing [Ketheric Thorm](../../creatures/ketheric-thorm.md)
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](../../creatures/strange-ox.md)
 
 [Moonrise Towers](../../locations/moonrise-towers.md)
 
 - On the first visit to Moonrise Towers, killing the goblins on [Disciple Z'rell](../../creatures/zrell.md) orders
 - Agreeing to help Z'rell kidnap [Isobel](../../creatures/isobel.md)
-- Letting Questioners [Jasin](https://bg3.wiki/wiki/Jasin) and [Sumera](https://bg3.wiki/wiki/Sumera) wipe [Minthara's](../../creatures/minthara.md) mind
+- Letting Questioners [Jasin](../../creatures/jasin.md) and [Sumera](../../creatures/sumera.md) wipe [Minthara's](../../creatures/minthara.md) mind
   - OR Taking part in the execution and erasing her (as [The Dark Urge](../../creatures/the-dark-urge-origin.md), use the *"Make her NOTHING"* option)
-- Convincing [Acolyte Marls](https://bg3.wiki/wiki/Marls) to jump from the pier
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), speaking with [Steelclaw](https://bg3.wiki/wiki/Steelclaw) and trying to remember what the player character did previously
+- Convincing [Acolyte Marls](../../creatures/marls.md) to jump from the pier
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), speaking with [Steelclaw](../../creatures/steelclaw.md) and trying to remember what the player character did previously
 
 [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
 
-- In the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), killing or freeing [Aylin](../../creatures/aylin.md) if previously agreed to deliver her to Z'rell
+- In the [Shadowfell](../../locations/shadowfell.md), killing or freeing [Aylin](../../creatures/aylin.md) if previously agreed to deliver her to Z'rell
   - OR Not letting [Balthazar](../../creatures/balthazar.md) deliver her to [Ketheric Thorm](../../creatures/ketheric-thorm.md) if promised him to help
 
 ### Act Three
 
 [Rivington](../../locations/rivington.md)
 
-- Providing the newborn mind flayer in the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) basement with a dead body to feed
-- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
-- Agreeing to help the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox), then entering the city without him
+- Providing the newborn mind flayer in the [Abandoned Windmill](../../locations/abandoned-windmill.md) basement with a dead body to feed
+- As [The Dark Urge](../../creatures/the-dark-urge-origin.md), revealing the player character's depravity to the [Strange Ox](../../creatures/strange-ox.md)
+- Agreeing to help the [Strange Ox](../../creatures/strange-ox.md), then entering the city without him
 
 [Wyrm's Crossing](../../locations/wyrms-crossing.md)/[Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
-- Agreeing to take gold from [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) to 'forget' about rigged toys he donated for refugees
+- Agreeing to take gold from [Arfur Gregorio](../../creatures/arfur-gregorio.md) to 'forget' about rigged toys he donated for refugees
 - Accepting [Gortash](../../creatures/enver-gortash.md)'s proposal of alliance at the ordaining ceremony using the Paladin character
   - Siding with Gortash (using another character?), then betraying him when speaking with [Orin](../../creatures/orin.md)
   - OR Siding with Orin, then betraying her when speaking with Gortash
@@ -149,14 +149,14 @@ This section details known actions which cause Paladins to break their Oath of t
 [Lower City](../../locations/lower-city.md)
 
 - At Sorcerous Sundries, letting [Lorroakan](../../creatures/lorroakan.md) capture Aylin OR helping him do it
-- At the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern), allowing the [Emperor](../../creatures/the-emperor.md) to kill [Minsc](../../creatures/minsc.md)
+- At the [Abandoned Cistern](../../locations/abandoned-cistern.md), allowing the [Emperor](../../creatures/the-emperor.md) to kill [Minsc](../../creatures/minsc.md)
   - OR Attacking and killing Minsc directly
-- Activating a [Motivator](https://bg3.wiki/wiki/Motivator) in the [Steelwatch Foundry](https://bg3.wiki/wiki/Steelwatch_Foundry)
-- Betraying [Allandra Grey](../../creatures/allandra-grey.md) (about surrendering [Redhammer](https://bg3.wiki/wiki/Redhammer) to Waveservants)
-- Agree to kill [Lora](https://bg3.wiki/wiki/Lora_Bergauz) for [Auntie Ethel](../../creatures/auntie-ethel.md)
-  - OR Announcing the deal with Ethel to [Mayrina](https://bg3.wiki/wiki/Mayrina)
-- Allowing [Astarion](../../creatures/astarion.md) to complete the [Rite of Profane Ascension](https://bg3.wiki/wiki/The_Pale_Elf#Outcomes)
-- At the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal), choosing any of three options to describe how you killed the victim
+- Activating a [Motivator](../../items/other/motivator.md) in the [Steelwatch Foundry](https://bg3.wiki/wiki/Steelwatch_Foundry)
+- Betraying [Allandra Grey](../../creatures/allandra-grey.md) (about surrendering [Redhammer](../../creatures/redhammer.md) to Waveservants)
+- Agree to kill [Lora](../../creatures/lora-bergauz.md) for [Auntie Ethel](../../creatures/auntie-ethel.md)
+  - OR Announcing the deal with Ethel to [Mayrina](../../creatures/mayrina.md)
+- Allowing [Astarion](../../creatures/astarion.md) to complete the [Rite of Profane Ascension](../../quests/the-pale-elf.md)
+- At the [Murder Tribunal](../../locations/murder-tribunal.md), choosing any of three options to describe how you killed the victim
   - Becoming an Unholy Assassin of [Bhaal](../../creatures/bhaal.md)
 - Choosing to let [Viconia DeVir](../../creatures/viconia-devir.md) live instead of killing her at the House of Grief
 
@@ -178,7 +178,7 @@ This section details known actions which cause Paladins to break their Oath of t
 - [Divine Sense](../../features/actions/divine-sense.md)
 - [Divine Smite](../../features/actions/divine-smite.md)
 - [Eternal Devotion](../../features/actions/eternal-devotion.md)
-- [Soul Branding](https://bg3.wiki/wiki/Soul_Branding)
+- [Soul Branding](../../features/actions/soul-branding.md)
 - [Thunderous Smite](../../spells/level-1/thunderous-smite.md)
 - [Warden of Vitality](../../spells/level-3/warden-of-vitality.md)
 - [Wrathful Smite](../../spells/level-1/wrathful-smite.md)

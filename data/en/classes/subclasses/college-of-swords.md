@@ -32,7 +32,7 @@ wiki_categories:
 |---|---|---|
 | Defensive Flourish | Attack defensively, increasing your [Armour Class](../../core-rules/armour-class.md) by 4 if you hit. | [Defensive Flourish (Melee)](../../features/actions/defensive-flourish-melee.md)<br> [Defensive Flourish (Ranged)](../../features/actions/defensive-flourish-ranged.md) |
 | Slashing Flourish | Attack up to 2 enemies at once. | [Slashing Flourish (Melee)](../../features/actions/slashing-flourish-melee.md)<br> [Slashing Flourish (Ranged)](../../features/actions/slashing-flourish-ranged.md) |
-| Mobile Flourish | Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](https://bg3.wiki/wiki/Mobile_Flourish:_Teleport) to the target. | [Mobile Flourish (Melee)](../../features/actions/mobile-flourish-melee.md)<br> [Mobile Flourish (Ranged)](../../features/actions/mobile-flourish-ranged.md) |
+| Mobile Flourish | Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](../../features/actions/mobile-flourish-teleport.md) to the target. | [Mobile Flourish (Melee)](../../features/actions/mobile-flourish-melee.md)<br> [Mobile Flourish (Ranged)](../../features/actions/mobile-flourish-ranged.md) |
 
 - **[Fighting Style](../../features/other/fighting-style.md)**: [Duelling](../../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Two-Weapon Fighting](../../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../../core-rules/abilities.md) to the damage of the attack.
 
