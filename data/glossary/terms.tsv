@@ -97,6 +97,7 @@ Absolute Devastation	절대적 파괴	draft	low	feature
 Absolute Power	절대적인 힘	draft	low	action
 Absolute Questioner	절대자 심문관	draft	low	character
 Absolute''s Talisman: Aid	절대자의 부적: 원조	draft	low	spell
+Absolute's Aegis	절대자의 보호	draft	low	spell
 Absolute's Protector	절대자의 수호자	draft	low	item
 Absolute's Talisman	절대자의 부적	draft	medium	item
 Absolute's Talisman: Aid	절대자의 부적: 원조	draft	low	spell
@@ -119,6 +120,7 @@ Accursed Spectre	저주받은 유령	draft	low	creature
 Achievement	도전 과제	draft	medium	rule
 Acid	산성	draft	high	damage-type
 Acid (condition)	산성 (상태)	draft	low	condition
+Acid (surface)	산성	draft	medium	condition
 Acid Barrel	산성 통	draft	low	item
 Acid Breath	산성 숨결	draft	medium	feature
 Acid Hallucination	산성 환각	draft	low	character
@@ -169,6 +171,7 @@ Adrip with Kereska's Acid	케레스카의 산성액에 젖음	draft	low	conditio
 Advanced Unarmoured Movement	상급 무갑 이동	draft	low	align with Unarmoured Movement
 Advantage	이점	draft	high	rule
 Adventurer Rosanna	모험가 로재나	draft	low	character
+Aegis of the Absolute	절대자의 보호막	draft	low	spell
 Aegis Palms	보호막 손바닥	draft	low	feature
 Aelis (Fist Recruit)	아엘리스 (주먹단 신병)	draft	low	character
 Aelis Siryasius	아엘리스 시리아시우스	draft	low	character
@@ -664,6 +667,7 @@ Black Gauntlet	블랙 건틀릿	draft	low	character
 Black Hand	검은 손	draft	medium	character
 Black Hole	블랙홀	draft	medium	feature
 Black Hole (condition)	블랙홀 (상태)	draft	low	condition
+Black Mass Ritual	검은 미사 의식	draft	low	rule
 Black Tentacles	검은 촉수	draft	medium	spell
 Black Tentacles (condition)	검은 촉수 (상태)	draft	medium	condition
 Black/Acid Ancestry	블랙/산성 혈통	draft	low	feature
@@ -1364,6 +1368,7 @@ Cranium Rat	두개골 쥐	draft	low	creature
 Craterflesh Gloves	분화구 살점 장갑	draft	low	item
 Craterous Wounds	분화구 같은 상처	draft	low	feature
 Craven	비겁함	draft	low	condition
+Craven Heart	비겁한 심장	draft	low	condition
 Crawler Mucus	크롤러 점액	draft	low	item
 Crawling claw	기어다니는 손	draft	low	race
 Crawling Gnaw	기어가며 갉기	draft	low	feature
@@ -2056,6 +2061,7 @@ enchanted	마법 부여	draft	low	other
 Enchantment	환혹술	draft	medium	other; 마법 학파
 Enchantment (item property)	강화	draft	low	rule
 Enchantment (school)	환혹술 (학파)	draft	medium	rule
+Enchantment (weapon bonus)	마법 부여	draft	low	rule
 Enchantment Savant	환혹술 전문가	draft	low	feature
 Enchantment School	환혹술 학파	draft	medium	subclass
 Enchantment spells	환혹술 주문	draft	medium	rule
@@ -2090,6 +2096,7 @@ Ensnaring Strike	올가미 타격	draft	low	spell
 Ensnaring Strike (Melee)	올가미 타격 (근접)	draft	low	spell
 Ensnaring Strike (Ranged)	올가미 타격 (원거리)	draft	low	spell
 Entangle	얽힘	draft	medium	spell
+Entangle (Dryad)	얽힘 (드라이어드)	draft	medium	spell
 Entangle (Wood Woad)	얽힘 (우드 워드)	draft	low	spell
 Entangled	얽힘	draft	medium	condition
 Entangling	휘감김	draft	medium	condition
@@ -2220,6 +2227,7 @@ Fallen Ranger	타락한 레인저	draft	low	creature
 Fallen Wizard	타락한 위저드	draft	low	creature
 Falling damage	낙하 피해	draft	medium	rule
 False	거짓됨	draft	low	condition
+False Heart	거짓된 심장	draft	low	condition
 False Life	거짓 생명	draft	medium	spell
 Faltering Will	흔들리는 의지	draft	low	condition
 Faltering Will (condition)	흔들리는 의지 (상태)	draft	medium	condition
@@ -3377,6 +3385,7 @@ Jatlo	자틀로	draft	low	character
 Javelin	투창	draft	medium	item
 Javelins	투창	draft	medium	item
 Jealous	질투함	draft	low	condition
+Jealous Heart	질투하는 심장	draft	low	condition
 Jeera	지라	draft	low	character
 Jelliwig	젤리위그	draft	low	character
 Jeorna	조르나	draft	low	character
@@ -3754,8 +3763,10 @@ Lumbar	럼바	draft	low	character
 Luminous Armour	빛나는 갑옷	draft	low	item
 Luminous Arrow	빛나는 화살	draft	low	feature
 Luminous Gloves	빛나는 장갑	draft	low	item
+Lump	럼프	draft	medium	character
 Lump the Enlightened	깨달은 자 럼프	draft	medium	character
 Lump's Command	럼프의 명령	draft	low	spell
+Lump's Nemesis	럼프의 숙적	draft	low	condition
 Luna Wullaert	루나 불라르트	draft	low	character
 Lunar Bestial Fortitude	달빛 야수의 인내	draft	low	feature
 Lunar Bestial Vitality	달빛 야수의 활력	draft	low	feature
@@ -3909,6 +3920,7 @@ Martial Weapons	군용 무기	draft	high	item
 Masc	남성형	draft	low	rule
 Mask of Many Faces	여러 얼굴의 가면	draft	low	feature
 Mask of Regret	후회의 가면	draft	low	character
+Mask of Servitude	예속의 가면	draft	low	creature
 Mask of Soul Perception	영혼 인지의 가면	draft	low	item
 Mask of Terror	공포의 가면	draft	low	creature
 Mask of the Shapeshifter	변신자의 가면	draft	low	item
@@ -3943,6 +3955,7 @@ Meenlock	민록	draft	low	creature
 Meenlock Fear	민록의 공포	draft	low	condition
 Meeting of Fates	운명의 만남	draft	low	inspiration
 Melancholy	우울함	draft	low	condition
+Melancholy Heart	우울한 심장	draft	low	condition
 Melee	근접	draft	high	other
 Melee Caster	근접 시전자	draft	low	feature
 Melf's Acid Arrow	멜프의 산성 화살	draft	medium	spell
@@ -4791,6 +4804,7 @@ Protector of the Small	작은 이의 보호자	draft	low	inspiration
 Prowl	배회	draft	low	feature
 Proximity Explosive	근접 폭발물	draft	low	item
 Prying	캐묻기 좋아함	draft	low	condition
+Prying Heart	캐묻기 좋아하는 심장	draft	low	condition
 Psionic Backlash	사이오닉 역류	draft	low	feature
 Psionic Dominance	사이오닉 지배	draft	low	feature
 Psionic Drain	초능력 흡수	draft	low	feature
@@ -5929,6 +5943,7 @@ Spells Learned	습득한 주문	draft	low	rule
 Spellseeking Gloves	주문추적 장갑	draft	low	item
 Spellthief	주문 도둑	draft	low	item
 Sphere of Elemental Balance	원소 균형의 구체	draft	low	spell
+Sphere of Elemental Balance: Acid	원소 균형의 구체: 산성	draft	medium	spell
 Sphere of Elemental Balance: Cold	원소 균형의 구체: 냉기	draft	medium	spell
 Sphere of Elemental Balance: Fire	원소 균형의 구체: 화염	draft	medium	spell
 Spider	거미	draft	high	creature
@@ -6356,6 +6371,7 @@ The Art of Agony	고통의 예술	draft	low	inspiration
 The Art of Destruction	파괴의 예술	draft	low	feature
 The Bard with Nine Lives	목숨이 아홉 개인 바드	draft	low	inspiration
 The Best Offence is Virtually Nonsense	최선의 공격은 사실상 헛소리	draft	low	feature
+The Bitch Queen's Blessing	못된 여왕의 축복	draft	low	item
 The Blast Pendant	폭발 펜던트	draft	low	item
 The Blood of Lathander	라센더의 피	draft	high	item
 The Blushing Mermaid	얼굴 붉힌 인어	draft	low	location
@@ -6694,6 +6710,7 @@ Underdark	언더다크	draft	high	location
 Underdark Beach	언더다크 해변	draft	low	location
 Underground Passage	지하 통로	draft	medium	location
 Underwear	속옷	draft	medium	item
+Undying Cruelty	불멸의 잔혹함	draft	low	condition
 Unearthly	초자연적	draft	low	feature
 Unexpected Parenting	뜻밖의 육아	draft	low	background goal
 Unfamiliar Familiarity	낯선 친숙함	draft	low	background goal
@@ -6819,6 +6836,7 @@ Viconia's Walking Fortress	비코니아의 걸어다니는 요새	draft	low	item
 Villain of the Ages	시대의 악당	draft	low	inspiration
 Vine Growth	덩굴 성장	draft	low	feature
 Violent	난폭함	draft	low	condition
+Violent Heart	난폭한 심장	draft	low	condition
 Violet	바이올렛	draft	medium	character
 Viridian Crystal	청록색 수정	draft	low	item
 Virulent Venom	치명적인 맹독	draft	low	condition
@@ -6933,6 +6951,7 @@ Way of the Four Elements	사원소의 길	draft	medium	class
 Way of the Open Hand	열린 손의 길	draft	medium	subclass
 Waypoints	순간이동 지점	draft	low	rule
 Wayward	제멋대로임	draft	low	condition
+Wayward Heart	제멋대로인 심장	draft	low	condition
 Weak Gifts for Weak Beings	약한 존재를 위한 약한 선물	draft	low	background goal
 Weak Grip	약한 악력	draft	low	condition
 Weakened Constitution	건강 약화	draft	low	condition
@@ -7072,6 +7091,7 @@ Witch Bolt (condition)	마녀의 화살 (상태)	draft	medium	condition
 Withering Barrier	시듦의 방벽	draft	low	condition
 Withering Cut	시드는 베기	draft	low	feature
 Withering Gift	시듦의 선물	draft	low	spell
+Withering Life Force	시드는 생명력	draft	low	condition
 Withering Theft	시듦의 강탈	draft	low	spell
 Withering Touch	시듦의 손길	draft	low	spell
 Withers	위더스	draft	high	character
