@@ -23,15 +23,15 @@ properties:
   Details: 'Range: 18 m (60 ft)'
 ---
 
-# 원소 소환: 화염 원소 (Conjure Elemental: Fire Elemental)
+# 원소 소환: 화염 정령 (Conjure Elemental: Fire Elemental)
 
 > 이 문서는 원소 소환의 특정 변형을 다룬다. 다른 용법은 [원소 소환 (동음이의)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)) 참조.
 
-**원소 소환: 화염 원소**는 [5레벨 소환술 주문](https://bg3.wiki/wiki/Spells)이다. [원소 소환](https://bg3.wiki/wiki/Conjure_Elemental)의 변형으로, 주문시전자가 [화염 원소](https://bg3.wiki/wiki/Fire_Elemental)를 소환할 수 있게 해 준다.
+**원소 소환: 화염 정령**는 [5레벨 소환술 주문](https://bg3.wiki/wiki/Spells)이다. [원소 소환](https://bg3.wiki/wiki/Conjure_Elemental)의 변형으로, 주문시전자가 [화염 정령](https://bg3.wiki/wiki/Fire_Elemental)을 소환할 수 있게 해 준다.
 
 ## 설명
 
-화염 원소는 [그을리는 접촉](https://bg3.wiki/wiki/Smouldering_Touch)과 [분출하는 불씨](https://bg3.wiki/wiki/Erupting_Cinder)를 사용할 수 있고, 적에게 [화상](https://bg3.wiki/wiki/Burning)을 입힐 수 있습니다.
+화염 정령은 [그을리는 접촉](https://bg3.wiki/wiki/Smouldering_Touch)과 [분출하는 불씨](https://bg3.wiki/wiki/Erupting_Cinder)를 사용할 수 있고, 적에게 [화상](https://bg3.wiki/wiki/Burning)을 입힐 수 있습니다.
 
 ## 속성
 
@@ -52,7 +52,7 @@ UID
 
 [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
 
-## 크리처: 화염 원소
+## 크리처: 화염 정령
 
 | [근력](https://bg3.wiki/wiki/Strength) **11** | [민첩](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [건강](https://bg3.wiki/wiki/Constitution) **16** (+3) | [지능](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [지혜](https://bg3.wiki/wiki/Wisdom) **10** | [매력](https://bg3.wiki/wiki/Charisma) **7** (-2) |
 |---|---|---|---|---|---|
@@ -75,4 +75,4 @@ UID
 
 ## 비고
 
-- 화염 원소에게는 [비행](https://bg3.wiki/wiki/Flight)이나 [도약](https://bg3.wiki/wiki/Jump)이 없다. 그래서 파티가 틈이나 절벽을 뛰어넘으면 뒤에 남겨질 수 있다. 파티와 함께 다니게 하려면 [원소 순간이동](https://bg3.wiki/wiki/Elemental_Warp)을 주기적으로 직접 사용하게 해야 한다.
+- 화염 정령에게는 [비행](https://bg3.wiki/wiki/Flight)이나 [도약](https://bg3.wiki/wiki/Jump)이 없다. 그래서 파티가 틈이나 절벽을 뛰어넘으면 뒤에 남겨질 수 있다. 파티와 함께 다니게 하려면 [원소 순간이동](https://bg3.wiki/wiki/Elemental_Warp)을 주기적으로 직접 사용하게 해야 한다.

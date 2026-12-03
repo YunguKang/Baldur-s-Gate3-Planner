@@ -45,7 +45,7 @@ wiki_categories:
 | [원소 소환: 공기 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
 | [원소 소환: 대지 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
 | [원소 소환: 화염 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
-| [원소 소환: 물의 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
+| [원소 소환: 물 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
 | [언데드 생성](../level-6/create-undead.md) | 6 |  | 행동 + 6레벨 주문 슬롯 | 긴 휴식 전까지 | 3 m (10 ft) | - | - |
 | [분해](../level-6/disintegrate.md) | 6 |  | 행동 + 6레벨 주문 슬롯 | - | 9 m (30 ft) | [민첩](../../core-rules/abilities/dexterity.md) [내성 굴림](../../core-rules/saving-throws.md) | 10d6 + 40 [역장](../../core-rules/damage-types/force.md) |
 | [눈길 물기: 수면](https://bg3.wiki/wiki/Eyebite:_Asleep) | 6 |  | 행동 + 6레벨 주문 슬롯 | 10턴 | 18 m (60 ft) | [지혜](../../core-rules/abilities/wisdom.md) [내성 굴림](../../core-rules/saving-throws.md) | - |

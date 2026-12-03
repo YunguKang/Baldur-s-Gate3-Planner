@@ -34,7 +34,7 @@ properties:
 
 > 이 문서는 5레벨 소환술 주문을 다룬다. 다른 뜻에 대해서는 [원소 소환 (동음이의)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation))를 참조.
 
-**원소 소환**은 [5레벨 소환술 주문](../spells.md)이다. 주문시전자가 화염 원소, 대지 원소, 물 정령 또는 공기 정령을 소환할 수 있게 해 준다.
+**원소 소환**은 [5레벨 소환술 주문](../spells.md)이다. 주문시전자가 화염 정령, 대지 정령, 물 정령 또는 공기 정령을 소환할 수 있게 해 준다.
 
 ## 설명
 
@@ -47,7 +47,7 @@ properties:
 
 ## 상위 레벨에서
 
-6레벨에서는 주문시전자가 [공기 미르미돈](../../creatures/air-myrmidon.md), [대지 미르미돈](../../creatures/earth-myrmidon.md), [화염 미르미돈](../../creatures/fire-myrmidon.md) 또는 [물의 미르미돈](../../creatures/water-myrmidon.md)을 소환할 수 있다.
+6레벨에서는 주문시전자가 [공기 미르미돈](../../creatures/air-myrmidon.md), [대지 미르미돈](../../creatures/earth-myrmidon.md), [화염 미르미돈](../../creatures/fire-myrmidon.md) 또는 [물 미르미돈](../../creatures/water-myrmidon.md)을 소환할 수 있다.
 
 ## 기술 정보
 
@@ -62,13 +62,13 @@ UID
 ## 변형
 
 - [원소 소환: 공기 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Elemental)
-- [원소 소환: 대지 원소](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental)
-- [원소 소환: 화염 원소](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental)
+- [원소 소환: 대지 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental)
+- [원소 소환: 화염 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental)
 - [원소 소환: 물 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental)
 - [원소 소환: 공기 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon)
 - [원소 소환: 대지 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon)
 - [원소 소환: 화염 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon)
-- [원소 소환: 물의 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)
+- [원소 소환: 물 미르미돈](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)
 
 ## 습득 방법
 

@@ -87,7 +87,7 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 - [불사르는 시선](https://bg3.wiki/wiki/Immolating_Gaze)
 - [키스라키 지옥불](https://bg3.wiki/wiki/Kith'raki_Inferno)
 - [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan's_Firestorm)
-- [다중 공격 (화염 원소)](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental))
+- [다중 공격 (화염 정령)](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental))
 - [노틸로이드 공습](https://bg3.wiki/wiki/Nautiloid_Airstrike)
 - [과열](https://bg3.wiki/wiki/Overheat)
 - [들이받기](https://bg3.wiki/wiki/Ram)

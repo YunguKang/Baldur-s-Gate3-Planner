@@ -39,7 +39,7 @@ properties:
 
 ## 속성
 
-피해: 12~963d8 [번개](../../core-rules/damage-types/lightning.md) (공기 미르미돈이 살아 있을 때)+ 3d8 [독](../../core-rules/damage-types/poison.md) (대지 미르미돈이 살아 있을 때)+ 3d8 [화염](../../core-rules/damage-types/fire.md) (화염 미르미돈이 살아 있을 때)+ 3d8 [냉기](../../core-rules/damage-types/cold.md) (물의 미르미돈이 살아 있을 때)
+피해: 12~963d8 [번개](../../core-rules/damage-types/lightning.md) (공기 미르미돈이 살아 있을 때)+ 3d8 [독](../../core-rules/damage-types/poison.md) (대지 미르미돈이 살아 있을 때)+ 3d8 [화염](../../core-rules/damage-types/fire.md) (화염 미르미돈이 살아 있을 때)+ 3d8 [냉기](../../core-rules/damage-types/cold.md) (물 미르미돈이 살아 있을 때)
 
 - **세부 정보**
   - [민첩](../../core-rules/abilities/dexterity.md) [내성 굴림](../../core-rules/saving-throws.md) ([주문 내성 난이도](../../core-rules/dice-rolls.md)) (내성 성공 시: 대상은 여전히 절반의 피해를 받는다)

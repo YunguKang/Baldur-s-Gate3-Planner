@@ -73,21 +73,21 @@ wiki_categories:
 
 — 게임 내 종족 설명
 
-용암 원소는 용암으로 이루어져 있다는 점을 빼면 대지 원소와 겉모습이 비슷하다.
+용암 원소는 용암으로 이루어져 있다는 점을 빼면 대지 정령과 겉모습이 비슷하다.
 
 ## 기타
 
 - [공기 정령](../creatures/air-elemental.md)
 - [공기 미르미돈](../creatures/air-myrmidon.md)
 - [진니](../creatures/djinni.md)
-- [대지 원소](../creatures/earth-elemental.md)
+- [대지 정령](../creatures/earth-elemental.md)
 - [대지 미르미돈](../creatures/earth-myrmidon.md)
-- [화염 원소](../creatures/fire-elemental.md)
+- [화염 정령](../creatures/fire-elemental.md)
 - [화염 미르미돈](../creatures/fire-myrmidon.md)
 - [화염 구체](../creatures/flaming-sphere-creature.md)
 - [지옥 구체](../creatures/hell-sphere.md)
 - [물 정령](../creatures/water-elemental.md)
-- [물의 미르미돈](../creatures/water-myrmidon.md)
+- [물 미르미돈](../creatures/water-myrmidon.md)
 
 ## 관련 아이템
 

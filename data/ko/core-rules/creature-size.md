@@ -67,7 +67,7 @@ wiki_categories:
 | [야생 변신: 공기 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon_(condition)) | 소형 | [야생 변신](https://bg3.wiki/wiki/Wild_Shape) | 지속 시간: [긴 휴식](resting.md)까지 |
 | [야생 변신: 대지 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon_(condition)) | 중형 | [야생 변신](https://bg3.wiki/wiki/Wild_Shape) | 지속 시간: [긴 휴식](resting.md)까지 |
 | [야생 변신: 화염 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon_(condition)) | 소형 | [야생 변신](https://bg3.wiki/wiki/Wild_Shape) | 지속 시간: [긴 휴식](resting.md)까지 |
-| [야생 변신: 물의 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition)) | 중형 | [야생 변신](https://bg3.wiki/wiki/Wild_Shape) | 지속 시간: [긴 휴식](resting.md)까지 |
+| [야생 변신: 물 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition)) | 중형 | [야생 변신](https://bg3.wiki/wiki/Wild_Shape) | 지속 시간: [긴 휴식](resting.md)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form) | 지속 시간: [긴 휴식](resting.md)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [안개 자세](https://bg3.wiki/wiki/Mist_Stance) | 지속 시간: [긴 휴식](resting.md)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [바람 걸음](https://bg3.wiki/wiki/Wind_Walk) | 지속 시간: [긴 휴식](resting.md)까지 |

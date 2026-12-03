@@ -314,7 +314,7 @@ wiki_categories:
 
 | [땅의 회합](https://bg3.wiki/wiki/Circle_of_the_Land) | [달의 회합](https://bg3.wiki/wiki/Circle_of_the_Moon) | [포자의 회합](https://bg3.wiki/wiki/Circle_of_the_Spores) | [별의 회합](https://bg3.wiki/wiki/Circle_of_the_Stars) |
 |---|---|---|---|
-| [자연의 수호](https://bg3.wiki/wiki/Nature's_Ward) | 야생 변신을 얻는다: • [야생 변신: 공기 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)<br>• [야생 변신: 대지 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)<br>• [야생 변신: 화염 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon)<br>• [야생 변신: 물의 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) | [포자 확산](https://bg3.wiki/wiki/Spreading_Spores) | [반짝이는 별자리](https://bg3.wiki/wiki/Twinkling_Constellations) |
+| [자연의 수호](https://bg3.wiki/wiki/Nature's_Ward) | 야생 변신을 얻는다: • [야생 변신: 공기 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)<br>• [야생 변신: 대지 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)<br>• [야생 변신: 화염 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon)<br>• [야생 변신: 물 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) | [포자 확산](https://bg3.wiki/wiki/Spreading_Spores) | [반짝이는 별자리](https://bg3.wiki/wiki/Twinkling_Constellations) |
 
 ### 11레벨
 

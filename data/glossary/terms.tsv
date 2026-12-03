@@ -258,6 +258,7 @@ Animal Handling	동물 조련	draft	medium	skill
 Animalistic Vitality	야수의 활력	draft	low	condition
 Animate Dead	망자 조종	draft	medium	spell
 Animate Dead (Balthazar)	망자 조종 (발타자르)	draft	medium	spell
+Animate Dead (disambiguation)	망자 조종 (동음이의)	draft	high	spell
 Animate Dead: Flying Ghoul	망자 조종: 비행 구울	draft	low	spell
 Animate Dead: Flying Ghoul Flock	망자 조종: 비행 구울 떼	draft	low	spell
 Animate Dead: Ghoul	망자 조종: 구울	draft	low	spell
@@ -1259,12 +1260,12 @@ Conjure Elemental	원소 소환	draft	medium	spell
 Conjure Elemental (disambiguation)	원소 소환 (동음이의)	draft	low	other
 Conjure Elemental: Air Elemental	원소 소환: 공기 정령	draft	low	spell
 Conjure Elemental: Air Myrmidon	원소 소환: 공기 미르미돈	draft	low	spell
-Conjure Elemental: Earth Elemental	원소 소환: 대지 원소	draft	low	spell
+Conjure Elemental: Earth Elemental	원소 소환: 대지 정령	draft	low	spell
 Conjure Elemental: Earth Myrmidon	원소 소환: 대지 미르미돈	draft	low	spell
-Conjure Elemental: Fire Elemental	원소 소환: 화염 원소	draft	low	spell
+Conjure Elemental: Fire Elemental	원소 소환: 화염 정령	draft	low	spell
 Conjure Elemental: Fire Myrmidon	원소 소환: 화염 미르미돈	draft	low	spell
 Conjure Elemental: Water Elemental	원소 소환: 물 정령	draft	low	spell
-Conjure Elemental: Water Myrmidon	원소 소환: 물의 미르미돈	draft	low	spell
+Conjure Elemental: Water Myrmidon	원소 소환: 물 미르미돈	draft	low	spell
 Conjure Minor Elemental	하급 원소 소환	draft	medium	spell
 Conjure Minor Elemental: Azer	하급 원소 소환: 아제르	draft	low	spell
 Conjure Minor Elemental: Ice Mephits	하급 원소 소환: 얼음 메핏	draft	low	spell
@@ -1935,7 +1936,7 @@ Dying Stone Lord Thug	죽어가는 스톤 로드 폭력배	draft	low	character
 Eagle Heart	독수리의 심장	draft	medium	feature
 Eagle's Splendour	독수리의 위엄	draft	medium	spell
 Early Access	얼리 액세스	draft	medium	other
-Earth Elemental	대지 원소	draft	low	creature
+Earth Elemental	대지 정령	draft	low	creature
 Earth Myrmidon	대지 미르미돈	draft	medium	creature
 Easing His Leave, and His Pockets	그의 떠남도, 그의 주머니도 가볍게	draft	low	feature
 Easy Pickings	손쉬운 먹잇감	draft	low	feature
@@ -1974,11 +1975,13 @@ Elegant Duellist	우아한 결투가	draft	low	feature
 Elegant Studded Leather	우아한 징 박힌 가죽 갑옷	draft	low	item
 elemental	원소	draft	medium	race
 Elemental Adept	원소 숙련자	draft	medium	feat
+Elemental Adept: Fire	원소 숙련자: 화염	draft	medium	feature
 Elemental Adept: Thunder	원소 숙련자: 천둥	draft	medium	feature
 Elemental Affinity	원소 친화	draft	medium	feature
 Elemental Affinity: Damage	원소 친화: 피해	draft	medium	feature
 Elemental Affinity: Resistance	원소 친화: 저항	draft	medium	feature
 Elemental Age	원소의 시대	draft	low	spell
+Elemental Chaos	원소 혼돈	draft	low	location
 Elemental Cleaver	원소의 도끼	draft	low	feature
 Elemental damage	원소 피해	draft	medium	rule
 Elemental Disciplines	원소 수련	draft	low	feature
@@ -2343,7 +2346,7 @@ Fire Bolt	화염살	draft	high	spell
 Fire Breath	화염 숨결	draft	medium	feature
 Fire Breath (Cone)	화염 숨결 (원뿔)	draft	medium	feature
 Fire Breath (Line)	화염 숨결 (직선)	draft	medium	feature
-Fire Elemental	화염 원소	draft	medium	creature
+Fire Elemental	화염 정령	draft	medium	creature
 Fire Hallucination	화염 환각	draft	low	character
 Fire Myrmidon	화염 미르미돈	draft	medium	creature
 Fire Resistance	화염 저항	draft	medium	condition
@@ -2483,6 +2486,7 @@ Freedom of Movement	이동의 자유	draft	medium	spell
 Freedom of Movement (condition)	이동의 자유 (상태)	draft	medium	condition
 Freeing the Preyed	먹잇감이 된 자의 해방	draft	low	inspiration
 FreezeDuration	FreezeDuration	draft	high	other
+Freezing Claws	얼어붙는 발톱	draft	low	spell
 Frenzied	광분	draft	medium	condition
 Frenzied Fury	광분의 분노	draft	low	condition
 Frenzied Fury (condition)	광분의 분노 (상태)	draft	medium	condition
@@ -3142,6 +3146,7 @@ Hysterical	히스테리	draft	low	condition
 I Ain't Afraid of No Shadows	그림자 따위 무섭지 않아	draft	low	feature
 I've Had Worse	더한 것도 마셔 봤지	draft	low	feature
 Ice	얼음	draft	medium	other
+Ice Breath	얼음 숨결	draft	low	spell
 Ice Cloud	얼음 구름	draft	low	rule
 Ice Knife	얼음 칼	draft	medium	spell
 Ice Mephit	얼음 메핏	draft	medium	creature
@@ -3304,6 +3309,7 @@ Inured to Undeath	언데드에 단련됨	draft	low	feature
 inventory (trader)	재고	draft	low	rule
 Investigate Kagha	카가 조사하기	draft	low	quest
 Investigation	조사	draft	high	skill
+Invigorated Thrall	활력을 얻은 노예	draft	low	condition
 Invigorating Flame	활력의 불꽃	draft	low	spell
 Invisibility	투명	draft	medium	condition
 Invisibility (disambiguation)	투명 (동음이의)	draft	medium	rule
@@ -3562,6 +3568,7 @@ Legendary Action: Leaping Static (condition)	전설적 행동: 도약하는 정�
 Legendary Action: Ocular Nightmare (condition)	전설적 행동: 눈의 악몽 (상태)	draft	low	condition
 Legendary Action: Psionic Visage (condition)	전설적 행동: 사이오닉 형상 (상태)	draft	low	condition
 Legendary Action: Sanctuary of Loss (condition)	전설적 행동: 상실의 성역 (상태)	draft	low	condition
+Legendary Action: Soul Ascension	전설적 행동: 영혼 승천	draft	medium	feature
 Legendary Action: Soul Sacrifice (condition)	전설적 행동: 영혼 희생 (상태)	draft	low	condition
 Legendary Action: Sublimation (condition)	전설적 행동: 승화 (상태)	draft	low	condition
 Legendary Action: The Dead Wastes (condition)	전설적 행동: 죽음의 황무지 (상태)	draft	low	condition
@@ -4261,6 +4268,7 @@ Nightlight	야광버섯	draft	low	item
 Nightlight Fronds	밤빛 엽상체	draft	low	item
 Nightsinger's Favour	밤의 가수의 호의	draft	low	condition
 Nightsong	나이트송	draft	high	character
+Nightsong's Prison	나이트송의 감옥	draft	medium	location
 Nimble	님블	draft	low	character
 Nimblefinger	날랜 손가락	draft	low	other
 Nimblefinger Gloves	날랜 손가락 장갑	draft	low	item
@@ -4975,6 +4983,7 @@ Region	권역	draft	low	rule
 Reithwin	레이스윈	draft	medium	location
 Reithwin Tollhouse	레이스윈 통행료 징수소	draft	medium	location
 Reithwin Town	레이스윈 마을	draft	medium	location
+Rejuvenating Miasma	회복의 독기	draft	low	condition
 Relentless Avenger	끈질긴 복수자	draft	low	feature
 Relentless Endurance	끈질긴 인내	draft	medium	feature
 Relentless Lunge	끈질긴 돌진	draft	low	spell
@@ -5415,6 +5424,7 @@ Seeking Spell	추적 주문	draft	low	feature
 Seeming	외견 변화	draft	low	spell
 Seeming (condition)	외견 변화 (상태)	draft	medium	condition
 Seemingly Gleaming Ring	반짝이는 듯한 반지	draft	low	item
+Seismic Strike	지진 타격	draft	low	spell
 Seize Soul	영혼 강탈	draft	low	action
 Seized By Planar Binding	이계 속박에 붙잡힘	draft	low	condition
 Seldarine	셀다린	draft	medium	race
@@ -5634,6 +5644,7 @@ Shield of Thralls	노예의 방패	draft	low	feature
 shields	방패	draft	high	item
 Shields (equipment)	방패 (장비)	draft	medium	item
 Shifting Corpus Ring	변화하는 육체의 반지	draft	low	item
+Shifting Winds	변화하는 바람	draft	low	spell
 Shillelagh	실레일리	draft	low	spell
 Shillelagh (condition)	실레일리 (상태)	draft	medium	condition
 Shining Staver-of-Skulls	빛나는 두개골 분쇄기	draft	low	item
@@ -5791,6 +5802,7 @@ Snuffed Spark	꺼진 불꽃	draft	low	inspiration
 Soap Bar	비누	draft	low	item
 Sobering Realisation	정신이 번쩍 드는 깨달음	draft	low	feature
 Society of Brilliance	광휘의 협회	draft	low	faction
+Soil-Clogged Slam	흙투성이 후려치기	draft	low	spell
 Soldier	군인	draft	high	background
 Soldier of Faith	신앙의 군인	draft	low	background goal
 Soldier of Fortune	행운의 군인	draft	low	inspiration
@@ -5921,6 +5933,7 @@ Spirit Guardians (disambiguation)	영혼 수호자 (동음이의)	draft	medium	s
 Spirit Guardians (Necrotic)	영혼 수호자 (사령)	draft	low	spell
 Spirit Guardians (Radiant)	영혼 수호자 (광휘)	draft	low	spell
 Spirit Guardians Aura	영혼 수호자 오라	draft	medium	condition
+Spirit Guardians: Radiant	영혼 수호자: 광휘	draft	medium	spell
 Spirit of the Land	대지의 정령	draft	low	feature
 Spiritual Greataxe	영체 대형 도끼	draft	low	spell
 Spiritual Weapon	영체 무기	draft	medium	spell
@@ -6207,6 +6220,7 @@ Swashbuckler	칼잡이	draft	low	subclass
 Sweeping Attack	휩쓸기 공격	draft	low	feature
 Sweeping Cinder Strike	휩쓰는 불씨 일격	draft	low	spell
 Sweet Stone Features	달콤한 석상의 용모	draft	low	condition
+Sweetplum Gales	달콤한 자두 돌풍	draft	low	spell
 Swen Vincke	스벤 빈케	draft	medium	character
 Swiftly Stolen	재빨리 훔치다	draft	low	feature
 Swimming with the Shadows	그림자와 헤엄치기	draft	low	background goal
@@ -6877,7 +6891,7 @@ Water	물	draft	medium	other
 Water Barrel	물통	draft	low	item
 Water Elemental	물 정령	draft	medium	creature
 Water Layer Protection	수막 보호	draft	low	condition
-Water Myrmidon	물의 미르미돈	draft	low	creature
+Water Myrmidon	물 미르미돈	draft	low	creature
 Water Queen	물의 여왕	draft	low	character
 Water Queen's House	물의 여왕의 집	draft	low	location
 Water surface	물 지면 효과	draft	medium	rule
@@ -7002,8 +7016,8 @@ Wild Shape: Rat	야생 변신: 쥐	draft	medium	condition
 Wild Shape: Sabre-Toothed Tiger	야생 변신: 검치호	draft	medium	condition
 Wild Shape: Sabre-Toothed Tiger (condition)	야생 변신: 검치호 (상태)	draft	medium	condition
 Wild Shape: Spider	야생 변신: 거미	draft	medium	feature
-Wild Shape: Water Myrmidon	야생 변신: 물의 미르미돈	draft	low	align compound parts (was 야생 변신: 물 미르미돈)
-Wild Shape: Water Myrmidon (condition)	야생 변신: 물의 미르미돈 (상태)	draft	medium	condition
+Wild Shape: Water Myrmidon	야생 변신: 물 미르미돈	draft	low	align compound parts (was 야생 변신: 물 미르미돈)
+Wild Shape: Water Myrmidon (condition)	야생 변신: 물 미르미돈 (상태)	draft	medium	condition
 Wild Shape: Wolf	야생 변신: 늑대	draft	medium	feature
 Wild Strike	야생의 일격	draft	low	feature
 Wilderness	야생 지대	draft	low	location
@@ -7073,6 +7087,7 @@ Wrathful Smite	분노의 강타	draft	medium	spell
 Wrathful Spirits	분노한 영혼	draft	low	feature
 Writhing Current	꿈틀대는 전류	draft	low	condition
 Writhing Currents	꿈틀대는 전류	draft	low	feature
+Writhing Souls	몸부림치는 영혼	draft	low	condition
 Writhing Tide	꿈틀대는 조류	draft	low	feature
 Writhing Tide (condition)	꿈틀대는 조류 (상태)	draft	low	condition
 Written in Blood	피로 쓰인 약속	draft	low	background goal

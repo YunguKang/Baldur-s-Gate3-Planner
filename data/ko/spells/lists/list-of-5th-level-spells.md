@@ -43,8 +43,8 @@ wiki_categories:
 | [죽음의 구름](../level-5/cloudkill.md) | 5 |  | 행동 + 5레벨 주문 슬롯 | 10턴 | 18 m (60 ft) | - | 5d8 [독](../../core-rules/damage-types/poison.md) |
 | [냉기 원뿔](../level-5/cone-of-cold.md) | 5 |  | 행동 + 5레벨 주문 슬롯 | - | 자신<br> 9 m (30 ft) 원뿔 | [건강](../../core-rules/abilities/constitution.md) [내성 굴림](../../core-rules/saving-throws.md) | 8d8 [냉기](../../core-rules/damage-types/cold.md) |
 | [원소 소환: 공기 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
-| [원소 소환: 대지 원소](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
-| [원소 소환: 화염 원소](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
+| [원소 소환: 대지 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
+| [원소 소환: 화염 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
 | [원소 소환: 물 정령](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental) | 5 |  | 행동 + 5레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft) | - | - |
 | [전염: 실명병](https://bg3.wiki/wiki/Contagion:_Blinding_Sickness) | 5 |  | 행동 + 5레벨 주문 슬롯 | 3턴 | 1.5 m (5 ft) | - | - |
 | [전염: 오물열](https://bg3.wiki/wiki/Contagion:_Filth_Fever) | 5 |  | 행동 + 5레벨 주문 슬롯 | 3턴 | 1.5 m (5 ft) | - | - |

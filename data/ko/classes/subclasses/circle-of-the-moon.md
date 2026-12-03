@@ -54,6 +54,6 @@ wiki_categories:
 - **[야생 변신: 화염 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon) (추가 행동 + 야생 변신 충전 2)**
   - 화염 미르미돈의 형상을 취한다.
   - 화염 미르미돈 형상의 시작 [생명력](https://bg3.wiki/wiki/Hit_points)은 90이며 드루이드 레벨이 둘 오를 때마다 증가한다. [타오르는 일격](https://bg3.wiki/wiki/Scorching_Strike), [미르미돈의 분신](https://bg3.wiki/wiki/Myrmidon%27s_Immolation), [불씨 후려치기](https://bg3.wiki/wiki/Cinderous_Swipe)를 시전할 수 있다.
-- **[야생 변신: 물의 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) (추가 행동 + 야생 변신 충전 2)**
-  - 물의 미르미돈의 형상을 취한다.
-  - 물의 미르미돈 형상의 시작 [생명력](https://bg3.wiki/wiki/Hit_points)은 90이며 드루이드 레벨이 둘 오를 때마다 증가한다. [한겨울 일격](https://bg3.wiki/wiki/Hiemal_Strike), [치유의 증기](https://bg3.wiki/wiki/Healing_Vapours), [폭발성 고드름](https://bg3.wiki/wiki/Explosive_Icicle)을 시전할 수 있다.
+- **[야생 변신: 물 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) (추가 행동 + 야생 변신 충전 2)**
+  - 물 미르미돈의 형상을 취한다.
+  - 물 미르미돈 형상의 시작 [생명력](https://bg3.wiki/wiki/Hit_points)은 90이며 드루이드 레벨이 둘 오를 때마다 증가한다. [한겨울 일격](https://bg3.wiki/wiki/Hiemal_Strike), [치유의 증기](https://bg3.wiki/wiki/Healing_Vapours), [폭발성 고드름](https://bg3.wiki/wiki/Explosive_Icicle)을 시전할 수 있다.
