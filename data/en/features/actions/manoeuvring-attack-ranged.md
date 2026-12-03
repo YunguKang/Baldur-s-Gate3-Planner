@@ -25,26 +25,26 @@ properties:
 
 # Manoeuvring Attack (Ranged)
 
-> This article is about the ranged weapon action. For the melee version, see [Manoeuvring Attack (Melee)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee)). For the passive feature that grants both weapon actions, see [Manoeuvring Attack](https://bg3.wiki/wiki/Manoeuvring_Attack).
+> This article is about the ranged weapon action. For the melee version, see [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md). For the passive feature that grants both weapon actions, see [Manoeuvring Attack](../passive/manoeuvring-attack.md).
 
-**Manoeuvring Attack (Ranged)** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) weapon action. After landing this melee attack, the Battle Master can grant an ally bonus [movement speed](https://bg3.wiki/wiki/Movement_speed) and immunity to [opportunity attacks](https://bg3.wiki/wiki/Opportunity_Attack) for one turn.
+**Manoeuvring Attack (Ranged)** is a [Battle Master](../../classes/subclasses/battle-master.md) weapon action. After landing this melee attack, the Battle Master can grant an ally bonus [movement speed](../../core-rules/resources.md) and immunity to [opportunity attacks](../passive/opportunity-attack.md) for one turn.
 
 ## Description
 
-Attack an enemy. On a hit, you can use [Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre) on an ally, increasing their movement speed.
+Attack an enemy. On a hit, you can use [Forced Manoeuvre](forced-manoeuvre.md) on an ally, increasing their movement speed.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) the damage bonus increases from 1d8 to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md) the damage bonus increases from 1d8 to 1d10.
 
 ## Technical details
 
@@ -54,26 +54,26 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Grants:
 
-- [Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre)
+- [Forced Manoeuvre](forced-manoeuvre.md)
 
 ## Condition: Manoeuvring Attack
 
-**[Manoeuvring Attack](https://bg3.wiki/wiki/Manoeuvring_Attack_(condition))**
+**[Manoeuvring Attack](../../conditions/manoeuvring-attack-condition.md)**
 
 Duration: 1 turn
 
-- Can use [Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre).
+- Can use [Forced Manoeuvre](forced-manoeuvre.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Manoeuvring Attack](https://bg3.wiki/wiki/Manoeuvring_Attack)
+- [Manoeuvring Attack](../passive/manoeuvring-attack.md)

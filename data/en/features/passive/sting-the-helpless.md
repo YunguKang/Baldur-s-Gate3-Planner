@@ -38,14 +38,14 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
+- [Kar'niss](../../creatures/karniss.md)
 
 ## Notes
 
 - Being [disguised](../../spells/level-1/disguise-self.md) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
 - Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](../../conditions/restrained.md) status group, which includes (but is not limited to):
-  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+  - [Black Tentacles](../../conditions/black-tentacles-condition.md), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
   - [Ensnared](../../conditions/ensnared-ensnaring-strike.md), via [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) and all its variations
-  - [Entangled](../../conditions/entangled.md), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
+  - [Entangled](../../conditions/entangled.md), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](../actions/umbral-tangle.md)
   - [Enwebbed](../../conditions/enwebbed.md), via [Web](../../spells/level-2/web.md) or [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
   - [Hamstrung](../../conditions/hamstrung.md), via [Hamstring Shot](../actions/hamstring-shot.md) weapon action, available for [longbows](../../equipment/other/longbows.md) and [shortbows](../../equipment/other/shortbows.md)

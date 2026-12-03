@@ -49,7 +49,7 @@ Duration: 2 turns
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)**: Lash out with deadly claws.
+- **[Claws](claws-cat.md) (Action)**: Lash out with deadly claws.
 
 - **[Meow](meow.md) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
 

@@ -22,18 +22,18 @@ properties:
 
 # Wild Magic: Dark Tendrils
 
-**Wild Magic: Dark Tendrils** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll. Every turn, it deals [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to all nearby creatures and heals the barbarian.
+**Wild Magic: Dark Tendrils** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll. Every turn, it deals [Necrotic](../../core-rules/damage-types/necrotic.md) damage to all nearby creatures and heals the barbarian.
 
 ## Description
 
-Shadowy tendrils lash outwards from you. Each creature within 9 m (30 ft) of you must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Additionally, you gain 1d12 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Shadowy tendrils lash outwards from you. Each creature within 9 m (30 ft) of you must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Additionally, you gain 1d12 [temporary hit points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
 ## Properties
 
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
@@ -45,19 +45,19 @@ UID
 
 ## Condition: Wild Magic: Dark Tendrils
 
-**[Wild Magic: Dark Tendrils](https://bg3.wiki/wiki/Wild_Magic:_Dark_Tendrils_(condition))**
+**[Wild Magic: Dark Tendrils](../../conditions/wild-magic-dark-tendrils-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Each creature within 9 m (30 ft) of you must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Additionally, you gain 1d12 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Each creature within 9 m (30 ft) of you must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Additionally, you gain 1d12 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Bugs
 

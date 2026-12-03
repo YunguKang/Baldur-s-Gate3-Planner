@@ -50,7 +50,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Grym](https://bg3.wiki/wiki/Grym)
+- [Grym](../../creatures/grym.md)
 
 ## Notes
 

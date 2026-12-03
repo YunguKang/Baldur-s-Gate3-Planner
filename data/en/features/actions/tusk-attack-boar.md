@@ -25,7 +25,7 @@ properties:
 
 # Tusk Attack (Boar)
 
-> See also: [Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack)
+> See also: [Tusk Attack](../../disambiguation/tusk-attack.md)
 
 **Tusk Attack** is a class action available to various Boars. Boars use this ability to make a melee attack that deals Slashing Damage to enemies.
 
@@ -35,10 +35,10 @@ Gore a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,12 +51,12 @@ UIDs
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Hellsboar (creature)](https://bg3.wiki/wiki/Hellsboar_(creature)), [Scared Boar](https://bg3.wiki/wiki/Scared_Boar), [Tusk](https://bg3.wiki/wiki/Tusk), [Vengeful Boar (creature)](https://bg3.wiki/wiki/Vengeful_Boar_(creature)), [Verres](https://bg3.wiki/wiki/Verres), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), and [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+Used by creatures: [Hellsboar (creature)](../../creatures/hellsboar-creature.md), [Scared Boar](../../creatures/scared-boar.md), [Tusk](../../creatures/tusk.md), [Vengeful Boar (creature)](../../creatures/vengeful-boar-creature.md), [Verres](../../creatures/verres.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md), and [Verres Major](../../creatures/verres-major.md)

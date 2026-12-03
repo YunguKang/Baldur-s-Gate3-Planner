@@ -25,20 +25,20 @@ properties:
 
 # Kith'raki Inferno
 
-**Kith'raki Inferno** is a unique class action only available during the [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) quest with [Kith'rak Voss](https://bg3.wiki/wiki/Kith%27rak_Voss) as an ally. It allows the party to call upon [Qudenos](https://bg3.wiki/wiki/Qudenos) to incinerate the battlefield, dealing massive fire damage and leaving a lingering wall of flames akin to [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire).
+**Kith'raki Inferno** is a unique class action only available during the [Confront the Elder Brain](../../quests/confront-the-elder-brain.md) quest with [Kith'rak Voss](../../creatures/voss.md) as an ally. It allows the party to call upon [Qudenos](../../creatures/qudenos.md) to incinerate the battlefield, dealing massive fire damage and leaving a lingering wall of flames akin to [Wall of Fire](../../spells/level-4/wall-of-fire.md).
 
 ## Description
 
-Command the [red dragon](https://bg3.wiki/wiki/Qudenos) of Supreme Kith'rak Voss to breathe a wall of fire onto the battlefield.
+Command the [red dragon](../../creatures/qudenos.md) of Supreme Kith'rak Voss to breathe a wall of fire onto the battlefield.
 
 The caster can only use this feature once in their adventure.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 12~72**: 12d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 12~72**: 12d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 30 m (100 ft)
   - Creates Area: Wall of Fire
 
@@ -50,16 +50,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Area: Wall of Fire
 
-**[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area))**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Wall of Fire **[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(condition))**[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • A blazing wall of fire that deals 5d8 [Fire](https://bg3.wiki/wiki/Fire) to anyone within 3 m (10 ft). Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: Whilst on surface • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Wall of Fire](../../spells/areas/wall-of-fire-area.md)**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Fire **[Wall of Fire](../../conditions/wall-of-fire-condition.md)**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • A blazing wall of fire that deals 5d8 [Fire](../../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft). Condition: Burning **[Burning](../../conditions/burning.md)**Duration: Whilst on surface • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action))
+This spell is a variation of:<br>[Gather Your Allies (class action)](gather-your-allies-class-action.md)
 
 Other ways to learn:
 
-- By gaining [Kith'rak Voss](https://bg3.wiki/wiki/Voss) as an ally during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- By gaining [Kith'rak Voss](../../creatures/voss.md) as an ally during [Gather Your Allies](../../quests/gather-your-allies-quest.md).

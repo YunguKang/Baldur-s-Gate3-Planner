@@ -17,7 +17,7 @@ uids:
 
 # Infernal Touch
 
-> See also: [Lesser Infernal Touch](https://bg3.wiki/wiki/Lesser_Infernal_Touch)
+> See also: [Lesser Infernal Touch](lesser-infernal-touch.md)
 
 **Infernal Touch** is a passive feature that adds fire damage to the wearer's weapon attacks or necrotic damage to unarmed attacks.
 

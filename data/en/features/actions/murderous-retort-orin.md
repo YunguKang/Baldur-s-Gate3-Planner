@@ -18,15 +18,15 @@ uids:
 
 # Murderous Retort (Orin)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-> This article is about the action used by Orin. For the version used by Sarevok Anchev, see [Murderous Retort (Sarevok)](https://bg3.wiki/wiki/Murderous_Retort_(Sarevok)).
+> This article is about the action used by Orin. For the version used by Sarevok Anchev, see [Murderous Retort (Sarevok)](murderous-retort-sarevok.md).
 
-**Murderous Retort** is a [Legendary Action](https://bg3.wiki/wiki/Legendary_action) available to [Orin](https://bg3.wiki/wiki/Orin) in Honour mode. It allows them to teleport to an attacker and immediately retaliate with an attack once per round. The attack is guaranteed to hit, regardless of [AC](https://bg3.wiki/wiki/AC).[*verify*]
+**Murderous Retort** is a [Legendary Action](../honour-mode/legendary-actions.md) available to [Orin](../../creatures/orin.md) in Honour mode. It allows them to teleport to an attacker and immediately retaliate with an attack once per round. The attack is guaranteed to hit, regardless of [AC](../../core-rules/armour-class.md).[*verify*]
 
 ## Description
 
-Immediately strike back at an attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)) is active, use [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin)) instead.
+Immediately strike back at an attacker. If [Deathbringer's Legacy](../../conditions/deathbringers-legacy-condition-orin.md) is active, use [Deathbringer's Assault](deathbringer-assault-orin.md) instead.
 
 ## Technical details
 
@@ -46,9 +46,9 @@ Interrupt Contexts
 
 Granted by conditions:
 
-- [Legendary Action: Murderous Retort](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(condition,_Orin))
+- [Legendary Action: Murderous Retort](../../conditions/legendary-action-murderous-retort-condition-orin.md)
 
 ## Notes
 
-- This reaction is triggered when [Orin](https://bg3.wiki/wiki/Orin) is affected by any hostile action, not merely by attacks.
+- This reaction is triggered when [Orin](../../creatures/orin.md) is affected by any hostile action, not merely by attacks.
 - While not directly mentioned in the description, Orin will first teleport to distant attackers before making the retaliation strike. Additionally, the attack will always land if Dread Pursuit is used to teleport to the attacker.[*verify*]

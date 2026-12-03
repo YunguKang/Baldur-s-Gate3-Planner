@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildshape
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), Wildshape
 
 ## How to learn
 

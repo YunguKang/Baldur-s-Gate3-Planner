@@ -45,7 +45,7 @@ Charm (Reaction)
 
 Used by creatures:
 
-- [Dead Mind Flayer (Goblin Camp)](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp)), [Dream Guardian](../../creatures/dream-guardian.md), [Full-illithid](../../races/full-illithid.md), [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)), [Mind Flayer (nautiloid wreck)](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck)), [Mind Flayer (windmill)](../../creatures/mind-flayer-windmill.md), [Minthara](../../creatures/minthara.md), [Omeluum](../../creatures/omeluum.md), [Orpheus](../../creatures/orpheus.md), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
+- [Dead Mind Flayer (Goblin Camp)](../../creatures/dead-mind-flayer-goblin-camp.md), [Dream Guardian](../../creatures/dream-guardian.md), [Full-illithid](../../races/full-illithid.md), [Mind Flayer (creature)](../../creatures/mind-flayer-creature.md), [Mind Flayer (nautiloid wreck)](../../creatures/mind-flayer-nautiloid-wreck.md), [Mind Flayer (windmill)](../../creatures/mind-flayer-windmill.md), [Minthara](../../creatures/minthara.md), [Omeluum](../../creatures/omeluum.md), [Orpheus](../../creatures/orpheus.md), [Rage Queller](../../creatures/rage-queller.md)
 
 Other ways to learn:
 
@@ -55,7 +55,7 @@ Other ways to learn:
 
 ## Notes
 
-- This reaction triggers the [Tadpole Charm](https://bg3.wiki/wiki/Tadpole_Charm) class action against the target.
+- This reaction triggers the [Tadpole Charm](../illithid-powers/tadpole-charm.md) class action against the target.
 - The saving throw does not always appear in the combat log.
 - The charm takes effect *after* the triggering attack, so this is mainly useful against creatures that can make multiple attacks in a turn.
 

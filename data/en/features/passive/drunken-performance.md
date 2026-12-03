@@ -39,5 +39,5 @@ Classes:
 
 - The icon for Drunken Performance does not appear in the Notable Features section of a character's Inventory and Equipment screen.
 - The only indication this spell is functioning is a +2 and a ★ next to [Performance](../../core-rules/skills/performance.md) on the character sheet.
-- The [Performance](../../core-rules/skills/performance.md) bonus functions with or without an active [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) condition.
-- This spell does not grant proficiency in the use of [Musical Instruments](../../items/other/musical-instruments.md). Without other training, [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) still results from [Perform](../../disambiguation/perform-disambiguation.md) attempts.
+- The [Performance](../../core-rules/skills/performance.md) bonus functions with or without an active [Drunk](../../conditions/drunk-drunken-master.md) condition.
+- This spell does not grant proficiency in the use of [Musical Instruments](../../items/other/musical-instruments.md). Without other training, [Poor Performance](../../conditions/poor-performance.md) still results from [Perform](../../disambiguation/perform-disambiguation.md) attempts.

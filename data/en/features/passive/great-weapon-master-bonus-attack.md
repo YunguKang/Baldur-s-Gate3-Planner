@@ -36,7 +36,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Great Weapon Master: Bonus Attack
 
-**[Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(condition))**
+**[Great Weapon Master: Bonus Attack](../../conditions/great-weapon-master-bonus-attack-condition.md)**
 
 Duration: 1 turn
 
@@ -48,19 +48,19 @@ Granted by the feats: [Great Weapon Master](../../feats/feats.md)
 
 Used by creatures:
 
-- [Baretha](../../creatures/baretha.md), [Dead Whitburn Servant](https://bg3.wiki/wiki/Dead_Whitburn_Servant), [Ebber](https://bg3.wiki/wiki/Ebber), [Fry](https://bg3.wiki/wiki/Fry), [Goodge](https://bg3.wiki/wiki/Goodge), [Gravedigger Karcen](https://bg3.wiki/wiki/Gravedigger_Karcen), [Gyordi](https://bg3.wiki/wiki/Gyordi), [Lady Ague](https://bg3.wiki/wiki/Lady_Ague), [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy), [Marcus Falgor](../../creatures/marcus-falgor.md), [Matthew](https://bg3.wiki/wiki/Matthew), [Preyn](https://bg3.wiki/wiki/Preyn), [Watcher Guardian](https://bg3.wiki/wiki/Watcher_Guardian)
+- [Baretha](../../creatures/baretha.md), [Dead Whitburn Servant](../../creatures/dead-whitburn-servant.md), [Ebber](../../creatures/ebber.md), [Fry](../../creatures/fry.md), [Goodge](../../creatures/goodge.md), [Gravedigger Karcen](../../creatures/gravedigger-karcen.md), [Gyordi](../../creatures/gyordi.md), [Lady Ague](../../creatures/lady-ague.md), [Lady Quinsy](../../creatures/lady-quinsy.md), [Marcus Falgor](../../creatures/marcus-falgor.md), [Matthew](../../creatures/matthew.md), [Preyn](../../creatures/preyn.md), [Watcher Guardian](../../creatures/watcher-guardian.md)
 
 ## Notes
 
-- This passive can trigger using any melee weapon and does not require a [Two-Handed](../../equipment/weapon-properties/two-handed.md) or [Versatile](../../equipment/weapon-properties/versatile.md) weapon. The [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(attack)) can also be made with any melee weapon.
+- This passive can trigger using any melee weapon and does not require a [Two-Handed](../../equipment/weapon-properties/two-handed.md) or [Versatile](../../equipment/weapon-properties/versatile.md) weapon. The [Great Weapon Master: Bonus Attack](../actions/great-weapon-master-bonus-attack-attack.md) can also be made with any melee weapon.
 - [Great Weapon Master: All In](great-weapon-master-all-in.md) does not need to be enabled for this passive to trigger.
-- Defeating a creature with [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) also triggers this passive.
+- Defeating a creature with [Non-Lethal Damage](../../conditions/non-lethal-damage.md) also triggers this passive.
 - This passive can be triggered multiple times in one turn, but cannot be triggered by Great Weapon Master: Bonus Attack.
-- Reducing a creature protected by [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) to 0 hit points without killing it still grants [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(condition)).
+- Reducing a creature protected by [Death Ward](../../conditions/death-ward-condition.md) to 0 hit points without killing it still grants [Great Weapon Master: Bonus Attack](../../conditions/great-weapon-master-bonus-attack-condition.md).
 
 ## Bugs
 
-- If a character makes an attack that either starts a combat or makes the character [join the first round of an in-progress combat](../../core-rules/initiative.md), and the attack triggers the [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(condition)) condition, then that condition is removed as soon as the character's turn starts. This effectively means such attacks do not grant Great Weapon Master: Bonus Attack.
+- If a character makes an attack that either starts a combat or makes the character [join the first round of an in-progress combat](../../core-rules/initiative.md), and the attack triggers the [Great Weapon Master: Bonus Attack](../../conditions/great-weapon-master-bonus-attack-condition.md) condition, then that condition is removed as soon as the character's turn starts. This effectively means such attacks do not grant Great Weapon Master: Bonus Attack.
 - Killing a [druid](../../classes/druid.md) with the very next attack after the druid lost their [Wild Shape](../actions/wild-shape.md) form, but before that druid's next turn, does not trigger this feature.
 
 ## Brief preview

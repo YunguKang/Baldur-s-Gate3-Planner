@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
@@ -66,4 +66,4 @@ Granted by items:
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

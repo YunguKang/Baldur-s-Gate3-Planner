@@ -29,13 +29,13 @@ properties:
 
 ## Description
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../../conditions/frightened.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -57,22 +57,22 @@ Version used by Vengeful Souls
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Ancient Servant](https://bg3.wiki/wiki/Ancient_Servant), [Mummy (Create Undead)](https://bg3.wiki/wiki/Mummy_(Create_Undead)), [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion), and [Vengeful Soul](https://bg3.wiki/wiki/Vengeful_Soul)
+Used by creatures: [Ancient Servant](../../creatures/ancient-servant.md), [Mummy (Create Undead)](../../creatures/mummy-create-undead.md), [Mystic Carrion](../../creatures/mystic-carrion.md), and [Vengeful Soul](../../creatures/vengeful-soul.md)
 
 ## Notes
 
-- The DC of this action is fixed to 11 except for the variant used by mummies animated with [Create Undead](https://bg3.wiki/wiki/Create_Undead). In that case it uses [Spell save DC](https://bg3.wiki/wiki/Spell_save_DC) with [Charisma](https://bg3.wiki/wiki/Charisma) as the casting ability. This results in a DC of 13 which can be further modified by [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power).
+- The DC of this action is fixed to 11 except for the variant used by mummies animated with [Create Undead](../../spells/level-6/create-undead.md). In that case it uses [Spell save DC](../../core-rules/dice-rolls.md) with [Charisma](../../core-rules/abilities/charisma.md) as the casting ability. This results in a DC of 13 which can be further modified by [Elixir of Battlemage's Power](../../items/consumables/elixir-of-battlemages-power.md).

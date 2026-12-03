@@ -16,13 +16,13 @@ uids:
 
 # Chilling Strike
 
-> Not to be confused with [Chilling Strikes](https://bg3.wiki/wiki/Chilling_Strikes)
+> Not to be confused with [Chilling Strikes](chilling-strikes.md)
 
 **Chilling Strike** is a passive feature that adds cold damage to every unarmed attack.
 
 ## Description
 
-Your unarmed attacks deal an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage.
+Your unarmed attacks deal an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves)
+- [Snow-Dusted Monastery Gloves](../../equipment/handwear/snow-dusted-monastery-gloves.md)

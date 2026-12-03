@@ -25,7 +25,7 @@ properties:
 
 # Manoeuvring Attack (Melee)
 
-> This article is about the melee weapon action. For the ranged version, see [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged)). For the passive feature that grants both weapon actions, see [Manoeuvring Attack](../passive/manoeuvring-attack.md).
+> This article is about the melee weapon action. For the ranged version, see [Manoeuvring Attack (Ranged)](manoeuvring-attack-ranged.md). For the passive feature that grants both weapon actions, see [Manoeuvring Attack](../passive/manoeuvring-attack.md).
 
 **Manoeuvring Attack (Melee)** is a [Battle Master](../../classes/subclasses/battle-master.md) weapon action. After landing this melee attack, the Battle Master can grant an ally bonus [movement speed](../../core-rules/resources.md) and immunity to [opportunity attacks](../passive/opportunity-attack.md) for one turn.
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Grants:
 
@@ -62,7 +62,7 @@ Spell flags
 
 ## Condition: Manoeuvring Attack
 
-**[Manoeuvring Attack](https://bg3.wiki/wiki/Manoeuvring_Attack_(condition))**
+**[Manoeuvring Attack](../../conditions/manoeuvring-attack-condition.md)**
 
 Duration: 1 turn
 

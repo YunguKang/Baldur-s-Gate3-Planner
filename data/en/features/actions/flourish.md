@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Off Balance
 
@@ -77,4 +77,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Notes
 
-- The damage dealt is [non-lethal](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) and will knock out, rather than kill, targets reduced to 0 hit points.
+- The damage dealt is [non-lethal](../passive/toggle-non-lethal-attacks.md) and will knock out, rather than kill, targets reduced to 0 hit points.

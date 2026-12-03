@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Gnomes](https://bg3.wiki/wiki/Gnome) are granted +2 to [Dexterity](https://bg3.wiki/wiki/Dexterity). [Halflings](https://bg3.wiki/wiki/Halfling) and [Dwarves](https://bg3.wiki/wiki/Dwarf) gain +1 Dexterity.
+[Gnomes](../../races/gnome.md) are granted +2 to [Dexterity](../../core-rules/abilities/dexterity.md). [Halflings](../../races/halfling.md) and [Dwarves](../../races/dwarf.md) gain +1 Dexterity.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 Granted by the equipment:
 
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves)
+- [Nimblefinger Gloves](../../equipment/handwear/nimblefinger-gloves.md)
 
 ## Notes
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Dwarf, Gnome, or Halfling when equipping the item also activates the effect. This effect persists even if dispelled, but doing so does not survive a reload.
-- The Dexterity bonus is uncapped, and can therefore increase [Dexterity](https://bg3.wiki/wiki/Dexterity) to 24 in combination with the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
-  - However, the gloves [do not stack](https://bg3.wiki/wiki/Abilities#Priority) with other capped Dexterity bonuses when Dexterity is above any of those caps. Therefore, this does not work if combined with a feat like [Resilient: Dexterity](https://bg3.wiki/wiki/Resilient:_Dexterity), which caps at 20.
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Dwarf, Gnome, or Halfling when equipping the item also activates the effect. This effect persists even if dispelled, but doing so does not survive a reload.
+- The Dexterity bonus is uncapped, and can therefore increase [Dexterity](../../core-rules/abilities/dexterity.md) to 24 in combination with the [Mirror of Loss](../../meta/mirror-of-loss.md).
+  - However, the gloves [do not stack](../../core-rules/abilities.md) with other capped Dexterity bonuses when Dexterity is above any of those caps. Therefore, this does not work if combined with a feat like [Resilient: Dexterity](resilient-dexterity.md), which caps at 20.

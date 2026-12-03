@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-Once per turn, the wearer can reduce the duration of their [Momentum](https://bg3.wiki/wiki/Momentum) by 1 turn to [Sprint](https://bg3.wiki/wiki/Sprint).
+Once per turn, the wearer can reduce the duration of their [Momentum](../../conditions/momentum.md) by 1 turn to [Sprint](../actions/sprint.md).
 
 ## Technical details
 
@@ -36,13 +36,13 @@ Stats functor context: `OnCast`
 
 ## Grants:
 
-- [Sprint](https://bg3.wiki/wiki/Sprint)
+- [Sprint](../actions/sprint.md)
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Chain of Liberation](https://bg3.wiki/wiki/Chain_of_Liberation) *(unobtainable)*
+- [Chain of Liberation](../../equipment/armour/chain-of-liberation.md) *(unobtainable)*
 
 ## Notes
 

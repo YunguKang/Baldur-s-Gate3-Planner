@@ -16,15 +16,15 @@ uids:
 
 # Land's Stride: Advantage
 
-> See also: [Land's Stride](https://bg3.wiki/wiki/Land%27s_Stride)
+> See also: [Land's Stride](../other/lands-stride.md)
 
-**Land's Stride: Advantage** is a passive feature which grants advantage when resisting some to plant-based effects. It is an unlisted component of the [Land's Stride](https://bg3.wiki/wiki/Land%27s_Stride) feature.
+**Land's Stride: Advantage** is a passive feature which grants advantage when resisting some to plant-based effects. It is an unlisted component of the [Land's Stride](../other/lands-stride.md) feature.
 
 ## Description
 
 You have become an expert at moving through the wilderness.
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against plants that are magically created to impede your movement.*[See Notes]*
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against plants that are magically created to impede your movement.*[See Notes]*
 
 ## Technical details
 
@@ -38,10 +38,10 @@ Property flags: IsHidden
 
 Classes:
 
-- Class level 6: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
-- Class level 8: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
+- Class level 8: [Wildheart](../../classes/subclasses/wildheart.md)
 
 ## Notes
 
-- The only attack this affects is [Constrict](https://bg3.wiki/wiki/Constrict), used by [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight).
-- Unlike the other [Land's Stride](https://bg3.wiki/wiki/Land%27s_Stride) features, this one is not granted to [rangers](https://bg3.wiki/wiki/Ranger) at level 8.
+- The only attack this affects is [Constrict](../actions/constrict.md), used by [Shadow-Cursed Vine Blights](../../creatures/shadow-cursed-vine-blight.md).
+- Unlike the other [Land's Stride](../other/lands-stride.md) features, this one is not granted to [rangers](../../classes/ranger.md) at level 8.

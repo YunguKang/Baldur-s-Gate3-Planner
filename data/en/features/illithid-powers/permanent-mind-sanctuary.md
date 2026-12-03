@@ -34,7 +34,7 @@ Stats functor context: `OnActionResourcesChanged`, `OnCast`, `OnCreate`
 
 ## Condition: Permanent Mind Sanctuary
 
-**[Permanent Mind Sanctuary](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary_(condition))**
+**[Permanent Mind Sanctuary](../../conditions/permanent-mind-sanctuary-condition.md)**
 
 - While in combat, Mind Flayers can use actions and bonus actions interchangeably.
 

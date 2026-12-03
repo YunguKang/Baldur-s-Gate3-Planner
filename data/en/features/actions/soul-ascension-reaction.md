@@ -16,13 +16,13 @@ uids:
 
 # Soul Ascension (reaction)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Soul Ascension** is a legendary reaction available to [Raphael](https://bg3.wiki/wiki/Raphael) while he is in his [Ascended Fiend](https://bg3.wiki/wiki/Fiendish_Ascension) form. It creates an area that, while inside, lets his cambions deal Hellfire damage, and causes Necrotic damage to enemies.
+**Soul Ascension** is a legendary reaction available to [Raphael](../../creatures/raphael.md) while he is in his [Ascended Fiend](fiendish-ascension.md) form. It creates an area that, while inside, lets his cambions deal Hellfire damage, and causes Necrotic damage to enemies.
 
 ## Description
 
-[Ascends](https://bg3.wiki/wiki/Hellfire_Cambion) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) to any non-fiend caught inside.
+[Ascends](../../conditions/hellfire-cambion.md) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](../../core-rules/damage-types/necrotic.md) to any non-fiend caught inside.
 
 ## Technical details
 
@@ -38,5 +38,5 @@ Interrupt Contexts
 
 Granted by conditions:
 
-- [Legendary Action: Soul Ascension](https://bg3.wiki/wiki/Legendary_Action:_Soul_Ascension_(condition))
-- [Legendary Actions Available](https://bg3.wiki/wiki/Legendary_Actions_Available)
+- [Legendary Action: Soul Ascension](../../conditions/legendary-action-soul-ascension-condition.md)
+- [Legendary Actions Available](../../conditions/legendary-actions-available.md)

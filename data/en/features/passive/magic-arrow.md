@@ -33,7 +33,7 @@ Property flags: Highlighted
 
 ## Condition: Magic Arrow
 
-**[Magic Arrow](https://bg3.wiki/wiki/Magic_Arrow_(condition))**
+**[Magic Arrow](../../conditions/magic-arrow-condition.md)**
 
 - Attacks with this weapon are magical to overcome [Resistance](../../core-rules/resistances.md).
 

@@ -26,20 +26,20 @@ properties:
 
 # Sanguine Lash
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Sanguine Lash** is a [legendary action](https://bg3.wiki/wiki/Legendary_action) available to [Orin](https://bg3.wiki/wiki/Orin) in [Honour mode](https://bg3.wiki/wiki/Honour_mode). Once per turn, she can use this reaction to retaliate against nearby attackers with a sweeping slash that hits all enemies in a 180° cone.
+**Sanguine Lash** is a [legendary action](../honour-mode/legendary-actions.md) available to [Orin](../../creatures/orin.md) in [Honour mode](../../core-rules/difficulty.md). Once per turn, she can use this reaction to retaliate against nearby attackers with a sweeping slash that hits all enemies in a 180° cone.
 
 ## Description
 
-Sweep a warped appendage in front of you that [Bleeds](https://bg3.wiki/wiki/Bleeding) targets and knock them back 6ft.
+Sweep a warped appendage in front of you that [Bleeds](../../conditions/bleeding.md) targets and knock them back 6ft.
 
 ## Properties
 
-Damage: 8~648d8 [Slashing](https://bg3.wiki/wiki/Slashing)
+Damage: 8~648d8 [Slashing](../../core-rules/damage-types/slashing.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 4 m (13 ft) Cone
   - Targets: All enemies in the cone
   - Recharge: Per turn
@@ -58,29 +58,29 @@ Reaction which triggers the attack
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by features:
 
-- [Legendary Action: Sanguine Lash](https://bg3.wiki/wiki/Legendary_Action:_Sanguine_Lash)
+- [Legendary Action: Sanguine Lash](../passive/legendary-action-sanguine-lash.md)
 
-Used by creatures: [Orin](https://bg3.wiki/wiki/Orin)
+Used by creatures: [Orin](../../creatures/orin.md)
 
 ## Notes
 
 - Orin will not use this reaction if the attacker is beyond its 4 m (13 ft) range. Any attacks inside the 4 m (13 ft) radius can trigger the reaction whether or not they are melee attacks.
-- If Orin does not use Sanguine Lash in a round, the [Boon of Bhaal](https://bg3.wiki/wiki/Boon_of_Bhaal) will place [Bhaal's Edict](https://bg3.wiki/wiki/Bhaal%27s_Edict_(condition)) on a party member.
+- If Orin does not use Sanguine Lash in a round, the [Boon of Bhaal](../../creatures/boon-of-bhaal.md) will place [Bhaal's Edict](../../conditions/bhaals-edict-condition.md) on a party member.
 - The party should be wary of standing too near the edge of the abyss, as this attack can potentially send multiple party members to their deaths.

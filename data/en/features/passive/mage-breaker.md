@@ -42,4 +42,4 @@ Classes:
 
 Used by creatures:
 
-- [Funglesby](https://bg3.wiki/wiki/Funglesby), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [Ver'yll Wenkiir](../../creatures/veryll-wenkiir.md)
+- [Funglesby](../../creatures/funglesby.md), [Old Flake-Eyes](../../creatures/old-flake-eyes.md), [Ver'yll Wenkiir](../../creatures/veryll-wenkiir.md)

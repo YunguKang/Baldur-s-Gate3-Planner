@@ -40,4 +40,4 @@ Classes:
 
 ## Notes
 
-- Functionally equivalent to [Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition)), and does not stack.
+- Functionally equivalent to [Bull's Strength](../../conditions/bulls-strength-condition.md), and does not stack.

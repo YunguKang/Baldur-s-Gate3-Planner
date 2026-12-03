@@ -24,20 +24,20 @@ properties:
 
 # Multiattack (Flind)
 
-> This article is about the melee Multiattack action used by Flind. For the version used by normal Gnolls, see [Multiattack (Gnoll)](https://bg3.wiki/wiki/Multiattack_(Gnoll)). For the ranged Multiattack used by Flind, see [Multiattack (Ranged)](https://bg3.wiki/wiki/Multiattack_(Ranged)). For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
+> This article is about the melee Multiattack action used by Flind. For the version used by normal Gnolls, see [Multiattack (Gnoll)](multiattack-gnoll.md). For the ranged Multiattack used by Flind, see [Multiattack (Ranged)](multiattack-ranged.md). For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is a class action that allows [Flind](https://bg3.wiki/wiki/Flind) to hit an enemy three times with different flails after entering a [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) beginning with [Seething Fury](https://bg3.wiki/wiki/Seething_Fury).
+**Multiattack** is a class action that allows [Flind](../../creatures/flind.md) to hit an enemy three times with different flails after entering a [Frenzied Fury](../../conditions/frenzied-fury-condition.md) beginning with [Seething Fury](seething-fury.md).
 
 ## Description
 
-Aim one [Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness), one [Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain), and one [Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis) at a target.
+Aim one [Flail of Madness](flail-of-madness.md), one [Flail of Pain](flail-of-pain.md), and one [Flail of Paralysis](flail-of-paralysis.md) at a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30**: Normal weapon damage + Normal weapon damage+ 3d10 [Psychic](https://bg3.wiki/wiki/Psychic) + Normal weapon damage
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30**: Normal weapon damage + Normal weapon damage+ 3d10 [Psychic](../../core-rules/damage-types/psychic.md) + Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,35 +48,35 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Madness
 
-**[Madness](https://bg3.wiki/wiki/Madness)**
+**[Madness](../../conditions/madness.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity.
+- [Hostile](../../core-rules/hostile.md) to everyone in the vicinity.
 
 ## Condition: Paralysed
 
-**[Paralysed](https://bg3.wiki/wiki/Paralysed)**
+**[Paralysed](../../conditions/paralysed.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Attacks against the entity are always [critical hits](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 3 m (10 ft).
-- Attack rolls against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity are always [critical hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Attack rolls against the entity have [Advantage](../../core-rules/advantage.md).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by spells:
 
-- [Seething Fury](https://bg3.wiki/wiki/Seething_Fury)
+- [Seething Fury](seething-fury.md)
 
-Used by creatures: [Flind](https://bg3.wiki/wiki/Flind)
+Used by creatures: [Flind](../../creatures/flind.md)

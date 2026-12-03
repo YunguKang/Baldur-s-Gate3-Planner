@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Treading Twilight
 
-**[Treading Twilight](https://bg3.wiki/wiki/Treading_Twilight)**
+**[Treading Twilight](../../conditions/treading-twilight.md)**
 
 - While remaining obscured, affected entity has a +1 bonus to [Armour Class](../../core-rules/armour-class.md).
 

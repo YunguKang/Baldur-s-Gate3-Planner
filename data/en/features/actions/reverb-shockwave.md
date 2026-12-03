@@ -25,9 +25,9 @@ properties:
 
 # Reverb Shockwave
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Reverb Shockwave** is a special explosion class action used when [Adamantine Reverberation](https://bg3.wiki/wiki/Adamantine_Reverberation_(condition)) expires.
+**Reverb Shockwave** is a special explosion class action used when [Adamantine Reverberation](../../conditions/adamantine-reverberation-condition.md) expires.
 
 ## Description
 
@@ -35,10 +35,10 @@ Violently unleash stored adamantine vibrations to knock targets back 4 m (13 ft)
 
 ## Properties
 
-Damage: 4~324d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+Damage: 4~324d8 [Thunder](../../core-rules/damage-types/thunder.md)
 
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 4 m (13 ft) Radius
   - Pushes: 4 m (13 ft)
   - Targets: Anyone besides self
@@ -53,6 +53,6 @@ UID
 
 Granted by conditions:
 
-- [Adamantine Reverberation](https://bg3.wiki/wiki/Adamantine_Reverberation_(condition))
+- [Adamantine Reverberation](../../conditions/adamantine-reverberation-condition.md)
 
-Used by creatures: [Grym](https://bg3.wiki/wiki/Grym)
+Used by creatures: [Grym](../../creatures/grym.md)

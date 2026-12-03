@@ -31,7 +31,7 @@ properties:
 
 ## Description
 
-Detonate the ki of a creature [Resonating](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with you, hitting the creature and all creatures other than party members and summoned creatures within 5 m (17 ft) of it.
+Detonate the ki of a creature [Resonating](../../conditions/resonating-ki-condition.md) with you, hitting the creature and all creatures other than party members and summoned creatures within 5 m (17 ft) of it.
 
 The resulting explosion causes any nearby creatures Resonating with you to also detonate.
 
@@ -59,7 +59,7 @@ Explosion created at each Reasonating target
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 

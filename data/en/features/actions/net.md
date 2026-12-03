@@ -24,19 +24,19 @@ properties:
 
 # Net
 
-**Net** is a class action available to [Kuo-Toa Hunters](https://bg3.wiki/wiki/Kuo-Toa_Hunter) and [Sahuagin Hunters](https://bg3.wiki/wiki/Sahuagin_Hunter) which allows them to throw nets at their targets, possibly ensnaring them.
+**Net** is a class action available to [Kuo-Toa Hunters](../../creatures/kuo-toa-hunter.md) and [Sahuagin Hunters](../../creatures/sahuagin-hunter.md) which allows them to throw nets at their targets, possibly ensnaring them.
 
 ## Description
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](help.md) the target frees them from the net.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - Ranged Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 8 m (27 ft)
   - Recharge: Per combat
 
@@ -50,16 +50,16 @@ UIDs
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Ensnared (Net)
 
-**[Ensnared](https://bg3.wiki/wiki/Ensnared_(Net))**
+**[Ensnared](../../conditions/ensnared-net.md)**
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [Slashing](https://bg3.wiki/wiki/Slashing) and [Fire](https://bg3.wiki/wiki/Fire) damage remove the netting.
+- [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
+- [Slashing](../../core-rules/damage-types/slashing.md) and [Fire](../../core-rules/damage-types/fire.md) damage remove the netting.
 
 ## How to learn
 
-Used by creatures: [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter) and [Sahuagin Hunter](https://bg3.wiki/wiki/Sahuagin_Hunter)
+Used by creatures: [Kuo-Toa Hunter](../../creatures/kuo-toa-hunter.md) and [Sahuagin Hunter](../../creatures/sahuagin-hunter.md)

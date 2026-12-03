@@ -39,7 +39,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Dolor](../../creatures/dolor.md), [Drim](https://bg3.wiki/wiki/Drim), [Friol](../../creatures/friol.md), [Minthara](../../creatures/minthara.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Trinoda](https://bg3.wiki/wiki/Trinoda)
+- [Dolor](../../creatures/dolor.md), [Drim](../../creatures/drim.md), [Friol](../../creatures/friol.md), [Minthara](../../creatures/minthara.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Trinoda](../../creatures/trinoda.md)
 
 ## Brief preview
 

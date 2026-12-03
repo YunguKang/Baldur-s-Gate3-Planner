@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Fog
 
-**Wild Magic: Fog** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it allows them to spontaneously create a [fog](https://bg3.wiki/wiki/Fog) around themselves that [blinds](https://bg3.wiki/wiki/Blinded_(condition)) every creature inside it.
+**Wild Magic: Fog** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it allows them to spontaneously create a [fog](../../core-rules/surfaces/fog.md) around themselves that [blinds](../../conditions/blinded.md) every creature inside it.
 
 ## Description
 
-Create a cloud of fog around yourself. Creatures within are [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) and [Blinded](https://bg3.wiki/wiki/Blinded).
+Create a cloud of fog around yourself. Creatures within are [Heavily Obscured](../../conditions/heavily-obscured.md) and [Blinded](../../conditions/blinded.md).
 
 ## Properties
 
@@ -35,10 +35,10 @@ UID
 
 ## Area: Fog
 
-**[Fog](https://bg3.wiki/wiki/Fog)**Duration: 3 turns Heavily Obscures and Blinds creatures within. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Fog](../../core-rules/surfaces/fog.md)**Duration: 3 turns Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

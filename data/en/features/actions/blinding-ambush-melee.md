@@ -30,11 +30,11 @@ properties:
 
 This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Blinding Ambush** is a [legendary action](../../unsorted/legendary-actions.md) used by [Yurgir](https://bg3.wiki/wiki/Yurgir) when a target marked by [Watchful Hunt](https://bg3.wiki/wiki/Watchful_Hunt) attacks or casts a spell. It is a melee attack that deals radiant damage and possibly blinds the marked target. Yurgir also has a [ranged variant](https://bg3.wiki/wiki/Blinding_Ambush_(ranged)) of this attack.
+**Blinding Ambush** is a [legendary action](../honour-mode/legendary-actions.md) used by [Yurgir](../../creatures/yurgir.md) when a target marked by [Watchful Hunt](watchful-hunt.md) attacks or casts a spell. It is a melee attack that deals radiant damage and possibly blinds the marked target. Yurgir also has a [ranged variant](blinding-ambush-ranged.md) of this attack.
 
 ## Description
 
-Try to [Blind](../../conditions/blinded.md) a [Hunted](https://bg3.wiki/wiki/Hunted) creature before it attacks or casts a spell against you.
+Try to [Blind](../../conditions/blinded.md) a [Hunted](../../conditions/hunted.md) creature before it attacks or casts a spell against you.
 
 ## Properties
 
@@ -60,7 +60,7 @@ Reaction which triggers the attack
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), IsDefaultWeaponAction, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), IsDefaultWeaponAction, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blinded
 
@@ -75,7 +75,7 @@ Duration: 2 turns
 
 ## How to learn
 
-Used by creatures: [Yurgir](https://bg3.wiki/wiki/Yurgir)
+Used by creatures: [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

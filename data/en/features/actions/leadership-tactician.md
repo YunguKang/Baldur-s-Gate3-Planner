@@ -22,15 +22,15 @@ properties:
 
 # Leadership (tactician)
 
-**Leadership** is a class action used by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) on [Tactician](https://bg3.wiki/wiki/Tactician) difficulty and above. It allows him to inspire nearby allies to deal extra force damage and it also marks nearby enemies, granting [Advantage](https://bg3.wiki/wiki/Advantage) to all attacks against them. [Branded](https://bg3.wiki/wiki/Brand_of_the_Absolute) characters are immune to this effect.
+**Leadership** is a class action used by [Dror Ragzlin](../../creatures/dror-ragzlin.md) on [Tactician](../../core-rules/difficulty.md) difficulty and above. It allows him to inspire nearby allies to deal extra force damage and it also marks nearby enemies, granting [Advantage](../../core-rules/advantage.md) to all attacks against them. [Branded](../passive/brand-of-the-absolute.md) characters are immune to this effect.
 
 ## Description
 
-Bolster nearby allies with [Leadership](https://bg3.wiki/wiki/Leadership_(condition)) and mark nearby non-believers as the [Absolute's Enemy](https://bg3.wiki/wiki/Absolute%27s_Enemy).
+Bolster nearby allies with [Leadership](../../conditions/leadership-condition.md) and mark nearby non-believers as the [Absolute's Enemy](../../conditions/absolutes-enemy.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 6 m (20 ft) Radius
@@ -44,18 +44,18 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Leadership Aura (tactician)
 
-**[Leadership Aura](https://bg3.wiki/wiki/Leadership_Aura_(tactician))**
+**[Leadership Aura](../../conditions/leadership-aura-tactician.md)**
 
 Duration: 5 turns
 
-- Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) on their attacks.
-- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](https://bg3.wiki/wiki/Absolute%27s_Enemy).TTactician
-- These effects end if [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) is incapacitated.
+- Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) on their attacks.
+- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](../../conditions/absolutes-enemy.md).TTactician
+- These effects end if [Dror Ragzlin](../../creatures/dror-ragzlin.md) is incapacitated.
 
 ## How to learn
 
-Used by creatures: [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+Used by creatures: [Dror Ragzlin](../../creatures/dror-ragzlin.md)

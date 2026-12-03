@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened).
+The Mummy can [Multiattack](../actions/multiattack-mummy.md) if the target is [Frightened](../../conditions/frightened.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Ancient Servant](https://bg3.wiki/wiki/Ancient_Servant), [Mummy (Create Undead)](https://bg3.wiki/wiki/Mummy_(Create_Undead)), [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion), [Zara](https://bg3.wiki/wiki/Zara)
+- [Ancient Servant](../../creatures/ancient-servant.md), [Mummy (Create Undead)](../../creatures/mummy-create-undead.md), [Mystic Carrion](../../creatures/mystic-carrion.md), [Zara](../../creatures/zara.md)
 
 ## Notes
 
-An identical, but differently worded condition is also used by [Cloakers](https://bg3.wiki/wiki/Cloaker).
+An identical, but differently worded condition is also used by [Cloakers](../../races/cloaker.md).
 
 ## Brief preview
 
-The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+The Mummy can [Multiattack](../actions/multiattack-mummy.md) if the target is [Frightened](../../conditions/frightened.md).

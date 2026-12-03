@@ -61,4 +61,4 @@ Classes:
 ## Bugs
 
 - Regardless of the user's level, the tooltip for this attack always states it deals the base inspiration additional 1d6 damage, but it correctly adds higher Bardic Inspiration dice to the damage (if applicable) when used.
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

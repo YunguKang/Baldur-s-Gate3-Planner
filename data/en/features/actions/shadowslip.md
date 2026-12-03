@@ -22,7 +22,7 @@ properties:
 
 # Shadowslip
 
-**Shadowslip** is a class action only used by [He Who Was](https://bg3.wiki/wiki/He_Who_Was). It allows a [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) to teleport to an unoccupied space.
+**Shadowslip** is a class action only used by [He Who Was](../../creatures/he-who-was.md). It allows a [shadar-kai](../../races/shadar-kai.md) to teleport to an unoccupied space.
 
 ## Description
 
@@ -30,7 +30,7 @@ The shadar-kai teleports to an unoccupied space it can see.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per turn
@@ -43,16 +43,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Granted by conditions:
 
-- [Gloomweave](https://bg3.wiki/wiki/Gloomweave)
+- [Gloomweave](../../conditions/gloomweave.md)
 
-Used by creatures: [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+Used by creatures: [He Who Was](../../creatures/he-who-was.md)
 
 ## Bugs
 
-- Due to a bug with [Misty Presence](https://bg3.wiki/wiki/Misty_Presence), this action is never granted to He Who Was.
+- Due to a bug with [Misty Presence](../passive/misty-presence.md), this action is never granted to He Who Was.

@@ -19,13 +19,13 @@ uids:
 
 # Vengeful Father (passive feature)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Vengeful Father** is a passive feature available to the [Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate) summoned by [Call Consort](https://bg3.wiki/wiki/Call_Consort) in Honour mode.
+**Vengeful Father** is a passive feature available to the [Owlbear Mate](../../creatures/owlbear-mate.md) summoned by [Call Consort](../actions/call-consort.md) in Honour mode.
 
 ## Description
 
-At low health or the death of a family member, this Owlbear becomes [Enraged](https://bg3.wiki/wiki/Owlbear%27s_Rage).
+At low health or the death of a family member, this Owlbear becomes [Enraged](../../conditions/owlbears-rage.md).
 
 ## Technical details
 
@@ -37,7 +37,7 @@ UID
 
 Vengeful Father
 
-Enter into a [Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(Tactician)) after the death of a family member or falling to low Hit Points. Uses [Vengeful Father](https://bg3.wiki/wiki/Vengeful_Father).
+Enter into a [Rage](../../conditions/owlbears-rage-tactician.md) after the death of a family member or falling to low Hit Points. Uses [Vengeful Father](../actions/vengeful-father.md).
 
 - UID `Interrupt_FOR_Owlbear_Daddy_Rage`
 
@@ -45,7 +45,7 @@ Enter into a [Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(Tactician)) after th
 
 Used by creatures:
 
-- [Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate)
+- [Owlbear Mate](../../creatures/owlbear-mate.md)
 
 ## Notes
 

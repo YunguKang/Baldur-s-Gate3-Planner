@@ -26,20 +26,20 @@ properties:
 
 # Telekinetic Thrust
 
-**Telekinetic Thrust** is an action available to [Poltergeists](https://bg3.wiki/wiki/Poltergeist) that allows them to use telekinesis to shove targets, dealing [Force](https://bg3.wiki/wiki/Force) damage.
+**Telekinetic Thrust** is an action available to [Poltergeists](../../creatures/poltergeist.md) that allows them to use telekinesis to shove targets, dealing [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Description
 
 Shove a target with your mind.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../../core-rules/abilities/strength.md) and the target's weight.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 7~34**: 3d10 + 4 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 7~34**: 3d10 + 4 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Target still takes half damage but isn't shoved or prone.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Target still takes half damage but isn't shoved or prone.)
   - Range: 9 m (30 ft)
   - Pushes: 4 m (13 ft)
 
@@ -51,22 +51,22 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Poltergeist](https://bg3.wiki/wiki/Poltergeist)
+Used by creatures: [Poltergeist](../../creatures/poltergeist.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-This creature can see through magical and non-magical darkness, and cannot be [Blinded](https://bg3.wiki/wiki/Blinded).
+This creature can see through magical and non-magical darkness, and cannot be [Blinded](../../conditions/blinded.md).
 
 ## Technical details
 
@@ -34,16 +34,16 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Afara](https://bg3.wiki/wiki/Afara), [Baxta](https://bg3.wiki/wiki/Baxta), [Bluenail](https://bg3.wiki/wiki/Bluenail), [Dohna](https://bg3.wiki/wiki/Dohna), [Dollay](https://bg3.wiki/wiki/Dollay), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Garrigan](https://bg3.wiki/wiki/Garrigan), [Gloommask](https://bg3.wiki/wiki/Gloommask), [Greymask](https://bg3.wiki/wiki/Greymask), [Gydd](https://bg3.wiki/wiki/Gydd), [Hendly](https://bg3.wiki/wiki/Hendly), [Humboldt](https://bg3.wiki/wiki/Humboldt), [Hyrald](https://bg3.wiki/wiki/Hyrald), [Imwise](https://bg3.wiki/wiki/Imwise), [Lamona](https://bg3.wiki/wiki/Lamona), [Mirie](https://bg3.wiki/wiki/Mirie), [Monteith](https://bg3.wiki/wiki/Monteith), [Morann](https://bg3.wiki/wiki/Morann), [Nightmist](https://bg3.wiki/wiki/Nightmist), [Owltalon](https://bg3.wiki/wiki/Owltalon), [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian), [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice), [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry), [Tylda](https://bg3.wiki/wiki/Tylda), [Uttermask](https://bg3.wiki/wiki/Uttermask), [Wilbur](https://bg3.wiki/wiki/Wilbur)
+- [Afara](../../creatures/afara.md), [Baxta](../../creatures/baxta.md), [Bluenail](../../creatures/bluenail.md), [Dohna](../../creatures/dohna.md), [Dollay](../../creatures/dollay.md), [Fredrichk](../../creatures/fredrichk.md), [Garrigan](../../creatures/garrigan.md), [Gloommask](../../creatures/gloommask.md), [Greymask](../../creatures/greymask.md), [Gydd](../../creatures/gydd.md), [Hendly](../../creatures/hendly.md), [Humboldt](../../creatures/humboldt.md), [Hyrald](../../creatures/hyrald.md), [Imwise](../../creatures/imwise.md), [Lamona](../../creatures/lamona.md), [Mirie](../../creatures/mirie.md), [Monteith](../../creatures/monteith.md), [Morann](../../creatures/morann.md), [Nightmist](../../creatures/nightmist.md), [Owltalon](../../creatures/owltalon.md), [Sharran Fidelian](../../creatures/sharran-fidelian.md), [Sharran Novice](../../creatures/sharran-novice.md), [Sharran Sentry](../../creatures/sharran-sentry.md), [Tylda](../../creatures/tylda.md), [Uttermask](../../creatures/uttermask.md), [Wilbur](../../creatures/wilbur.md)
 
 ## Notes
 
-- This passive is only found on Sharrans in or near the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) and the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+- This passive is only found on Sharrans in or near the [House of Grief](../../locations/house-of-grief.md) and the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md).
 
 ## Bugs
 
-- Despite the description, this passive also includes code which allows affected characters to ignore the effects of [Fog](https://bg3.wiki/wiki/Fog) as well as any condition in the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) status group.
+- Despite the description, this passive also includes code which allows affected characters to ignore the effects of [Fog](../../core-rules/surfaces/fog.md) as well as any condition in the [Blinded](../../conditions/technical/blinded-status-group.md) status group.
 
 ## Brief preview
 
-Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+Can see through magical and non-magical darkness, and cannot be [blinded](../../conditions/blinded.md).

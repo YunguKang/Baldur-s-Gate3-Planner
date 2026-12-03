@@ -48,7 +48,7 @@ UID
 
 ## Condition: Inciting Howl
 
-**[Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl_(condition))**
+**[Inciting Howl](../../conditions/inciting-howl-condition.md)**
 
 Duration: 1 turn
 

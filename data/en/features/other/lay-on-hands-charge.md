@@ -41,6 +41,6 @@ Lay on Hands Charges are fully replenished on a [Long Rest](../../core-rules/res
 
 | Name | Cost/Recharge | Range/Area | Effect |
 |---|---|---|---|
-| [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure) | Action + 2 Lay on Hands Charge | Melee: 1.5 m (5 ft) | Cure all [diseases](../../conditions/technical/diseased-status-group.md) and [poisons](../../conditions/technical/poisoned-status-group.md) |
-| [Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) | Action + 2 Lay on Hands Charge | Melee: 1.5 m (5 ft) | 4 × (Paladin level) [Hit Points](../../core-rules/hit-points.md) |
-| [Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) | Action + Lay on Hands Charge | Melee: 1.5 m (5 ft) | 2 × (Paladin level) [Hit Points](../../core-rules/hit-points.md) |
+| [Lay on Hands: Cure](../actions/lay-on-hands-cure.md) | Action + 2 Lay on Hands Charge | Melee: 1.5 m (5 ft) | Cure all [diseases](../../conditions/technical/diseased-status-group.md) and [poisons](../../conditions/technical/poisoned-status-group.md) |
+| [Lay on Hands: Greater Healing](../actions/lay-on-hands-greater-healing.md) | Action + 2 Lay on Hands Charge | Melee: 1.5 m (5 ft) | 4 × (Paladin level) [Hit Points](../../core-rules/hit-points.md) |
+| [Lay on Hands: Lesser Healing](../actions/lay-on-hands-lesser-healing.md) | Action + Lay on Hands Charge | Melee: 1.5 m (5 ft) | 2 × (Paladin level) [Hit Points](../../core-rules/hit-points.md) |

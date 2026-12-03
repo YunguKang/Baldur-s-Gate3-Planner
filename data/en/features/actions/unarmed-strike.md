@@ -24,7 +24,7 @@ properties:
 
 # Unarmed Strike
 
-> This article is about the action. For the Monk bonus action, see [Unarmed Strike (Monk)](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)).
+> This article is about the action. For the Monk bonus action, see [Unarmed Strike (Monk)](unarmed-strike-monk.md).
 
 **Unarmed Strike** is a common [Action](../../core-rules/resources.md) which allows the user to make an attack with their bare fists when no melee weapons are equipped.
 

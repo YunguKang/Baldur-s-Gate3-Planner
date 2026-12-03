@@ -42,7 +42,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Favoured Weapon
 
-**[Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon_(condition))**
+**[Favoured Weapon](../../conditions/favoured-weapon-condition.md)**
 
 - This weapon has +1 bonus to damage and attack rolls.
 

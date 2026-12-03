@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag))
+CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md)
 
 ## Condition: Prone
 
@@ -76,13 +76,13 @@ Granted by spells:
 
 - [Rage: Eagle Heart](rage-eagle-heart.md)
 
-Used by creatures: [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+Used by creatures: [Shiv Dahlia](../../creatures/shiv-dahlia.md)
 
 ## Notes
 
 - Any effects that boost jump range like the [Athlete](../../feats/feats.md) feat or [Enhance Leap](../../spells/level-1/enhance-leap.md) apply to Diving Strike as well. Refer to this [table of jump distance modifiers](jump.md) for an exhaustive list of such effects.
 - This attack benefits from [high ground](../../core-rules/high-ground-rules.md) bonus to attack rolls. Note that this ability requires a 1.5 m (5 ft) elevation over the target, but the high ground bonus requires a slightly higher 2.5 m (8 ft) elevation.
-- A stack of two [crates](https://bg3.wiki/wiki/Crate) is sufficient to get the required 1.5 m (5 ft) height advantage against a target on level ground. It is also sufficient to unlock the +2 high ground bonus to the attack roll.
+- A stack of two [crates](../../disambiguation/crate.md) is sufficient to get the required 1.5 m (5 ft) height advantage against a target on level ground. It is also sufficient to unlock the +2 high ground bonus to the attack roll.
 - Diving strike counts as a jump for the purposes of features like [Shockwave](../passive/shockwave.md).
 
 ## Bugs

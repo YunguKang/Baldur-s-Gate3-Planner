@@ -29,7 +29,7 @@ properties:
 
 ## Description
 
-Punch twice in quick succession and [Stagger](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) the target, making it unable to take [Reactions](../../core-rules/resources.md).
+Punch twice in quick succession and [Stagger](../../conditions/open-hand-technique-staggered.md) the target, making it unable to take [Reactions](../../core-rules/resources.md).
 
 ## Properties
 
@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Open Hand Technique: Staggered
 
-**[Open Hand Technique: Staggered](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered)**
+**[Open Hand Technique: Staggered](../../conditions/open-hand-technique-staggered.md)**
 
 Duration: 1 turn
 
@@ -65,7 +65,7 @@ Classes:
 
 ## Notes
 
-- [Open Hand Technique: Staggered](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) prevents the target from spending [Reactions](../../core-rules/resources.md), not from taking reactions entirely. This is important since many of the legendary actions given to bosses in [Honour mode](../../core-rules/difficulty.md) are reactions which do not cost a [Reaction](../../core-rules/resources.md) resource.
+- [Open Hand Technique: Staggered](../../conditions/open-hand-technique-staggered.md) prevents the target from spending [Reactions](../../core-rules/resources.md), not from taking reactions entirely. This is important since many of the legendary actions given to bosses in [Honour mode](../../core-rules/difficulty.md) are reactions which do not cost a [Reaction](../../core-rules/resources.md) resource.
 - This ability is similar to the [Mobile: Evade Opportunity Attack](../passive/mobile-evade-opportunity-attack.md) [feat](../../feats/feats.md) since it disables a target's [Opportunity Attack](../passive/opportunity-attack.md) without a [Saving Throw](../../core-rules/saving-throws.md).
 - This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md), [Martial Arts: Dextrous Attacks](../passive/martial-arts-dextrous-attacks.md), and [Manifestation of Body](../passive/manifestation-of-body.md).
 - This attack does not trigger [Extra Attack](../passive/extra-attack.md) since it does not use an [Action](../../core-rules/resources.md).

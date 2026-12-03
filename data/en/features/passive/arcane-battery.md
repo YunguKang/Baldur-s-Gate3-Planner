@@ -58,7 +58,7 @@ Toggle off context: `OnCastResolved`
 
 ## Condition: Arcane Battery
 
-**[Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery_(condition))**
+**[Arcane Battery](../../conditions/arcane-battery-condition.md)**
 
 - Affected entity's next spell doesn't cost a [spell slot](../../spells/spells.md) in order to cast.
 

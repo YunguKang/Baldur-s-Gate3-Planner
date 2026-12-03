@@ -25,20 +25,20 @@ properties:
 
 # Infectious Bite (Wolf Companion)
 
-> This article is about the version of the attack used by Beast Master wolves. For the version used by rats, see [Infectious Bite (Rat)](https://bg3.wiki/wiki/Infectious_Bite_(Rat)).
+> This article is about the version of the attack used by Beast Master wolves. For the version used by rats, see [Infectious Bite (Rat)](infectious-bite-rat.md).
 
-**Infectious Bite** is a [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) action that replaces the standard [Bite](https://bg3.wiki/wiki/Bite_(Wolf)) action after level 5.
+**Infectious Bite** is a [Wolf Companion](wolf-companion.md) action that replaces the standard [Bite](bite-wolf.md) action after level 5.
 
 ## Description
 
-Bite a target and possibly turn it [Septic](https://bg3.wiki/wiki/Septic).
+Bite a target and possibly turn it [Septic](../../conditions/septic.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -49,25 +49,25 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Septic
 
-**[Septic](https://bg3.wiki/wiki/Septic)**
+**[Septic](../../conditions/septic.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity has its [Constitution](https://bg3.wiki/wiki/Constitution) reduced by 1, and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)
+- Affected entity has its [Constitution](../../core-rules/abilities/constitution.md) reduced by 1, and has [Disadvantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Lupus Major](https://bg3.wiki/wiki/Lupus_Major) and [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
+Used by creatures: [Lupus Major](../../creatures/lupus-major.md) and [Lupus Optumus](../../creatures/lupus-optumus.md)
 
 ## Bugs
 

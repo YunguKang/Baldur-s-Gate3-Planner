@@ -34,7 +34,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Relentless Avenger
 
-**[Relentless Avenger](https://bg3.wiki/wiki/Relentless_Avenger_(condition))**
+**[Relentless Avenger](../../conditions/relentless-avenger-condition.md)**
 
 Duration: 1 turn
 
@@ -48,4 +48,4 @@ Classes:
 
 Used by creatures:
 
-- [Arden](https://bg3.wiki/wiki/Arden), [Brinn](https://bg3.wiki/wiki/Brinn), [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Falla](https://bg3.wiki/wiki/Falla), [Klen](https://bg3.wiki/wiki/Klen), [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), [Lewis Morell](https://bg3.wiki/wiki/Lewis_Morell), [Malik (zealot)](../../creatures/malik-zealot.md), [Munish](https://bg3.wiki/wiki/Munish), [Nadi](https://bg3.wiki/wiki/Nadi), [Niram](https://bg3.wiki/wiki/Niram), [Rylveth](https://bg3.wiki/wiki/Rylveth), [Samwell Staxford](https://bg3.wiki/wiki/Samwell_Staxford), [Soreni](https://bg3.wiki/wiki/Soreni), [Zira](https://bg3.wiki/wiki/Zira)
+- [Arden](../../creatures/arden.md), [Brinn](../../creatures/brinn.md), [Charismatic Sentinel](../../creatures/charismatic-sentinel.md), [Falla](../../creatures/falla.md), [Klen](../../creatures/klen.md), [Lann Tarv](../../creatures/lann-tarv.md), [Lewis Morell](../../creatures/lewis-morell.md), [Malik (zealot)](../../creatures/malik-zealot.md), [Munish](../../creatures/munish.md), [Nadi](../../creatures/nadi.md), [Niram](../../creatures/niram.md), [Rylveth](../../creatures/rylveth.md), [Samwell Staxford](../../creatures/samwell-staxford.md), [Soreni](../../creatures/soreni.md), [Zira](../../creatures/zira.md)

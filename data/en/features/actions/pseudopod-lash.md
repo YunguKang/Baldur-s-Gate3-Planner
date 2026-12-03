@@ -26,20 +26,20 @@ properties:
 
 # Pseudopod Lash
 
-**Pseudopod Lash** is a class action available to [Mimics](https://bg3.wiki/wiki/Mimic).
+**Pseudopod Lash** is a class action available to [Mimics](../../creatures/mimic.md).
 
 ## Description
 
-Lash out with a tongue-like appendage to reduce the target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2 and pull it 6 m (20 ft) closer.
+Lash out with a tongue-like appendage to reduce the target's [Armour Class](../../core-rules/armour-class.md) by 2 and pull it 6 m (20 ft) closer.
 
 The target can't be pulled if it is Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~21**: 3d6 + 3 [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~21**: 3d6 + 3 [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 12 m (40 ft)
   - Pulls: 6 m (20 ft)
 
@@ -51,16 +51,16 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(condition))**
+**[Acid](../../conditions/acid-condition.md)**
 
 Duration: 2 turns
 
-- Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
-Used by creatures: [Mimic](https://bg3.wiki/wiki/Mimic)
+Used by creatures: [Mimic](../../creatures/mimic.md)

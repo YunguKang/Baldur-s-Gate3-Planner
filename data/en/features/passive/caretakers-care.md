@@ -36,7 +36,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Ko'kuu](https://bg3.wiki/wiki/Ko'kuu)
+- [Ko'kuu](../../creatures/kokuu.md)
 
 ## Brief preview
 

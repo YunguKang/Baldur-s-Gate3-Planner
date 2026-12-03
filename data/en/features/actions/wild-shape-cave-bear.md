@@ -20,17 +20,17 @@ properties:
 
 # Wild Shape: Cave Bear
 
-> Not to be confused with [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear)
+> Not to be confused with [Wild Shape: Bear](wild-shape-bear.md)
 
-**Wild Shape: Cave Bear** is a special [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available only to [Halsin](https://bg3.wiki/wiki/Halsin).
+**Wild Shape: Cave Bear** is a special [Wild Shape](wild-shape.md) form available only to [Halsin](../../creatures/halsin.md).
 
 ## Description
 
-Assume the shape of a cave bear that can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Cave_Bear_Wild_Shape)). The cave bear has a starting health of 36 hit points that increases every two druid levels.
+Assume the shape of a cave bear that can [Multiattack](multiattack-cave-bear-wild-shape.md). The cave bear has a starting health of 36 hit points that increases every two druid levels.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -44,46 +44,46 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Wild Shape: Cave Bear
 
-**[Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear_(condition))**
+**[Wild Shape: Cave Bear](../../conditions/wild-shape-cave-bear-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Cave Bear
 
 ### Creature: Cave Bear
 
-| [STR](https://bg3.wiki/wiki/Strength) **20** (+5) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **20** (+5) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 30 |
 | Armour Class | Armour Class | 10 |
 | Size | Size | Large |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Bear)) (Action)**: Lash out with deadly claws.
+- **[Claws](claws-bear.md) (Action)**: Lash out with deadly claws.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Cave_Bear_Wild_Shape)) (Action)**: Aim multiple attacks at a target. (Recharge: Per combat.)
+- **[Multiattack](multiattack-cave-bear-wild-shape.md) (Action)**: Aim multiple attacks at a target. (Recharge: Per combat.)
 
 ## How to learn
 
-Used by creatures: [Halsin](https://bg3.wiki/wiki/Halsin)
+Used by creatures: [Halsin](../../creatures/halsin.md)
 
 ## Notes
 
-- Only available to Halsin. He technically knows this ability permanently as a class action, but cannot use it without a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) charge.
-  - This normally requires 2+ [Druid](https://bg3.wiki/wiki/Druid) levels, but the [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge) granted by the [Shapeshifter Hat](https://bg3.wiki/wiki/Shapeshifter_Hat) also qualifies, allowing activation with any build.
-  - Since this *always* costs a bonus action to activate, a [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) or [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) Halsin can Wild Shape using either an [Action](https://bg3.wiki/wiki/Resources#Action) (for the regular list, *excluding* Cave Bear) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) (for *only* Cave Bear).
+- Only available to Halsin. He technically knows this ability permanently as a class action, but cannot use it without a [Wild Shape](wild-shape.md) charge.
+  - This normally requires 2+ [Druid](../../classes/druid.md) levels, but the [Wild Shape Charge](../other/wild-shape-charge.md) granted by the [Shapeshifter Hat](../../equipment/headwear/shapeshifter-hat.md) also qualifies, allowing activation with any build.
+  - Since this *always* costs a bonus action to activate, a [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) or [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) Halsin can Wild Shape using either an [Action](../../core-rules/resources.md) (for the regular list, *excluding* Cave Bear) or a [Bonus Action](../../core-rules/resources.md) (for *only* Cave Bear).
 
 ## Bugs
 
-- If Halsin is kept as a low-level spellcaster without 2nd-level spell slots or higher (e.g., a Druid 2 / Barbarian 10 split), [Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) can be used without spending a spell slot, for 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Unlike other Wild Shape forms, Cave Bear lacks the `BlockSpellCast()` restriction, but it still normally cannot cast scrolls because it is considered silenced. The exceptions are spells with no [verbal component](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)) that are not in the character's spellbook, or that depend on an item:
-  - Some granted spells: [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt), [Heat Metal: Reapply Damage](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage), [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam), [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl), and [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
-  - Some scrolls: [Scroll of Hypnotic Pattern](https://bg3.wiki/wiki/Scroll_of_Hypnotic_Pattern) and [Scroll of Ice Knife](https://bg3.wiki/wiki/Scroll_of_Ice_Knife)
-  - Using [Metamagic: Subtle Spell](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell) enables all scrolls and the other granted spells: [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning), [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex), [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark), [Recast Sunbeam](https://bg3.wiki/wiki/Recast_Sunbeam), and the recast versions of [Cloudkill](https://bg3.wiki/wiki/Cloudkill), [Eyebite](https://bg3.wiki/wiki/Eyebite), [Telekinesis](https://bg3.wiki/wiki/Telekinesis), and [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
+- If Halsin is kept as a low-level spellcaster without 2nd-level spell slots or higher (e.g., a Druid 2 / Barbarian 10 split), [Lunar Mend](lunar-mend.md) can be used without spending a spell slot, for 1d8 [Hit Points](../../core-rules/hit-points.md).
+- Unlike other Wild Shape forms, Cave Bear lacks the `BlockSpellCast()` restriction, but it still normally cannot cast scrolls because it is considered silenced. The exceptions are spells with no [verbal component](../../spells/technical/hasverbalcomponent-spell-flag.md) that are not in the character's spellbook, or that depend on an item:
+  - Some granted spells: [Activate Witch Bolt](../../spells/level-0/activate-witch-bolt.md), [Heat Metal: Reapply Damage](../../spells/level-2/heat-metal-reapply-damage.md), [Move Moonbeam](../../spells/level-2/move-moonbeam.md), [Produce Flame: Hurl](../../spells/level-0/produce-flame-hurl.md), and [Restore Vitality](../../spells/level-3/restore-vitality.md)
+  - Some scrolls: [Scroll of Hypnotic Pattern](../../items/consumables/scroll-of-hypnotic-pattern.md) and [Scroll of Ice Knife](../../items/consumables/scroll-of-ice-knife.md)
+  - Using [Metamagic: Subtle Spell](../passive/metamagic-subtle-spell.md) enables all scrolls and the other granted spells: [Activate Call Lightning](../../spells/level-3/activate-call-lightning.md), [Reapply Hex](reapply-hex.md), [Reapply Hunter's Mark](../../spells/level-1/reapply-hunters-mark.md), [Recast Sunbeam](../../spells/level-6/recast-sunbeam.md), and the recast versions of [Cloudkill](../../spells/level-5/cloudkill.md), [Eyebite](../../spells/level-6/eyebite.md), [Telekinesis](../../spells/level-5/telekinesis.md), and [Vampiric Touch](../../spells/level-3/vampiric-touch.md)

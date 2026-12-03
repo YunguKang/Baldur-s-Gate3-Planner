@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee))
-- [Menacing Attack (Ranged)](https://bg3.wiki/wiki/Menacing_Attack_(Ranged))
+- [Menacing Attack (Melee)](../actions/menacing-attack-melee.md)
+- [Menacing Attack (Ranged)](../actions/menacing-attack-ranged.md)
 
 ## How to learn
 

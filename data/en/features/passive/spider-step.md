@@ -40,4 +40,4 @@ Granted by the equipment:
 
 ## Notes
 
-- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.
+- Blocks [Difficult Terrain: Web](../../conditions/difficult-terrain-web.md) instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.

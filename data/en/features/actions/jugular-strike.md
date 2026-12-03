@@ -24,25 +24,25 @@ properties:
 
 # Jugular Strike
 
-**Jugular Strike** is a special attack available in [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) and [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger) forms. It deals minor damage normally, but deals significant bonus damage when attacking [Prone](https://bg3.wiki/wiki/Prone) targets.
+**Jugular Strike** is a special attack available in [Wild Shape: Panther](wild-shape-panther.md) and [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md) forms. It deals minor damage normally, but deals significant bonus damage when attacking [Prone](../../conditions/prone.md) targets.
 
 ## Description
 
-Lunge at a creature's throat. If the target is [Prone](https://bg3.wiki/wiki/Prone), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~16 + modifiers**: 1d4 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)+ 2d6 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing) (Against [Prone](https://bg3.wiki/wiki/Prone) targets)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~16 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 2d6 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md) (Against [Prone](../../conditions/prone.md) targets)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At Level 4, this attack deals an additional 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- At Level 8, this additional damage becomes 1d8 [Piercing](https://bg3.wiki/wiki/Piercing).
-- At Level 12, this additional damage becomes 1d10 [Piercing](https://bg3.wiki/wiki/Piercing).
+- At Level 4, this attack deals an additional 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- At Level 8, this additional damage becomes 1d8 [Piercing](../../core-rules/damage-types/piercing.md).
+- At Level 12, this additional damage becomes 1d10 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -52,13 +52,13 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther), [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger), and [Gremishka](https://bg3.wiki/wiki/Gremishka)
+Used by creatures: [Wild Shape: Panther](wild-shape-panther.md), [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md), and [Gremishka](../../races/gremishka.md)
 
 ## Notes
 
-- The panther's version of this attack uses [Dexterity](https://bg3.wiki/wiki/Dexterity) while the sabre-toothed tiger's version uses [Strength](https://bg3.wiki/wiki/Strength).
+- The panther's version of this attack uses [Dexterity](../../core-rules/abilities/dexterity.md) while the sabre-toothed tiger's version uses [Strength](../../core-rules/abilities/strength.md).
 - When polymorphing into a panther, gremishkas get a version of this attack that deals 3d6 extra damage instead.

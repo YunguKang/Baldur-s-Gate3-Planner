@@ -37,7 +37,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Lucretious](https://bg3.wiki/wiki/Lucretious), [Mystic Carrion](../../creatures/mystic-carrion.md)
+- [Lucretious](../../creatures/lucretious.md), [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 

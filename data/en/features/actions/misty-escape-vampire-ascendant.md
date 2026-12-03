@@ -21,9 +21,9 @@ properties:
 
 # Misty Escape (Vampire Ascendant)
 
-> This article is about the action used by ascended Astarion. For other uses, see [Misty Escape (disambiguation)](https://bg3.wiki/wiki/Misty_Escape_(disambiguation)).
+> This article is about the action used by ascended Astarion. For other uses, see [Misty Escape (disambiguation)](../../disambiguation/misty-escape-disambiguation.md).
 
-**Misty Escape** is a class action usable only by [Astarion](../../creatures/astarion.md) if he completed his [quest](https://bg3.wiki/wiki/The_Pale_Elf) by ascending. It allows him to transform into a cloud which can fit through small openings, and has [Advantage](../../core-rules/advantage.md) on Constitution, Dexterity and Strength [Saving Throws](../../core-rules/saving-throws.md).
+**Misty Escape** is a class action usable only by [Astarion](../../creatures/astarion.md) if he completed his [quest](../../quests/the-pale-elf.md) by ascending. It allows him to transform into a cloud which can fit through small openings, and has [Advantage](../../core-rules/advantage.md) on Constitution, Dexterity and Strength [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Gaseous Form
 
@@ -71,11 +71,11 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
-- **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
+- **[Dismiss Gaseous Form](dismiss-gaseous-form.md)**: Dismiss your gaseous shape and turn back into your original form.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
+- **[Ethereal](../passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
 
 ## How to learn
 

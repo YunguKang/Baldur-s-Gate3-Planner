@@ -20,20 +20,20 @@ properties:
 
 # Unpetrification Ray
 
-**Unpetrification Ray** is a class action available to [Spectators](https://bg3.wiki/wiki/Spectator). It allows them to turn a [Petrified](https://bg3.wiki/wiki/Petrified) creature back to its organic form.
+**Unpetrification Ray** is a class action available to [Spectators](../../creatures/spectator.md). It allows them to turn a [Petrified](../../conditions/petrified.md) creature back to its organic form.
 
 ## Description
 
-Turn a [Petrified](https://bg3.wiki/wiki/Petrified) creature back to its organic form.
+Turn a [Petrified](../../conditions/petrified.md) creature back to its organic form.
 
 ## Properties
 
-- **Cost**: [Eyestalk action](https://bg3.wiki/wiki/Eyestalk_Action)
+- **Cost**: [Eyestalk action](../../core-rules/eyestalk-action.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
 ## How to learn
 
-Used by creatures: [Spectator](https://bg3.wiki/wiki/Spectator)
+Used by creatures: [Spectator](../../creatures/spectator.md)

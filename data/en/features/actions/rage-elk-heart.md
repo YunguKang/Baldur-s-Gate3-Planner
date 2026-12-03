@@ -23,13 +23,13 @@ properties:
 
 # Rage: Elk Heart
 
-> This article is about the Elk Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the Elk Heart version of the Rage action. For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
 **Rage: Elk Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Elk Heart](../passive/elk-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their elk-like anger to increase their movement speed and charge into enemies.
 
 ## Description
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Elk_Heart_(condition)) that grants you extraordinary swiftness.
+Enter a [Rage](../../conditions/rage-elk-heart-condition.md) that grants you extraordinary swiftness.
 
 You can use [Primal Stampede](primal-stampede.md), and your [movement speed](../../core-rules/resources.md) increases by 4.5 m (15 ft).
 
@@ -55,11 +55,11 @@ UID
 ## Grants:
 
 - [Primal Stampede](primal-stampede.md)
-- [End Rage](https://bg3.wiki/wiki/End_Rage)
+- [End Rage](end-rage.md)
 
 ## Condition: Rage: Elk Heart
 
-**[Rage: Elk Heart](https://bg3.wiki/wiki/Rage:_Elk_Heart_(condition))**
+**[Rage: Elk Heart](../../conditions/rage-elk-heart-condition.md)**
 
 Duration: 10 turns
 
@@ -70,7 +70,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 
@@ -82,7 +82,7 @@ Classes:
 
 - Class level 3: [Wildheart](../../classes/subclasses/wildheart.md) (with Elk Heart)
 
-Used by creatures: [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
+Used by creatures: [Baff Elkhorn](../../creatures/baff-elkhorn.md)
 
 ## Bugs
 

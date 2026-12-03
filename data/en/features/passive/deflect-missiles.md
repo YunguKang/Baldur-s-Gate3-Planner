@@ -66,7 +66,7 @@ Classes:
 
 Used by creatures:
 
-- [G'imre](https://bg3.wiki/wiki/G'imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik'lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr'ack'la), [Jyd'i'](https://bg3.wiki/wiki/Jyd'i'), [K'i'lar](https://bg3.wiki/wiki/K'i'lar), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir'ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](https://bg3.wiki/wiki/Sh'ari), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [G'imre](../../creatures/gimre.md), [Ghik'lir](../../creatures/ghiklir.md), [Hr'ack'la](../../creatures/hrackla.md), [Jyd'i'](../../creatures/jydi.md), [K'i'lar](../../creatures/kilar.md), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](../../creatures/lord-ambers-bodyguard.md), [Luke](../../creatures/luke.md), [M'i'hayk](../../creatures/mihayk.md), [Mask of Terror (The Blushing Mermaid)](../../creatures/mask-of-terror-the-blushing-mermaid.md), [Mir'ic](../../creatures/miric.md), [Nyk](../../creatures/nyk.md), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](../../creatures/shari.md), [Verik](../../creatures/verik.md), [Way of the Profane Ki](../../creatures/way-of-the-profane-ki.md), [Zelrin](../../creatures/zelrin.md)
 
 ## Notes
 
@@ -76,4 +76,4 @@ Used by creatures:
 ## Bugs
 
 - Damage does *not* need to be reduced to 0 in order to redirect the attack.
-- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](https://bg3.wiki/wiki/Multiattack_(Ranged)) or dual wielded [Hand Crossbows](../../equipment/other/hand-crossbows.md), only the last attack can be deflected to reduce its damage. None of the projectiles can be thrown back with [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md).
+- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](../actions/multiattack-ranged.md) or dual wielded [Hand Crossbows](../../equipment/other/hand-crossbows.md), only the last attack can be deflected to reduce its damage. None of the projectiles can be thrown back with [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md).

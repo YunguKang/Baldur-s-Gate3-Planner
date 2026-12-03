@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Charm](https://bg3.wiki/wiki/Charmed) or [Frighten](https://bg3.wiki/wiki/Frightened) a creature to gain a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+[Charm](../../conditions/charmed.md) or [Frighten](../../conditions/frightened.md) a creature to gain a **1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Stats functor context: `OnStatusApply`
 
 ## Condition: Lieges of the Underdark Blessing
 
-**[Lieges of the Underdark Blessing](https://bg3.wiki/wiki/Lieges_of_the_Underdark_Blessing)**
+**[Lieges of the Underdark Blessing](../../conditions/lieges-of-the-underdark-blessing.md)**
 
 Duration: 3 turns
 
-- Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves)
+- [Cerebral Citadel Gloves](../../equipment/handwear/cerebral-citadel-gloves.md)
 
 ## Notes
 
-- Illithid Euphoria provides a variation of [Bless](https://bg3.wiki/wiki/Bless_(condition)) that does not stack with it.
+- Illithid Euphoria provides a variation of [Bless](../../conditions/bless-condition.md) that does not stack with it.

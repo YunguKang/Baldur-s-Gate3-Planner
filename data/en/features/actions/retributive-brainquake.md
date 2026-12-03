@@ -25,18 +25,18 @@ properties:
 
 # Retributive Brainquake
 
-**Retributive Brainquake** is a passive feature and reaction available to [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain). When damaged, the Netherbrain spends a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to unleash a wave a psionic energy on the attacker and all nearby creatures which deals 10d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage and slows them.
+**Retributive Brainquake** is a passive feature and reaction available to [The Netherbrain](../../creatures/the-netherbrain.md). When damaged, the Netherbrain spends a [Reaction](../../core-rules/resources.md) to unleash a wave a psionic energy on the attacker and all nearby creatures which deals 10d6 [Psychic](../../core-rules/damage-types/psychic.md) damage and slows them.
 
 ## Description
 
-Upon first time that you take damage in a turn, emit a wave of psionic force that [Mindbreaks](https://bg3.wiki/wiki/Mindbroken) nearby enemies.
+Upon first time that you take damage in a turn, emit a wave of psionic force that [Mindbreaks](../../conditions/mindbroken.md) nearby enemies.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
-- **Damage: 10~60**: 10d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Reaction](../../core-rules/resources.md)
+- **Damage: 10~60**: 10d6 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 30 m (100 ft)
   - AoE: 12 m (40 ft) Radius
 
@@ -50,18 +50,18 @@ Action triggered by the passive feature PsionicRebuke_Netherbrain:Passive featur
 
 Spell flags
 
-DisableBlood, [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+DisableBlood, [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Mindbroken
 
-**[Mindbroken](https://bg3.wiki/wiki/Mindbroken)**
+**[Mindbroken](../../conditions/mindbroken.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity is [Slowed](https://bg3.wiki/wiki/Slowed) by the Netherbrain's psyche-shattering might.
+- Affected entity is [Slowed](../../conditions/slowed.md) by the Netherbrain's psyche-shattering might.
 
 ## How to learn
 
-Used by creatures: [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+Used by creatures: [The Netherbrain](../../creatures/the-netherbrain.md)

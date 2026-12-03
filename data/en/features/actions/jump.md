@@ -21,7 +21,7 @@ properties:
 
 # Jump
 
-> See also: [Jump (Frog)](https://bg3.wiki/wiki/Jump_(Frog)) and [Jump (Running)](https://bg3.wiki/wiki/Jump_(Running))
+> See also: [Jump (Frog)](jump-frog.md) and [Jump (Running)](jump-running.md)
 
 **Jump** is a common [Bonus Action](../../core-rules/resources.md) that allows characters to jump vertically or horizontally, up to a distance determined by their [Strength](../../core-rules/abilities/strength.md) score.
 
@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Notes
 

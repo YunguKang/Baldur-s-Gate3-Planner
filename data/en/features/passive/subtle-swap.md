@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) when throwing, and swap positions with the target if they fail a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+You gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) when throwing, and swap positions with the target if they fail a [DC](../../core-rules/dice-rolls.md) 13 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Dark Displacement Gloves](https://bg3.wiki/wiki/Dark_Displacement_Gloves)
+- [Dark Displacement Gloves](../../equipment/handwear/dark-displacement-gloves.md)
 
 ## Notes
 

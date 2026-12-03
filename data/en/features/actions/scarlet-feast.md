@@ -39,13 +39,13 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Variants
 
-- [Scarlet Regeneration](https://bg3.wiki/wiki/Scarlet_Regeneration)
+- [Scarlet Regeneration](scarlet-regeneration.md)
 - [Scarlet Saturation](scarlet-saturation.md)
-- [Scarlet Stupor](https://bg3.wiki/wiki/Scarlet_Stupor)
+- [Scarlet Stupor](scarlet-stupor.md)
 
 ## How to learn
 

@@ -15,11 +15,11 @@ uids:
 
 # Slayer Knowledge
 
-**Slayer Knowledge** is a special passive feature granted to you by a book from [Volo](https://bg3.wiki/wiki/Volo).
+**Slayer Knowledge** is a special passive feature granted to you by a book from [Volo](../../creatures/volo.md).
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on Saving Throws against being [Frightened](https://bg3.wiki/wiki/Frightened) by a Bhaalspawn Slayer - the tome Volo found was *very* informative.
+You have [Advantage](../../core-rules/advantage.md) on Saving Throws against being [Frightened](../../conditions/frightened.md) by a Bhaalspawn Slayer - the tome Volo found was *very* informative.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Granted after reading the book [Regarding the Slayer](https://bg3.wiki/wiki/Regarding_the_Slayer) given to you by [Volo](https://bg3.wiki/wiki/Volo).
+- Granted after reading the book [Regarding the Slayer](../../items/books/regarding-the-slayer.md) given to you by [Volo](../../creatures/volo.md).
 
 ## Notes
 
-- Grants advantage specifically against a [Slayer](https://bg3.wiki/wiki/Slayer)'s [Relentless Lunge](https://bg3.wiki/wiki/Relentless_Lunge) and [Piercing Growl](https://bg3.wiki/wiki/Piercing_Growl) abilities. Contrary to the tooltip, it grants advantage against the entire ability, not just the Frightened status.
+- Grants advantage specifically against a [Slayer](../../creatures/slayer.md)'s [Relentless Lunge](../actions/relentless-lunge.md) and [Piercing Growl](../actions/piercing-growl.md) abilities. Contrary to the tooltip, it grants advantage against the entire ability, not just the Frightened status.

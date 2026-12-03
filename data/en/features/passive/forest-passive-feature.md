@@ -20,7 +20,7 @@ uids:
 
 # Forest (passive feature)
 
-> This article is about the passive feature. For the location in Act One, see [Forest](https://bg3.wiki/wiki/Forest).
+> This article is about the passive feature. For the location in Act One, see [Forest](../../locations/forest.md).
 
 **Forest** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 

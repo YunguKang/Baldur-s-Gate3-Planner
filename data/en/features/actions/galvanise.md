@@ -21,13 +21,13 @@ properties:
 
 # Galvanise
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Galvanise** is a legendary action used by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) in Honour mode. Once per turn, when an ally is attacked, he can grant nearby allies an additional [Action](https://bg3.wiki/wiki/Resources#Action) on their next turn.
+**Galvanise** is a legendary action used by [Dror Ragzlin](../../creatures/dror-ragzlin.md) in Honour mode. Once per turn, when an ally is attacked, he can grant nearby allies an additional [Action](../../core-rules/resources.md) on their next turn.
 
 ## Description
 
-Bestow all allies within 5 m (17 ft) with an [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)) they can spend.
+Bestow all allies within 5 m (17 ft) with an [Action Surge](../../conditions/action-surge-condition.md) they can spend.
 
 ## Properties
 
@@ -38,16 +38,16 @@ Bestow all allies within 5 m (17 ft) with an [Action Surge](https://bg3.wiki/wik
 
 ## Condition: Action Surge
 
-**[Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition))**
+**[Action Surge](../../conditions/action-surge-condition.md)**
 
 Duration: 1 turn
 
-- Can take an extra [Action](https://bg3.wiki/wiki/Gameplay_mechanics#Action_economy) this turn.
+- Can take an extra [Action](../../core-rules/gameplay-mechanics.md) this turn.
 
 ## How to learn
 
-Used by creatures: [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+Used by creatures: [Dror Ragzlin](../../creatures/dror-ragzlin.md)
 
 ## Notes
 
-- Triggering this reaction does not apply [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)) to Dror Ragzlin himself.
+- Triggering this reaction does not apply [Action Surge](../../conditions/action-surge-condition.md) to Dror Ragzlin himself.

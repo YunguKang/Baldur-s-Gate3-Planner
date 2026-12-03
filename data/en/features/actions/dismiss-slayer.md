@@ -18,7 +18,7 @@ properties:
 
 # Dismiss: Slayer
 
-**Dismiss Slayer** is an action available to transformed [Slayer](https://bg3.wiki/wiki/Slayer) that allows them to transform back into their normal form.
+**Dismiss Slayer** is an action available to transformed [Slayer](../../creatures/slayer.md) that allows them to transform back into their normal form.
 
 ## Description
 
@@ -36,10 +36,10 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag)), Wildshape
+[Temporary](../../spells/technical/temporary-spell-flag.md), Wildshape
 
 ## How to learn
 
 Granted by spells:
 
-- [Slayer](https://bg3.wiki/wiki/Slayer_(class_action))
+- [Slayer](slayer-class-action.md)

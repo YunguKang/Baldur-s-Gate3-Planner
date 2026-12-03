@@ -20,7 +20,7 @@ properties:
 
 # Ursine Reinforcements
 
-**Ursine Reinforcements** is an action available to the level 11 or higher Bear companion from the [Beast Master](https://bg3.wiki/wiki/Beast_Master) Ranger class action [Bear Companion](https://bg3.wiki/wiki/Bear_Companion) that summons another bear to fight alongside your current Bear companion.
+**Ursine Reinforcements** is an action available to the level 11 or higher Bear companion from the [Beast Master](../../classes/subclasses/beast-master.md) Ranger class action [Bear Companion](bear-companion.md) that summons another bear to fight alongside your current Bear companion.
 
 ## Description
 
@@ -28,14 +28,14 @@ You summon an additional bear to fight alongside you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Creature: Ursa Major
 
-| [STR](https://bg3.wiki/wiki/Strength) **15** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **15** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 39 | 39 | 39 |
 | Armour Class | Armour Class | Armour Class | 15 | 15 | 15 |
@@ -45,9 +45,9 @@ You summon an additional bear to fight alongside you.
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens)
+Used by creatures: [Ursa Ingens](../../creatures/ursa-ingens.md)
 
 ## Notes
 

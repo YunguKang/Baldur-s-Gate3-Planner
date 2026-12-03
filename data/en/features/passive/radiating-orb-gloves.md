@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer deals [Radiant](https://bg3.wiki/wiki/Radiant) damage, the target receives 2 turns of [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb).
+When the wearer deals [Radiant](../../core-rules/damage-types/radiant.md) damage, the target receives 2 turns of [Radiating Orb](../../conditions/radiating-orb.md).
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Stats functor context: `OnDamage`
 
 ## Condition: Radiating Orb
 
-**[Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)**
+**[Radiating Orb](../../conditions/radiating-orb.md)**
 
 Duration: 2 turns
 
-- Affected entity has **-1** to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) per remaining turn. It also sheds bright light in an area surrounding it.
+- Affected entity has **-1** to [Attack Rolls](../../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it.
 
 - Reduce the duration by 2 each time the entity makes an attack.
 
@@ -44,9 +44,9 @@ Duration: 2 turns
 
 Granted by the equipment:
 
-- [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves)
+- [Luminous Gloves](../../equipment/handwear/luminous-gloves.md)
 
 ## Notes
 
 - In earlier versions, Radiating Orb Gloves applied 1 turn of Radiating Orb instead of 2. This may explain the current typo in the tooltip for this passive feature, which reads "the target receives 2 turn of Radiating Orb", rather than "the target receives 2 turns of Radiating Orb".
-- Radiating Orb Gloves does not work with [Moonbeam](https://bg3.wiki/wiki/Moonbeam).
+- Radiating Orb Gloves does not work with [Moonbeam](../../spells/level-2/moonbeam.md).

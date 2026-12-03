@@ -16,7 +16,7 @@ uids:
 
 # Wild Magic: Cambion
 
-**Wild Magic: Cambion** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it summons a [Cambion](https://bg3.wiki/wiki/Cambion_(creature)) that is hostile to every creature in the area, including the caster.
+**Wild Magic: Cambion** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it summons a [Cambion](../../creatures/cambion-creature.md) that is hostile to every creature in the area, including the caster.
 
 ## Description
 
@@ -30,23 +30,23 @@ UID
 
 ## Creature: Cambion (Planar Ally)
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **14** (+2) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **16** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **14** (+2) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **16** (+3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 82 | 82 | 82 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) (Action)**: [Charm](https://bg3.wiki/wiki/Charmed_(Condition)) a humanoid to prevent it from attacking you. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on Charisma [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- **[Fiendish Charm](../../spells/level-1/fiendish-charm.md) (Action)**: [Charm](../../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on Charisma [Ability Checks](../../core-rules/abilities.md) in dialogue.
 
-- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Rays of Fire](../../spells/level-2/rays-of-fire.md) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Draining Kiss](https://bg3.wiki/wiki/Draining_Kiss) (Action)**: Lay a deadly kiss upon a foe [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)) by your [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm).
+- **[Draining Kiss](draining-kiss.md) (Action)**: Lay a deadly kiss upon a foe [Charmed](../../conditions/charmed.md) by your [Fiendish Charm](../../spells/level-1/fiendish-charm.md).
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

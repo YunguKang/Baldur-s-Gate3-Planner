@@ -28,7 +28,7 @@ properties:
 
 # Timmask Spores (class action)
 
-> This article is about the action granted by the Armour of the Sporekeeper. For other uses, see [Timmask Spores (disambiguation)](https://bg3.wiki/wiki/Timmask_Spores_(disambiguation)).
+> This article is about the action granted by the Armour of the Sporekeeper. For other uses, see [Timmask Spores (disambiguation)](../../disambiguation/timmask-spores-disambiguation.md).
 
 **Timmask Spores** is a special class action available while equipping the [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md) as a [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) druid with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) active.
 
@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Befuddled (Timmask Spores)
 
@@ -68,7 +68,7 @@ Duration: 1 turn
 
 ## Area: Timmask Spores
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](../../core-rules/surfaces/timmask-spores-cloud.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity can't control its actions and wanders around without direction.
 
 ## How to learn
 

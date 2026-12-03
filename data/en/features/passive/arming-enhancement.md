@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Gain a +2 Bonus to [attack](https://bg3.wiki/wiki/Attack) and [damage](https://bg3.wiki/wiki/Damage) rolls with weapons.
+Gain a +2 Bonus to [attack](../../core-rules/attacks.md) and [damage](../../core-rules/damage.md) rolls with weapons.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 Granted by the equipment:
 
-- [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters)
+- [Legacy of the Masters](../../equipment/handwear/legacy-of-the-masters.md)
 
 ## Bugs
 
-- The +2 bonus to attack rolls granted by Arming Enhancement also affects spell attacks, [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike), and [Throw](https://bg3.wiki/wiki/Throw) attacks; however, those attacks do not receive the +2 damage, except for Throw attacks using weapons with the [Thrown](https://bg3.wiki/wiki/Thrown) property.
+- The +2 bonus to attack rolls granted by Arming Enhancement also affects spell attacks, [Unarmed Strikes](../actions/unarmed-strike.md), and [Throw](../actions/throw.md) attacks; however, those attacks do not receive the +2 damage, except for Throw attacks using weapons with the [Thrown](../../equipment/weapon-properties/thrown.md) property.

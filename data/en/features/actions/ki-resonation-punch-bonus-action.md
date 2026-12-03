@@ -29,7 +29,7 @@ properties:
 
 ## Description
 
-Hit a creature with your bare fists, making the ki in its body [Resonate](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with yours.
+Hit a creature with your bare fists, making the ki in its body [Resonate](../../conditions/resonating-ki-condition.md) with yours.
 
 You can then make this ki explode with [Ki Resonation: Blast](ki-resonation-blast.md).
 
@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Resonating Ki
 
-**[Resonating Ki](https://bg3.wiki/wiki/Resonating_Ki_(condition))**
+**[Resonating Ki](../../conditions/resonating-ki-condition.md)**
 
 Duration: 10 turns
 

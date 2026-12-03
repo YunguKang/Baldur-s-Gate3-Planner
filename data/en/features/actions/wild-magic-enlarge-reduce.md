@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Enlarge/Reduce
 
-**Wild Magic: Enlarge/Reduce** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it randomly enlarges or shrinks creatures in an area, including oneself. The chance of either effect is 50%.
+**Wild Magic: Enlarge/Reduce** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it randomly enlarges or shrinks creatures in an area, including oneself. The chance of either effect is 50%.
 
 ## Description
 
-Each creature within 9 m (30 ft) is randomly [Enlarged](https://bg3.wiki/wiki/Enlarged) or [Reduced](https://bg3.wiki/wiki/Reduced).
+Each creature within 9 m (30 ft) is randomly [Enlarged](../../conditions/enlarged.md) or [Reduced](../../conditions/reduced.md).
 
 ## Properties
 
@@ -35,15 +35,15 @@ UID
 
 ## Condition: Enlarged
 
-**[Enlarged](https://bg3.wiki/wiki/Enlarged)**
+**[Enlarged](../../conditions/enlarged.md)**
 
 Duration: 3 turns
 
-- [Size](https://bg3.wiki/wiki/Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../../core-rules/creature-size.md) is increased.
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

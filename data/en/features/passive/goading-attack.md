@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Goading Attack (Melee)](https://bg3.wiki/wiki/Goading_Attack_(Melee))
-- [Goading Attack (Ranged)](https://bg3.wiki/wiki/Goading_Attack_(Ranged))
+- [Goading Attack (Melee)](../actions/goading-attack-melee.md)
+- [Goading Attack (Ranged)](../actions/goading-attack-ranged.md)
 
 ## How to learn
 

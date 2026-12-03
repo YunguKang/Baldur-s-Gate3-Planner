@@ -36,4 +36,4 @@ Granted by the weapons:
 
 ## Notes
 
-- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](../../unsorted/breath-weapon.md), not a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid's [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).
+- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](../../unsorted/breath-weapon.md), not a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid's [Dazzling Breath](../actions/dazzling-breath.md).

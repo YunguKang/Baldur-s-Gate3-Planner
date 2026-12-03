@@ -36,7 +36,7 @@ The damage of weapons with the [Thrown](../../equipment/weapon-properties/thrown
 
 You also deal additional damage based on your [Strength](../../core-rules/abilities/strength.md).
 
-Available only when [Frenzied](https://bg3.wiki/wiki/Frenzied).
+Available only when [Frenzied](../../conditions/frenzied.md).
 
 ## Properties
 
@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), InventorySelection, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), InventorySelection, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Prone
 
@@ -76,7 +76,7 @@ Classes:
 
 - Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
-Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), and [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard)
+Used by creatures: [Abby](../../creatures/abby.md), [Bombasto](../../creatures/bombasto.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](../../creatures/inku-neza.md), and [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md)
 
 ## Notes
 
@@ -86,4 +86,4 @@ Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wi
 
 ## Bugs
 
-- Unlike with an ordinary [Throw](throw.md), throwing [Boo](https://bg3.wiki/wiki/Boo) with enraged throw will not [Blind](../../conditions/blinded.md) the target.
+- Unlike with an ordinary [Throw](throw.md), throwing [Boo](../../creatures/boo.md) with enraged throw will not [Blind](../../conditions/blinded.md) the target.

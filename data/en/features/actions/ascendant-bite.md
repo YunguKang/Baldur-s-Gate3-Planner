@@ -24,13 +24,13 @@ properties:
 
 # Ascendant Bite
 
-**Ascendant Bite** is a class action usable only by [Astarion](../../creatures/astarion.md) if he completed his [quest](https://bg3.wiki/wiki/The_Pale_Elf) by ascending. Ascendant Bite behaves similarly to [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite), healing 6d6 [Hit Points](../../core-rules/hit-points.md) damage and dealing 6d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to the target.
+**Ascendant Bite** is a class action usable only by [Astarion](../../creatures/astarion.md) if he completed his [quest](../../quests/the-pale-elf.md) by ascending. Ascendant Bite behaves similarly to [Vampire Bite](vampire-bite.md), healing 6d6 [Hit Points](../../core-rules/hit-points.md) damage and dealing 6d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to the target.
 
 ## Description
 
 Suck the blood from a living creature to heal yourself.
 
-If the target is humanoid, you become [Happy](https://bg3.wiki/wiki/Happy) and the target becomes [Bloodless](https://bg3.wiki/wiki/Bloodless)
+If the target is humanoid, you become [Happy](../../conditions/happy.md) and the target becomes [Bloodless](../../conditions/bloodless.md)
 
 Biting a creature does not break stealth.
 
@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Happy
 
-**[Happy](https://bg3.wiki/wiki/Happy)**
+**[Happy](../../conditions/happy.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -63,7 +63,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Bloodless
 
-**[Bloodless](https://bg3.wiki/wiki/Bloodless)**
+**[Bloodless](../../conditions/bloodless.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -77,6 +77,6 @@ Other ways to learn:
 
 ## Notes
 
-- Ascendant Bite does not replace [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite); both attacks will be available after ascending.
+- Ascendant Bite does not replace [Vampire Bite](vampire-bite.md); both attacks will be available after ascending.
 - Cannot be used on [Undead](../../races/undead.md), [Plant](../../races/plant.md), [Elemental](../../races/elemental.md), [Ooze](../../creatures/ooze.md), and [Construct](../../creatures/construct.md) creature types.
 - Cannot be used on creatures that are [Petrified](../../conditions/petrified.md).

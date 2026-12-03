@@ -15,16 +15,16 @@ wiki_categories:
 
 # Wail of Loss
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Wail of Loss** is a legendary reaction available to [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) in Honour mode. After being attacked, Malus makes his assistants use [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)), dealing 4d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, possibly inflicting [Confused](https://bg3.wiki/wiki/Confused_(condition)), and pushing the targets back 3 m / 10 ft.
+**Wail of Loss** is a legendary reaction available to [Malus Thorm](../../creatures/malus-thorm.md) in Honour mode. After being attacked, Malus makes his assistants use [Wail of Loss](../../spells/level-4/wail-of-loss-assistant.md), dealing 4d6 [Psychic](../../core-rules/damage-types/psychic.md) damage, possibly inflicting [Confused](https://bg3.wiki/wiki/Confused_(condition)), and pushing the targets back 3 m / 10 ft.
 
 ## Description
 
-Malus Thorm has made all his assistants cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously.
+Malus Thorm has made all his assistants cast [Wail of Loss](../../spells/level-4/wail-of-loss-assistant.md) simultaneously.
 
 ## How to learn
 
 Granted by conditions:
 
-- [Legendary Action: Wail of Loss](https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss_(condition))
+- [Legendary Action: Wail of Loss](../../conditions/legendary-action-wail-of-loss-condition.md)

@@ -28,19 +28,19 @@ properties:
 
 # Intoxicating Strike (Bonus Action)
 
-**Intoxicating Strike** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk class action. It allows a monk to intoxicate enemies on failed [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Intoxicating Strike** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk class action. It allows a monk to intoxicate enemies on failed [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
-Hit a creature with your bare fists and possibly get them [Drunk](https://bg3.wiki/wiki/Drunk).
+Hit a creature with your bare fists and possibly get them [Drunk](../../conditions/drunk.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,18 +51,18 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Drunk
 
-**[Drunk](https://bg3.wiki/wiki/Drunk)**
+**[Drunk](../../conditions/drunk.md)**
 
 Duration: 5 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) and [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 4: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 4: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)

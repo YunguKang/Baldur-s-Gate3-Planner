@@ -24,18 +24,18 @@ properties:
 
 # Rally
 
-**Rally** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter bonus action. This combat manoeuvre allows the Battlemaster to inspire an ally and grant them additional temporary hit points.
+**Rally** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter bonus action. This combat manoeuvre allows the Battlemaster to inspire an ally and grant them additional temporary hit points.
 
 ## Description
 
-Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
-- **Healing**: 8 Temporary [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Superiority Die](../other/superiority-die.md)
+- **Healing**: 8 Temporary [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 1 allied creature
@@ -49,27 +49,27 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Rallied
 
-**[Rallied](https://bg3.wiki/wiki/Rallied)**
+**[Rallied](../../conditions/rallied.md)**
 
 Duration: 5 turns
 
-- Granted 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) by a friendly combatant's rallying cry.
+- Granted 8 [temporary hit points](../../core-rules/hit-points.md) by a friendly combatant's rallying cry.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Rally](https://bg3.wiki/wiki/Rally_(passive_feature))
+- [Rally](../passive/rally-passive-feature.md)
 
 ## Notes
 
-- This action will additionally bring [Downed](https://bg3.wiki/wiki/Downed) allies back to 1 hit point before applying the temporary hit points.
+- This action will additionally bring [Downed](../../conditions/downed.md) allies back to 1 hit point before applying the temporary hit points.
 - This manoeuvre does not improve at level 10 with the increased Superiority Die size.

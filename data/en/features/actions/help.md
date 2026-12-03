@@ -39,7 +39,7 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Notes
 
@@ -51,9 +51,9 @@ Removes the following statuses:
 - [Ensnared](../../conditions/ensnared-ensnaring-strike.md)
 - [Entangled](../../conditions/entangled.md)
 - [Enwebbed](../../conditions/enwebbed.md)
-- [Feigning Death](https://bg3.wiki/wiki/Feigning_Death)
+- [Feigning Death](../../conditions/feigning-death.md)
 - [Gaping Wounds](../../conditions/gaping-wounds.md)
 - [Off Balance](../../conditions/off-balance.md)
 - [Prone](../../conditions/technical/prone-status-group.md)
 - [Sleeping](../../conditions/sleeping.md)
-- [Muddy](https://bg3.wiki/wiki/Muddy)
+- [Muddy](../../conditions/muddy.md)

@@ -15,9 +15,9 @@ uids:
 
 # Wild Magic: Speak with Animals
 
-> This article is about Wild Magic feature. For the spell, see [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). For the condition, see [Speak with Animals (condition)](https://bg3.wiki/wiki/Speak_with_Animals_(condition)). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
+> This article is about Wild Magic feature. For the spell, see [Speak with Animals](../../spells/level-1/speak-with-animals.md). For the condition, see [Speak with Animals (condition)](../../conditions/speak-with-animals-condition.md). For other uses, see [Speak with Animals (disambiguation)](../../disambiguation/speak-with-animals-disambiguation.md).
 
-**Wild Magic: Speak with Animals** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it grants the user the ability to talk to various [beasts](https://bg3.wiki/wiki/Beast) when they cannot normally do so.
+**Wild Magic: Speak with Animals** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it grants the user the ability to talk to various [beasts](../../creatures/beast.md) when they cannot normally do so.
 
 ## Description
 
@@ -31,14 +31,14 @@ UID
 
 ## Condition: Speak with Animals
 
-**[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
+**[Speak with Animals](../../conditions/speak-with-animals-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts).
+- Can comprehend and communicate with [beasts](../../creatures/beast.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

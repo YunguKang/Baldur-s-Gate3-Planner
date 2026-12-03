@@ -21,11 +21,11 @@ This reaction allows the user to automatically succeed a Saving Throw once per L
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may succeed instead.
+Once per [Long Rest](../../core-rules/resting.md), when you fail a [Saving Throw](../../core-rules/saving-throws.md), you may succeed instead.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -45,7 +45,7 @@ Enable Contexts
 
 Granted by features:
 
-- [Infernal Evasion](https://bg3.wiki/wiki/Infernal_Evasion)
+- [Infernal Evasion](../passive/infernal-evasion.md)
 
 ## Notes
 
@@ -53,5 +53,5 @@ Granted by features:
 
 ## Bugs
 
-- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
+- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
 - This reaction still triggers on saving throws that are already successful, wasting the effect.

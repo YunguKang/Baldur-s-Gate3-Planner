@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Unstable Backlash (Reaction)
 
-While [Raging](../../conditions/rage-condition.md), when you take damage or fail a [Saving Throw](../../core-rules/saving-throws.md), you trigger another [Wild Magic effect](https://bg3.wiki/wiki/Wild_Magic_table_(barbarian)). This replaces your current Wild Magic effect.
+While [Raging](../../conditions/rage-condition.md), when you take damage or fail a [Saving Throw](../../core-rules/saving-throws.md), you trigger another [Wild Magic effect](../tables/wild-magic-table-barbarian.md). This replaces your current Wild Magic effect.
 
 - Ask
 - UID `Interrupt_Unstable_Backlash`
@@ -50,4 +50,4 @@ Classes:
 
 ## Bugs
 
-- [Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights) ends immediately after being triggered by Unstable Backlash.
+- [Protective Lights](../actions/wild-magic-protective-lights.md) ends immediately after being triggered by Unstable Backlash.

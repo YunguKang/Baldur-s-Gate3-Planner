@@ -24,18 +24,18 @@ properties:
 
 # Bufotoxin
 
-**Bufotoxin** is a class action used by [Conjured Frogs](https://bg3.wiki/wiki/Conjured_Frog) that deals Acid damage and potentially applies a toxin.
+**Bufotoxin** is a class action used by [Conjured Frogs](../../creatures/conjured-frog.md) that deals Acid damage and potentially applies a toxin.
 
 ## Description
 
-Touch a creature and possibly impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Touch a creature and possibly impose [Disadvantage](../../core-rules/advantage.md) on its Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1**: 1 [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1**: 1 [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -46,23 +46,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Bufotoxin
 
-**[Bufotoxin](https://bg3.wiki/wiki/Bufotoxin_(condition))**
+**[Bufotoxin](../../conditions/bufotoxin-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Used by creatures: [Conjured Frog](https://bg3.wiki/wiki/Conjured_Frog)
+Used by creatures: [Conjured Frog](../../creatures/conjured-frog.md)
 
 ## Notes
 
-- The spellcasting ability of a conjured frog is Dexterity so this will have a DC of 11 which could theoretically be improved by feeding the familiar a [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power).
-- This is one of a very small handful of attacks that do not use [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) but work with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack). This exception is made so that [Pact of the Chain's](https://bg3.wiki/wiki/Pact_of_the_Chain) [Deepened Pact](https://bg3.wiki/wiki/Deepened_Pact) works with frog familiars.
+- The spellcasting ability of a conjured frog is Dexterity so this will have a DC of 11 which could theoretically be improved by feeding the familiar a [Elixir of Battlemage's Power](../../items/consumables/elixir-of-battlemages-power.md).
+- This is one of a very small handful of attacks that do not use [Attack Rolls](../../core-rules/attacks.md) but work with [Extra Attack](../passive/extra-attack.md). This exception is made so that [Pact of the Chain's](../passive/pact-of-the-chain.md) [Deepened Pact](../passive/deepened-pact.md) works with frog familiars.

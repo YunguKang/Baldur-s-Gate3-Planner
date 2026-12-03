@@ -53,4 +53,4 @@ Granted by the weapons:
 ## Notes
 
 - Although not explicitly stated as with most other critical threshold reducing items, the critical hit reduction provided here stacks with all other sources (of increased critical hit range).
-- This passive only applies [Bleeding](../../conditions/bleeding.md) to targets with the [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) condition, applied by [Challenge to Duel](../actions/challenge-to-duel.md) from [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md).
+- This passive only applies [Bleeding](../../conditions/bleeding.md) to targets with the [Compelled to Duel](../../conditions/compelled-to-duel.md) condition, applied by [Challenge to Duel](../actions/challenge-to-duel.md) from [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md).

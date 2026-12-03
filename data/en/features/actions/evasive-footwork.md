@@ -39,7 +39,7 @@ UID
 
 ## Condition: Evasive Footwork
 
-**[Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork_(condition))**
+**[Evasive Footwork](../../conditions/evasive-footwork-condition.md)**
 
 Duration: 1 turn
 
@@ -63,5 +63,5 @@ Granted by features:
 
 ## Bugs
 
-- The 1 turn duration of [Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork_(condition)) is deceptively short. The duration ticks down at the end of the Battle Master's turn and upon doing so immediately ends. Thus, aside from opportunity attacks or ripostes made during the user's active turn, Evasive Footwork ends before any enemies make their attacks.
+- The 1 turn duration of [Evasive Footwork](../../conditions/evasive-footwork-condition.md) is deceptively short. The duration ticks down at the end of the Battle Master's turn and upon doing so immediately ends. Thus, aside from opportunity attacks or ripostes made during the user's active turn, Evasive Footwork ends before any enemies make their attacks.
 - This action lacks a `Self()` restriction, and can provide its effect to other characters – albeit at a very close range.

@@ -36,7 +36,7 @@ Your owlbear shape has a starting health of 65 [hit points](../../core-rules/hit
 
 The hit points and damage of the owlbear form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) | [Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)) | [Rupture](rupture.md) |
+| Druid level | Hit points | [Claws](claws-owlbear.md) | [Crushing Flight](crushing-flight-owlbear-wild-shape.md) | [Rupture](rupture.md) |
 |---|---|---|---|---|
 | 6 | 65 | +1d4 | +1d4 | +1d4 |
 | 8 | 78 | +1d6 | +1d6 | +1d6 |
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Owlbear
 
@@ -70,11 +70,11 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 | Size | Size | Large |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) (Action)**: Lash out with deadly claws and push the target back 1.5 m (5 ft).
+- **[Claws](claws-owlbear.md) (Action)**: Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
-- **[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)) (Bonus Action + Movement Speed)**: Leap at a target to bite it and knock it [Prone](../../conditions/prone.md).
+- **[Crushing Flight](crushing-flight-owlbear-wild-shape.md) (Bonus Action + Movement Speed)**: Leap at a target to bite it and knock it [Prone](../../conditions/prone.md).
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Enrage](enrage.md) (Bonus Action + Rage Charge)**: Give in to the owlbear's base instincts to increase your [Strength](../../core-rules/abilities/strength.md) and [Constitution](../../core-rules/abilities/constitution.md) by 2, gain 12 [temporary hit points](../../core-rules/hit-points.md), and possibly make nearby creatures [Fearful](../../conditions/fearful.md).
 
@@ -93,8 +93,8 @@ This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 ## Notes
 
 - The owlbear gains 3 [Rage Charges](../other/rage-charge.md) for [Enrage](enrage.md).*[See: Bugs]*
-- The owlbear uses [Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)) to jump by default, including in passive pathing (i.e., when following the main character). This can cause unexpected damage to nearby NPCs, turning them hostile. Thus, it is advised to turn back into Druid form in towns to prevent accidentally provoking the entire populace.
-- Crushing Flight can be used deal large amounts of damage by crushing targets from great heights whilst [Enlarged](https://bg3.wiki/wiki/Enlarged), see [Owlbear from the top ropes tactic](https://bg3.wiki/wiki/Grym#Owlbear_from_the_top_ropes_tactic) for an in-depth explanation.
+- The owlbear uses [Crushing Flight](crushing-flight-owlbear-wild-shape.md) to jump by default, including in passive pathing (i.e., when following the main character). This can cause unexpected damage to nearby NPCs, turning them hostile. Thus, it is advised to turn back into Druid form in towns to prevent accidentally provoking the entire populace.
+- Crushing Flight can be used deal large amounts of damage by crushing targets from great heights whilst [Enlarged](../../conditions/enlarged.md), see [Owlbear from the top ropes tactic](../../creatures/grym.md) for an in-depth explanation.
 
 ## Bugs
 

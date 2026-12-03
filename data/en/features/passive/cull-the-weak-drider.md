@@ -15,13 +15,13 @@ uids:
 
 # Cull the Weak (Drider)
 
-> For the tadpole power, see [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak).
+> For the tadpole power, see [Cull the Weak](../illithid-powers/cull-the-weak.md).
 
 **Cull the Weak** is a passive feature that causes the user to deal additional Slashing damage to seriously wounded targets.
 
 ## Description
 
-You deal an additional 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage to targets below 50% of their maximum hit points.
+You deal an additional 2d6 [Slashing](../../core-rules/damage-types/slashing.md) damage to targets below 50% of their maximum hit points.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Stats functor context: `OnDamage`
 
 Used by creatures:
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Kar'niss](../../creatures/karniss.md)
 
 ## Notes
 

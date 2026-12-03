@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Necrotic
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Necrotic (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Melee)). For the ranged action, see [Divine Strike: Necrotic (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Ranged)). For the regular version, see [Divine Strike: Necrotic](https://bg3.wiki/wiki/Divine_Strike:_Necrotic).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Necrotic (Melee)](divine-strike-necrotic-melee.md). For the ranged action, see [Divine Strike: Necrotic (Ranged)](divine-strike-necrotic-ranged.md). For the regular version, see [Divine Strike: Necrotic](divine-strike-necrotic.md).
 
-**Divine Strike on Critical: Necrotic** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) cleric reaction that deals extra necrotic damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Necrotic** is a [Death Domain](../../classes/subclasses/death-domain.md) cleric reaction that deals extra necrotic damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+Deal an additional 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Properties
 
-Damage: 2~162d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+Damage: 2~162d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Gained when learning [Divine Strike: Necrotic](https://bg3.wiki/wiki/Divine_Strike:_Necrotic).
+- Gained when learning [Divine Strike: Necrotic](divine-strike-necrotic.md).

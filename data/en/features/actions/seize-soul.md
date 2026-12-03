@@ -25,7 +25,7 @@ properties:
 
 # Seize Soul
 
-**Seize Soul** is a special class action available to the [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre). It is an upgraded version of [Pluck Soul](https://bg3.wiki/wiki/Pluck_Soul).
+**Seize Soul** is a special class action available to the [Primordial Spectre](../../creatures/primordial-spectre.md). It is an upgraded version of [Pluck Soul](pluck-soul.md).
 
 ## Description
 
@@ -33,10 +33,10 @@ Pull your warlock's enemy towards you up to 10 m (33 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1d6 + Summoner's Charisma modifier [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + Summoner's Charisma modifier [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CannotTargetItems, CannotTargetTerrain, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CannotTargetItems, CannotTargetTerrain, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre)
+Used by creatures: [Primordial Spectre](../../creatures/primordial-spectre.md)

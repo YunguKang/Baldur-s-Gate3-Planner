@@ -35,7 +35,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Stricken with Eldritch Inertia
 
-**[Stricken with Eldritch Inertia](https://bg3.wiki/wiki/Stricken_with_Eldritch_Inertia)**
+**[Stricken with Eldritch Inertia](../../conditions/stricken-with-eldritch-inertia.md)**
 
 Duration: 2 turns
 

@@ -37,7 +37,7 @@ Granted by the feats: [Dual Wielder (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Allandra Grey](../../creatures/allandra-grey.md), [Antinia](https://bg3.wiki/wiki/Antinia), [Arcagh](https://bg3.wiki/wiki/Arcagh), [Elenna Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn), [Kar'niss](https://bg3.wiki/wiki/Kar'niss), [Minthara](../../creatures/minthara.md), [Qora](https://bg3.wiki/wiki/Qora), [Rycke](../../creatures/rycke.md), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Allandra Grey](../../creatures/allandra-grey.md), [Antinia](../../creatures/antinia.md), [Arcagh](../../creatures/arcagh.md), [Elenna Thrinn](../../creatures/elenna-thrinn.md), [Kar'niss](../../creatures/karniss.md), [Minthara](../../creatures/minthara.md), [Qora](../../creatures/qora.md), [Rycke](../../creatures/rycke.md), [Skoona](../../creatures/skoona.md)
 
 ## Notes
 

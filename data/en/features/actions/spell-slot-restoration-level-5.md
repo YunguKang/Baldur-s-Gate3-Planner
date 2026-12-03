@@ -20,27 +20,27 @@ properties:
 
 # Spell Slot Restoration Level 5
 
-**Spell Slot Restoration Level 5** is a class action granted by the [Spellcrux Amulet](https://bg3.wiki/wiki/Spellcrux_Amulet). It is one of the choices for [Spell Slot Restoration](https://bg3.wiki/wiki/Spell_Slot_Restoration) which restores a single level 5 spell slot once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Spell Slot Restoration Level 5** is a class action granted by the [Spellcrux Amulet](../../equipment/amulets/spellcrux-amulet.md). It is one of the choices for [Spell Slot Restoration](spell-slot-restoration.md) which restores a single level 5 spell slot once per [Long Rest](../../core-rules/resting.md).
 
 ## Description
 
-Recover a Level 5 [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+Recover a Level 5 [spell slot](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Spellcrux Amulet](https://bg3.wiki/wiki/Spellcrux_Amulet)
+- [Spellcrux Amulet](../../equipment/amulets/spellcrux-amulet.md)
 
-This spell is a variation of:<br>[Spell Slot Restoration](https://bg3.wiki/wiki/Spell_Slot_Restoration)
+This spell is a variation of:<br>[Spell Slot Restoration](spell-slot-restoration.md)
 
 ## Notes
 
-- This ability restores both a regular level 5 spell slot and a [Warlock](https://bg3.wiki/wiki/Warlock) level 5 spell slot.
+- This ability restores both a regular level 5 spell slot and a [Warlock](../../classes/warlock.md) level 5 spell slot.

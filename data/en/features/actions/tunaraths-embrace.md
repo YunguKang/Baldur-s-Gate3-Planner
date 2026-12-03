@@ -23,13 +23,13 @@ properties:
 
 # Tu'narath's Embrace
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Tu'narath's Embrace** is a legendary action available to [Har'rak](https://bg3.wiki/wiki/Har%27rak) in Honour mode. She can use this reaction once per round to dispel crowd control effects from an ally.
+**Tu'narath's Embrace** is a legendary action available to [Har'rak](../../creatures/harrak.md) in Honour mode. She can use this reaction once per round to dispel crowd control effects from an ally.
 
 ## Description
 
-Protect an ally that is targeted by an incapacitating condition*[See Notes]* with an [Embrace](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace_(condition)) that also grants 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Protect an ally that is targeted by an incapacitating condition*[See Notes]* with an [Embrace](../../conditions/tunaraths-embrace-condition.md) that also grants 50 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
@@ -47,20 +47,20 @@ Action triggered by reaction
 
 ## Condition: Tu'narath's Embrace
 
-**[Tu'narath's Embrace](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace_(condition))**
+**[Tu'narath's Embrace](../../conditions/tunaraths-embrace-condition.md)**
 
 Duration: 2 turns
 
-- This creature was blessed by a nearby Ch'r'ai, it cannot be affected by [incapacitating conditions](https://bg3.wiki/wiki/Incapacitated_(status_group)) and received 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- This creature was blessed by a nearby Ch'r'ai, it cannot be affected by [incapacitating conditions](../../conditions/technical/incapacitated-status-group.md) and received 50 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
-Used by creatures: [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+Used by creatures: [Har'rak](../../creatures/harrak.md)
 
 ## Notes
 
-- The immunity to incapacitating conditions extends to everything in the [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Stunned](https://bg3.wiki/wiki/SG_Stunned), [Fleeing](https://bg3.wiki/wiki/SG_Fleeing), [Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [Restrained](https://bg3.wiki/wiki/SG_Restrained), and [Prone](https://bg3.wiki/wiki/Prone_(status_group)) status groups.
+- The immunity to incapacitating conditions extends to everything in the [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Stunned](https://bg3.wiki/wiki/SG_Stunned), [Fleeing](../../conditions/technical/fleeing-status-group.md), [Unconscious](../../conditions/technical/unconscious-status-group.md), [Restrained](../../conditions/technical/restrained-status-group.md), and [Prone](../../conditions/technical/prone-status-group.md) status groups.
 
 ## Bugs
 
-- Any condition in the [Polymorph](https://bg3.wiki/wiki/SG_Polymorph) and [Dominated](https://bg3.wiki/wiki/SG_Dominated) status groups as well as [Weapon Dropped! (condition)](https://bg3.wiki/wiki/Weapon_Dropped!_(condition)) that is inflicted against Har'rak's ally can trigger this legendary action, however [Tu'narath's Embrace (condition)](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace_(condition)) does not provide immunity to them.
+- Any condition in the [Polymorph](https://bg3.wiki/wiki/SG_Polymorph) and [Dominated](../../conditions/technical/sg-dominated.md) status groups as well as [Weapon Dropped! (condition)](https://bg3.wiki/wiki/Weapon_Dropped!_(condition)) that is inflicted against Har'rak's ally can trigger this legendary action, however [Tu'narath's Embrace (condition)](../../conditions/tunaraths-embrace-condition.md) does not provide immunity to them.

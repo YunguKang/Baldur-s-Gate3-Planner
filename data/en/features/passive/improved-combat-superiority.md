@@ -38,4 +38,4 @@ Classes:
 
 Used by creatures:
 
-- [Pollo the Muscle](https://bg3.wiki/wiki/Pollo_the_Muscle)
+- [Pollo the Muscle](../../creatures/pollo-the-muscle.md)

@@ -33,7 +33,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Swift as Wind
 
-**[Swift as Wind](https://bg3.wiki/wiki/Swift_as_Wind)**
+**[Swift as Wind](../../conditions/swift-as-wind.md)**
 
 Duration: 1 turn
 
@@ -53,6 +53,6 @@ Granted by the equipment:
 
 ## Bugs
 
-- **Breezeswift Speed** provides [Swift as Wind](https://bg3.wiki/wiki/Swift_as_Wind), which is only removed when making a weapon attack, as opposed to the next attack roll.
+- **Breezeswift Speed** provides [Swift as Wind](../../conditions/swift-as-wind.md), which is only removed when making a weapon attack, as opposed to the next attack roll.
   - Breezeswift Speed states it affects the next "Attack Roll", while Swift As Wind states it affects the next "weapon attack".
 - While active, Swift As Wind affects all attack rolls but only increases weapon damage.

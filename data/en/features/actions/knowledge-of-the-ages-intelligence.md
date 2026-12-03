@@ -20,15 +20,15 @@ properties:
 
 # Knowledge of the Ages: Intelligence
 
-**Knowledge of the Ages** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics. It allows these clerics to channel divine power, gaining [proficiency](https://bg3.wiki/wiki/Proficiency) in all [skills](https://bg3.wiki/wiki/Skills) based on [Intelligence](https://bg3.wiki/wiki/Intelligence).
+**Knowledge of the Ages** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics. It allows these clerics to channel divine power, gaining [proficiency](../../core-rules/proficiency.md) in all [skills](../../core-rules/abilities.md) based on [Intelligence](../../core-rules/abilities/intelligence.md).
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana), [History](https://bg3.wiki/wiki/History), [Investigation](https://bg3.wiki/wiki/Investigation), [Nature](https://bg3.wiki/wiki/Nature), and [Religion](https://bg3.wiki/wiki/Religion).
+Gain [Proficiency](../../core-rules/proficiency.md) in [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Investigation](../../core-rules/skills/investigation.md), [Nature](../../core-rules/skills/nature.md), and [Religion](../../core-rules/skills/religion.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -39,19 +39,19 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Knowledge of the Ages: Intelligence
 
-**[Knowledge of the Ages: Intelligence](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Intelligence_(condition))**
+**[Knowledge of the Ages: Intelligence](../../conditions/knowledge-of-the-ages-intelligence-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana), [History](https://bg3.wiki/wiki/History), [Investigation](https://bg3.wiki/wiki/Investigation), [Nature](https://bg3.wiki/wiki/Nature), and [Religion](https://bg3.wiki/wiki/Religion).
+- Has [Proficiency](../../core-rules/proficiency.md) in [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Investigation](../../core-rules/skills/investigation.md), [Nature](../../core-rules/skills/nature.md), and [Religion](../../core-rules/skills/religion.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Knowledge of the Ages](https://bg3.wiki/wiki/Knowledge_of_the_Ages)
+This spell is a variation of:<br>[Knowledge of the Ages](knowledge-of-the-ages.md)
 
 ## Notes
 

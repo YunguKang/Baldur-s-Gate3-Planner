@@ -16,15 +16,15 @@ uids:
 
 # Beguiling Rebuke (reaction)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Beguiling Rebuke** is a legendary reaction used by [Raphael](https://bg3.wiki/wiki/Raphael) to charm the creature that attacked him as well as its allies.
+**Beguiling Rebuke** is a legendary reaction used by [Raphael](../../creatures/raphael.md) to charm the creature that attacked him as well as its allies.
 
 ## Description
 
-[Beguile](https://bg3.wiki/wiki/Beguiled) your attacker and its nearby allies, possibly preventing them from attacking you again.
+[Beguile](../../conditions/beguiled.md) your attacker and its nearby allies, possibly preventing them from attacking you again.
 
-Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immune) to Fire damage.
+Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](../../core-rules/resistances.md) and [Immunity](../../core-rules/resistances.md) to Fire damage.
 
 ## Technical details
 
@@ -40,5 +40,5 @@ Interrupt Contexts
 
 Granted by conditions:
 
-- [Legendary Action: Beguiling Rebuke](https://bg3.wiki/wiki/Legendary_Action:_Beguiling_Rebuke_(condition))
-- [Legendary Actions Available](https://bg3.wiki/wiki/Legendary_Actions_Available)
+- [Legendary Action: Beguiling Rebuke](../../conditions/legendary-action-beguiling-rebuke-condition.md)
+- [Legendary Actions Available](../../conditions/legendary-actions-available.md)

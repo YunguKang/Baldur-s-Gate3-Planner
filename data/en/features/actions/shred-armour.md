@@ -25,27 +25,27 @@ properties:
 
 # Shred Armour
 
-**Shred Armour** is a special attack available in [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger) form. It deals slightly less damage than the basic [Bite](https://bg3.wiki/wiki/Bite_(Sabre-Toothed_Tiger)) attack, but it reduces the target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**Shred Armour** is a special attack available in [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md) form. It deals slightly less damage than the basic [Bite](bite-sabre-toothed-tiger.md) attack, but it reduces the target's [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Description
 
-Rip into a target's weaknesses, reducing their [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Rip into a target's weaknesses, reducing their [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
 This attack deals scaling bonus damage at higher levels:
 
-- +1d6 [Slashing](https://bg3.wiki/wiki/Slashing) at level 4
-- +1d8 [Slashing](https://bg3.wiki/wiki/Slashing) at level 8
-- +1d10 [Slashing](https://bg3.wiki/wiki/Slashing) at level 12
+- +1d6 [Slashing](../../core-rules/damage-types/slashing.md) at level 4
+- +1d8 [Slashing](../../core-rules/damage-types/slashing.md) at level 8
+- +1d10 [Slashing](../../core-rules/damage-types/slashing.md) at level 12
 
 ## Technical details
 
@@ -55,25 +55,25 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Shredded Armour
 
-**[Shredded Armour](https://bg3.wiki/wiki/Shredded_Armour)**
+**[Shredded Armour](../../conditions/shredded-armour.md)**
 
 Duration: 2 turns
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 2.
+- [Armour Class](../../core-rules/armour-class.md) has been reduced by 2.
 - Removed by healing.
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger)
+Used by creatures: [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md)
 
 ## Notes
 
-- Multiple applications of [Shredded Armour](https://bg3.wiki/wiki/Shredded_Armour) do not stack.
+- Multiple applications of [Shredded Armour](../../conditions/shredded-armour.md) do not stack.
 
 ## Bugs
 
-- The in-game description for this action states that armour class is reduced by 1. However, the reduction is applied by the condition [Shredded Armour](https://bg3.wiki/wiki/Shredded_Armour), which reduces it by 2.
+- The in-game description for this action states that armour class is reduced by 1. However, the reduction is applied by the condition [Shredded Armour](../../conditions/shredded-armour.md), which reduces it by 2.

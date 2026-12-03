@@ -25,20 +25,20 @@ properties:
 
 # Gaze of the Dead
 
-> See also: [Legendary Action: Gaze of the Dead](https://bg3.wiki/wiki/Legendary_Action:_Gaze_of_the_Dead)
+> See also: [Legendary Action: Gaze of the Dead](../passive/legendary-action-gaze-of-the-dead.md)
 
-**Gaze of the Dead** is a bonus action used by the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul). It frightens the target character and deals [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+**Gaze of the Dead** is a bonus action used by the [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md). It frightens the target character and deals [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Description
 
-Cast your empty eyes towards a creature and [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Cast your empty eyes towards a creature and [Frighten](../../conditions/frightened.md) it.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 4~32 + modifiers**: 4d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 4~32 + modifiers**: 4d8 + [Spellcasting modifier](../../spells/spells.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 30 m (100 ft)
   - Recharge: Per turn
 
@@ -50,23 +50,23 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+Used by creatures: [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md)
 
 ## Notes
 
-- In [Honour mode](https://bg3.wiki/wiki/Honour_mode), the Apostle of Myrkul can also use this ability a second time each round with [Legendary Action: Gaze of the Dead](https://bg3.wiki/wiki/Legendary_Action:_Gaze_of_the_Dead).
+- In [Honour mode](../../core-rules/difficulty.md), the Apostle of Myrkul can also use this ability a second time each round with [Legendary Action: Gaze of the Dead](../passive/legendary-action-gaze-of-the-dead.md).
 - As of Patch 5, this ability adds the spellcasting modifier to the damage.

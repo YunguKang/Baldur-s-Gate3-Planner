@@ -16,11 +16,11 @@ uids:
 
 # Wild Magic: Telekinesis
 
-**Wild Magic: Telekinesis** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; its effect is the same as casting a [Telekinesis](https://bg3.wiki/wiki/Telekinesis) spell.
+**Wild Magic: Telekinesis** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; its effect is the same as casting a [Telekinesis](../../spells/level-5/telekinesis.md) spell.
 
 ## Description
 
-Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expanding a [spell slot](https://bg3.wiki/wiki/Spell_slot).
+Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expanding a [spell slot](../../spells/spells.md).
 
 Heavier items deal more damage.
 
@@ -32,17 +32,17 @@ UID
 
 ## Condition: Wild Magic: Telekinesis
 
-**[Wild Magic: Telekinesis](https://bg3.wiki/wiki/Wild_Magic:_Telekinesis_(condition))**
+**[Wild Magic: Telekinesis](../../conditions/wild-magic-telekinesis-condition.md)**
 
 Duration: 2 turns
 
-- You are able to use [Telekinesis](https://bg3.wiki/wiki/Telekinesis) without expending a spell slot.
+- You are able to use [Telekinesis](../../spells/level-5/telekinesis.md) without expending a spell slot.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)
 
 ## Bugs
 

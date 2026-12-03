@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Owlbear's Rage (Wild Shape)
 
-**[Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape))**
+**[Owlbear's Rage](../../conditions/owlbears-rage-wild-shape.md)**
 
 Duration: 3 turns
 

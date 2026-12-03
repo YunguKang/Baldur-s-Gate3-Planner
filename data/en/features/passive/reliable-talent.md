@@ -39,7 +39,7 @@ Classes:
 
 Used by creatures:
 
-- [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly), [Dolor](../../creatures/dolor.md), [Elliot](https://bg3.wiki/wiki/Elliot), [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno), [Friol](../../creatures/friol.md), [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Snapbone](https://bg3.wiki/wiki/Snapbone)
+- [Assassin's Folly](../../creatures/assassins-folly.md), [Dolor](../../creatures/dolor.md), [Elliot](../../creatures/elliot.md), [Fishbait Arno](../../creatures/fishbait-arno.md), [Friol](../../creatures/friol.md), [Lady Lockjaw](../../creatures/lady-lockjaw.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Snapbone](../../creatures/snapbone.md)
 
 ## Notes
 

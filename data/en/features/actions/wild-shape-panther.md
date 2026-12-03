@@ -35,7 +35,7 @@ Your panther shape has a starting health of 45 [hit points](../../core-rules/hit
 
 The hit points and damage of the panther form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Panther)) | [Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) | [Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) |
+| Druid level | Hit points | [Bite](bite-panther.md) | [Pounce](pounce-panther.md) | [Jugular Strike](jugular-strike.md) |
 |---|---|---|---|---|
 | 6 | 45 | +1d4 | +1d6 | +1d6 |
 | 8 | 54 | +1d6 | +1d8 | +1d8 |
@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Panther
 
@@ -67,17 +67,17 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Hit Points | Hit Points | 45 |
 | Armour Class | Armour Class | 14 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Panther)) (Action)**: Bite a target.
+- **[Bite](bite-panther.md) (Action)**: Bite a target.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
+- **[Enhanced Jump](enhanced-jump.md) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
-- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- **[Jugular Strike](jugular-strike.md) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md). (Recharge: Per turn.)
+- **[Pounce](pounce-panther.md) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md). (Recharge: Per turn.)
 
 - **[Prowl](prowl.md) (Action)**: Turn [Invisible](../../conditions/invisible.md) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage. (Recharge: [Short rest](../../core-rules/resting.md).)
 

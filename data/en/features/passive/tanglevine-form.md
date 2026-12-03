@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Any creature making a melee attack against this mess of writhing vines may become [Entangled](https://bg3.wiki/wiki/Entangled)
+Any creature making a melee attack against this mess of writhing vines may become [Entangled](../../conditions/entangled.md)
 
 ## Technical details
 
@@ -33,20 +33,20 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Entangled
 
-**[Entangled](https://bg3.wiki/wiki/Entangled)**
+**[Entangled](../../conditions/entangled.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound), [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
+- [Shadow-Cursed Shambling Mound](../../creatures/shadow-cursed-shambling-mound.md), [Shadow-Cursed Vine Blight](../../creatures/shadow-cursed-vine-blight.md)
 
 ## Brief preview
 

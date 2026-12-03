@@ -22,25 +22,25 @@ properties:
 
 # Rage (Boar)
 
-> This article is about the action used by Beastmaster boars. For the barbarian action, see [Rage](https://bg3.wiki/wiki/Rage). For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the action used by Beastmaster boars. For the barbarian action, see [Rage](rage.md). For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
-**Rage** is a bonus action gained by the [Beast Master](https://bg3.wiki/wiki/Beast_Master) ranger's [Boar Companion](https://bg3.wiki/wiki/Boar_Companion) at level 5. It allows the boar to enter a rage once per combat which grants bonus damage, [resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and the ability to make a bonus action attack for its duration.
+**Rage** is a bonus action gained by the [Beast Master](../../classes/subclasses/beast-master.md) ranger's [Boar Companion](boar-companion.md) at level 5. It allows the boar to enter a rage once per combat which grants bonus damage, [resistance](../../core-rules/resistances.md) to physical damage, and the ability to make a bonus action attack for its duration.
 
 ## Description
 
 Go into a frenzy, increasing your size and becoming stronger through raw anger.
 
-While raging, your melee attacks deal an additional 2+1d4 [Slashing](https://bg3.wiki/wiki/Slashing)*[See Notes]* damage.
+While raging, your melee attacks deal an additional 2+1d4 [Slashing](../../core-rules/damage-types/slashing.md)*[See Notes]* damage.
 
-You gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+You gain [Resistance](../../core-rules/resistances.md) to physical damage, and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
-You can use [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)).
+You can use [Frenzied Strike (Boar)](frenzied-strike-boar.md).
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Recharge: Per combat
@@ -54,28 +54,28 @@ UID
 
 ## Grants:
 
-- [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar))
+- [Frenzied Strike (Boar)](frenzied-strike-boar.md)
 
 ## Condition: Rage (Boar, condition)
 
-**[Rage](https://bg3.wiki/wiki/Rage_(Boar,_condition))**
+**[Rage](../../conditions/rage-boar-condition.md)**
 
 Duration: 10 turns
 
-- Deals an additional 2 + 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)*[[See Notes](https://bg3.wiki/wiki/Rage_(Boar,_condition)#Notes)]* damage with melee attacks.
-- Is [Enlarged](https://bg3.wiki/wiki/Enlarged)*[[See Notes](https://bg3.wiki/wiki/Rage_(Boar,_condition)#Notes)]*.
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- Can use [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)).
+- Deals an additional 2 + 1d4 [Slashing](../../core-rules/damage-types/slashing.md)*[[See Notes](../../conditions/rage-boar-condition.md)]* damage with melee attacks.
+- Is [Enlarged](../../conditions/enlarged.md)*[[See Notes](../../conditions/rage-boar-condition.md)]*.
+- Has [Resistance](../../core-rules/resistances.md) to physical damage, and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
+- Can use [Frenzied Strike (Boar)](frenzied-strike-boar.md).
 - Rage ends early if the boar didn't attack an enemy or take damage since its last turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus) and [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+Used by creatures: [Verres Calamitosus](../../creatures/verres-calamitosus.md) and [Verres Major](../../creatures/verres-major.md)
 
 ## Notes
 
-- The rage condition actually incorporates the effects of [Enlarged](https://bg3.wiki/wiki/Enlarged) as well which gives an unlisted +1d4 bonus to damage, +1 to size category (increases the boar to Large), and a 1.33 size multiplier.
+- The rage condition actually incorporates the effects of [Enlarged](../../conditions/enlarged.md) as well which gives an unlisted +1d4 bonus to damage, +1 to size category (increases the boar to Large), and a 1.33 size multiplier.

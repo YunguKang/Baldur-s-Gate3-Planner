@@ -17,7 +17,7 @@ uids:
 
 # Martial Arts: Bonus Unarmed Strike
 
-**Martial Arts: Bonus Unarmed Strike** is a [Monk](../../classes/monk.md) passive feature that grants a single follow-up [Unarmed Strike (Monk)](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)) using a [Bonus Action](../../core-rules/resources.md). The initial attack must be unarmed or use a melee [Monk weapon](../../classes/monk.md).
+**Martial Arts: Bonus Unarmed Strike** is a [Monk](../../classes/monk.md) passive feature that grants a single follow-up [Unarmed Strike (Monk)](../actions/unarmed-strike-monk.md) using a [Bonus Action](../../core-rules/resources.md). The initial attack must be unarmed or use a melee [Monk weapon](../../classes/monk.md).
 
 ## Description
 
@@ -35,7 +35,7 @@ Stats functor context: `OnAttack`, `OnCast`
 
 ## Condition: Martial Arts: Unarmed Strike
 
-**[Martial Arts: Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Unarmed_Strike)**
+**[Martial Arts: Unarmed Strike](../../conditions/martial-arts-unarmed-strike.md)**
 
 Duration: 1 turn
 
@@ -49,7 +49,7 @@ Classes:
 
 Used by creatures:
 
-- [G'imre](https://bg3.wiki/wiki/G'imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik'lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr'ack'la), [Jyd'i'](https://bg3.wiki/wiki/Jyd'i'), [K'i'lar](https://bg3.wiki/wiki/K'i'lar), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir'ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](https://bg3.wiki/wiki/Sh'ari), [Sina'zith](../../creatures/sinazith.md), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [G'imre](../../creatures/gimre.md), [Ghik'lir](../../creatures/ghiklir.md), [Hr'ack'la](../../creatures/hrackla.md), [Jyd'i'](../../creatures/jydi.md), [K'i'lar](../../creatures/kilar.md), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](../../creatures/lord-ambers-bodyguard.md), [Luke](../../creatures/luke.md), [M'i'hayk](../../creatures/mihayk.md), [Mask of Terror (The Blushing Mermaid)](../../creatures/mask-of-terror-the-blushing-mermaid.md), [Mir'ic](../../creatures/miric.md), [Nyk](../../creatures/nyk.md), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](../../creatures/shari.md), [Sina'zith](../../creatures/sinazith.md), [Verik](../../creatures/verik.md), [Way of the Profane Ki](../../creatures/way-of-the-profane-ki.md), [Zelrin](../../creatures/zelrin.md)
 
 ## Notes
 
@@ -59,4 +59,4 @@ Used by creatures:
 
 ## Bugs
 
-- If a character makes an attack that either starts a combat or makes the character [join the first round of an in-progress combat](../../core-rules/initiative.md), and the attack triggers the [Martial Arts: Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Unarmed_Strike) condition, then that condition is removed as soon as the character's turn starts. This effectively means such attacks do not grant Martial Arts: Unarmed Strike.
+- If a character makes an attack that either starts a combat or makes the character [join the first round of an in-progress combat](../../core-rules/initiative.md), and the attack triggers the [Martial Arts: Unarmed Strike](../../conditions/martial-arts-unarmed-strike.md) condition, then that condition is removed as soon as the character's turn starts. This effectively means such attacks do not grant Martial Arts: Unarmed Strike.

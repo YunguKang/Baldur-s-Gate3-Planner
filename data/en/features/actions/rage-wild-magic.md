@@ -23,7 +23,7 @@ properties:
 
 # Rage: Wild Magic
 
-> This article is about the Wild Magic version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the Wild Magic version of the Rage action. For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
 **Rage: Wild Magic** is a [Wild Magic](../../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian bonus action. It replaces normal [Rage](rage.md) and triggers a random magical effect when entering the rage.
 
@@ -46,14 +46,14 @@ Available only in combat.<br>Rage ends early if you don't attack an enemy or tak
 
 | Effect | Description |
 |---|---|
-| [Bolt of Light](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to shoot a Bolt of Light from your chest at a target within 10 m (33 ft) of you. Wild Magic: Bolt of Light deals 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage and [Blinds](../../conditions/blinded.md) the target on a failed [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) for 1 turn. |
-| [Dark Tendrils](https://bg3.wiki/wiki/Wild_Magic:_Dark_Tendrils) | Shadowy tendrils lash outwards from you. Each creature within 9 m (30 ft) of you must succeed a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Additionally, you gain 1d12 [temporary hit points](../../core-rules/hit-points.md). |
-| [Intangible Spirit](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to summon a spectral flumph within 10 m (33 ft) of you. The flumph explodes at the end of your turn, dealing 1d6 [Force](../../core-rules/damage-types/force.md) damage to anyone within 4.5 m (15 ft) on a failed [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md). The DC is based on the summoner's Constitution modifier. |
-| [Magic Retribution](https://bg3.wiki/wiki/Wild_Magic:_Magic_Retribution) | You are protected by wild, vengeful magic. Enemies that hit you take 1d6 [Force](../../core-rules/damage-types/force.md) damage in retaliation. |
-| [Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights) | You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](../../core-rules/armour-class.md). |
-| [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(barbarian)) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to Teleport to an unoccupied space you can see within 18 m (60 ft) |
-| [Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth) | Flowers and vines spread outward from you in a radius of 4.5 m (15 ft) creating [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than you. |
-| [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) | Magic infuses your weapon. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../equipment/weapon-properties/thrown.md) properties. If thrown, it immediately reappears in your hand. |
+| [Bolt of Light](wild-magic-bolt-of-light.md) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to shoot a Bolt of Light from your chest at a target within 10 m (33 ft) of you. Wild Magic: Bolt of Light deals 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage and [Blinds](../../conditions/blinded.md) the target on a failed [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) for 1 turn. |
+| [Dark Tendrils](wild-magic-dark-tendrils.md) | Shadowy tendrils lash outwards from you. Each creature within 9 m (30 ft) of you must succeed a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Additionally, you gain 1d12 [temporary hit points](../../core-rules/hit-points.md). |
+| [Intangible Spirit](wild-magic-intangible-spirit.md) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to summon a spectral flumph within 10 m (33 ft) of you. The flumph explodes at the end of your turn, dealing 1d6 [Force](../../core-rules/damage-types/force.md) damage to anyone within 4.5 m (15 ft) on a failed [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md). The DC is based on the summoner's Constitution modifier. |
+| [Magic Retribution](wild-magic-magic-retribution.md) | You are protected by wild, vengeful magic. Enemies that hit you take 1d6 [Force](../../core-rules/damage-types/force.md) damage in retaliation. |
+| [Protective Lights](wild-magic-protective-lights.md) | You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](../../core-rules/armour-class.md). |
+| [Teleport](wild-magic-teleport-barbarian.md) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to Teleport to an unoccupied space you can see within 18 m (60 ft) |
+| [Vine Growth](wild-magic-vine-growth.md) | Flowers and vines spread outward from you in a radius of 4.5 m (15 ft) creating [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than you. |
+| [Weapon Infusion](wild-magic-weapon-infusion.md) | Magic infuses your weapon. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../equipment/weapon-properties/thrown.md) properties. If thrown, it immediately reappears in your hand. |
 
 ## At higher levels
 
@@ -77,7 +77,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 

@@ -85,7 +85,7 @@ Upcasted to level 6 still dealing 5d8
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Reaction: Divine Smite (reaction)
 
@@ -99,7 +99,7 @@ This reaction won't trigger on a [Critical Hit](../../core-rules/critical-hit.md
 
 ## Reaction: Divine Smite on Critical Hit
 
-[Divine Smite on Critical Hit](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit) (Level 1 Spell Slot)
+[Divine Smite on Critical Hit](divine-smite-on-critical-hit.md) (Level 1 Spell Slot)
 
 Your weapon deals an additional 4d8 [Radiant](../../core-rules/damage-types/radiant.md) damage, increased by 2d8 [Radiant](../../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../../races/fiend.md) or [Undead](../../races/undead.md).
 

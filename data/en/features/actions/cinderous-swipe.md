@@ -26,7 +26,7 @@ properties:
 
 # Cinderous Swipe
 
-**Cinderous Swipe** is a [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon) action. You can use this ability to make a melee attack in a large cone shape and deal extra [Fire](https://bg3.wiki/wiki/Fire) damage.
+**Cinderous Swipe** is a [Fire Myrmidon](../../creatures/fire-myrmidon.md) action. You can use this ability to make a melee attack in a large cone shape and deal extra [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Description
 
@@ -34,10 +34,10 @@ Create a blooming cone of fire as you swipe at a foe.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 5 m (17 ft) Cone
 
 ## Technical details
@@ -54,17 +54,17 @@ Version used in wild shape form which does reduced damage
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildshape
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), Wildshape
 
 ## How to learn
 
-Used by creatures: [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon)
+Used by creatures: [Fire Myrmidon](../../creatures/fire-myrmidon.md)
 
 ## Notes
 
-- When used with [Conjure Elemental: Fire Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon), the DC of this ability will be 11: 8 (Base DC) - 1 (Intelligence) + 4 (Proficiency). When used by a druid with [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon), the DC will be the druid's [spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC) which will likely be much higher.
-- This action does not count as an attack for use with [Wild Strike](https://bg3.wiki/wiki/Wild_Strike) or [Improved Wild Strike](https://bg3.wiki/wiki/Improved_Wild_Strike).
+- When used with [Conjure Elemental: Fire Myrmidon](../../spells/level-6/conjure-elemental-fire-myrmidon.md), the DC of this ability will be 11: 8 (Base DC) - 1 (Intelligence) + 4 (Proficiency). When used by a druid with [Wild Shape: Fire Myrmidon](wild-shape-fire-myrmidon.md), the DC will be the druid's [spell save DC](../../core-rules/dice-rolls.md) which will likely be much higher.
+- This action does not count as an attack for use with [Wild Strike](../passive/wild-strike.md) or [Improved Wild Strike](../passive/improved-wild-strike.md).
 
 ## Bugs
 
-- The version of this ability granted in wild shape form deals only 1d6 [Fire](https://bg3.wiki/wiki/Fire) extra damage, not 2d6 [Fire](https://bg3.wiki/wiki/Fire) like the tooltip says.
+- The version of this ability granted in wild shape form deals only 1d6 [Fire](../../core-rules/damage-types/fire.md) extra damage, not 2d6 [Fire](../../core-rules/damage-types/fire.md) like the tooltip says.

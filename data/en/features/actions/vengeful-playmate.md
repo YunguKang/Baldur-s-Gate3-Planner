@@ -21,13 +21,13 @@ properties:
 
 # Vengeful Playmate
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Vengeful Playmate** is a legendary action available to [Oliver](https://bg3.wiki/wiki/Oliver) in Honour mode.
+**Vengeful Playmate** is a legendary action available to [Oliver](../../creatures/oliver.md) in Honour mode.
 
 ## Description
 
-Envelop an area in [The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(condition)) after one of your summoned shadows is destroyed.
+Envelop an area in [The Wasting Quiet](../../conditions/the-wasting-quiet-condition.md) after one of your summoned shadows is destroyed.
 
 ## Properties
 
@@ -43,21 +43,21 @@ UID
 
 ## Area: The Wasting Quiet
 
-**[The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(area))**
+**[The Wasting Quiet](../../spells/areas/the-wasting-quiet-area.md)**
 
-Any creatures within this miasma of childlike terror are [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) every time they enter or start their turn inside.
+Any creatures within this miasma of childlike terror are [Silenced](../../conditions/silenced.md) and take 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md) every time they enter or start their turn inside.
 
-- Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+- Type: [Summoned](../../core-rules/areas.md)
 
 ### Condition: The Wasting Quiet
 
-**[The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(condition))**
+**[The Wasting Quiet](../../conditions/the-wasting-quiet-condition.md)**
 
-- The creature is [Silenced](https://bg3.wiki/wiki/Silenced) and takes 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every time they enter or start their turn inside this miasma of childlike terror.
+- The creature is [Silenced](../../conditions/silenced.md) and takes 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage every time they enter or start their turn inside this miasma of childlike terror.
 
 ## How to learn
 
-Used by creatures: [Oliver](https://bg3.wiki/wiki/Oliver)
+Used by creatures: [Oliver](../../creatures/oliver.md)
 
 ## Notes
 

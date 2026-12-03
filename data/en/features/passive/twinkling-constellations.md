@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Your Starry Forms are improved. The Archer's damage and the Chalice's healing are each increased by 1d8, and the Dragon gains the ability to hover and to [Fly](https://bg3.wiki/wiki/Fly_(Starry_Form)) at a movement speed of 6 m (20 ft).
+Your Starry Forms are improved. The Archer's damage and the Chalice's healing are each increased by 1d8, and the Dragon gains the ability to hover and to [Fly](../actions/fly-starry-form.md) at a movement speed of 6 m (20 ft).
 
 Once per turn, you can switch to a different Starry Form as a free action.
 

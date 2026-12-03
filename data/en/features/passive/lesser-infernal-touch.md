@@ -18,13 +18,13 @@ uids:
 
 # Lesser Infernal Touch
 
-> See also: [Infernal Touch](https://bg3.wiki/wiki/Infernal_Touch)
+> See also: [Infernal Touch](infernal-touch.md)
 
 **Lesser Infernal Touch** is a passive feature that deals extra fire damage if armed or extra necrotic damage if unarmed.
 
 ## Description
 
-Your weapon attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage. Your unarmed attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Your weapon attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage. Your unarmed attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ## Technical details
 
@@ -36,22 +36,22 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
+- [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md)
 
 ## Bugs
 
-- On Thrown weapon attacks, Lesser Infernal Touch applies both the extra Fire damage meant for weapon attacks and the [Bleeding](https://bg3.wiki/wiki/Bleeding) condition meant for unarmed attacks.
-- The target's [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to resist the Bleeding condition from Lesser Infernal Touch does not appear in the combat log.
+- On Thrown weapon attacks, Lesser Infernal Touch applies both the extra Fire damage meant for weapon attacks and the [Bleeding](../../conditions/bleeding.md) condition meant for unarmed attacks.
+- The target's [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to resist the Bleeding condition from Lesser Infernal Touch does not appear in the combat log.

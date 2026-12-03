@@ -23,7 +23,7 @@ properties:
 
 # The Absolute's Will
 
-**The Absolute's Will** is an action available to [Gut](https://bg3.wiki/wiki/Gut).
+**The Absolute's Will** is an action available to [Gut](../../creatures/gut.md).
 
 ## Description
 
@@ -31,7 +31,7 @@ Use telekinesis to pull targets closer.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Pulls: 9 m (30 ft)
@@ -45,12 +45,12 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Gut](https://bg3.wiki/wiki/Gut)
+Used by creatures: [Gut](../../creatures/gut.md)
 
 ## Notes
 
-- Gut has a special variant of this action called **The Absolute's Hand** when fought in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), which she is able to use on nearby statues to topple them.
+- Gut has a special variant of this action called **The Absolute's Hand** when fought in the [Shattered Sanctum](../../locations/shattered-sanctum.md), which she is able to use on nearby statues to topple them.

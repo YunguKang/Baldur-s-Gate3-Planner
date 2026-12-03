@@ -16,7 +16,7 @@ uids:
 
 # Fishfolk Faithful
 
-**Fishfolk Faithful** is a passive feature obtainable by the [Invigorating Fanaticism](https://bg3.wiki/wiki/Invigorating_Fanaticism) condition.
+**Fishfolk Faithful** is a passive feature obtainable by the [Invigorating Fanaticism](../../conditions/invigorating-fanaticism.md) condition.
 
 ## Description
 
@@ -34,21 +34,21 @@ Stats functor context: `OnAttack`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Used by creatures:
 
-- [Champion of Mahkloompah](https://bg3.wiki/wiki/Champion_of_Mahkloompah), [Proselyte of Mahkloompah](https://bg3.wiki/wiki/Proselyte_of_Mahkloompah)
+- [Champion of Mahkloompah](../../creatures/champion-of-mahkloompah.md), [Proselyte of Mahkloompah](../../creatures/proselyte-of-mahkloompah.md)
 
 ## Notes
 
-- Added in [Patch #7](https://bg3.wiki/wiki/Patch_Notes).
+- Added in [Patch #7](../../meta/patch-notes.md).

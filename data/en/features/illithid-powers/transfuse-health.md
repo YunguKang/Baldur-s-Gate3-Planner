@@ -54,7 +54,7 @@ Other ways to learn:
 - Affects any entity (except Undead) — including party members, allies, enemies, and inanimate objects — so long as they have a hit point value.
 - The damage dealt to oneself can break [Concentration](../../core-rules/concentration.md).
 - Does not take into account **Temporary Hit Points** when calculating the heal amount, but it will deduct them when hurting the caster. For example, having a character with 50 Hit Points and 10 **Temporary Hit Points** use **Transfuse Health** on an ally will heal them for 25 Hit Points, and will damage the caster by 25, reducing their Hit Point value to 35.
-- This skill is particularly noteworthy due to the fact that it is the only heal action in the game that can heal *any* entity (not Undead). There are some quests in the game (such as [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)) where you are supposed to defend inanimate objects from an onslaught of enemies, and this skill can "heal" the object in question.
+- This skill is particularly noteworthy due to the fact that it is the only heal action in the game that can heal *any* entity (not Undead). There are some quests in the game (such as [Lift the Shadow Curse](../../quests/lift-the-shadow-curse.md)) where you are supposed to defend inanimate objects from an onslaught of enemies, and this skill can "heal" the object in question.
 - This skill does not damage the user if used within a [Globe of Invulnerability](../../spells/level-6/globe-of-invulnerability.md).
 
 ## Bugs

@@ -40,7 +40,7 @@ UID
 
 ## Condition: Aura of Hate (aura)
 
-**[Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(aura))**
+**[Aura of Hate](../../conditions/aura-of-hate-aura.md)**
 
 Duration: Permanent
 

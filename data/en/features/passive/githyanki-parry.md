@@ -21,20 +21,20 @@ properties:
 
 # Githyanki Parry
 
-> See also: [Parry](https://bg3.wiki/wiki/Parry) and [Supreme Githyanki Parry](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)
+> See also: [Parry](parry.md) and [Supreme Githyanki Parry](supreme-githyanki-parry.md)
 
-**Githyanki Parry** is an NPC-exclusive passive feature and reaction that allows [githyanki](https://bg3.wiki/wiki/Githyanki) warriors to parry attacks with their greatswords, reducing incoming damage by 10.
+**Githyanki Parry** is an NPC-exclusive passive feature and reaction that allows [githyanki](../../races/githyanki.md) warriors to parry attacks with their greatswords, reducing incoming damage by 10.
 
 ## Description
 
 Parry unarmed and weapon attacks to reduce their damage by 10.
 
-You must be wielding a [Greatsword](https://bg3.wiki/wiki/Greatswords) and you can't be [Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [Blinded](https://bg3.wiki/wiki/SG_Blinded)*[See Notes]*, or [Restrained](https://bg3.wiki/wiki/SG_Restrained).
+You must be wielding a [Greatsword](../../equipment/other/greatswords.md) and you can't be [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Blinded](../../conditions/technical/blinded-status-group.md)*[See Notes]*, or [Restrained](../../conditions/technical/restrained-status-group.md).
 
 ## Properties
 
 - **Details**
-  - Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+  - Cost: [Reaction](../../core-rules/resources.md)
   - Recharge: Per turn
 
 ## Technical details
@@ -59,16 +59,16 @@ You must be wielding a Greatsword, see the attacker, and you can't be Incapacita
 
 ## Condition: Ready To Parry
 
-**[Ready to Parry](https://bg3.wiki/wiki/Ready_to_Parry)**
+**[Ready to Parry](../../conditions/ready-to-parry.md)**
 
 Duration: 1 turn
 
-- The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 10.
-- The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+- The [Githyanki](../../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 10.
+- The Githyanki can parry an attack as long as they have a [Reaction](../../core-rules/resources.md), they wield a [greatsword](../../equipment/other/greatswords.md), and they aren't [Blinded](../../conditions/blinded.md), [Incapacitated](../../conditions/incapacitated-condition.md) or [Restrained](../../conditions/restrained.md).
 
 ## Condition: Parried
 
-**[Parried](https://bg3.wiki/wiki/Parried)**
+**[Parried](../../conditions/parried.md)**
 
 Duration: 1 turn
 
@@ -78,10 +78,10 @@ Duration: 1 turn
 
 Used by creatures:
 
-- [Baretha](https://bg3.wiki/wiki/Baretha), [Bradi'ith](https://bg3.wiki/wiki/Bradi%27ith), [Brelal'reth](https://bg3.wiki/wiki/Brelal%27reth), [Ch'guth](https://bg3.wiki/wiki/Ch%27guth), [Dor'il](https://bg3.wiki/wiki/Dor%27il), [Ith'dul](https://bg3.wiki/wiki/Ith%27dul), [Khunaruth](https://bg3.wiki/wiki/Khunaruth), [Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk), [Ma'athal](https://bg3.wiki/wiki/Ma%27athal), [Ni'ima](https://bg3.wiki/wiki/Ni%27ima), [Qen](https://bg3.wiki/wiki/Qen), [Teth'ka](https://bg3.wiki/wiki/Teth%27ka), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Vu'un](https://bg3.wiki/wiki/Vu%27un), [W'wargaz](https://bg3.wiki/wiki/W%27wargaz), [Xon'ar'as](https://bg3.wiki/wiki/Xon%27ar%27as), [Yr'rk](https://bg3.wiki/wiki/Yr%27rk)
+- [Baretha](../../creatures/baretha.md), [Bradi'ith](../../creatures/bradiith.md), [Brelal'reth](../../creatures/brelalreth.md), [Ch'guth](../../creatures/chguth.md), [Dor'il](../../creatures/doril.md), [Ith'dul](../../creatures/ithdul.md), [Khunaruth](../../creatures/khunaruth.md), [Ma'aryk](../../creatures/maaryk.md), [Ma'athal](../../creatures/maathal.md), [Ni'ima](../../creatures/niima.md), [Qen](../../creatures/qen.md), [Teth'ka](../../creatures/tethka.md), [Therezzyn](../../creatures/therezzyn.md), [Vu'un](../../creatures/vuun.md), [W'wargaz](../../creatures/wwargaz.md), [Xon'ar'as](../../creatures/xonaras.md), [Yr'rk](../../creatures/yrrk.md)
 
 ## Notes
 
 - This feature is only available to githyanki NPCs.
-- The in-game description has the requirement that the NPC must "see the attacker" which actually means that it can't be [blinded](https://bg3.wiki/wiki/SG_Blinded). Githyanki Parry works against characters which are [hidden](https://bg3.wiki/wiki/Hide).
-- At higher difficulty settings, [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) will instead have [Supreme Githyanki Parry](https://bg3.wiki/wiki/Supreme_Githyanki_Parry).
+- The in-game description has the requirement that the NPC must "see the attacker" which actually means that it can't be [blinded](../../conditions/technical/blinded-status-group.md). Githyanki Parry works against characters which are [hidden](../actions/hide.md).
+- At higher difficulty settings, [Veteran Warriors](../../creatures/veteran-warrior.md) will instead have [Supreme Githyanki Parry](supreme-githyanki-parry.md).

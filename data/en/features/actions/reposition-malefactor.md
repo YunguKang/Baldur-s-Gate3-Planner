@@ -24,7 +24,7 @@ properties:
 
 # Reposition Malefactor
 
-> This article is about the version granted by the Hellfire Engine Crossbow. For the class action used by Steel Watchers, see [Reposition Malefactor (Steel Watcher)](https://bg3.wiki/wiki/Reposition_Malefactor_(Steel_Watcher)).
+> This article is about the version granted by the Hellfire Engine Crossbow. For the class action used by Steel Watchers, see [Reposition Malefactor (Steel Watcher)](reposition-malefactor-steel-watcher.md).
 
 **Reposition Malefactor** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to users of the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md) that deals damage and pulls enemies closer to the user.
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -65,7 +65,7 @@ Granted by items:
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
   - [Arcane Synergy](../../conditions/arcane-synergy.md)
-  - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+  - [Gloves of Archery](../../equipment/handwear/gloves-of-archery.md)
   - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
   - [Sharpshooter: All In](../passive/sharpshooter-all-in.md)
   - [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)

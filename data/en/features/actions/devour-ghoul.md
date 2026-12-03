@@ -26,19 +26,19 @@ properties:
 
 > This article is about the version of the ability available to ghoul enemies. For other uses, see [Devour (disambiguation)](https://bg3.wiki/wiki/Devour_(disambiguation)).
 
-**Devour** is a class action commonly used by [ghouls](https://bg3.wiki/wiki/Ghoul) and [flying ghouls](https://bg3.wiki/wiki/Flying_ghoul). This ability allows the ghoul to bite down on a downed opponent and kill it immediately.
+**Devour** is a class action commonly used by [ghouls](../../races/ghoul.md) and [flying ghouls](../../races/flying-ghoul.md). This ability allows the ghoul to bite down on a downed opponent and kill it immediately.
 
 ## Description
 
-Devour a [Downed](https://bg3.wiki/wiki/Downed) creature, killing it instantly.
+Devour a [Downed](../../conditions/downed.md) creature, killing it instantly.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: 1 [Downed](https://bg3.wiki/wiki/Downed) creature
+  - Targets: 1 [Downed](../../conditions/downed.md) creature
   - Recharge: Per turn
 
 ## Technical details
@@ -49,8 +49,8 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Benji](https://bg3.wiki/wiki/Benji), [Carpal](https://bg3.wiki/wiki/Carpal), [Ghoul](https://bg3.wiki/wiki/Ghoul), [Ghoul Medic](https://bg3.wiki/wiki/Ghoul_Medic), [Ghoul Scout](https://bg3.wiki/wiki/Ghoul_Scout), [Hamate](https://bg3.wiki/wiki/Hamate), [Ligus](https://bg3.wiki/wiki/Ligus), [Nere (Zombie)](https://bg3.wiki/wiki/Nere_(Zombie)), and [Rectus](https://bg3.wiki/wiki/Rectus)
+Used by creatures: [Benji](../../creatures/benji.md), [Carpal](../../creatures/carpal.md), [Ghoul](../../races/ghoul.md), [Ghoul Medic](../../creatures/ghoul-medic.md), [Ghoul Scout](../../creatures/ghoul-scout.md), [Hamate](../../creatures/hamate.md), [Ligus](../../creatures/ligus.md), [Nere (Zombie)](https://bg3.wiki/wiki/Nere_(Zombie)), and [Rectus](../../creatures/rectus.md)

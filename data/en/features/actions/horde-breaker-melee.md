@@ -26,9 +26,9 @@ properties:
 
 # Horde Breaker (Melee)
 
-> See also: [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged))
+> See also: [Horde Breaker (Ranged)](horde-breaker-ranged.md)
 
-**Horde Breaker (Melee)** is a [Hunter](https://bg3.wiki/wiki/Hunter) ranger class action. It allows them to deal damage to an additional nearby target.
+**Horde Breaker (Melee)** is a [Hunter](../../classes/subclasses/hunter.md) ranger class action. It allows them to deal damage to an additional nearby target.
 
 ## Description
 
@@ -36,10 +36,10 @@ Target two creatures standing close to each other. Attack the first creature and
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - AoE: 2 m (7 ft) Radius
   - Recharge: Per turn
@@ -52,16 +52,16 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Grants:
 
-- [Horde Breaker Follow-Up (Melee)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Melee))
-- [Horde Breaker Follow-Up (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Ranged))
+- [Horde Breaker Follow-Up (Melee)](horde-breaker-follow-up-melee.md)
+- [Horde Breaker Follow-Up (Ranged)](horde-breaker-follow-up-ranged.md)
 
 ## Condition: Horde Breaker (source, condition)
 
-**[Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(source,_condition))**
+**[Horde Breaker](../../conditions/horde-breaker-source-condition.md)**
 
 Duration: 1 turn
 
@@ -69,7 +69,7 @@ Duration: 1 turn
 
 ## Condition: Horde Breaker (target, condition)
 
-**[Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition))**
+**[Horde Breaker](../../conditions/horde-breaker-target-condition.md)**
 
 Duration: 1 turn
 
@@ -79,38 +79,38 @@ Duration: 1 turn
 
 Classes:
 
-- Class level 3: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 3: [Hunter](../../classes/subclasses/hunter.md)
 
 ## Notes
 
-- This action triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and similar features.
-- Every creature within 2 m (7 ft) of the target is marked with the [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition)) condition, even if the attack misses. The Hunter is granted one use of Horde Breaker Follow-Up (either [melee](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Melee)) or [ranged](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Ranged))) to strike a marked creature as a free action, regardless of whether the initial attack was melee or ranged.
-- To make use of Horde Breaker more regularly, a Hunter can use features which reposition enemies closer to each other without costing a whole [Action](https://bg3.wiki/wiki/Resources#Action):
-  - [Shove](https://bg3.wiki/wiki/Shove)
-  - Weapon actions and spells like [Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash), [Pushing Attack (Titanstring Bow)](https://bg3.wiki/wiki/Pushing_Attack_(Titanstring_Bow)), and [Absolute Power](https://bg3.wiki/wiki/Absolute_Power)
-  - Class features like [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)), [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee)), [Flurry of Blows: Push](https://bg3.wiki/wiki/Flurry_of_Blows:_Push), and [Boot of the Giants](https://bg3.wiki/wiki/Boot_of_the_Giants)
+- This action triggers [Extra Attack](../passive/extra-attack.md) and similar features.
+- Every creature within 2 m (7 ft) of the target is marked with the [Horde Breaker](../../conditions/horde-breaker-target-condition.md) condition, even if the attack misses. The Hunter is granted one use of Horde Breaker Follow-Up (either [melee](horde-breaker-follow-up-melee.md) or [ranged](horde-breaker-follow-up-ranged.md)) to strike a marked creature as a free action, regardless of whether the initial attack was melee or ranged.
+- To make use of Horde Breaker more regularly, a Hunter can use features which reposition enemies closer to each other without costing a whole [Action](../../core-rules/resources.md):
+  - [Shove](shove.md)
+  - Weapon actions and spells like [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md), [Pushing Attack (Titanstring Bow)](pushing-attack-titanstring-bow.md), and [Absolute Power](absolute-power.md)
+  - Class features like [Pushing Attack (Melee)](pushing-attack-melee.md), [Mobile Flourish (Melee)](mobile-flourish-melee.md), [Flurry of Blows: Push](flurry-of-blows-push.md), and [Boot of the Giants](boot-of-the-giants.md)
 
 ## Bugs
 
-- Some features and equipment that would normally affect the initial Horde Breaker target might instead trigger on a random creature within the Horde Breaker AoE. The game appears to use some kind of alphabetical order to arrange targets in the Horde Breaker AoE and decide who will be affected. This is known to happen with [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)), [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)), [Ability Drain](https://bg3.wiki/wiki/Ability_Drain), [Divine Strike: Weapon](https://bg3.wiki/wiki/Divine_Strike:_Weapon), and [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms).
-- As Horde Breaker adds the [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition)) condition to targets, equipment requiring the application of a condition will always be activated. This is the case for the [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy) and [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat). The [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour) trigger *twice*, and can trigger even more times if the attack activates certain other features such as [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) and [Radiant Shockwave](https://bg3.wiki/wiki/Radiant_Shockwave). As described above, the Boots of Stormy Clamour and Coldbrim Hat can add conditions to unexpected targets within the Horde Breaker AoE.
+- Some features and equipment that would normally affect the initial Horde Breaker target might instead trigger on a random creature within the Horde Breaker AoE. The game appears to use some kind of alphabetical order to arrange targets in the Horde Breaker AoE and decide who will be affected. This is known to happen with [Sneak Attack (Melee)](sneak-attack-melee.md), [Sneak Attack (Ranged)](sneak-attack-ranged.md), [Ability Drain](../illithid-powers/ability-drain.md), [Divine Strike: Weapon](divine-strike-weapon.md), and [Luck of the Far Realms](../illithid-powers/luck-of-the-far-realms.md).
+- As Horde Breaker adds the [Horde Breaker](../../conditions/horde-breaker-target-condition.md) condition to targets, equipment requiring the application of a condition will always be activated. This is the case for the [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md) and [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md). The [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md) trigger *twice*, and can trigger even more times if the attack activates certain other features such as [Mortal Reminder](../passive/mortal-reminder.md) and [Radiant Shockwave](radiant-shockwave.md). As described above, the Boots of Stormy Clamour and Coldbrim Hat can add conditions to unexpected targets within the Horde Breaker AoE.
 - Despite seeming like a single-target attack, Horde Breaker actually rolls "invisible attacks" (i.e. not displayed in the combat log) against all enemies in the AoE, and the game then evaluates their results (i.e. hit, miss, or critical hit). Most of the time, these attack rolls do nothing, as most game abilities require damage to trigger secondary effects. However, there are some features and equipment that do not require damage to be activated – Horde Breaker will trigger these effects on all targets within its area of effect.
   - Weapons forcing enemies to roll saving throws to avoid receiving a condition when hit by Horde Breaker's invisible attack:
-    - – [Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute) ([Blinded](https://bg3.wiki/wiki/Blinded))
-    - – [Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee) ([Frightened](https://bg3.wiki/wiki/Frightened))
-    - – [Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword) ([Silenced](https://bg3.wiki/wiki/Silenced))
-    - – [Staff of the Ram](https://bg3.wiki/wiki/Staff_of_the_Ram) ([Stunned](https://bg3.wiki/wiki/Stunned), limited to 1 enemy/turn)
-    - – [Twisted Oak Crook](https://bg3.wiki/wiki/Twisted_Oak_Crook) ([Entangled](https://bg3.wiki/wiki/Entangled))
-    - – [The Baneful](https://bg3.wiki/wiki/The_Baneful) ([Bane](https://bg3.wiki/wiki/Bane_(condition)), if bound)
-    - As opposed to the above weapons, a Horde Breaker attack using [The Watcher's Guide](https://bg3.wiki/wiki/The_Watcher%27s_Guide) adds [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)) to all enemies which the invisible attack *misses*.
-    - This behaviour may be undesirable, for example, the [Unseen Menace](https://bg3.wiki/wiki/Unseen_Menace) loses [Invisible Weapon](https://bg3.wiki/wiki/Invisible_Weapon_(condition)), thus losing advantage on attack rolls, if an invisible attack misses. Since more attack rolls are made, the chance of losing this condition is greater than when Horde Breaker is not used.
-  - Some weapons are capable of dealing actual damage to multiple characters through invisible attacks when using Horde Breaker, additionally causing any damaged character to be affected by rider effects, such as [coatings](https://bg3.wiki/wiki/Coatings):
-    - [Rat Bat](https://bg3.wiki/wiki/Rat_Bat), [Shortsword of First Blood](https://bg3.wiki/wiki/Shortsword_of_First_Blood), and weapons using the [Prepare](https://bg3.wiki/wiki/Prepare) action affect all targets in the AoE (the last two do not work in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode)).
-    - [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative) hits up to two extra targets via the [Withering Cut](https://bg3.wiki/wiki/Withering_Cut) reaction.
-    - Weapons using the [Tenacity](https://bg3.wiki/wiki/Tenacity) reaction can affect one additional target on a miss.
-    - [Valiant Damage](https://bg3.wiki/wiki/Valiant_Damage) can damage one additional target, and [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) can damage multiple targets with the same attack (by expending multiple spell slots). These features can be used with any weapon, or they can be combined with the weapons above.
+    - – [Vision of the Absolute](../../equipment/weapons/vision-of-the-absolute.md) ([Blinded](../../conditions/blinded.md))
+    - – [Bow of the Banshee](../../equipment/weapons/bow-of-the-banshee.md) ([Frightened](../../conditions/frightened.md))
+    - – [Sussur Greatsword](../../equipment/weapons/sussur-greatsword.md) ([Silenced](../../conditions/silenced.md))
+    - – [Staff of the Ram](../../equipment/weapons/staff-of-the-ram.md) ([Stunned](../../conditions/stunned.md), limited to 1 enemy/turn)
+    - – [Twisted Oak Crook](../../equipment/weapons/twisted-oak-crook.md) ([Entangled](../../conditions/entangled.md))
+    - – [The Baneful](../../equipment/weapons/the-baneful.md) ([Bane](../../conditions/bane-condition.md), if bound)
+    - As opposed to the above weapons, a Horde Breaker attack using [The Watcher's Guide](../../equipment/weapons/the-watchers-guide.md) adds [True Strike](../../conditions/true-strike-condition.md) to all enemies which the invisible attack *misses*.
+    - This behaviour may be undesirable, for example, the [Unseen Menace](../../equipment/weapons/unseen-menace.md) loses [Invisible Weapon](../../conditions/invisible-weapon-condition.md), thus losing advantage on attack rolls, if an invisible attack misses. Since more attack rolls are made, the chance of losing this condition is greater than when Horde Breaker is not used.
+  - Some weapons are capable of dealing actual damage to multiple characters through invisible attacks when using Horde Breaker, additionally causing any damaged character to be affected by rider effects, such as [coatings](../../items/consumables/coatings.md):
+    - [Rat Bat](../../equipment/weapons/rat-bat.md), [Shortsword of First Blood](../../equipment/weapons/shortsword-of-first-blood.md), and weapons using the [Prepare](prepare.md) action affect all targets in the AoE (the last two do not work in [Honour Mode](../../core-rules/difficulty.md)).
+    - [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md) hits up to two extra targets via the [Withering Cut](../passive/withering-cut.md) reaction.
+    - Weapons using the [Tenacity](../passive/tenacity.md) reaction can affect one additional target on a miss.
+    - [Valiant Damage](valiant-damage.md) can damage one additional target, and [Divine Smite](divine-smite.md) can damage multiple targets with the same attack (by expending multiple spell slots). These features can be used with any weapon, or they can be combined with the weapons above.
   - There are also some non-damaging features capable of triggering once per target in the Horde Breaker AoE, depending on the result of the invisible attack roll:
-    - On any result: [Bladesong Healing Charge](https://bg3.wiki/wiki/Bladesong_Healing_Charge), [Aspect of the Beast: Wolverine](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Wolverine), [Mobile: Evade Opportunity Attack](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack), and [Fancy Footwork](https://bg3.wiki/wiki/Fancy_Footwork)
-    - On hit: [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes), [Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor%27s_Might) ([Daze](https://bg3.wiki/wiki/Dazed) only), and [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon) (as well as the effects of [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)))
-    - On critical: [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) and [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)
+    - On any result: [Bladesong Healing Charge](../../conditions/bladesong-healing-charge.md), [Aspect of the Beast: Wolverine](../passive/aspect-of-the-beast-wolverine.md), [Mobile: Evade Opportunity Attack](../passive/mobile-evade-opportunity-attack.md), and [Fancy Footwork](../passive/fancy-footwork.md)
+    - On hit: [Perilous Stakes](../illithid-powers/perilous-stakes.md), [Inquisitor's Might](inquisitors-might.md) ([Daze](../../conditions/dazed.md) only), and [Hexed Weapon](../../conditions/hexed-weapon.md) (as well as the effects of [Hexblade's Curse](../../conditions/hexblades-curse-condition.md))
+    - On critical: [Mortal Reminder](../passive/mortal-reminder.md) and [Great Weapon Master: Bonus Attack](../passive/great-weapon-master-bonus-attack.md)
 - Due to a bug with condition checking, Horde Breaker may be disabled on the turn after use. A character moving any distance or repositioning the Horde Breaker icon (on the hotbar for keyboard and mouse or on a radial wheel for controller) causes the game to recheck whether Horde Breaker can be used and re-enable it.

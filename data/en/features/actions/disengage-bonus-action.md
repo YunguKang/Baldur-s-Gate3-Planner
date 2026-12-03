@@ -19,17 +19,17 @@ properties:
 
 # Disengage: Bonus Action
 
-> This article is about the bonus action disengage action available to Beast Master companions. For the normal disengage action, see [Disengage](https://bg3.wiki/wiki/Disengage). For bonus action disengage available to rogues, see [Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage).
+> This article is about the bonus action disengage action available to Beast Master companions. For the normal disengage action, see [Disengage](disengage.md). For bonus action disengage available to rogues, see [Cunning Action: Disengage](cunning-action-disengage.md).
 
-**Disengage: Bonus Action** is a bonus action granted to [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion) creatures as part of [Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training). This ability allows them to use their bonus action to disengage from enemies and avoid opportunity attack.
+**Disengage: Bonus Action** is a bonus action granted to [Ranger's Companion](rangers-companion.md) creatures as part of [Exceptional Training](../passive/exceptional-training.md). This ability allows them to use their bonus action to disengage from enemies and avoid opportunity attack.
 
 ## Description
 
-Retreat safely. Moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+Retreat safely. Moving won't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -44,12 +44,12 @@ NoCameraMove
 
 ## Condition: Disengage
 
-**[Disengage](https://bg3.wiki/wiki/Disengage_(condition))**
+**[Disengage](../../conditions/disengage-condition.md)**
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## How to learn
 
-Used by creatures: [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Corvus Major](https://bg3.wiki/wiki/Corvus_Major), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), and [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+Used by creatures: [Corvus Celer](../../creatures/corvus-celer.md), [Corvus Major](../../creatures/corvus-major.md), [Lupus Major](../../creatures/lupus-major.md), [Lupus Optumus](../../creatures/lupus-optumus.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Ursa Major](../../creatures/ursa-major.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md), and [Verres Major](../../creatures/verres-major.md)

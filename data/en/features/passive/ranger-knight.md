@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia), [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
+- [Archer Velicia](../../creatures/archer-velicia.md), [Bug Bludgeon](../../creatures/bug-bludgeon.md)
 
 ## Brief preview
 

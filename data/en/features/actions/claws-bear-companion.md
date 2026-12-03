@@ -26,7 +26,7 @@ properties:
 
 > This article is about the version of the ability used by Beast Master bear companion. For other uses, see [Claws (disambiguation)](https://bg3.wiki/wiki/Claws_(disambiguation)).
 
-**Claws** is the basic attack available to [Bear Companion](https://bg3.wiki/wiki/Bear_Companion). It is an unarmed melee attack that deals [Slashing](https://bg3.wiki/wiki/Slashing) damage to the target.
+**Claws** is the basic attack available to [Bear Companion](bear-companion.md). It is an unarmed melee attack that deals [Slashing](../../core-rules/damage-types/slashing.md) damage to the target.
 
 ## Description
 
@@ -34,10 +34,10 @@ Lash out with deadly claws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8 + modifiers**: 1d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8 + modifiers**: 1d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Ursa](https://bg3.wiki/wiki/Ursa), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), and [Ursa Major](https://bg3.wiki/wiki/Ursa_Major)
+Used by creatures: [Ursa](../../creatures/ursa.md), [Ursa Ingens](../../creatures/ursa-ingens.md), and [Ursa Major](../../creatures/ursa-major.md)

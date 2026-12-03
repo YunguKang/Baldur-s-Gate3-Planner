@@ -16,7 +16,7 @@ uids:
 
 # Sneak Attack (reaction)
 
-> This article is about the reaction to trigger Sneak Attack. For the critical hit version, see [Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit)).
+> This article is about the reaction to trigger Sneak Attack. For the critical hit version, see [Sneak Attack (Critical Hit)](sneak-attack-critical-hit.md).
 
 **Sneak Attack** is a [rogue](../../classes/rogue.md) reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with melee weapons.
 

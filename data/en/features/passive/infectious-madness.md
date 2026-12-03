@@ -15,7 +15,7 @@ uids:
 
 # Infectious Madness
 
-**Infectious Madness** is a passive feature available to [Cranium Rats](https://bg3.wiki/wiki/Cranium_Rat), which causes attackers to become [Confused](https://bg3.wiki/wiki/Confused) unless they pass an Intelligence [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+**Infectious Madness** is a passive feature available to [Cranium Rats](../../creatures/cranium-rat.md), which causes attackers to become [Confused](../../conditions/confused.md) unless they pass an Intelligence [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Description
 
@@ -33,19 +33,19 @@ Stats functor context: `OnDamaged`
 
 ## Condition: confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 2 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
 Used by creatures:
 
-- [Cranium Rat](https://bg3.wiki/wiki/Cranium_Rat)
+- [Cranium Rat](../../creatures/cranium-rat.md)
 
 ## Notes
 

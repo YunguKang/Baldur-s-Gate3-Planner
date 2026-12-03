@@ -48,7 +48,7 @@ UID
 
 ## Condition: Lightning Blast
 
-**[Lightning Blast](https://bg3.wiki/wiki/Lightning_Blast_(condition))**
+**[Lightning Blast](../../conditions/lightning-blast-condition.md)**
 
 Duration: 2 turns
 

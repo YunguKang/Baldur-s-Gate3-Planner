@@ -39,6 +39,6 @@ Classes:
 
 ## Bugs
 
-- This feature does not allow [Animate Dead: Skeleton Squad](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad) and [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion) to summon an additional undead when immediately acquired at level 6. Increasing to level 7 will allow this feature to work as expected.
+- This feature does not allow [Animate Dead: Skeleton Squad](../../spells/level-4/animate-dead-skeleton-squad.md) and [Animate Dead: Zombie Battalion](../../spells/level-4/animate-dead-zombie-battalion.md) to summon an additional undead when immediately acquired at level 6. Increasing to level 7 will allow this feature to work as expected.
 - This feature sets the cast range of Animate Dead to 6 m (20 ft), which is an increase from the base spell's cast range of 3 m (10 ft) but a decrease from the upcast versions' range of 9 m (30 ft).
 - This feature also works with [Danse Macabre](../../spells/level-5/danse-macabre.md), allowing you to summon an additional ghoul.

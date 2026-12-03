@@ -18,15 +18,15 @@ properties:
 
 # Mortal Uncoiling
 
-**Mortal Uncoiling** is a reaction used by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) on [Tactician](https://bg3.wiki/wiki/Tactician) difficulty and above to take control of an enemy [undead](https://bg3.wiki/wiki/Undead) creature attacking him.
+**Mortal Uncoiling** is a reaction used by [Mystic Carrion](../../creatures/mystic-carrion.md) on [Tactician](../../core-rules/difficulty.md) difficulty and above to take control of an enemy [undead](../../races/undead.md) creature attacking him.
 
 ## Description
 
-Turn an [Undead](https://bg3.wiki/wiki/Undead) entity against its master until combat ends. When the effect ends, the entity is destroyed.
+Turn an [Undead](../../races/undead.md) entity against its master until combat ends. When the effect ends, the entity is destroyed.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -36,10 +36,10 @@ UID
 
 ## Condition: Wayward Undead
 
-**[Wayward Undead](https://bg3.wiki/wiki/Wayward_Undead)**
+**[Wayward Undead](../../conditions/wayward-undead.md)**
 
 - Affected entity is controlled by Mystic Carrion until combat ends. When this affect ends, the entity is destroyed.
 
 ## How to learn
 
-Used by creatures: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+Used by creatures: [Mystic Carrion](../../creatures/mystic-carrion.md)

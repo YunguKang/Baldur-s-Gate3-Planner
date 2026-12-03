@@ -25,20 +25,20 @@ properties:
 
 # Deathbringer Assault (Orin)
 
-> This article is about the version of the ability used by Orin. For the version used by Sarevok Anchev, see [Deathbringer Assault (Sarevok)](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok)).
+> This article is about the version of the ability used by Orin. For the version used by Sarevok Anchev, see [Deathbringer Assault (Sarevok)](deathbringer-assault-sarevok.md).
 
-**Deathbringer Assault** is an action available to [Orin](https://bg3.wiki/wiki/Orin) while she has the condition [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)). She strikes seven times, dealing Piercing damage.
+**Deathbringer Assault** is an action available to [Orin](../../creatures/orin.md) while she has the condition [Deathbringer's Legacy](../../conditions/deathbringers-legacy-condition-orin.md). She strikes seven times, dealing Piercing damage.
 
 ## Description
 
-Channel a legacy of murder, making 7 strikes that each deal 3d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Channel a legacy of murder, making 7 strikes that each deal 3d10 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 21~210**: 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d10 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 21~210**: 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 3d10 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -50,8 +50,8 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Orin](https://bg3.wiki/wiki/Orin)
+Used by creatures: [Orin](../../creatures/orin.md)

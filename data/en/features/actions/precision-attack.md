@@ -19,20 +19,20 @@ properties:
 
 # Precision Attack
 
-**Precision Attack** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) combat manoeuvre usable as a free action. It grants a bonus to the Battle Master's next weapon attack roll equal to a roll of the [Superiority Die](https://bg3.wiki/wiki/Superiority_Die).
+**Precision Attack** is a [Battle Master](../../classes/subclasses/battle-master.md) combat manoeuvre usable as a free action. It grants a bonus to the Battle Master's next weapon attack roll equal to a roll of the [Superiority Die](../other/superiority-die.md).
 
 ## Description
 
-You can spend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to add it to the result to an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+You can spend a [Superiority Die](../other/superiority-die.md) to add it to the result to an [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Superiority Die](../other/superiority-die.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority), the attack roll bonus increases to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md), the attack roll bonus increases to 1d10.
 
 ## Technical details
 
@@ -42,27 +42,27 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Precision Attack
 
-**[Precision Attack](https://bg3.wiki/wiki/Precision_Attack_(condition))**
+**[Precision Attack](../../conditions/precision-attack-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-Affected entity has a bonus to its next weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) equal to its [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+Affected entity has a bonus to its next weapon [Attack Roll](../../core-rules/attacks.md) equal to its [Superiority Die](../other/superiority-die.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Precision Attack](https://bg3.wiki/wiki/Precision_Attack_(passive_feature))
+- [Precision Attack](../passive/precision-attack-passive-feature.md)
 
 ## Notes
 
-- The bonus can only be applied to weapon attacks. Unarmed or throwing attacks (even with [Thrown](https://bg3.wiki/wiki/Thrown) weapons) do not qualify.
-- Every attack roll in a multi-hit weapon attack such as [Cleave](https://bg3.wiki/wiki/Cleave) or a dual-wield attack receives an independently-rolled d8 or d10 bonus.
+- The bonus can only be applied to weapon attacks. Unarmed or throwing attacks (even with [Thrown](../../equipment/weapon-properties/thrown.md) weapons) do not qualify.
+- Every attack roll in a multi-hit weapon attack such as [Cleave](cleave.md) or a dual-wield attack receives an independently-rolled d8 or d10 bonus.

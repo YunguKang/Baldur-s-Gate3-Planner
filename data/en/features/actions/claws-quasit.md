@@ -26,7 +26,7 @@ properties:
 
 > This article is about the version of the ability used by quasits. For other uses, see [Claws (disambiguation)](https://bg3.wiki/wiki/Claws_(disambiguation)).
 
-**Claws** is the basic attack available used by [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit). It is an unarmed melee attack that deals slashing damage to the target.
+**Claws** is the basic attack available used by [Find Familiar: Quasit](../../spells/level-1/find-familiar-quasit.md). It is an unarmed melee attack that deals slashing damage to the target.
 
 ## Description
 
@@ -34,10 +34,10 @@ Lash out with deadly claws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit) and [Shovel (familiar)](https://bg3.wiki/wiki/Shovel_(familiar))
+Used by creatures: [Conjured Quasit](../../creatures/conjured-quasit.md) and [Shovel (familiar)](../../creatures/shovel-familiar.md)

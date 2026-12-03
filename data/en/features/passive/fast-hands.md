@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly), [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno), [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Lady Ague](https://bg3.wiki/wiki/Lady_Ague), [Lady Croup](../../creatures/lady-croup.md), [Lady Flux](../../creatures/lady-flux.md), [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw), [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Phase](../../creatures/phase.md), [Rycke](../../creatures/rycke.md)
+- [Assassin's Folly](../../creatures/assassins-folly.md), [Fishbait Arno](../../creatures/fishbait-arno.md), [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Lady Ague](../../creatures/lady-ague.md), [Lady Croup](../../creatures/lady-croup.md), [Lady Flux](../../creatures/lady-flux.md), [Lady Lockjaw](../../creatures/lady-lockjaw.md), [Lady Quinsy](../../creatures/lady-quinsy.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Phase](../../creatures/phase.md), [Rycke](../../creatures/rycke.md)
 
 ## Notes
 

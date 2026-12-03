@@ -15,13 +15,13 @@ uids:
 
 # Soul Catching Boon
 
-**Soul Catching Boon** is a free reaction granted by the [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) after landing an unarmed strike. It grants the wearer a +5 bonus to a missed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), potentially turning it into a hit.
+**Soul Catching Boon** is a free reaction granted by the [Gloves of Soul Catching](../../equipment/handwear/gloves-of-soul-catching.md) after landing an unarmed strike. It grants the wearer a +5 bonus to a missed [Attack Roll](../../core-rules/attacks.md), potentially turning it into a hit.
 
-This reaction is mutually exclusive with [Soul Snare: Heal](https://bg3.wiki/wiki/Soul_Snare:_Heal) and [Soul Catching Prowess](https://bg3.wiki/wiki/Soul_Catching_Prowess). Only one of these three [Soul Catching](https://bg3.wiki/wiki/Soul_Catching) features can be used in a single turn.
+This reaction is mutually exclusive with [Soul Snare: Heal](soul-snare-heal.md) and [Soul Catching Prowess](soul-catching-prowess.md). Only one of these three [Soul Catching](../passive/soul-catching.md) features can be used in a single turn.
 
 ## Description
 
-Gain +5 bonus on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Gain +5 bonus on your next [Attack Roll](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -41,13 +41,13 @@ Enable Contexts
 
 Granted by conditions:
 
-- [Grasp Essence](https://bg3.wiki/wiki/Grasp_Essence)
+- [Grasp Essence](../../conditions/grasp-essence.md)
 
 ## Notes
 
-- When this reaction is used, the [Grasp Essence](https://bg3.wiki/wiki/Grasp_Essence) condition is removed. This prevents using any of the three [Soul Catching](https://bg3.wiki/wiki/Soul_Catching) features again until the following turn when Grasp Essence can be regained.
-- While [Soul Catching](https://bg3.wiki/wiki/Soul_Catching) itself is only triggered on unarmed and throwing attacks, this reaction can boost any type of attack roll including weapon or spell attacks.
+- When this reaction is used, the [Grasp Essence](../../conditions/grasp-essence.md) condition is removed. This prevents using any of the three [Soul Catching](../passive/soul-catching.md) features again until the following turn when Grasp Essence can be regained.
+- While [Soul Catching](../passive/soul-catching.md) itself is only triggered on unarmed and throwing attacks, this reaction can boost any type of attack roll including weapon or spell attacks.
 
 ## Bugs
 
-- The in-game description of this feature is not accurate. It states "Gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)." Instead, it grants a +5 bonus to a single missed attack roll, if it is sufficient to turn it into a hit.
+- The in-game description of this feature is not accurate. It states "Gain [Advantage](../../core-rules/advantage.md) on your next [Attack Roll](../../core-rules/attacks.md)." Instead, it grants a +5 bonus to a single missed attack roll, if it is sufficient to turn it into a hit.

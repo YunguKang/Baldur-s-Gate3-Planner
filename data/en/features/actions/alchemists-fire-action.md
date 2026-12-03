@@ -23,7 +23,7 @@ properties:
 
 # Alchemist's Fire (action)
 
-**Alchemist's Fire** is a class action available to [Rugan](https://bg3.wiki/wiki/Rugan) and [Olly](https://bg3.wiki/wiki/Olly) while they have at least one [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) in their inventory. It is identical to simply throwing an Alchemist's Fire.
+**Alchemist's Fire** is a class action available to [Rugan](../../creatures/rugan.md) and [Olly](../../creatures/olly.md) while they have at least one [Alchemist's Fire](../../items/consumables/alchemists-fire.md) in their inventory. It is identical to simply throwing an Alchemist's Fire.
 
 ## Description
 
@@ -31,8 +31,8 @@ Hurl a flask of liquid fire that explodes on impact.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
   - Range: 30 m (100 ft)
   - Creates Area: Fire
@@ -45,20 +45,20 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 5 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 3 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Rugan](https://bg3.wiki/wiki/Rugan) and [Olly](https://bg3.wiki/wiki/Olly)
+Used by creatures: [Rugan](../../creatures/rugan.md) and [Olly](../../creatures/olly.md)

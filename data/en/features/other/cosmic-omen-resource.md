@@ -46,8 +46,8 @@ Cosmic Omens are fully replenished upon [long resting](../../core-rules/resting.
 
 | Name | Cost/Recharge | Range/Area | Effect |
 |---|---|---|---|
-| [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | Cosmic Omen | Melee: 1.5 m (5 ft) | Give your allies a **+1d6** to [Ability Checks](../../core-rules/abilities.md). |
-| [Cosmic Omen of Weal: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Attack_Roll) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Add **+1d6** to an [Attack Roll](../../core-rules/attacks.md). |
-| [Cosmic Omen of Weal: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Saving_Throw) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Add **+1d6** to a [Saving Throw](../../core-rules/saving-throws.md). |
-| [Cosmic Omen of Woe: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Attack_Roll) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Subtract **1d6** from an [Attack Roll](../../core-rules/attacks.md). |
-| [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Subtract **1d6** from a [Saving Throw](../../core-rules/saving-throws.md). |
+| [Cosmic Omen: Ability Check](../../spells/level-0/cosmic-omen-ability-check.md) | Cosmic Omen | Melee: 1.5 m (5 ft) | Give your allies a **+1d6** to [Ability Checks](../../core-rules/abilities.md). |
+| [Cosmic Omen of Weal: Attack Roll](../actions/cosmic-omen-of-weal-attack-roll.md) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Add **+1d6** to an [Attack Roll](../../core-rules/attacks.md). |
+| [Cosmic Omen of Weal: Saving Throw](../actions/cosmic-omen-of-weal-saving-throw.md) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Add **+1d6** to a [Saving Throw](../../core-rules/saving-throws.md). |
+| [Cosmic Omen of Woe: Attack Roll](../actions/cosmic-omen-of-woe-attack-roll.md) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Subtract **1d6** from an [Attack Roll](../../core-rules/attacks.md). |
+| [Cosmic Omen of Woe: Saving Throw](../actions/cosmic-omen-of-woe-saving-throw.md) | Reaction + Cosmic Omen | Range: 18 m (60 ft)[*verify*] | Subtract **1d6** from a [Saving Throw](../../core-rules/saving-throws.md). |

@@ -15,7 +15,7 @@ uids:
 
 # Wizard's Memory
 
-**Wizard's Memory** is a passive feature that increases a character's [Intelligence](https://bg3.wiki/wiki/Intelligence) by 2.
+**Wizard's Memory** is a passive feature that increases a character's [Intelligence](../../core-rules/abilities/intelligence.md) by 2.
 
 ## Description
 
@@ -31,8 +31,8 @@ UID
 
 Other ways to learn:
 
-- One of the memories that can be chosen from the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss) after successfully praying to Shar, then sacrificing a memory, and then succeeding on a hidden roll.
+- One of the memories that can be chosen from the [Mirror of Loss](../../meta/mirror-of-loss.md) after successfully praying to Shar, then sacrificing a memory, and then succeeding on a hidden roll.
 
 ## Brief preview
 
-+2 [Intelligence](https://bg3.wiki/wiki/Intelligence).
++2 [Intelligence](../../core-rules/abilities/intelligence.md).

@@ -25,7 +25,7 @@ properties:
 
 # Venom Claws
 
-**Venom Claws** is an action available to [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) that allows him to deal damage to a target using his claws.
+**Venom Claws** is an action available to [Kar'niss](../../creatures/karniss.md) that allows him to deal damage to a target using his claws.
 
 ## Description
 
@@ -33,10 +33,10 @@ Lash out with venomous claws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 5~34 + modifiers**: 3d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 2d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 5~34 + modifiers**: 3d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 2d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+Used by creatures: [Kar'niss](../../creatures/karniss.md)

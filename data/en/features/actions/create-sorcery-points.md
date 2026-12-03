@@ -81,7 +81,7 @@ Convert level 6 spell slot into 6 sorcery points
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## How to learn
 

@@ -17,11 +17,11 @@ uids:
 
 # Wild Magic: Protective Lights
 
-**Wild Magic: Protective Lights** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it creates magical lights which surround and circle the user, granting them and nearby allies nearby an extra +1 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+**Wild Magic: Protective Lights** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it creates magical lights which surround and circle the user, granting them and nearby allies nearby an extra +1 [Armour Class](../../core-rules/armour-class.md).
 
 ## Description
 
-You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -31,18 +31,18 @@ UID
 
 ## Condition: Wild Magic: Protective Lights (aura)
 
-**[Wild Magic: Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights_(aura))**
+**[Wild Magic: Protective Lights](../../conditions/wild-magic-protective-lights-aura.md)**
 
 Duration: 10 turns
 
 - Protected by multicoloured lights.
-- Until the end of the barbarian's [Rage](https://bg3.wiki/wiki/Rage_(condition)), the barbarian and any allies within 3 m (10 ft) have a **+1** bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- Until the end of the barbarian's [Rage](../../conditions/rage-condition.md), the barbarian and any allies within 3 m (10 ft) have a **+1** bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Bugs
 

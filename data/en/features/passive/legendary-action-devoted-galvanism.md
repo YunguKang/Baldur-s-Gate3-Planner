@@ -16,13 +16,13 @@ uids:
 
 # Legendary Action: Devoted Galvanism
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Devoted Galvanism** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) used by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) in Honour mode that lets him use [Galvanise](https://bg3.wiki/wiki/Galvanise) nearby allies when they are attacked.
+**Legendary Action: Devoted Galvanism** is a [passive feature](../../core-rules/passive-feature.md) used by [Dror Ragzlin](../../creatures/dror-ragzlin.md) in Honour mode that lets him use [Galvanise](../actions/galvanise.md) nearby allies when they are attacked.
 
 ## Description
 
-Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](https://bg3.wiki/wiki/Galvanise) Absolutists within 5 m (17 ft), granting them [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)).
+Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](../actions/galvanise.md) Absolutists within 5 m (17 ft), granting them [Action Surge](../../conditions/action-surge-condition.md).
 
 Legendary Actions restore at the start of each round.
 
@@ -36,12 +36,12 @@ Stats functor context: `OnCombatStarted`, `OnRound`
 
 ## Condition: Legendary Action: Devoted Galvanism
 
-**[Legendary Action: Devoted Galvanism](https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism_(condition))**
+**[Legendary Action: Devoted Galvanism](../../conditions/legendary-action-devoted-galvanism-condition.md)**
 
-- Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](https://bg3.wiki/wiki/Galvanise) Absolutists within 5 m (17 ft), granting them [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)).
+- Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](../actions/galvanise.md) Absolutists within 5 m (17 ft), granting them [Action Surge](../../conditions/action-surge-condition.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+- [Dror Ragzlin](../../creatures/dror-ragzlin.md)

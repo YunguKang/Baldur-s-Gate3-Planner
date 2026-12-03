@@ -32,7 +32,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Festering Spores
 
-**[Festering Spores](https://bg3.wiki/wiki/Festering_Spores)**
+**[Festering Spores](../../conditions/festering-spores.md)**
 
 - While [Symbiotic Entity](../actions/symbiotic-entity.md) is active you can spread [Bibberbang Spores](../actions/bibberbang-spores.md), [Timmask Spores](../actions/timmask-spores-class-action.md), and [Haste Spores](../actions/haste-spores.md).
 

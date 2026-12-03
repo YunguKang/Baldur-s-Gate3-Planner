@@ -39,7 +39,7 @@ Classes:
 
 Used by creatures:
 
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [Charming Latham](https://bg3.wiki/wiki/Charming_Latham), [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Kansif](https://bg3.wiki/wiki/Kansif), [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter), [Lorroakan](../../creatures/lorroakan.md), [Radija](https://bg3.wiki/wiki/Radija), [Rolan](../../creatures/rolan.md), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), [Susdera](https://bg3.wiki/wiki/Susdera), [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee)
+- [Blunt Skuncher](../../creatures/blunt-skuncher.md), [Charming Latham](../../creatures/charming-latham.md), [Duckie Verish](../../creatures/duckie-verish.md), [Golbraith Stredivas](../../creatures/golbraith-stredivas.md), [Kansif](../../creatures/kansif.md), [Kressa Bonedaughter](../../creatures/kressa-bonedaughter.md), [Lorroakan](../../creatures/lorroakan.md), [Radija](../../creatures/radija.md), [Rolan](../../creatures/rolan.md), [Sarabayle](../../creatures/sarabayle.md), [Susdera](../../creatures/susdera.md), [Willinx Jindlebee](../../creatures/willinx-jindlebee.md)
 
 ## Notes
 

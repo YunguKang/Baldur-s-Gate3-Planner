@@ -47,7 +47,7 @@ UID
 
 ## Condition: Magic Awareness
 
-**[Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness_(condition))**
+**[Magic Awareness](../../conditions/magic-awareness-condition.md)**
 
 Duration: 1 turn
 

@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The hit points and damage of the spider form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | Bonus [Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Spider_Wild_Shape)) damage |
+| Druid level | Hit points | Bonus [Venomous Bite](venomous-bite-spider-wild-shape.md) damage |
 |---|---|---|
 | 2 | 20 | 0 |
 | 4 | 26 | +1d6 |
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Giant Spider
 
@@ -63,7 +63,7 @@ Spell flags
 Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Giant Spider
-- Blocks [Enwebbed](../../conditions/enwebbed.md) and [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) conditions
+- Blocks [Enwebbed](../../conditions/enwebbed.md) and [Difficult Terrain: Web](../../conditions/difficult-terrain-web.md) conditions
 - Fall damage reduced by half
 
 ### Creature: Giant Spider
@@ -73,15 +73,15 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Hit Points | Hit Points | 20 |
 | Armour Class | Armour Class | 14 |
 
-- **[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump. (Recharge: Per turn.)
+- **[Arachnid Jump](arachnid-jump.md) (Bonus Action)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump. (Recharge: Per turn.)
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Spider_Wild_Shape)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
+- **[Venomous Bite](venomous-bite-spider-wild-shape.md) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
 
-- **[Web](https://bg3.wiki/wiki/Web_(Spider_Wild_Shape)) (Bonus Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../../conditions/enwebbed.md) them.
+- **[Web](web-spider-wild-shape.md) (Bonus Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../../conditions/enwebbed.md) them.
 
 ## How to learn
 

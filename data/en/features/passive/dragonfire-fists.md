@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your unarmed attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire).
+Your unarmed attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle)
+- [Gloves of Cinder and Sizzle](../../equipment/handwear/gloves-of-cinder-and-sizzle.md)

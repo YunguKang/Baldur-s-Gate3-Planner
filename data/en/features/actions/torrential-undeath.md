@@ -23,13 +23,13 @@ properties:
 
 # Torrential Undeath
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Torrential Undeath** is a legendary action available to [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in Honour mode.
+**Torrential Undeath** is a legendary action available to [Mystic Carrion](../../creatures/mystic-carrion.md) in Honour mode.
 
 ## Description
 
-Unleash a barrage of spiritual energy, granting undead [Guardian Wraiths](https://bg3.wiki/wiki/Guardian_Wraiths) while haunting other creatures with [Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits).
+Unleash a barrage of spiritual energy, granting undead [Guardian Wraiths](../../conditions/guardian-wraiths.md) while haunting other creatures with [Wrathful Spirits](../../conditions/wrathful-spirits.md).
 
 ## Properties
 
@@ -48,28 +48,28 @@ Action triggered by reaction
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Guardian Wraiths
 
-**[Guardian Wraiths](https://bg3.wiki/wiki/Guardian_Wraiths)**
+**[Guardian Wraiths](../../conditions/guardian-wraiths.md)**
 
 Duration: 1 turn
 
-- Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. When this effect ends, the entity will be healed for 6d8 [Hit Points](https://bg3.wiki/wiki/Hit_points), unless it is ended by [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) or [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
+- Affected entity is [Immune](../../core-rules/resistances.md) to all damage. When this effect ends, the entity will be healed for 6d8 [Hit Points](../../core-rules/hit-points.md), unless it is ended by [Greater Restoration](../../spells/level-5/greater-restoration.md) or [Remove Curse](../../spells/level-3/remove-curse.md).
 
 ## Condition: Wrathful Spirits
 
-**[Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits)**
+**[Wrathful Spirits](../../conditions/wrathful-spirits.md)**
 
 Duration: 1 turn
 
-- Spiritual energy has [Frightened](https://bg3.wiki/wiki/Frightened) this creature and is making it [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to all damage.
+- Spiritual energy has [Frightened](../../conditions/frightened.md) this creature and is making it [Vulnerable](../../core-rules/resistances.md) to all damage.
 
 ## How to learn
 
-Used by creatures: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+Used by creatures: [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 
-- Starting in [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this action also applies Guardian Wraiths condition to Mystic Carrion as well.
+- Starting in [Patch #7](../../meta/patch-notes.md), this action also applies Guardian Wraiths condition to Mystic Carrion as well.

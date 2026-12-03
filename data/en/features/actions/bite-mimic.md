@@ -28,7 +28,7 @@ properties:
 
 > This article is about the variant of Bite used by mimics. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is an attack available to [mimics](https://bg3.wiki/wiki/Mimic) which can potentially disarm a target while dealing [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Bite** is an attack available to [mimics](../../creatures/mimic.md) which can potentially disarm a target while dealing [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
@@ -36,11 +36,11 @@ Bite a target and possibly swallow its weapon.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,17 +51,17 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Weapon Stolen!
 
-**[Weapon Stolen!](https://bg3.wiki/wiki/Weapon_Stolen!)**
+**[Weapon Stolen!](../../conditions/weapon-stolen.md)**
 
 - An enemy has taken your weapon.
 
 ## How to learn
 
-Used by creatures: [Mimic](https://bg3.wiki/wiki/Mimic)
+Used by creatures: [Mimic](../../creatures/mimic.md)
 
 ## Notes
 

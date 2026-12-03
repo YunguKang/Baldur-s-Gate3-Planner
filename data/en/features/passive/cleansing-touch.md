@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-If the wearer heals a [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) creature, it is no longer poisoned.
+If the wearer heals a [Poisoned](../../conditions/technical/poisoned-status-group.md) creature, it is no longer poisoned.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Stats functor context: `OnHeal`
 
 Granted by the equipment:
 
-- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist%27s_Gloves)
+- [Herbalist's Gloves](../../equipment/handwear/herbalists-gloves.md)
 
 ## Notes
 
-- Cleansing Touch cures all conditions in the [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) status group, not just the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition.
+- Cleansing Touch cures all conditions in the [Poisoned](../../conditions/technical/poisoned-status-group.md) status group, not just the [Poisoned](../../conditions/poisoned.md) condition.

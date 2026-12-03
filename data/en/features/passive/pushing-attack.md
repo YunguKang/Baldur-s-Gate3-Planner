@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee))
-- [Pushing Attack (Ranged)](https://bg3.wiki/wiki/Pushing_Attack_(Ranged))
+- [Pushing Attack (Melee)](../actions/pushing-attack-melee.md)
+- [Pushing Attack (Ranged)](../actions/pushing-attack-ranged.md)
 
 ## How to learn
 

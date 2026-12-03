@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Swap
 
-**Wild Magic: Swap** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it allows them to switch positions with a target creature's location when they cast a [Cantrip](https://bg3.wiki/wiki/Spells#Cantrips) or a [1st Level Spell](https://bg3.wiki/wiki/Spells#1st_Level_Spells).
+**Wild Magic: Swap** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it allows them to switch positions with a target creature's location when they cast a [Cantrip](../../spells/spells.md) or a [1st Level Spell](../../spells/spells.md).
 
 ## Description
 
-Swap positions with a target each time you cast a [spell](https://bg3.wiki/wiki/Spell) or [cantrip](https://bg3.wiki/wiki/Cantrip).
+Swap positions with a target each time you cast a [spell](../../spells/spells.md) or [cantrip](../../spells/lists/list-of-cantrips.md).
 
 ## Properties
 
@@ -35,14 +35,14 @@ UID
 
 ## Condition: Wild Magic: Swap
 
-**[Wild Magic: Swap](https://bg3.wiki/wiki/Wild_Magic:_Swap_(condition))**
+**[Wild Magic: Swap](../../conditions/wild-magic-swap-condition.md)**
 
 Duration: 5 turns
 
-- Casting a spell or [cantrip](https://bg3.wiki/wiki/Cantrip) makes you switch positions with a targeted creature.
+- Casting a spell or [cantrip](../../spells/lists/list-of-cantrips.md) makes you switch positions with a targeted creature.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

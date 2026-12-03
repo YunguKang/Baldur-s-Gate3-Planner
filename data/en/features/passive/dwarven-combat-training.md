@@ -16,11 +16,11 @@ uids:
 
 # Dwarven Combat Training
 
-**Dwarven Combat Training** is a passive feature that grants [Dwarves](https://bg3.wiki/wiki/Dwarf) Proficiency with the Battleaxe, Handaxe, Light Hammer, and Warhammers.
+**Dwarven Combat Training** is a passive feature that grants [Dwarves](../../races/dwarf.md) Proficiency with the Battleaxe, Handaxe, Light Hammer, and Warhammers.
 
 ## Description
 
-You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Battleaxes](https://bg3.wiki/wiki/Battleaxes), [Handaxes](https://bg3.wiki/wiki/Handaxes), [Light Hammers](https://bg3.wiki/wiki/Light_Hammers), and [Warhammers](https://bg3.wiki/wiki/Warhammers).
+You have [Proficiency](../../core-rules/proficiency.md) with [Battleaxes](../../equipment/other/battleaxes.md), [Handaxes](../../equipment/other/handaxes.md), [Light Hammers](../../equipment/other/light-hammers.md), and [Warhammers](../../equipment/other/warhammers.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Property flags: ForceShowInCC, Highlighted
 
 Races:
 
-- Character level 1: [Dwarf](https://bg3.wiki/wiki/Dwarf)
+- Character level 1: [Dwarf](../../races/dwarf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Eldra Luthrinn](https://bg3.wiki/wiki/Eldra_Luthrinn), [Kree Derryck](https://bg3.wiki/wiki/Kree_Derryck)
+- [Eldra Luthrinn](../../creatures/eldra-luthrinn.md), [Kree Derryck](../../creatures/kree-derryck.md)

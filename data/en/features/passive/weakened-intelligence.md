@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your [Intelligence](../../core-rules/abilities/intelligence.md) has been reduced by 2 by the [Zaith'isk](https://bg3.wiki/wiki/Zaith'isk). The githyanki device failed to harm your illithid parasite - perhaps consuming more would mend your broken mind.
+Your [Intelligence](../../core-rules/abilities/intelligence.md) has been reduced by 2 by the [Zaith'isk](../../world/zaithisk.md). The githyanki device failed to harm your illithid parasite - perhaps consuming more would mend your broken mind.
 
 ## Technical details
 

@@ -23,16 +23,16 @@ properties:
 
 # Vampiric Shout
 
-**Vampiric Shout** is a [class action](https://bg3.wiki/wiki/Class_action) that drains the life force of all living enemies in a radius around the user.
+**Vampiric Shout** is a [class action](../../core-rules/actions.md) that drains the life force of all living enemies in a radius around the user.
 
 ## Description
 
-Vent a malevolent shout, wound nearby foes and healing yourself provided they're neither [Constructs](https://bg3.wiki/wiki/Constructs) or [Undead](https://bg3.wiki/wiki/Undead).
+Vent a malevolent shout, wound nearby foes and healing yourself provided they're neither [Constructs](https://bg3.wiki/wiki/Constructs) or [Undead](../../races/undead.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
   - AoE: 8 m (27 ft) Radius
   - Recharge: Per turn
@@ -45,4 +45,4 @@ UID
 
 ## How to learn
 
-Used by creatures: [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor)
+Used by creatures: [Marcus Falgor](../../creatures/marcus-falgor.md)

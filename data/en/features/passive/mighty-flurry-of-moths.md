@@ -42,7 +42,7 @@ UID
 
 ## Reaction: Flurry of Moths: Attack
 
-[Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack)
+[Flurry of Moths: Attack](../actions/flurry-of-moths-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
@@ -52,7 +52,7 @@ Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules
 
 ## Reaction: Flurry of Moths: Mighty Blinding Swarm
 
-[Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm)
+[Flurry of Moths: Mighty Blinding Swarm](../actions/flurry-of-moths-mighty-blinding-swarm.md)
 
 Use your swarm to [Blind](../../conditions/blinded.md) and [Slow](../../conditions/slowed.md) your target.
 
@@ -62,9 +62,9 @@ Use your swarm to [Blind](../../conditions/blinded.md) and [Slow](../../conditio
 
 ## Reaction: Flurry of Moths: Mighty Teleport
 
-[Flurry of Moths: Mighty Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport)
+[Flurry of Moths: Mighty Teleport](../actions/flurry-of-moths-mighty-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport_(class_action)) you to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
+Use your swarm to [Teleport](../actions/flurry-of-moths-mighty-teleport-class-action.md) you to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 - Recharge: Per turn
 - Ask

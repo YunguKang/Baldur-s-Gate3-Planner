@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-Whenever you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), deal an additional 1d6 [Force](https://bg3.wiki/wiki/Force)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+Whenever you score a [Critical Hit](../../core-rules/critical-hit.md), deal an additional 1d6 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Technical details
 
@@ -36,15 +36,15 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Craterflesh Gloves](https://bg3.wiki/wiki/Craterflesh_Gloves)
+- [Craterflesh Gloves](../../equipment/handwear/craterflesh-gloves.md)
 
 ## Notes
 
-- Craterous Wounds is one of few [DRS](https://bg3.wiki/wiki/Damage_mechanics) that still works in Honour mode.
+- Craterous Wounds is one of few [DRS](../../core-rules/damage-mechanics.md) that still works in Honour mode.
 
 ## Bugs
 
-- Craterous Wounds actually deals an additional 2d6 [Force](https://bg3.wiki/wiki/Force) damage, as the damage is doubled due to being a [critical hit](https://bg3.wiki/wiki/Critical_hit).
+- Craterous Wounds actually deals an additional 2d6 [Force](../../core-rules/damage-types/force.md) damage, as the damage is doubled due to being a [critical hit](../../core-rules/critical-hit.md).
   - When damage is added to a spell or unarmed attack, it is not listed as Craterous Wounds in the combat log.
-- [Throw](https://bg3.wiki/wiki/Throw) with a weapon with the [Thrown](https://bg3.wiki/wiki/Thrown) property activates Craterous Wounds an additional time.
-  - [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) or [Throwing: Lightning Damage](https://bg3.wiki/wiki/Throwing:_Lightning_Damage) activates Craterous Wounds an additional time. When combined, it results in Craterous Wounds activating three times on a critical hit Throw attack.
+- [Throw](../actions/throw.md) with a weapon with the [Thrown](../../equipment/weapon-properties/thrown.md) property activates Craterous Wounds an additional time.
+  - [Elemental Cleaver](../actions/elemental-cleaver.md) or [Throwing: Lightning Damage](throwing-lightning-damage.md) activates Craterous Wounds an additional time. When combined, it results in Craterous Wounds activating three times on a critical hit Throw attack.

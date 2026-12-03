@@ -41,23 +41,23 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Fiendish Resilience: Slashing](https://bg3.wiki/wiki/Fiendish_Resilience:_Slashing)
-- [Fiendish Resilience: Bludgeoning](https://bg3.wiki/wiki/Fiendish_Resilience:_Bludgeoning)
-- [Fiendish Resilience: Piercing](https://bg3.wiki/wiki/Fiendish_Resilience:_Piercing)
-- [Fiendish Resilience: Acid](https://bg3.wiki/wiki/Fiendish_Resilience:_Acid)
-- [Fiendish Resilience: Thunder](https://bg3.wiki/wiki/Fiendish_Resilience:_Thunder)
-- [Fiendish Resilience: Necrotic](https://bg3.wiki/wiki/Fiendish_Resilience:_Necrotic)
-- [Fiendish Resilience: Fire](https://bg3.wiki/wiki/Fiendish_Resilience:_Fire)
-- [Fiendish Resilience: Lightning](https://bg3.wiki/wiki/Fiendish_Resilience:_Lightning)
-- [Fiendish Resilience: Cold](https://bg3.wiki/wiki/Fiendish_Resilience:_Cold)
-- [Fiendish Resilience: Psychic](https://bg3.wiki/wiki/Fiendish_Resilience:_Psychic)
-- [Fiendish Resilience: Poison](https://bg3.wiki/wiki/Fiendish_Resilience:_Poison)
-- [Fiendish Resilience: Radiant](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant)
-- [Fiendish Resilience: Force](https://bg3.wiki/wiki/Fiendish_Resilience:_Force)
+- [Fiendish Resilience: Slashing](fiendish-resilience-slashing.md)
+- [Fiendish Resilience: Bludgeoning](fiendish-resilience-bludgeoning.md)
+- [Fiendish Resilience: Piercing](fiendish-resilience-piercing.md)
+- [Fiendish Resilience: Acid](fiendish-resilience-acid.md)
+- [Fiendish Resilience: Thunder](fiendish-resilience-thunder.md)
+- [Fiendish Resilience: Necrotic](fiendish-resilience-necrotic.md)
+- [Fiendish Resilience: Fire](fiendish-resilience-fire.md)
+- [Fiendish Resilience: Lightning](fiendish-resilience-lightning.md)
+- [Fiendish Resilience: Cold](fiendish-resilience-cold.md)
+- [Fiendish Resilience: Psychic](fiendish-resilience-psychic.md)
+- [Fiendish Resilience: Poison](fiendish-resilience-poison.md)
+- [Fiendish Resilience: Radiant](fiendish-resilience-radiant.md)
+- [Fiendish Resilience: Force](fiendish-resilience-force.md)
 
 ## How to learn
 

@@ -40,7 +40,7 @@ Classes:
 
 Used by creatures:
 
-- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Havkelaag](../../creatures/havkelaag.md), [Klaus](../../creatures/klaus.md), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
+- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Havkelaag](../../creatures/havkelaag.md), [Klaus](../../creatures/klaus.md), [Old Flake-Eyes](../../creatures/old-flake-eyes.md)
 
 ## Notes
 

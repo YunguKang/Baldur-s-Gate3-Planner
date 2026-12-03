@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
+Your summoned companions can now [Dash](../actions/dash-bonus-action.md), [Disengage](../actions/disengage-bonus-action.md), and [Help](../actions/help-bonus-action.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -39,12 +39,12 @@ Classes:
 
 Used by creatures:
 
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Funglesby](https://bg3.wiki/wiki/Funglesby), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider), [Sharran Wolf](https://bg3.wiki/wiki/Sharran_Wolf), [Sharran Wolf (Viconia)](https://bg3.wiki/wiki/Sharran_Wolf_(Viconia)), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
+- [Aranea Aculeata](../../creatures/aranea-aculeata.md), [Corvus Celer](../../creatures/corvus-celer.md), [Funglesby](../../creatures/funglesby.md), [Lupus Optumus](../../creatures/lupus-optumus.md), [Sharran Spider](../../creatures/sharran-spider.md), [Sharran Wolf](../../creatures/sharran-wolf.md), [Sharran Wolf (Viconia)](../../creatures/sharran-wolf-viconia.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md)
 
 ## Bugs
 
-- If a companion uses [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) first then that companion will *not* be able to use (the standard version of) [Dash](../actions/dash.md) after. However, if a companion uses [Dash](../actions/dash.md) first then they *will* be able to use [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) after. This is because companions use a version of Dash unique to NPCs (`Shout_Dash_NPC`) which is unusable when the creature is already affected by the [Dash](https://bg3.wiki/wiki/Dash_(condition)) condition.
+- If a companion uses [Dash (bonus action)](../actions/dash-bonus-action.md) first then that companion will *not* be able to use (the standard version of) [Dash](../actions/dash.md) after. However, if a companion uses [Dash](../actions/dash.md) first then they *will* be able to use [Dash (bonus action)](../actions/dash-bonus-action.md) after. This is because companions use a version of Dash unique to NPCs (`Shout_Dash_NPC`) which is unusable when the creature is already affected by the [Dash](../../conditions/dash-condition.md) condition.
 
 ## Brief preview
 
-Can [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) with bonus actions.
+Can [Dash](../actions/dash-bonus-action.md), [Disengage](../actions/disengage-bonus-action.md), and [Help](../actions/help-bonus-action.md) with bonus actions.

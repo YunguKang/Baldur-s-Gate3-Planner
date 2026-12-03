@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) or killing a hostile creature, wearer gains 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+When scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, wearer gains 15 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -36,12 +36,12 @@ Stats functor context: `OnDamage`
 
 ## Condition: Temporary Hit Points (Ever Vigilant)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Ever_Vigilant))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-ever-vigilant.md)**
 
-- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Torment Drinker Armour](https://bg3.wiki/wiki/Torment_Drinker_Armour) *(unobtainable)*
+- [Torment Drinker Armour](../../equipment/armour/torment-drinker-armour.md) *(unobtainable)*

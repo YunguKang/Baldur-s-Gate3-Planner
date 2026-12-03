@@ -37,7 +37,7 @@ Call upon your deity to provide you with a rich bounty of potions and [Camp Supp
 
 ## Item: Bestowed Bounty
 
-**[Bestowed Bounty](https://bg3.wiki/wiki/Bestowed_Bounty)** (1x) – Duration: Until [long rest](../../core-rules/resting.md)
+**[Bestowed Bounty](../../items/other/bestowed-bounty.md)** (1x) – Duration: Until [long rest](../../core-rules/resting.md)
 
 **Properties**
 
@@ -55,5 +55,5 @@ This spell is a variation of:<br>[Divine Intervention](divine-intervention.md)
 
 ## Notes
 
-- The *Bestowed Bounty* chest contains the same contents as the chest spawned with [Heroes' Feast](../../spells/level-6/heroes-feast.md), as well as additional healing potions, and various elixirs. These are the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes'_Feast_Table) and [Divine Intervention Potions Table](https://bg3.wiki/wiki/Divine_Intervention_Potions_Table) respectively.
+- The *Bestowed Bounty* chest contains the same contents as the chest spawned with [Heroes' Feast](../../spells/level-6/heroes-feast.md), as well as additional healing potions, and various elixirs. These are the [Heroes' Feast Table](../../items/tables/heroes-feast-table.md) and [Divine Intervention Potions Table](../../items/tables/divine-intervention-potions-table.md) respectively.
 - If you re-spec your cleric, the Bestowed Bounty chest will vanish, but any items that were inside it will drop on the ground in the same location.

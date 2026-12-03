@@ -47,7 +47,7 @@ Granted by the equipment:
 
 ## Notes
 
-- Although many conditions from worn equipment are lost upon shapeshifting, Boon of the Raven Queen still triggers its condition when any condition in the [Polymorph Beast Shape](https://bg3.wiki/wiki/Polymorph_Beast_Shape_(status_group)) status group is applied.
+- Although many conditions from worn equipment are lost upon shapeshifting, Boon of the Raven Queen still triggers its condition when any condition in the [Polymorph Beast Shape](../../conditions/technical/polymorph-beast-shape-status-group.md) status group is applied.
 
 ## Bugs
 

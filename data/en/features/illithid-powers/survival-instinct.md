@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md)
 
 ## Condition: Survival Instinct
 
-**[Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct_(condition))**
+**[Survival Instinct](../../conditions/survival-instinct-condition.md)**
 
 Duration: 3 turns
 

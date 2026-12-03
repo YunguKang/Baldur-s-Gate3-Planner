@@ -25,26 +25,26 @@ properties:
 
 # Corpulent Rage
 
-**Corpulent Rage** is a free class action used by [Flesh](https://bg3.wiki/wiki/Flesh) and triggered by [Berserk](https://bg3.wiki/wiki/Berserk). When its health drops below 40%, Flesh will let out a roar which damages and pushes away everything in a small radius and go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)). In [Tactician](https://bg3.wiki/wiki/Tactician) difficulty and above, this also gives Flesh the effects of [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack_(condition)) with both its benefits and drawbacks.
+**Corpulent Rage** is a free class action used by [Flesh](../../creatures/flesh.md) and triggered by [Berserk](../passive/berserk.md). When its health drops below 40%, Flesh will let out a roar which damages and pushes away everything in a small radius and go [Berserk](../../conditions/berserk-condition.md). In [Tactician](../../core-rules/difficulty.md) difficulty and above, this also gives Flesh the effects of [Reckless Attack](../../conditions/reckless-attack-condition.md) with both its benefits and drawbacks.
 
 ## Description
 
-As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)).
+As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](../../conditions/berserk-condition.md).
 
 **Tactician difficulty:**
 
-In addition, you gain the effects of [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack_(condition)).
+In addition, you gain the effects of [Reckless Attack](../../conditions/reckless-attack-condition.md).
 
 ## Properties
 
-Damage: 2~82d4 [Thunder](https://bg3.wiki/wiki/Thunder)
+Damage: 2~82d4 [Thunder](../../core-rules/damage-types/thunder.md)
 
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - Range: Self
   - AoE: 2 m (7 ft) Radius
   - Pushes: 3 m (10 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,32 +54,32 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Berserk
 
-**[Berserk](https://bg3.wiki/wiki/Berserk_(condition))**
+**[Berserk](../../conditions/berserk-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- A frenetic rage racks the affected entity's flesh. Its [Multiattacks](https://bg3.wiki/wiki/Multiattack_(Flesh)) each deal an additional 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage and knocks targets [Prone](https://bg3.wiki/wiki/Prone)
-- It also gains [Resistance](https://bg3.wiki/wiki/Resistance) to Slashing, Piercing, and Bludgeoning damage, and has [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- A frenetic rage racks the affected entity's flesh. Its [Multiattacks](multiattack-flesh.md) each deal an additional 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage and knocks targets [Prone](../../conditions/prone.md)
+- It also gains [Resistance](../../core-rules/resistances.md) to Slashing, Piercing, and Bludgeoning damage, and has [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 - This frenzy ends if the affected entity regains all its hit points.
 
 ## Condition: Reckless Attack
 
-**[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack_(condition))**
+**[Reckless Attack](../../conditions/reckless-attack-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Melee and Throwing [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Enemies have Advantage on Attack Rolls against it.
+- Affected entity has [Advantage](../../core-rules/advantage.md) on Melee and Throwing [Attack Rolls](../../core-rules/attacks.md). Enemies have Advantage on Attack Rolls against it.
 
 ## How to learn
 
-Used by creatures: [Flesh](https://bg3.wiki/wiki/Flesh)
+Used by creatures: [Flesh](../../creatures/flesh.md)
 
 ## Notes
 
-- Flesh cannot use this reaction while [Blinded](https://bg3.wiki/wiki/Blinded) or afflicted with any other condition in that [status group](https://bg3.wiki/wiki/Blinded_(status_group)).
-- Flesh will attack his allies while [Berserk](https://bg3.wiki/wiki/Berserk_(condition)).
-- This effect can be dispelled with [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions).
+- Flesh cannot use this reaction while [Blinded](../../conditions/blinded.md) or afflicted with any other condition in that [status group](../../conditions/technical/blinded-status-group.md).
+- Flesh will attack his allies while [Berserk](../../conditions/berserk-condition.md).
+- This effect can be dispelled with [Calm Emotions](../../spells/level-2/calm-emotions.md).

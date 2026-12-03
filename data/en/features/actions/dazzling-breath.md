@@ -26,7 +26,7 @@ properties:
 
 # Dazzling Breath
 
-It allows a [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druid using [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon) to deal radiant damage in a cone shape.
+It allows a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid using [Starry Form: Dragon](starry-form-dragon.md) to deal radiant damage in a cone shape.
 
 ## Description
 
@@ -34,17 +34,17 @@ Spew forth a dazzling cone of stars.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~12 + modifiers**: 2d6 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~12 + modifiers**: 2d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8 + [Constitution](https://bg3.wiki/wiki/Constitution) modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8 + [Constitution](../../core-rules/abilities/constitution.md) modifier + [proficiency bonus](../../core-rules/proficiency.md)) (On Save: Targets still take half damage.)
   - AoE: 5 m (17 ft) Cone
   - Recharge: Per turn
 
 ## At higher levels
 
-- At druid level 5, the damage increases to 3d6 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant).
-- At druid level 10, the damage increases to 4d6 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant).
+- At druid level 5, the damage increases to 3d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md).
+- At druid level 10, the damage increases to 4d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## Technical details
 
@@ -54,16 +54,16 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 ## Notes
 
-- Unlike most other druid features, this attack uses [Constitution](https://bg3.wiki/wiki/Constitution) to determine the [DC](https://bg3.wiki/wiki/DC) instead of [Wisdom](https://bg3.wiki/wiki/Wisdom). This is the same behaviour as [breath weapon](https://bg3.wiki/wiki/Breath_weapon) attacks of [dragonborn](https://bg3.wiki/wiki/Dragonborn) characters.
-- Despite scaling with a different ability score, the DC still benefits from [anything that improves spell save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC).
-- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](https://bg3.wiki/wiki/Wisdom) as its [spellcasting modifier](https://bg3.wiki/wiki/Spells#Spell_saves), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.
+- Unlike most other druid features, this attack uses [Constitution](../../core-rules/abilities/constitution.md) to determine the [DC](../../core-rules/dice-rolls.md) instead of [Wisdom](../../core-rules/abilities/wisdom.md). This is the same behaviour as [breath weapon](../../unsorted/breath-weapon.md) attacks of [dragonborn](../../races/dragonborn.md) characters.
+- Despite scaling with a different ability score, the DC still benefits from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).
+- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](../../core-rules/abilities/wisdom.md) as its [spellcasting modifier](../../spells/spells.md), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.

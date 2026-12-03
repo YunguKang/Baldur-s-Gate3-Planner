@@ -19,13 +19,13 @@ properties:
 
 # Wild Shape: Bear
 
-> Not to be confused with [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear)
+> Not to be confused with [Wild Shape: Cave Bear](wild-shape-cave-bear.md)
 
 **Wild Shape: Bear** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) [Druids](../../classes/druid.md).
 
 ## Description
 
-Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
+Assume the shape of a polar bear that can [Goad](goading-roar.md) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
 While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
@@ -39,7 +39,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The hit points and damage of the bear form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | Bonus [Claws](https://bg3.wiki/wiki/Claws_(Bear_Wild_Shape)) damage |
+| Druid level | Hit points | Bonus [Claws](claws-bear-wild-shape.md) damage |
 |---|---|---|
 | 2 | 30 | 0 |
 | 4 | 39 | +1d4 |
@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Polar Bear
 
@@ -74,11 +74,11 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 12 |
 | Size | Size | Large |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Bear_Wild_Shape)) (Action)**: Lash out with deadly claws.
+- **[Claws](claws-bear-wild-shape.md) (Action)**: Lash out with deadly claws.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Goading Roar](https://bg3.wiki/wiki/Goading_Roar) (Action)**: Roar at nearby enemies to goad them into attacking you.
+- **[Goading Roar](goading-roar.md) (Action)**: Roar at nearby enemies to goad them into attacking you.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 

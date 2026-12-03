@@ -47,4 +47,4 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan), [Faril](https://bg3.wiki/wiki/Faril), [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric), [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin), [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield's_Attendant)
+- [Cordula Eltan](../../creatures/cordula-eltan.md), [Faril](../../creatures/faril.md), [Hellrider Cleric](../../creatures/hellrider-cleric.md), [Hellrider Paladin](../../creatures/hellrider-paladin.md), [Lord Shattershield's Attendant](../../creatures/lord-shattershields-attendant.md)

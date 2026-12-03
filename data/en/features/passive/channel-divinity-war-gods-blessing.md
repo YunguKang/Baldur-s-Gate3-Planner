@@ -39,7 +39,7 @@ Property flags: Highlighted
 
 ## Reaction: War God's Blessing
 
-[War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) (Reaction + Channel Divinity Charge)
+[War God's Blessing](../actions/war-gods-blessing.md) (Reaction + Channel Divinity Charge)
 
 Grant a nearby ally a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
 
@@ -55,4 +55,4 @@ Classes:
 
 Used by creatures:
 
-- [Adrielle](../../creatures/adrielle.md), [Bel](https://bg3.wiki/wiki/Bel), [Dorikel](https://bg3.wiki/wiki/Dorikel), [Furek](https://bg3.wiki/wiki/Furek), [Ghulen](https://bg3.wiki/wiki/Ghulen), [Keris](https://bg3.wiki/wiki/Keris), [Merim](../../creatures/merim.md), [Mola](https://bg3.wiki/wiki/Mola), [Nola](https://bg3.wiki/wiki/Nola)
+- [Adrielle](../../creatures/adrielle.md), [Bel](../../creatures/bel.md), [Dorikel](../../creatures/dorikel.md), [Furek](../../creatures/furek.md), [Ghulen](../../creatures/ghulen.md), [Keris](../../creatures/keris.md), [Merim](../../creatures/merim.md), [Mola](../../creatures/mola.md), [Nola](../../creatures/nola.md)

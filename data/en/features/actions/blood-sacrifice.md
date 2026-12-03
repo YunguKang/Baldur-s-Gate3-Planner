@@ -43,11 +43,11 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: The Pain Maiden's Blessing
 
-**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition))**
+**[The Pain Maiden's Blessing](../../conditions/the-pain-maidens-blessing-condition.md)**
 
 Duration: 1 turn
 
@@ -55,7 +55,7 @@ Duration: 1 turn
 
 ## Area: Blood
 
-**[Blood](https://bg3.wiki/wiki/Blood_(surface))**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](../../core-rules/areas.md)
+**[Blood](../../core-rules/surfaces/blood-surface.md)**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
@@ -70,4 +70,4 @@ Granted by items:
 
 ## Bugs
 
-- Even if the user of Blood Sacrifice has [Unstable Blood](../passive/unstable-blood.md), it still generates a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface rather than an [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) surface.
+- Even if the user of Blood Sacrifice has [Unstable Blood](../passive/unstable-blood.md), it still generates a [Blood](../../core-rules/surfaces/blood-surface.md) surface rather than an [Unstable Blood](../../core-rules/surfaces/unstable-blood-surface.md) surface.

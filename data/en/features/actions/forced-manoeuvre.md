@@ -20,7 +20,7 @@ properties:
 
 # Forced Manoeuvre
 
-> See also: [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md) and [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
+> See also: [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md) and [Manoeuvring Attack (Ranged)](manoeuvring-attack-ranged.md)
 
 **Forced Manoeuvre** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter situational action granted after performing a [Manoeuvring Attack](manoeuvring-attack-melee.md). This is a free action that increases the movement speed of an ally by 4.5 m (15 ft) for a turn and prevents [Opportunity Attacks](../passive/opportunity-attack.md).
 
@@ -43,11 +43,11 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Forced Manoeuvre
 
-**[Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre_(condition))**
+**[Forced Manoeuvre](../../conditions/forced-manoeuvre-condition.md)**
 
 Duration: 1 turn
 
@@ -64,7 +64,7 @@ Granted by feats: [Martial Adept](../passive/martial-adept.md)
 Granted by spells:
 
 - [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md)
-- [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
+- [Manoeuvring Attack (Ranged)](manoeuvring-attack-ranged.md)
 
 ## Notes
 

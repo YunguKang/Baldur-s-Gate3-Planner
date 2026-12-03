@@ -40,4 +40,4 @@ Classes:
 
 Used by creatures:
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss), [Marcus Falgor](../../creatures/marcus-falgor.md), [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Kar'niss](../../creatures/karniss.md), [Marcus Falgor](../../creatures/marcus-falgor.md), [Robust Guardian](../../creatures/robust-guardian.md), [Skoona](../../creatures/skoona.md)

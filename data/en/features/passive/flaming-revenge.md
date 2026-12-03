@@ -38,4 +38,4 @@ Granted by the equipment:
 
 ## Notes
 
-- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md).

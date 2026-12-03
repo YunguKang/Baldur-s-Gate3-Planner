@@ -36,7 +36,7 @@ Inspire an ally to go beyond their capabilities with your performance. They can 
 - **Cost**: [Bonus Action](../../core-rules/resources.md) + [Bardic Inspiration](../other/bardic-inspiration-resource.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Targets: 1 ally that does not already have [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))
+  - Targets: 1 ally that does not already have [Bardic Inspiration](../../conditions/bardic-inspiration-condition.md)
 
 ## At higher levels
 
@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Bardic Inspiration
 
-**[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))**
+**[Bardic Inspiration](../../conditions/bardic-inspiration-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

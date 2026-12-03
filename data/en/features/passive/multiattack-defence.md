@@ -34,7 +34,7 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Multiattack Defence
 
-**[Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence_(condition))**
+**[Multiattack Defence](../../conditions/multiattack-defence-condition.md)**
 
 - Affected entity has a -4 penalty to [Attack Rolls](../../core-rules/attacks.md) against the ranger it just attacked.
 
@@ -46,4 +46,4 @@ Classes:
 
 Used by creatures:
 
-- [Lady Durinbold's Attendant](https://bg3.wiki/wiki/Lady_Durinbold's_Attendant), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [Pol](https://bg3.wiki/wiki/Pol)
+- [Lady Durinbold's Attendant](../../creatures/lady-durinbolds-attendant.md), [Old Flake-Eyes](../../creatures/old-flake-eyes.md), [Pol](../../creatures/pol.md)

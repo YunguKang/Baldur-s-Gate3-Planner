@@ -27,7 +27,7 @@ properties:
 
 # Rotting Regurgitation
 
-**Rotting Regurgitation** is a action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) while he has the condition [Rotten Reflux](https://bg3.wiki/wiki/Rotten_Reflux). He vomits up a necrotic fluid in an area and becomes slightly more inebriated.
+**Rotting Regurgitation** is a action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) while he has the condition [Rotten Reflux](../../conditions/rotten-reflux.md). He vomits up a necrotic fluid in an area and becomes slightly more inebriated.
 
 ## Description
 
@@ -35,10 +35,10 @@ A sip from the Brewer's special booze causes him to vomit a necrotic fluid.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~80 + modifiers**: 8d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~80 + modifiers**: 8d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Targets still take half damage.)
   - Range: 4 m (13 ft)
   - AoE: 3 m (10 ft) Radius
   - Recharge: Per turn
@@ -51,19 +51,19 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Moderately Inebriated
 
-**[Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated)**
+**[Moderately Inebriated](../../conditions/moderately-inebriated.md)**
 
 - Each sip of his special brew makes Thisobald more intoxicated.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps.
+- He has [Disadvantage](../../core-rules/advantage.md) on Charisma and Dexterity [Checks](../../core-rules/abilities.md), and has started hallucinating imps.
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Bugs
 
-- Supposed to create a surface called [Black Puddle](https://bg3.wiki/wiki/Black_Puddle_(surface)) according to game data, but this doesn't seem to trigger.
+- Supposed to create a surface called [Black Puddle](../../core-rules/surfaces/black-puddle-surface.md) according to game data, but this doesn't seem to trigger.

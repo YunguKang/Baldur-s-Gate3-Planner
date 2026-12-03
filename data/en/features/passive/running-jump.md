@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Once per turn, after the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action, they can [Jump](https://bg3.wiki/wiki/Jump_(Running)) without using a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Once per turn, after the wearer [Dashes](../actions/dash.md) or takes a similar action, they can [Jump](../actions/jump-running.md) without using a [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ Stats functor context: `OnCast`
 
 ## Grants:
 
-- [Jump (Running)](https://bg3.wiki/wiki/Jump_(Running))
+- [Jump (Running)](../actions/jump-running.md)
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers)
+- [Fleetfingers](../../equipment/handwear/fleetfingers.md)
 
 ## Notes
 
@@ -47,4 +47,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Due to a conditional requirement check bug, [Jump (Running)](https://bg3.wiki/wiki/Jump_(Running)) may appear to be usable on the character's hotbar (and is even selectable) on the next turn immediately following a turn on which it was used, but it cannot actually be used again until the character uses a [Dash](https://bg3.wiki/wiki/Dash) action.
+- Due to a conditional requirement check bug, [Jump (Running)](../actions/jump-running.md) may appear to be usable on the character's hotbar (and is even selectable) on the next turn immediately following a turn on which it was used, but it cannot actually be used again until the character uses a [Dash](../actions/dash.md) action.

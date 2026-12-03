@@ -33,7 +33,7 @@ Stats functor context: `OnObscurityChanged`
 
 ## Condition: Darkveil Precision
 
-**[Darkveil Precision](https://bg3.wiki/wiki/Darkveil_Precision_(condition))**
+**[Darkveil Precision](../../conditions/darkveil-precision-condition.md)**
 
 - As long as it remains obscured, the affected entity has a +1d4 bonus to ranged [Attack Rolls](../../core-rules/attacks.md).
 

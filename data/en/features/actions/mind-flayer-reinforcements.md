@@ -18,14 +18,14 @@ wiki_categories:
 
 ## Description
 
-A pod containing a mind flayer plummets from the nautiloid. It creates a blast in a 2m radius, spawning one [mind flayer](https://bg3.wiki/wiki/Mind_flayers) and two [intellect devourers](https://bg3.wiki/wiki/Intellect_Devourer).
+A pod containing a mind flayer plummets from the nautiloid. It creates a blast in a 2m radius, spawning one [mind flayer](https://bg3.wiki/wiki/Mind_flayers) and two [intellect devourers](../../creatures/intellect-devourer.md).
 
 ## Technical details
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Nautiloid (Creature)](https://bg3.wiki/wiki/Nautiloid_(Creature))
+Used by creatures: [Nautiloid (Creature)](../../creatures/nautiloid-creature.md)

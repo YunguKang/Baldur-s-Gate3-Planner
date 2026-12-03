@@ -30,7 +30,7 @@ properties:
 
 A constellation of a wise dragon appears on you. When you make a [Saving Throw](../../core-rules/saving-throws.md) to maintain [Concentration](../../core-rules/concentration.md) on a spell, a roll result of 9 or lower is considered a 10.
 
-As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, you can cast [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).
+As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, you can cast [Dazzling Breath](dazzling-breath.md).
 
 ## Properties
 
@@ -43,7 +43,7 @@ As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, yo
 
 - At level 2, Dazzling Breath does 2d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
 - At level 5, Dazzling Breath does 3d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
-- At level 10, [Twinkling Constellations](../passive/twinkling-constellations.md) upgrades this form with the ability to hover and [Fly](https://bg3.wiki/wiki/Fly_(Starry_Form)). Dazzling Breath does 4d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
+- At level 10, [Twinkling Constellations](../passive/twinkling-constellations.md) upgrades this form with the ability to hover and [Fly](fly-starry-form.md). Dazzling Breath does 4d6 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -53,21 +53,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs, Wildshape
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs, Wildshape
 
 ## Grants:
 
-- [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath)
-- [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form))
+- [Dazzling Breath](dazzling-breath.md)
+- [Fly (Starry Form)](fly-starry-form.md)
 
 ## Condition: Starry Form: Dragon
 
-**[Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon_(condition))**
+**[Starry Form: Dragon](../../conditions/starry-form-dragon-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
 - In Starry Form. When you make a [Saving Throw](../../core-rules/saving-throws.md) to maintain [Concentration](../../core-rules/concentration.md) on a spell, a roll result of 9 or lower is considered a 10.
-- As a Bonus Action while in this Starry Form, you can cast [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).
+- As a Bonus Action while in this Starry Form, you can cast [Dazzling Breath](dazzling-breath.md).
 
 ## How to learn
 

@@ -43,7 +43,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Resistant to Acid Damage (Creation's Echo)
 
-**[Resistant to Acid Damage](https://bg3.wiki/wiki/Resistant_to_Acid_Damage_(Creation's_Echo))**
+**[Resistant to Acid Damage](../../conditions/resistant-to-acid-damage-creations-echo.md)**
 
 Duration: 2 turns
 
@@ -51,7 +51,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Fire Damage (Creation's Echo)
 
-**[Resistant to Fire Damage](https://bg3.wiki/wiki/Resistant_to_Fire_Damage_(Creation's_Echo))**
+**[Resistant to Fire Damage](../../conditions/resistant-to-fire-damage-creations-echo.md)**
 
 Duration: 2 turns
 
@@ -59,7 +59,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Lightning Damage (Creation's Echo)
 
-**[Resistant to Lightning Damage](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage_(Creation's_Echo))**
+**[Resistant to Lightning Damage](../../conditions/resistant-to-lightning-damage-creations-echo.md)**
 
 Duration: 2 turns
 
@@ -67,7 +67,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Necrotic Damage
 
-**[Resistant to Necrotic Damage](https://bg3.wiki/wiki/Resistant_to_Necrotic_Damage)**
+**[Resistant to Necrotic Damage](../../conditions/resistant-to-necrotic-damage.md)**
 
 Duration: 2 turns
 
@@ -75,7 +75,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Radiant Damage
 
-**[Resistant to Radiant Damage](https://bg3.wiki/wiki/Resistant_to_Radiant_Damage)**
+**[Resistant to Radiant Damage](../../conditions/resistant-to-radiant-damage.md)**
 
 Duration: 2 turns
 

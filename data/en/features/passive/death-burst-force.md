@@ -15,11 +15,11 @@ uids:
 
 # Death Burst: Force
 
-**Death Burst: Force** is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit) Passive Feature. If the Mud Mephit dies, it automatically explodes, dealing force damage to all nearby creatures.
+**Death Burst: Force** is a [Mud Mephit](../../creatures/mud-mephit.md) Passive Feature. If the Mud Mephit dies, it automatically explodes, dealing force damage to all nearby creatures.
 
 ## Description
 
-When the mephit dies, it explodes with a force that deals 2d6 [Force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
+When the mephit dies, it explodes with a force that deals 2d6 [Force](../../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
 
 On a successful save, the creatures still take half damage.
 
@@ -35,8 +35,8 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Ancient Mud Mephit](https://bg3.wiki/wiki/Ancient_Mud_Mephit), [Boney](https://bg3.wiki/wiki/Boney), [Grease Mephit](https://bg3.wiki/wiki/Grease_Mephit), [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit), [Young Grease Mephit](https://bg3.wiki/wiki/Young_Grease_Mephit), [Young Mud Mephit](https://bg3.wiki/wiki/Young_Mud_Mephit)
+- [Ancient Mud Mephit](../../creatures/ancient-mud-mephit.md), [Boney](../../creatures/boney.md), [Grease Mephit](../../creatures/grease-mephit.md), [Mud Mephit](../../creatures/mud-mephit.md), [Young Grease Mephit](../../creatures/young-grease-mephit.md), [Young Mud Mephit](../../creatures/young-mud-mephit.md)
 
 ## Brief preview
 
-Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
+Explodes upon death, dealing 2d6 [force](../../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).

@@ -53,7 +53,7 @@ Stats functor context: `OnCreate`
 
 ## Reaction: Cloud of Jellyfish: Attack
 
-[Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)
+[Cloud of Jellyfish: Attack](../actions/cloud-of-jellyfish-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
@@ -63,7 +63,7 @@ Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rul
 
 ## Reaction: Cloud of Jellyfish: Shocking Sting
 
-[Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting)
+[Cloud of Jellyfish: Shocking Sting](../actions/cloud-of-jellyfish-shocking-sting.md)
 
 Use your swarm [Shock](../../conditions/shocked.md) your target.
 
@@ -73,9 +73,9 @@ Use your swarm [Shock](../../conditions/shocked.md) your target.
 
 ## Reaction: Cloud of Jellyfish: Teleport
 
-[Cloud of Jellyfish: Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport)
+[Cloud of Jellyfish: Teleport](../actions/cloud-of-jellyfish-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport_(class_action)) you to a new location.
+Use your swarm to [Teleport](../actions/cloud-of-jellyfish-teleport-class-action.md) you to a new location.
 
 - Ask
 - UID `Interrupt_GatheredSwarm_Jellyfish_Teleport`

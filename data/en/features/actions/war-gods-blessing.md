@@ -17,15 +17,15 @@ properties:
 
 # War God's Blessing
 
-**War God's Blessing** is a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) available to [War Domain](https://bg3.wiki/wiki/War_Domain) clerics. This reaction expends a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) to grant an ally a +10 bonus to an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+**War God's Blessing** is a [Reaction](../../core-rules/resources.md) available to [War Domain](../../classes/subclasses/war-domain.md) clerics. This reaction expends a [Channel Divinity Charge](../other/channel-divinity-charge.md) to grant an ally a +10 bonus to an [Attack Roll](../../core-rules/attacks.md).
 
 ## Description
 
-Grant a nearby ally a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Grant a nearby ally a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Reaction](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 
 ## Technical details
 
@@ -41,8 +41,8 @@ Interrupt Contexts
 
 Granted by features:
 
-- [Channel Divinity: War God's Blessing](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)
+- [Channel Divinity: War God's Blessing](../passive/channel-divinity-war-gods-blessing.md)
 
 ## Notes
 
-- War Domain clerics get [Guided Strike](https://bg3.wiki/wiki/Guided_Strike) at an earlier level for themselves; War God's Blessing is a variation of Guided Strike for their allies.
+- War Domain clerics get [Guided Strike](guided-strike.md) at an earlier level for themselves; War God's Blessing is a variation of Guided Strike for their allies.

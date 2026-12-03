@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Dazed
 
@@ -76,5 +76,5 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Notes
 
-- Pommel Strike does not execute [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
-- The damage is [non-lethal](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) to targets that can be knocked unconscious.
+- Pommel Strike does not execute [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).
+- The damage is [non-lethal](../passive/toggle-non-lethal-attacks.md) to targets that can be knocked unconscious.

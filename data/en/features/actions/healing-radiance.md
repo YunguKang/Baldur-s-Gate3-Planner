@@ -55,7 +55,7 @@ Secondary heal action automatically activated on the next turn
 
 ## Condition: Healing Radiance
 
-**[Healing Radiance](https://bg3.wiki/wiki/Healing_Radiance_(condition))**
+**[Healing Radiance](../../conditions/healing-radiance-condition.md)**
 
 Duration: 1 turn
 

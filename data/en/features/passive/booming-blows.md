@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your unarmed attacks deal an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Your unarmed attacks deal an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers)
+- [Thunderpalm Strikers](../../equipment/handwear/thunderpalm-strikers.md)

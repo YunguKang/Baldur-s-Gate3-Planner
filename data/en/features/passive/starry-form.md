@@ -52,7 +52,7 @@ Classes:
 - Multiple reactions cannot be used while a character is in a Starry Form:
 
 - [Absorb Elements](absorb-elements.md)
-- [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction))
+- [Accursed Spectre](../actions/accursed-spectre-reaction.md)
 - [Entropic Ward](entropic-ward.md)
 - [Illusory Self](illusory-self.md)
 - [Indomitable](indomitable.md)
@@ -62,7 +62,7 @@ Classes:
 
 - Due to a coding error, some reactions that would normally be blocked when [Blinded](../../conditions/technical/blinded-status-group.md) are still usable while a character is in a Starry Form:
 
-- [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty)
+- [Bulwark Rebuke](rebuke-of-the-mighty.md)
 - [Charm](charm.md)
 - [Deflect Missiles: Redirect](deflect-missiles.md)
 - [Giant Killer](giant-killer.md)
@@ -73,7 +73,7 @@ Classes:
 - [Polearm Master: Opportunity Attack](polearm-master-opportunity-attack.md)
 - [Riposte](riposte-passive-feature.md)
 - [Sentinel](sentinel-vengeance.md)
-- [Shield Blow](https://bg3.wiki/wiki/Shield_Bash)
+- [Shield Blow](shield-bash.md)
 - [Storm's Fury](storms-fury-passive-feature.md)
 - [True Strike Riposte](true-strike-riposte.md)
 - [War Caster: Opportunity Spell](war-caster-opportunity-spell.md)

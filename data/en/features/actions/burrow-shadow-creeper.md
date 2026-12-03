@@ -22,7 +22,7 @@ properties:
 
 > This article is about the version of the ability available to Shadow Creepers. For other uses, see [Burrow (disambiguation)](https://bg3.wiki/wiki/Burrow_(disambiguation)).
 
-**Burrow** is a class action used by [Shadow Creepers](https://bg3.wiki/wiki/Shadow_Creeper). They use this ability to burrow to a new location.
+**Burrow** is a class action used by [Shadow Creepers](../../creatures/shadow-creeper.md). They use this ability to burrow to a new location.
 
 ## Description
 
@@ -30,7 +30,7 @@ Burrow into the ground and re-emerge at a different location.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -41,8 +41,8 @@ UID
 
 Spell flags
 
-CannotRotate, [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+CannotRotate, [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper) and [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper)
+Used by creatures: [Shadow Creeper](../../creatures/shadow-creeper.md) and [Giant Shadow Creeper](../../creatures/giant-shadow-creeper.md)

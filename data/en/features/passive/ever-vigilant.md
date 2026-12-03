@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-When the wearer chooses to [End their Rage](https://bg3.wiki/wiki/End_Rage), they gain 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+When the wearer chooses to [End their Rage](../actions/end-rage.md), they gain 15 [temporary hit points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
@@ -36,15 +36,15 @@ Stats functor context: `OnCast`
 
 ## Condition: Temporary Hit Points (Ever Vigilant)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Ever_Vigilant))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-ever-vigilant.md)**
 
-- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Reason's Grasp](https://bg3.wiki/wiki/Reason%27s_Grasp)
+- [Reason's Grasp](../../equipment/handwear/reasons-grasp.md)
 
 ## Bugs
 

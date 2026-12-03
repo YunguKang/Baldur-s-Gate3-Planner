@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Marcus Falgor](../../creatures/marcus-falgor.md), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma)
+- [Baff Elkhorn](../../creatures/baff-elkhorn.md), [Bearclaw](../../creatures/bearclaw.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](../../creatures/inku-neza.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](../../creatures/lobo-denysse.md), [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md), [Marcus Falgor](../../creatures/marcus-falgor.md), [Mask of Vengeance (The Blushing Mermaid)](../../creatures/mask-of-vengeance-the-blushing-mermaid.md), [Rage Queller](../../creatures/rage-queller.md), [Shiv Dahlia](../../creatures/shiv-dahlia.md), [Tusgront](../../creatures/tusgront.md), [Ulma](../../creatures/ulma.md)
 
 ## Brief preview
 

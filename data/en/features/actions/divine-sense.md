@@ -46,7 +46,7 @@ UnavailableInDialogs
 
 ## Condition: Divine Sense
 
-**[Divine Sense](https://bg3.wiki/wiki/Divine_Sense_(condition))**
+**[Divine Sense](../../conditions/divine-sense-condition.md)**
 
 Duration: 2 turns
 

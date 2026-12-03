@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Covert Critical
 
-**[Covert Critical](https://bg3.wiki/wiki/Covert_Critical_(condition))**
+**[Covert Critical](../../conditions/covert-critical-condition.md)**
 
 - As long as the affected entity remains obscured, the number it needs to [Attack Roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 

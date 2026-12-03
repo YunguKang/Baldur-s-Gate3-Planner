@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Umbral_Shroud_(condition)) if you are obscured.
+Wrap yourself in shadows to become [Invisible](../../conditions/umbral-shroud-condition.md) if you are obscured.
 
 Area must be Lightly or Heavily Obscured<br>Invisibility ends early if you attack, cast another spell, take an action, or take damage
 
@@ -40,11 +40,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Umbral Shroud
 
-**[Umbral Shroud](https://bg3.wiki/wiki/Umbral_Shroud_(condition))**
+**[Umbral Shroud](../../conditions/umbral-shroud-condition.md)**
 
 Duration: 10 turns
 

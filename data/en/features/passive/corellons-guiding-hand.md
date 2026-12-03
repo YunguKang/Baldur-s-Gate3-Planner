@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longbows](https://bg3.wiki/wiki/Longbows) and [Shortbows](https://bg3.wiki/wiki/Shortbows). In addition, your ranged weapon attacks deal an additional 2 damage.
+You gain [Proficiency](../../core-rules/proficiency.md) with [Longbows](../../equipment/other/longbows.md) and [Shortbows](../../equipment/other/shortbows.md). In addition, your ranged weapon attacks deal an additional 2 damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+- [Gloves of Archery](../../equipment/handwear/gloves-of-archery.md)

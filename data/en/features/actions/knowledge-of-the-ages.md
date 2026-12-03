@@ -39,15 +39,15 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Knowledge of the Ages: Charisma](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Charisma)
-- [Knowledge of the Ages: Dexterity](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Dexterity)
-- [Knowledge of the Ages: Intelligence](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Intelligence)
-- [Knowledge of the Ages: Strength](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Strength)
-- [Knowledge of the Ages: Wisdom](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Wisdom)
+- [Knowledge of the Ages: Charisma](knowledge-of-the-ages-charisma.md)
+- [Knowledge of the Ages: Dexterity](knowledge-of-the-ages-dexterity.md)
+- [Knowledge of the Ages: Intelligence](knowledge-of-the-ages-intelligence.md)
+- [Knowledge of the Ages: Strength](knowledge-of-the-ages-strength.md)
+- [Knowledge of the Ages: Wisdom](knowledge-of-the-ages-wisdom.md)
 
 ## How to learn
 

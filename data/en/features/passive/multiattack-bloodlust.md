@@ -15,11 +15,11 @@ uids:
 
 # Multiattack: Bloodlust
 
-**Multiattack: Bloodlust** is a passive feature of [Redcap](https://bg3.wiki/wiki/Redcap)'s that lets them attack multiple times with one [Action](https://bg3.wiki/wiki/Resources#Action) if affected by the [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)) condition.
+**Multiattack: Bloodlust** is a passive feature of [Redcap](../../races/redcap.md)'s that lets them attack multiple times with one [Action](../../core-rules/resources.md) if affected by the [Bloodlust](../../conditions/bloodlust-condition.md) condition.
 
 ## Description
 
-The redcap can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+The redcap can make a [Multiattack](../actions/multiattack-redcap.md) while under the effects of [Bloodlust](../../conditions/bloodlust-condition.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL), [Flaming Pete](https://bg3.wiki/wiki/Flaming_Pete), [Fred](https://bg3.wiki/wiki/Fred), [Jatlo](https://bg3.wiki/wiki/Jatlo), [Maggoty Jim](https://bg3.wiki/wiki/Maggoty_Jim), [Paramidious](https://bg3.wiki/wiki/Paramidious), [Redcap (creature)](https://bg3.wiki/wiki/Redcap_(creature)), [Redcap Boatswain](https://bg3.wiki/wiki/Redcap_Boatswain), [Silas Silvertongue](https://bg3.wiki/wiki/Silas_Silvertongue)
+- [BOOOAL](../../creatures/boooal.md), [Flaming Pete](../../creatures/flaming-pete.md), [Fred](../../creatures/fred.md), [Jatlo](../../creatures/jatlo.md), [Maggoty Jim](../../creatures/maggoty-jim.md), [Paramidious](../../creatures/paramidious.md), [Redcap (creature)](../../creatures/redcap-creature.md), [Redcap Boatswain](../../creatures/redcap-boatswain.md), [Silas Silvertongue](../../creatures/silas-silvertongue.md)
 
 ## Brief preview
 
-Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+Can [Multiattack](../actions/multiattack-redcap.md) while under the effects of [Bloodlust](../../conditions/bloodlust-condition.md).

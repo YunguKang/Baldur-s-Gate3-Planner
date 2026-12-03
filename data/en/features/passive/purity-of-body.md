@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki)
+- [Lord Amber's Bodyguard](../../creatures/lord-ambers-bodyguard.md), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Way of the Profane Ki](../../creatures/way-of-the-profane-ki.md)
 
 ## Notes
 

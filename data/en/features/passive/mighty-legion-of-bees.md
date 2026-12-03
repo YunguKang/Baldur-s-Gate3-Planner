@@ -46,7 +46,7 @@ Boost context: `OnCreate`
 
 ## Reaction: Legion of Bees: Attack
 
-[Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack)
+[Legion of Bees: Attack](../actions/legion-of-bees-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
@@ -56,7 +56,7 @@ Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rule
 
 ## Reaction: Legion of Bees: Mighty Knockback
 
-[Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback)
+[Legion of Bees: Mighty Knockback](../actions/legion-of-bees-mighty-knockback.md)
 
 Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](../../conditions/prone.md).
 
@@ -65,9 +65,9 @@ Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](../..
 
 ## Reaction: Legion of Bees: Mighty Teleport
 
-[Legion of Bees: Mighty Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport)
+[Legion of Bees: Mighty Teleport](../actions/legion-of-bees-mighty-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport_(class_action)) you to a new location.
+Use your swarm to [Teleport](../actions/legion-of-bees-mighty-teleport-class-action.md) you to a new location.
 
 - Recharge: Per turn
 - Ask

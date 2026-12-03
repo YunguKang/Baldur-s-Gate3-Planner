@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your [Constitution](https://bg3.wiki/wiki/Constitution) has been reduced by 2 by the [Zaith'isk](https://bg3.wiki/wiki/Zaith%27isk). The githyanki device failed to harm your illithid parasite - perhaps consuming more would mend your broken mind.
+Your [Constitution](../../core-rules/abilities/constitution.md) has been reduced by 2 by the [Zaith'isk](../../world/zaithisk.md). The githyanki device failed to harm your illithid parasite - perhaps consuming more would mend your broken mind.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ Property flags: Highlighted
 
 ## Notes
 
-- Can be removed by consuming a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen). Requires using the tadpole to unlock an [Illithid power](https://bg3.wiki/wiki/Illithid_power).
+- Can be removed by consuming a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md). Requires using the tadpole to unlock an [Illithid power](../illithid-powers/illithid-powers.md).

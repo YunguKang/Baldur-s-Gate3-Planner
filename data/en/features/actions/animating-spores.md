@@ -22,9 +22,9 @@ properties:
 
 # Animating Spores
 
-> This article is about the action used by Glut. For the similar action learned by Circle of the Spores druids, see [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation).
+> This article is about the action used by Glut. For the similar action learned by Circle of the Spores druids, see [Fungal Infestation](fungal-infestation.md).
 
-**Animating Spores** is a special class action available to [Glut](https://bg3.wiki/wiki/Glut) and [Spaw](https://bg3.wiki/wiki/Spaw) which allows them to reanimate a corpse and have it fight by their side. The reanimated creature retains all of its actions, though it cannot use spellcasting.
+**Animating Spores** is a special class action available to [Glut](../../creatures/glut.md) and [Spaw](../../creatures/spaw.md) which allows them to reanimate a corpse and have it fight by their side. The reanimated creature retains all of its actions, though it cannot use spellcasting.
 
 ## Description
 
@@ -34,10 +34,10 @@ Only affects one target at a time.<br>No effect on corpses of constructs, plants
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 3 m (10 ft)
-  - Targets: Corpse of a [monstrosity](https://bg3.wiki/wiki/Monstrosity), [humanoid](https://bg3.wiki/wiki/Humanoid), or [beast](https://bg3.wiki/wiki/Beast)
+  - Targets: Corpse of a [monstrosity](../../creatures/monstrosity.md), [humanoid](../../races/humanoid.md), or [beast](../../creatures/beast.md)
   - Recharge: Per turn
 
 ## Technical details
@@ -48,29 +48,29 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Spore Servant
 
-**[Spore Servant](https://bg3.wiki/wiki/Spore_Servant)**
+**[Spore Servant](../../conditions/spore-servant.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - The animating spores of a myconid sovereign have taken over this dead creature's body, moving it according to the sovereign's will.
-- Resurrected creature is classified as a [plant](https://bg3.wiki/wiki/Plant).
-- Immune to all [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) conditions, [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) conditions, [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)), [Charmed](https://bg3.wiki/wiki/Charmed), [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(condition)), [Friends](https://bg3.wiki/wiki/Friends_(condition)), [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter), [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)), [Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery_(condition)), [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)), [Paralysed](https://bg3.wiki/wiki/Paralysed), and [Sleeping](https://bg3.wiki/wiki/Sleeping).
-- Creature is resistant to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- Resurrected creature is classified as a [plant](../../races/plant.md).
+- Immune to all [Frightened](../../conditions/technical/frightened-status-group.md) conditions, [Blinded](../../conditions/technical/blinded-status-group.md) conditions, [Befuddled](../../conditions/befuddled-timmask-spores.md), [Charmed](../../conditions/charmed.md), [Crown of Madness](../../conditions/crown-of-madness-condition.md), [Friends](../../conditions/friends-condition.md), [Hideous Laughter](../../conditions/hideous-laughter.md), [Hold Person](../../conditions/hold-person-condition.md), [Mind Mastery](../../conditions/mind-mastery-condition.md), [Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md), [Paralysed](../../conditions/paralysed.md), and [Sleeping](../../conditions/sleeping.md).
+- Creature is resistant to [Poison](../../core-rules/damage-types/poison.md) damage.
 - Creature is unable to cast spells or wild shape.
 
 ## How to learn
 
-Used by creatures: [Glut](https://bg3.wiki/wiki/Glut) and [Spaw](https://bg3.wiki/wiki/Spaw)
+Used by creatures: [Glut](../../creatures/glut.md) and [Spaw](../../creatures/spaw.md)
 
 ## Notes
 
 - The targeted creature is reanimated with 65% hit points.
 - Only one creature can be animated at once with this action. Reanimating a new one kills the already existing one.
 - A corpse can only be reanimated once with this action.
-- While [Glut](https://bg3.wiki/wiki/Glut) is a temporary companion, this action allows player characters to take direct control of some powerful monsters by reanimating them. The most notable example is the [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) with some other examples including [Minotaurs](https://bg3.wiki/wiki/Minotaur) and [Hook Horrors](https://bg3.wiki/wiki/Hook_Horror_(creature)).
-  - Additionally, corpses from outside the Underdark can be brought to Glut to reanimate. A notable example is [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) who even retains his legendary action in [Honour](https://bg3.wiki/wiki/Honour) mode. For this to work, corpses must be light enough to pick up, so heavier monsters like the [Owlbear](https://bg3.wiki/wiki/Owlbear) or [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch) will not work.
-  - The description does not state it, but this cannot be used on [Fiends](https://bg3.wiki/wiki/Fiend), (excluding [Flind](https://bg3.wiki/wiki/Flind), who is also affected by spells which only work on [humanoids](https://bg3.wiki/wiki/Humanoids) such as [Hold Person](https://bg3.wiki/wiki/Hold_Person)).
+- While [Glut](../../creatures/glut.md) is a temporary companion, this action allows player characters to take direct control of some powerful monsters by reanimating them. The most notable example is the [Bulette](../../creatures/bulette-creature.md) with some other examples including [Minotaurs](../../creatures/minotaur.md) and [Hook Horrors](../../creatures/hook-horror-creature.md).
+  - Additionally, corpses from outside the Underdark can be brought to Glut to reanimate. A notable example is [Dror Ragzlin](../../creatures/dror-ragzlin.md) who even retains his legendary action in [Honour](../../core-rules/difficulty.md) mode. For this to work, corpses must be light enough to pick up, so heavier monsters like the [Owlbear](../../creatures/owlbear.md) or [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md) will not work.
+  - The description does not state it, but this cannot be used on [Fiends](../../races/fiend.md), (excluding [Flind](../../creatures/flind.md), who is also affected by spells which only work on [humanoids](https://bg3.wiki/wiki/Humanoids) such as [Hold Person](../../spells/level-2/hold-person.md)).

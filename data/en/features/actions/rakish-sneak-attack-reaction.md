@@ -16,31 +16,31 @@ uids:
 
 # Rakish Sneak Attack (reaction)
 
-> This article is about the reaction to trigger Rakish Sneak Attack on a hit. For the critical hit version, see [Rakish Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Critical_Hit)).
+> This article is about the reaction to trigger Rakish Sneak Attack on a hit. For the critical hit version, see [Rakish Sneak Attack (Critical Hit)](rakish-sneak-attack-critical-hit.md).
 
-**Rakish Sneak Attack** is a [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) rogue reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with melee weapons.
+**Rakish Sneak Attack** is a [Swashbuckler](../../classes/subclasses/swashbuckler.md) rogue reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with melee weapons.
 
-The weapon must have the [finesse](https://bg3.wiki/wiki/Finesse) property, but can still utilise Strength if it is higher than Dexterity.
+The weapon must have the [finesse](../../equipment/weapon-properties/finesse.md) property, but can still utilise Strength if it is higher than Dexterity.
 
 ## Description
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
 
-You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can't use this attack if you have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-Damage: 1~61d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+Damage: 1~61d6 [Weapon](../../equipment/weapons/weapons.md)
 
 ## At higher levels
 
-For every 2 [rogue](https://bg3.wiki/wiki/Rogue) levels above 1, your Sneak Attack deals an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage, up to 6d6 at level 11:
+For every 2 [rogue](../../classes/rogue.md) levels above 1, your Sneak Attack deals an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage, up to 6d6 at level 11:
 
-- 2d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 3
-- 3d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 5
-- 4d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 7
-- 5d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 9
-- 6d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 11
+- 2d6 [Weapon](../../equipment/weapons/weapons.md) at level 3
+- 3d6 [Weapon](../../equipment/weapons/weapons.md) at level 5
+- 4d6 [Weapon](../../equipment/weapons/weapons.md) at level 7
+- 5d6 [Weapon](../../equipment/weapons/weapons.md) at level 9
+- 6d6 [Weapon](../../equipment/weapons/weapons.md) at level 11
 
 ## Technical details
 
@@ -64,8 +64,8 @@ Stack
 
 Other ways to learn:
 
-- Gained when [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)) is learned.
+- Gained when [Rakish Sneak Attack (Melee)](rakish-sneak-attack-melee.md) is learned.
 
 ## Notes
 
-- See [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)) for additional information.
+- See [Rakish Sneak Attack (Melee)](rakish-sneak-attack-melee.md) for additional information.

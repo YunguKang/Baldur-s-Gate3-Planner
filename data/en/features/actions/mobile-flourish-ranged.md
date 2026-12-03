@@ -33,7 +33,7 @@ properties:
 
 ## Description
 
-Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](https://bg3.wiki/wiki/Mobile_Flourish:_Teleport) to the target.
+Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](mobile-flourish-teleport.md) to the target.
 
 You must be wielding a ranged weapon.
 
@@ -60,15 +60,15 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Grants:
 
-- [Mobile Flourish: Teleport](https://bg3.wiki/wiki/Mobile_Flourish:_Teleport)
+- [Mobile Flourish: Teleport](mobile-flourish-teleport.md)
 
 ## Condition: Mobile Flourish Target
 
-**[Mobile Flourish Target](https://bg3.wiki/wiki/Mobile_Flourish_Target_(condition))**
+**[Mobile Flourish Target](../../conditions/mobile-flourish-target-condition.md)**
 
 Duration: 1 turn
 
@@ -76,7 +76,7 @@ Duration: 1 turn
 
 ## Condition: Mobile Flourish
 
-**[Mobile Flourish](https://bg3.wiki/wiki/Mobile_Flourish)**
+**[Mobile Flourish](../../conditions/mobile-flourish.md)**
 
 Duration: 1 turn
 

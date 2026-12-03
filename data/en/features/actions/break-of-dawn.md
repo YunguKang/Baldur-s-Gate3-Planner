@@ -28,18 +28,18 @@ properties:
 
 # Break of Dawn
 
-**Break of Dawn** is an action used by Dawnbreaker traps in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) to push invaders to their deaths.
+**Break of Dawn** is an action used by Dawnbreaker traps in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) to push invaders to their deaths.
 
 ## Description
 
-Emit a pulse of energy and possibly push all nearby creatures and objects away and knock them [Prone](https://bg3.wiki/wiki/Prone).
+Emit a pulse of energy and possibly push all nearby creatures and objects away and knock them [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6**: 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) ([Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Radiant](../../core-rules/damage-types/radiant.md) ([Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Targets are not pushed back.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Targets are not pushed back.)
   - Melee: 1.5 m (5 ft)
   - AoE: 20 m (67 ft) Cone
   - Pushes: 8 m (27 ft)
@@ -52,27 +52,27 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by the [Dawnbreaker](https://bg3.wiki/wiki/Dawnbreaker) trap in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+- Triggered by the [Dawnbreaker](../../locations/dawnbreaker.md) trap in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
 
 ## Bugs
 

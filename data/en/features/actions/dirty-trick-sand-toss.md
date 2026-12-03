@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blinded
 
@@ -68,7 +68,7 @@ Duration: 2 turns
 
 ## Condition: Dirty Advantage
 
-**[Dirty Advantage](https://bg3.wiki/wiki/Dirty_Advantage)**
+**[Dirty Advantage](../../conditions/dirty-advantage.md)**
 
 Duration: 2 turns
 
@@ -85,7 +85,7 @@ Classes:
 - The [spell save DC](../../core-rules/dice-rolls.md) for this action is calculated with [Dexterity](../../core-rules/abilities/dexterity.md). Despite using a physical ability score, it does not use [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) so it still benefits from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).
 - Unlike [Dirty Trick: Flick o' the Wrist](dirty-trick-flick-o-the-wrist.md), Sand Toss does not require a [Finesse](../../equipment/weapon-properties/finesse.md) weapon.
   - The attack roll for this action uses the same ability modifier as the main hand weapon, such as dexterity for finesse weapons, strength for unarmed or standard weapons, and charisma for warlock pact weapons.
-- Despite not dealing weapon damage, this action does trigger melee on-hit passives, but no [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- Despite not dealing weapon damage, this action does trigger melee on-hit passives, but no [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).
 
 ## Bugs
 

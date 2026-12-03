@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
@@ -66,7 +66,7 @@ Spell flags
 
 ## Reaction: Divine Strike: Cold
 
-[Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold)
+[Divine Strike: Cold](divine-strike-cold.md)
 
 Deal an additional 1d8 [Cold](../../core-rules/damage-types/cold.md).
 
@@ -76,7 +76,7 @@ Deal an additional 1d8 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Reaction: Divine Strike on Critical: Cold
 
-[Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold)
+[Divine Strike on Critical: Cold](divine-strike-on-critical-cold.md)
 
 Deal an additional 2d8 [Cold](../../core-rules/damage-types/cold.md).
 
@@ -86,7 +86,7 @@ Deal an additional 2d8 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Reaction: Divine Strike: Fire
 
-[Divine Strike: Fire](https://bg3.wiki/wiki/Divine_Strike:_Fire)
+[Divine Strike: Fire](divine-strike-fire.md)
 
 Deal an additional 1d8 [Fire](../../core-rules/damage-types/fire.md).
 
@@ -96,7 +96,7 @@ Deal an additional 1d8 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Reaction: Divine Strike on Critical: Fire
 
-[Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire)
+[Divine Strike on Critical: Fire](divine-strike-on-critical-fire.md)
 
 Deal an additional 2d8 [Fire](../../core-rules/damage-types/fire.md).
 
@@ -106,7 +106,7 @@ Deal an additional 2d8 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Reaction: Divine Strike: Lightning
 
-[Divine Strike: Lightning](https://bg3.wiki/wiki/Divine_Strike:_Lightning)
+[Divine Strike: Lightning](divine-strike-lightning.md)
 
 Deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
@@ -116,7 +116,7 @@ Deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Reaction: Divine Strike on Critical: Lightning
 
-[Divine Strike on Critical: Lightning](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning)
+[Divine Strike on Critical: Lightning](divine-strike-on-critical-lightning.md)
 
 Deal an additional 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
 

@@ -17,7 +17,7 @@ uids:
 
 # Legion of Bees: Knockback
 
-**Legion of Bees: Knockback** is a free reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees). It can be triggered once per turn when hitting an enemy to potentially push it away.
+**Legion of Bees: Knockback** is a free reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Legion of Bees](../passive/legion-of-bees.md). It can be triggered once per turn when hitting an enemy to potentially push it away.
 
 ## Description
 
@@ -25,7 +25,7 @@ Use your swarm to push your target back 5 m (17 ft)
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades this ability to [Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback) with an additional [Prone](https://bg3.wiki/wiki/Prone) effect.
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) upgrades this ability to [Legion of Bees: Mighty Knockback](legion-of-bees-mighty-knockback.md) with an additional [Prone](../../conditions/prone.md) effect.
 
 ## Technical details
 
@@ -45,9 +45,9 @@ Stack
 
 Granted by features:
 
-- [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees)
+- [Legion of Bees](../passive/legion-of-bees.md)
 
 ## Bugs
 
-- This action is missing the hit VFX found in [Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback).
-- A hidden technical condition, which is responsible for applying a visual effect to targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy) when a target successfully rolls a saving throw against this reaction.
+- This action is missing the hit VFX found in [Legion of Bees: Mighty Knockback](legion-of-bees-mighty-knockback.md).
+- A hidden technical condition, which is responsible for applying a visual effect to targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md) when a target successfully rolls a saving throw against this reaction.

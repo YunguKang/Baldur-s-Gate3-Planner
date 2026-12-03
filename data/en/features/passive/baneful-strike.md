@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Whenever you deal damage with a weapon attack, the target receives a -1d4 penalty to its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your next spell.*[See: Bugs]*
+Whenever you deal damage with a weapon attack, the target receives a -1d4 penalty to its [Saving Throw](../../core-rules/saving-throws.md) against your next spell.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,17 +33,17 @@ Stats functor context: `OnDamage`
 
 ## Condition: Baneful Strike
 
-**[Baneful Strike](https://bg3.wiki/wiki/Baneful_Strike_(condition))**
+**[Baneful Strike](../../conditions/baneful-strike-condition.md)**
 
 Duration: 2 turns
 
-- Affected entity has a -1d4 penalty to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against its attacker's next spell.*[[See: Bugs](https://bg3.wiki/wiki/Baneful_Strike_(condition)#Bugs)]*
+- Affected entity has a -1d4 penalty to [Saving Throws](../../core-rules/saving-throws.md) against its attacker's next spell.*[[See: Bugs](../../conditions/baneful-strike-condition.md)]*
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking)
+- [Gloves of Baneful Striking](../../equipment/handwear/gloves-of-baneful-striking.md)
 
 ## Bugs
 

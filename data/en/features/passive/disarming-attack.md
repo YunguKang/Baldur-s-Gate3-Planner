@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee))
-- [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged))
+- [Disarming Attack (Melee)](../actions/disarming-attack-melee.md)
+- [Disarming Attack (Ranged)](../actions/disarming-attack-ranged.md)
 
 ## How to learn
 

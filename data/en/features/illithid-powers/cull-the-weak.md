@@ -20,7 +20,7 @@ properties:
 
 # Cull the Weak
 
-> For the passive feature used by Kar'niss, see [Cull the Weak (Drider)](https://bg3.wiki/wiki/Cull_the_Weak_(Drider)).
+> For the passive feature used by Kar'niss, see [Cull the Weak (Drider)](../passive/cull-the-weak-drider.md).
 
 **Cull the Weak** is a toggleable passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). When a character with this passive active brings a creature down to fewer [Hit Points](../../core-rules/hit-points.md) than the character's number of evolved Illithid Powers, the creature dies and all nearby creatures take 1~4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
@@ -65,4 +65,4 @@ Other ways to learn:
 ## Bugs
 
 - Cull the Weak may inadvertantly "kill" a creature that was both damaged and [Banished](../../conditions/banished.md) by [Banishing Smite](../../spells/level-5/banishing-smite.md), causing the creature to return from banishment with 0 hit points and remain unkillable.
-- Cull the Weak triggers for each dead enemy creature within range of an ability that lacks restrictions preventing it from targeting dead creatures, such as [Acid Breath](../actions/acid-breath.md) and [Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge).
+- Cull the Weak triggers for each dead enemy creature within range of an ability that lacks restrictions preventing it from targeting dead creatures, such as [Acid Breath](../actions/acid-breath.md) and [Frenzied Charge](../actions/frenzied-charge.md).

@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Area: Moonlight Butterflies
 
-**[Moonlight Butterflies](../../unsorted/moonlight-butterflies-area.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius An illusory swarm of moon-pale butterflies. Creatures inside the area are illuminated and all attacks against them have [Advantage](../../core-rules/advantage.md). Creatures fleeing the illusion suffer 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage when leaving the area. Type: [Summoned](../../core-rules/areas.md) Condition: Moonlight Butterflies **[Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(condition))** • Surrounded in moon-pale butterflies, creatures have [Advantage](../../core-rules/advantage.md) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md).
+**[Moonlight Butterflies](../../spells/areas/moonlight-butterflies-area.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius An illusory swarm of moon-pale butterflies. Creatures inside the area are illuminated and all attacks against them have [Advantage](../../core-rules/advantage.md). Creatures fleeing the illusion suffer 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage when leaving the area. Type: [Summoned](../../core-rules/areas.md) Condition: Moonlight Butterflies **[Moonlight Butterflies](../../conditions/moonlight-butterflies-condition.md)** • Surrounded in moon-pale butterflies, creatures have [Advantage](../../core-rules/advantage.md) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## How to learn
 

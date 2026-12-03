@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
@@ -78,4 +78,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Notes
 
-- Topple does not execute [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- Topple does not execute [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

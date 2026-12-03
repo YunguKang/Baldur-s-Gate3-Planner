@@ -30,7 +30,7 @@ UID
 
 ## Condition: Galvanic Currents
 
-**[Galvanic Currents](https://bg3.wiki/wiki/Galvanic_Currents_(condition))**
+**[Galvanic Currents](../../conditions/galvanic-currents-condition.md)**
 
 - Blue lightning flits across the weapon's surface. Deals an additional 1d6 [Lightning](../../core-rules/damage-types/lightning.md).
 

@@ -24,18 +24,18 @@ properties:
 
 # This Won't Hurt A Bit
 
-**This Won't Hurt A Bit** is one of [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)'s class actions that allows him to inject a target with a [syringe](https://bg3.wiki/wiki/Syringe). He must have his [assistant](https://bg3.wiki/wiki/Sister_Anya) hand him the tool first.
+**This Won't Hurt A Bit** is one of [Malus Thorm](../../creatures/malus-thorm.md)'s class actions that allows him to inject a target with a [syringe](../../equipment/weapons/syringe.md). He must have his [assistant](https://bg3.wiki/wiki/Sister_Anya) hand him the tool first.
 
 ## Description
 
-Jab a foe with a syringe and [Poison](https://bg3.wiki/wiki/Poisoned) them.
+Jab a foe with a syringe and [Poison](../../conditions/poisoned.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~64 + modifiers**: 8d8 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~64 + modifiers**: 8d8 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Target still takes half damage.)
   - Range: 2.5 m (8 ft)
 
 ## Technical details
@@ -46,22 +46,22 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by spells:
 
-- [Hand Me My Syringe](https://bg3.wiki/wiki/Hand_Me_My_Syringe)
+- [Hand Me My Syringe](hand-me-my-syringe.md)
 
-Used by creatures: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+Used by creatures: [Malus Thorm](../../creatures/malus-thorm.md)

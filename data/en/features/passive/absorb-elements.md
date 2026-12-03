@@ -44,7 +44,7 @@ Absorb elemental damage once per [Short Rest](../../core-rules/resting.md). Take
 
 ## Condition: Absorb Elements: Acid Damage
 
-**[Absorb Elements: Acid Damage](https://bg3.wiki/wiki/Absorb_Elements:_Acid_Damage)**
+**[Absorb Elements: Acid Damage](../../conditions/absorb-elements-acid-damage.md)**
 
 Duration: 2 turns
 
@@ -52,7 +52,7 @@ Duration: 2 turns
 
 ## Condition: Absorb Elements: Cold Damage
 
-**[Absorb Elements: Cold Damage](https://bg3.wiki/wiki/Absorb_Elements:_Cold_Damage)**
+**[Absorb Elements: Cold Damage](../../conditions/absorb-elements-cold-damage.md)**
 
 Duration: 2 turns
 
@@ -60,7 +60,7 @@ Duration: 2 turns
 
 ## Condition: Absorb Elements: Fire Damage
 
-**[Absorb Elements: Fire Damage](https://bg3.wiki/wiki/Absorb_Elements:_Fire_Damage)**
+**[Absorb Elements: Fire Damage](../../conditions/absorb-elements-fire-damage.md)**
 
 Duration: 2 turns
 
@@ -68,7 +68,7 @@ Duration: 2 turns
 
 ## Condition: Absorb Elements: Lightning Damage
 
-**[Absorb Elements: Lightning Damage](https://bg3.wiki/wiki/Absorb_Elements:_Lightning_Damage)**
+**[Absorb Elements: Lightning Damage](../../conditions/absorb-elements-lightning-damage.md)**
 
 Duration: 2 turns
 
@@ -76,7 +76,7 @@ Duration: 2 turns
 
 ## Condition: Absorb Elements: Thunder Damage
 
-**[Absorb Elements: Thunder Damage](https://bg3.wiki/wiki/Absorb_Elements:_Thunder_Damage)**
+**[Absorb Elements: Thunder Damage](../../conditions/absorb-elements-thunder-damage.md)**
 
 Duration: 2 turns
 

@@ -47,7 +47,7 @@ When a nearby enemy casts a spell, you use your reaction to deal 1d4 [Psychic](.
 
 Used by creatures:
 
-- [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Z'rell](../../creatures/zrell.md)
+- [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md), [Pactsplitter](../../creatures/pactsplitter.md), [Z'rell](../../creatures/zrell.md)
 
 Other ways to learn:
 
@@ -61,7 +61,7 @@ Other ways to learn:
 
 ## Bugs
 
-- The internal spell that actually applies the damage, `Target_TAD_PsionicBacklash`, misses the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) spell flag. This causes it, for example, not to break the [Charmed](../../conditions/charmed.md) condition.
+- The internal spell that actually applies the damage, `Target_TAD_PsionicBacklash`, misses the [IsHarmful](../../spells/technical/isharmful-spell-flag.md) spell flag. This causes it, for example, not to break the [Charmed](../../conditions/charmed.md) condition.
 
 ## Brief preview
 

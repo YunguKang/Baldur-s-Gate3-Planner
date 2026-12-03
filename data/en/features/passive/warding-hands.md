@@ -16,11 +16,11 @@ uids:
 
 # Warding Hands
 
-**Warding Hands** is a passive feature that automatically grants heroism when [Paladins](https://bg3.wiki/wiki/Paladin) channel their oath.
+**Warding Hands** is a passive feature that automatically grants heroism when [Paladins](../../classes/paladin.md) channel their oath.
 
 ## Description
 
-When you use your [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge) spells, you gain [Heroism](https://bg3.wiki/wiki/Heroism_(condition)).
+When you use your [Channel Oath Charge](../other/channel-oath-charge.md) spells, you gain [Heroism](../../conditions/heroism-condition.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ Stats functor context: `OnAttack`
 
 ## Condition: Heroism
 
-**[Heroism](https://bg3.wiki/wiki/Heroism_(condition))**
+**[Heroism](../../conditions/heroism-condition.md)**
 
 Duration: 10 turns
 
-- Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
-- Receive 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) per turn.
+- Can't be [Frightened](../../conditions/technical/frightened-status-group.md).
+- Receive 5 [temporary hit points](../../core-rules/hit-points.md) per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Gloves of Heroism](https://bg3.wiki/wiki/Gloves_of_Heroism)
-- [Gloves of Succour](https://bg3.wiki/wiki/Gloves_of_Succour) *(legacy)*
+- [Gloves of Heroism](../../equipment/handwear/gloves-of-heroism.md)
+- [Gloves of Succour](../../equipment/handwear/gloves-of-succour.md) *(legacy)*
 
 ## Notes
 
-- "Channel Oath spells" includes all of the various [Paladin](https://bg3.wiki/wiki/Paladin) [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) *abilities*, which are generally not considered "spells" in D&D terminology. However, this does not include Oath *Spells* (the subclass-specific spells which are always prepared for a Paladin).
+- "Channel Oath spells" includes all of the various [Paladin](../../classes/paladin.md) [Channel Oath](../other/channel-oath-charge.md) *abilities*, which are generally not considered "spells" in D&D terminology. However, this does not include Oath *Spells* (the subclass-specific spells which are always prepared for a Paladin).

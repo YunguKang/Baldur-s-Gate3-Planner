@@ -49,12 +49,12 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Fey Presence: Beguiling](https://bg3.wiki/wiki/Fey_Presence:_Beguiling)
-- [Fey Presence: Disturbing](https://bg3.wiki/wiki/Fey_Presence:_Disturbing)
+- [Fey Presence: Beguiling](fey-presence-beguiling.md)
+- [Fey Presence: Disturbing](fey-presence-disturbing.md)
 
 ## How to learn
 

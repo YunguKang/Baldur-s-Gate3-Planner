@@ -26,7 +26,7 @@ properties:
 
 > This article is about the variant of Bite used by gnolls. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is an unarmed attack available to [Gnolls](https://bg3.wiki/wiki/Gnoll) which they use as a fallback to their weapon attacks.
+**Bite** is an unarmed attack available to [Gnolls](../../races/gnoll.md) which they use as a fallback to their weapon attacks.
 
 ## Description
 
@@ -34,10 +34,10 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Gnoll](https://bg3.wiki/wiki/Gnoll)
+Used by creatures: [Gnoll](../../races/gnoll.md)

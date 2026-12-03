@@ -24,7 +24,7 @@ properties:
 
 # Flail of Pain
 
-**Flail of Pain** is a weapon action that allows [Flind](https://bg3.wiki/wiki/Flind) to deal [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+**Flail of Pain** is a weapon action that allows [Flind](../../creatures/flind.md) to deal [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Description
 
@@ -32,10 +32,10 @@ Strike a creature with the Flail of Dread Skulls to inflict as much pain as poss
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30**: Normal weapon damage+ 3d10 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30**: Normal weapon damage+ 3d10 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -46,8 +46,8 @@ UID
 
 Spell flags
 
-CanDualWield, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+CanDualWield, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Flind](https://bg3.wiki/wiki/Flind)
+Used by creatures: [Flind](../../creatures/flind.md)

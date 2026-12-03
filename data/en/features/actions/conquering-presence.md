@@ -25,17 +25,17 @@ properties:
 
 # Conquering Presence
 
-**Conquering Presence** is an [Oath of Conquest](https://forgottenrealms.fandom.com/wiki/Oath_of_Conquest) paladin [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action which frightens nearby enemies. It is only used by [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Ch%27r%27ai_Har%27rak) and cannot be learned by player.
+**Conquering Presence** is an [Oath of Conquest](https://forgottenrealms.fandom.com/wiki/Oath_of_Conquest) paladin [Channel Oath](../other/channel-oath-charge.md) action which frightens nearby enemies. It is only used by [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Ch'r'ai_Har'rak) and cannot be learned by player.
 
 ## Description
 
-Exude a terrifying presence that [Frightens](https://bg3.wiki/wiki/Frightened) nearby enemies.
+Exude a terrifying presence that [Frightens](../../conditions/frightened.md) nearby enemies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: Self
   - AoE: 9 m (30 ft) Radius
   - Targets: All enemies in range
@@ -48,18 +48,18 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 4 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Ch%27r%27ai_Har%27rak)
+Used by creatures: [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Ch'r'ai_Har'rak)

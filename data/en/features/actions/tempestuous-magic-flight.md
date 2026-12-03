@@ -20,17 +20,17 @@ properties:
 
 # Tempestuous Magic: Flight
 
-> This article is about the flight action available to Storm Sorcerers. For the corresponding passive feature, see [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic).
+> This article is about the flight action available to Storm Sorcerers. For the corresponding passive feature, see [Tempestuous Magic](../passive/tempestuous-magic.md).
 
-**Tempestuous Magic: Flight** allows a [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) Sorcerer to disengage and fly away after casting a level 1 spell or higher, without risk of being attacked by enemies.
+**Tempestuous Magic: Flight** allows a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) Sorcerer to disengage and fly away after casting a level 1 spell or higher, without risk of being attacked by enemies.
 
 ## Description
 
-Fly to a nearby spot without receiving [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks).
+Fly to a nearby spot without receiving [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## Technical details
@@ -41,17 +41,17 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), IgnoreAoO, [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), IgnoreAoO, [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery)
+- Class level 1: [Storm Sorcery](../../classes/subclasses/storm-sorcery.md)
 
 ## Notes
 
-- Any ability classified as a levelled spell will trigger this feature, whether or not it consumes a spell slot. Examples include [ritual](https://bg3.wiki/wiki/Ritual) spells, recastable spells, scrolls, and spells from items like [Psychic Spark](https://bg3.wiki/wiki/Psychic_Spark).
+- Any ability classified as a levelled spell will trigger this feature, whether or not it consumes a spell slot. Examples include [ritual](https://bg3.wiki/wiki/Ritual) spells, recastable spells, scrolls, and spells from items like [Psychic Spark](../../equipment/amulets/psychic-spark.md).
 
 ## Bugs
 

@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(condition))**
+**[Dancing Lights](../../conditions/dancing-lights-condition.md)**
 
 Duration: 10 turns
 
@@ -59,7 +59,7 @@ Duration: 10 turns
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
+**[Dancing Lights](../../spells/areas/dancing-lights-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 

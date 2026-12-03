@@ -29,26 +29,26 @@ properties:
 
 > This article is about the panther attack. For other uses, see [Pounce (disambiguation)](https://bg3.wiki/wiki/Pounce_(disambiguation)).
 
-**Pounce** is an action available in [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) form. It can be used to knock a target [Prone](https://bg3.wiki/wiki/Prone), making it susceptible to [Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike).
+**Pounce** is an action available in [Wild Shape: Panther](wild-shape-panther.md) form. It can be used to knock a target [Prone](../../conditions/prone.md), making it susceptible to [Jugular Strike](jugular-strike.md).
 
 ## Description
 
-Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
-- **Damage: 2~16 + modifiers**: 2d8 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Movement Speed](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
-  - Range: [Jump](https://bg3.wiki/wiki/Jump) range
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
+  - Range: [Jump](jump.md) range
   - Recharge: Per turn
 
 ## At higher levels
 
-- At level 4, this attack deals an additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- At level 8, this additional damage becomes 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
-- At level 12, this additional damage becomes 1d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- At level 4, this attack deals an additional 1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
+- At level 8, this additional damage becomes 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
+- At level 12, this additional damage becomes 1d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
 
 ## Technical details
 
@@ -58,33 +58,33 @@ UID
 
 Spell flags
 
-[IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag))
+[IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther)
+Used by creatures: [Wild Shape: Panther](wild-shape-panther.md)
 
 ## Notes
 
-- The range is equal to the normal [Jump](https://bg3.wiki/wiki/Jump) range which with the panther's [Strength](https://bg3.wiki/wiki/Strength) of 14 is 6.5 m (22 ft). Any modifiers that affect jump range also apply to Pounce.
-- Unlike a normal jump, the movement cost of Pounce is equal to the distance travelled. With jump range bonuses like [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap), the range of Pounce will be limited by your movement speed.
-- Also, unlike similar wild shape pounce abilities such as [Pounce (Dilophosaurus)](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) or [Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)), the panther's pounce requires a full [Action](https://bg3.wiki/wiki/Resources#Action).
-- Pounce does not count as an attack for the purposes of [Wild Strike](https://bg3.wiki/wiki/Wild_Strike) and [Improved Wild Strike](https://bg3.wiki/wiki/Improved_Wild_Strike) so you cannot pounce and attack with the same [Action](https://bg3.wiki/wiki/Resources#Action).
+- The range is equal to the normal [Jump](jump.md) range which with the panther's [Strength](../../core-rules/abilities/strength.md) of 14 is 6.5 m (22 ft). Any modifiers that affect jump range also apply to Pounce.
+- Unlike a normal jump, the movement cost of Pounce is equal to the distance travelled. With jump range bonuses like [Enhance Leap](../../spells/level-1/enhance-leap.md), the range of Pounce will be limited by your movement speed.
+- Also, unlike similar wild shape pounce abilities such as [Pounce (Dilophosaurus)](pounce-dilophosaurus.md) or [Crushing Flight](crushing-flight-owlbear-wild-shape.md), the panther's pounce requires a full [Action](../../core-rules/resources.md).
+- Pounce does not count as an attack for the purposes of [Wild Strike](../passive/wild-strike.md) and [Improved Wild Strike](../passive/improved-wild-strike.md) so you cannot pounce and attack with the same [Action](../../core-rules/resources.md).
 
 ## Bugs
 
-- The in-game tooltip says the damage dealt is [Piercing](https://bg3.wiki/wiki/Piercing), but it actually is [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- The in-game tooltip says the damage dealt is [Piercing](../../core-rules/damage-types/piercing.md), but it actually is [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).

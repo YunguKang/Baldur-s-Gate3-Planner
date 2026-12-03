@@ -38,4 +38,4 @@ Classes:
 
 Used by creatures:
 
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](../../creatures/the-warden.md)
+- [Old Flake-Eyes](../../creatures/old-flake-eyes.md), [The Warden](../../creatures/the-warden.md)

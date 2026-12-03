@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Amira](../../creatures/amira.md), [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster), [Hiero Lue](https://bg3.wiki/wiki/Hiero_Lue), [Lady Croup](../../creatures/lady-croup.md), [Lorlarrio](https://bg3.wiki/wiki/Lorlarrio), [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), [Milil](https://bg3.wiki/wiki/Milil), [Oskar Fevras](../../creatures/oskar-fevras.md), [The Snapping of Strings](https://bg3.wiki/wiki/The_Snapping_of_Strings), [Viola Silvertongue](https://bg3.wiki/wiki/Viola_Silvertongue)
+- [Amira](../../creatures/amira.md), [Dimples Backster](../../creatures/dimples-backster.md), [Hiero Lue](../../creatures/hiero-lue.md), [Lady Croup](../../creatures/lady-croup.md), [Lorlarrio](../../creatures/lorlarrio.md), [Mask of Servitude (The Blushing Mermaid)](../../creatures/mask-of-servitude-the-blushing-mermaid.md), [Milil](../../creatures/milil.md), [Oskar Fevras](../../creatures/oskar-fevras.md), [The Snapping of Strings](../../creatures/the-snapping-of-strings.md), [Viola Silvertongue](../../characters/viola-silvertongue.md)
 
 ## Brief preview
 

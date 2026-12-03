@@ -44,7 +44,7 @@ Stats functor context: `OnConsumed`
 
 ## Condition: Drunk (Drunken Master)
 
-**[Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master))**
+**[Drunk](../../conditions/drunk-drunken-master.md)**
 
 Duration: 5 turns
 
@@ -58,8 +58,8 @@ Classes:
 
 ## Notes
 
-- When receiving any drunk condition such as [Alcohol](../../conditions/alcohol-condition.md), this passive will remove it and instead apply a special version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) for 5 turns. This duration does not depend on the duration of the initially applied drunk condition.
-  - The extended duration of this harmless drunk effect is particularly useful for items like [Punch-Drunk Bastard](../../equipment/weapons/punch-drunk-bastard.md) and [Drunken Cloth](../../equipment/armour/drunken-cloth.md) which rely on being drunk. Normally [Alcohol](../../conditions/alcohol-condition.md) from consumables like [Wine](https://bg3.wiki/wiki/Wine) lasts only 2 turns while this feature extends it to 5 turns.
+- When receiving any drunk condition such as [Alcohol](../../conditions/alcohol-condition.md), this passive will remove it and instead apply a special version of [Drunk](../../conditions/drunk-drunken-master.md) for 5 turns. This duration does not depend on the duration of the initially applied drunk condition.
+  - The extended duration of this harmless drunk effect is particularly useful for items like [Punch-Drunk Bastard](../../equipment/weapons/punch-drunk-bastard.md) and [Drunken Cloth](../../equipment/armour/drunken-cloth.md) which rely on being drunk. Normally [Alcohol](../../conditions/alcohol-condition.md) from consumables like [Wine](../../items/consumables/wine.md) lasts only 2 turns while this feature extends it to 5 turns.
   - [Amulet of the Drunkard](../../equipment/amulets/amulet-of-the-drunkard.md) also extends the duration of this special drunk effect by 5 turns.
 
 ## Bugs

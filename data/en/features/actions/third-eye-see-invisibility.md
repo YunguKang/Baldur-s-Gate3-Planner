@@ -22,7 +22,7 @@ properties:
 
 # Third Eye: See Invisibility
 
-> This article is about the Divination wizard class action. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
+> This article is about the Divination wizard class action. For other uses, see [See Invisibility (disambiguation)](../../disambiguation/see-invisibility-disambiguation.md).
 
 **Third Eye: See Invisibility** is a [Divination School](../../classes/subclasses/divination-school.md) wizard class action that gives you the ability to see invisible creatures nearby until Long Rest. It is akin to the spell [See Invisibility](../../spells/level-2/see-invisibility.md).
 
@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: See Invisibility
 

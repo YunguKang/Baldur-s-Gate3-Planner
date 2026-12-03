@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you deal [Psychic](https://bg3.wiki/wiki/Psychic) damage, you also inflict [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue) for 2 turns.
+When you deal [Psychic](../../core-rules/damage-types/psychic.md) damage, you also inflict [Mental Fatigue](../../conditions/mental-fatigue.md) for 2 turns.
 
 ## Technical details
 
@@ -33,20 +33,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Mental Fatigue
 
-**[Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue)**
+**[Mental Fatigue](../../conditions/mental-fatigue.md)**
 
 Duration: 2 turns
 
-- Affected entity has a -1 penalty to [Wisdom](https://bg3.wiki/wiki/Wisdom), [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Charisma](https://bg3.wiki/wiki/Charisma) [saving throws](https://bg3.wiki/wiki/Saving_throws) for every turn remaining.
-- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and is no longer mentally fatigued.
+- Affected entity has a -1 penalty to [Wisdom](../../core-rules/abilities/wisdom.md), [Intelligence](../../core-rules/abilities/intelligence.md) and [Charisma](../../core-rules/abilities/charisma.md) [saving throws](../../core-rules/saving-throws.md) for every turn remaining.
+- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](../../core-rules/damage-types/psychic.md)[DRS](../../core-rules/damage-mechanics.md) damage and is no longer mentally fatigued.
 - Mental Fatigue has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves)
+- [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md)
 
 ## Notes
 
-- In [Honour mode](https://bg3.wiki/wiki/Honour_mode), the [Psychic](https://bg3.wiki/wiki/Psychic) damage from [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack) does not trigger Mental Interference. However, the separate psychic damage from [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent_(Swarmkeeper)) against a marked target *does* trigger it. Both damage instances apply Mental Fatigue outside of the Honour mode ruleset.
+- In [Honour mode](../../core-rules/difficulty.md), the [Psychic](../../core-rules/damage-types/psychic.md) damage from [Flurry of Moths: Attack](../actions/flurry-of-moths-attack.md) does not trigger Mental Interference. However, the separate psychic damage from [Prey's Scent](preys-scent-swarmkeeper.md) against a marked target *does* trigger it. Both damage instances apply Mental Fatigue outside of the Honour mode ruleset.

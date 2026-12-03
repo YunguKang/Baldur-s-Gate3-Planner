@@ -19,17 +19,17 @@ properties:
 
 # Cosmic Omen of Woe: Attack Roll
 
-> See also: [Cosmic Omen of Weal: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Attack_Roll)
+> See also: [Cosmic Omen of Weal: Attack Roll](cosmic-omen-of-weal-attack-roll.md)
 
-**Cosmic Omen of Woe: Attack Roll** is a reaction granted to [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids that allows them to make incoming attacks miss.
+**Cosmic Omen of Woe: Attack Roll** is a reaction granted to [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids that allows them to make incoming attacks miss.
 
 ## Description
 
-Subtract 1d6 from an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Subtract 1d6 from an [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction) + [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen_(resource))
+- **Cost**: [Reaction](../../core-rules/resources.md) + [Cosmic Omen](../other/cosmic-omen-resource.md)
 
 ## Technical details
 
@@ -49,8 +49,8 @@ Stack
 
 Granted by conditions:
 
-- [Cosmic Omen of Woe](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe)
+- [Cosmic Omen of Woe](../../conditions/cosmic-omen-of-woe.md)
 
 ## Notes
 
-- Granted by using [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen) during a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Granted by using [Cosmic Omen](../passive/cosmic-omen.md) during a [Long Rest](../../core-rules/resting.md).

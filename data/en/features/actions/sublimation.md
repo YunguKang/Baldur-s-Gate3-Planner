@@ -24,18 +24,18 @@ properties:
 
 # Sublimation
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Sublimation** is a [legendary action](https://bg3.wiki/wiki/Legendary_actions) available to [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) in Honour mode. It allows her to attempt to turn all nearby enemies into gold whenever a piece of her coin armour is destroyed.
+**Sublimation** is a [legendary action](../honour-mode/legendary-actions.md) available to [Gerringothe Thorm](../../creatures/gerringothe-thorm.md) in Honour mode. It allows her to attempt to turn all nearby enemies into gold whenever a piece of her coin armour is destroyed.
 
 ## Description
 
-Attempt to turn your enemies into [solid gold](https://bg3.wiki/wiki/Turned_to_Gold).
+Attempt to turn your enemies into [solid gold](../../conditions/turned-to-gold.md).
 
 ## Properties
 
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - AoE: 4 m (13 ft) Radius
   - Targets: All enemies in the radius
 
@@ -47,19 +47,19 @@ UID
 
 ## Condition: Turned to Gold
 
-**[Turned to Gold](https://bg3.wiki/wiki/Turned_to_Gold)**
+**[Turned to Gold](../../conditions/turned-to-gold.md)**
 
 Duration: 4 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - The affected creature is turned into gold. It cannot move or take actions, bonus actions, or reactions.
 
 ## How to learn
 
-Used by creatures: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+Used by creatures: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)
 
 ## Notes
 
-- Affected creatures make additional [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 17 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) each turn to remove the [Turned to Gold](https://bg3.wiki/wiki/Turned_to_Gold) condition.
-- This action is triggered via a script, rather than a [reaction](https://bg3.wiki/wiki/Reaction). As such, the usual methods to stop reactions do not prevent Sublimation from being triggered.
+- Affected creatures make additional [DC](../../core-rules/dice-rolls.md) 17 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) each turn to remove the [Turned to Gold](../../conditions/turned-to-gold.md) condition.
+- This action is triggered via a script, rather than a [reaction](../../core-rules/resources.md). As such, the usual methods to stop reactions do not prevent Sublimation from being triggered.

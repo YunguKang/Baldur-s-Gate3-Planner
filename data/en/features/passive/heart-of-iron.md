@@ -15,15 +15,15 @@ uids:
 
 # Heart of Iron
 
-> See also: [Heart Ablaze](https://bg3.wiki/wiki/Heart_Ablaze)
+> See also: [Heart Ablaze](heart-ablaze.md)
 
-**Heart of Iron** grants [Karlach](https://bg3.wiki/wiki/Karlach) [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Charmed](https://bg3.wiki/wiki/Charmed) effects.
+**Heart of Iron** grants [Karlach](../../creatures/karlach.md) [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Charmed](../../conditions/charmed.md) effects.
 
 ## Description
 
 The infernal engine that is Karlach's heart is burning more evenly.
 
-She has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Charmed](https://bg3.wiki/wiki/Charmed).
+She has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/charmed.md).
 
 ## Technical details
 
@@ -37,4 +37,4 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Bring [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) to [Dammon](https://bg3.wiki/wiki/Dammon) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), as part of the quest [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart).
+- Bring [Infernal Iron](../../items/other/infernal-iron.md) to [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md), as part of the quest [The Hellion's Heart](../../quests/the-hellions-heart.md).

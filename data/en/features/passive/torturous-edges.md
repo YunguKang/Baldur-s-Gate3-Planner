@@ -32,7 +32,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Tortured
 
-**[Tortured](https://bg3.wiki/wiki/Tortured)**
+**[Tortured](../../conditions/tortured.md)**
 
 Duration: 2 turns
 
@@ -50,4 +50,4 @@ Granted by the weapons:
 
 - Many [Beast](../../creatures/beast.md) and [Monstrosity](../../creatures/monstrosity.md) type creatures have low Charisma, making them less likely to succeed a saving throw against Torturous Edges.
 - The [Charisma](../../core-rules/abilities/charisma.md) saving throw for Torturous Edges is not shown in the combat log.
-- The [Tortured](https://bg3.wiki/wiki/Tortured) condition has a similar effect to [Bleeding](../../conditions/bleeding.md), but fewer foes are immune to it.
+- The [Tortured](../../conditions/tortured.md) condition has a similar effect to [Bleeding](../../conditions/bleeding.md), but fewer foes are immune to it.

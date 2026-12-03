@@ -38,15 +38,15 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Elemental Cleaver (acid)](https://bg3.wiki/wiki/Elemental_Cleaver_(acid))
-- [Elemental Cleaver (cold)](https://bg3.wiki/wiki/Elemental_Cleaver_(cold))
-- [Elemental Cleaver (fire)](https://bg3.wiki/wiki/Elemental_Cleaver_(fire))
-- [Elemental Cleaver (lightning)](https://bg3.wiki/wiki/Elemental_Cleaver_(lightning))
-- [Elemental Cleaver (thunder)](https://bg3.wiki/wiki/Elemental_Cleaver_(thunder))
+- [Elemental Cleaver (acid)](elemental-cleaver-acid.md)
+- [Elemental Cleaver (cold)](elemental-cleaver-cold.md)
+- [Elemental Cleaver (fire)](elemental-cleaver-fire.md)
+- [Elemental Cleaver (lightning)](elemental-cleaver-lightning.md)
+- [Elemental Cleaver (thunder)](elemental-cleaver-thunder.md)
 
 ## How to learn
 

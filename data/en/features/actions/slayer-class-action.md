@@ -23,7 +23,7 @@ properties:
 
 > For the creature, see [Slayer](../../creatures/slayer.md).
 
-**Slayer** is an action that allows a creature to transform into the [Slayer](../../creatures/slayer.md) form. It is only available to especially dedicated [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn).
+**Slayer** is an action that allows a creature to transform into the [Slayer](../../creatures/slayer.md) form. It is only available to especially dedicated [Bhaalspawn](../../unsorted/bhaalspawn.md).
 
 ## Description
 
@@ -61,21 +61,21 @@ UID
 | Movement Speed | Movement Speed | 10.5 m (35 ft) |
 | Size | Size | Large |
 
-- **[Dismiss: Slayer](https://bg3.wiki/wiki/Dismiss:_Slayer)**: Dismiss your Slayer form and change back to your original form.
+- **[Dismiss: Slayer](dismiss-slayer.md)**: Dismiss your Slayer form and change back to your original form.
 
-- **[Let the Slaughter Begin](https://bg3.wiki/wiki/Let_the_Slaughter_Begin) (Action)**: Brand nearby creatures with a sinister mark so that their deaths make you harder to kill.
+- **[Let the Slaughter Begin](let-the-slaughter-begin.md) (Action)**: Brand nearby creatures with a sinister mark so that their deaths make you harder to kill.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Slayer)) (Action)**: Lash out with your claws, rending foes to screeching slivers. (Recharge: Per turn.)
+- **[Multiattack](multiattack-slayer.md) (Action)**: Lash out with your claws, rending foes to screeching slivers. (Recharge: Per turn.)
 
 - **[Piercing Growl](piercing-growl.md) (Action)**: Fierce howls rise from your guts and wound nearby foes, possibly inflicting [Bleeding](../../conditions/bleeding.md) and [Fear](../../conditions/fearful.md).
 
-- **[Relentless Lunge](https://bg3.wiki/wiki/Relentless_Lunge) (Bonus Action + Movement Speed)**: Leap sinuously and smash into your foes, possibly knocking them [Prone](../../conditions/prone.md). (Recharge: Per turn.)
+- **[Relentless Lunge](relentless-lunge.md) (Bonus Action + Movement Speed)**: Leap sinuously and smash into your foes, possibly knocking them [Prone](../../conditions/prone.md). (Recharge: Per turn.)
 
-- **[Slay](https://bg3.wiki/wiki/Slay) (Action)**: Rake your malevolent claws across the body of your target.
+- **[Slay](slay.md) (Action)**: Rake your malevolent claws across the body of your target.
 
-- **[Sumptuous Blood Bath](https://bg3.wiki/wiki/Sumptuous_Blood_Bath) (Action)**: Slash open a foe's vital arteries. They start [Bleeding](../../conditions/bleeding.md), and the ensuing gush continuously heals your wounds.
+- **[Sumptuous Blood Bath](sumptuous-blood-bath.md) (Action)**: Slash open a foe's vital arteries. They start [Bleeding](../../conditions/bleeding.md), and the ensuing gush continuously heals your wounds.
 
-- **[Slayer's Extra Attack](https://bg3.wiki/wiki/Slayer's_Extra_Attack)**: You can make one additional attack after attacking with your main-hand weapon.
+- **[Slayer's Extra Attack](../passive/slayers-extra-attack.md)**: You can make one additional attack after attacking with your main-hand weapon.
 
 ## How to learn
 
@@ -83,4 +83,4 @@ Used by creatures: [Orin](../../creatures/orin.md) and [The Dark Urge](../../cre
 
 ## Notes
 
-At level 10 and above, the Slayer has 153 hit points instead of 98 and 25 strength instead of 20, and can make two additional attacks from [Slayer's Extra Attack](https://bg3.wiki/wiki/Slayer's_Extra_Attack) instead of one.
+At level 10 and above, the Slayer has 153 hit points instead of 98 and 25 strength instead of 20, and can make two additional attacks from [Slayer's Extra Attack](../passive/slayers-extra-attack.md) instead of one.

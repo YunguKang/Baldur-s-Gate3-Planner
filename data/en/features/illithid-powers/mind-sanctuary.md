@@ -32,7 +32,7 @@ properties:
 
 Sculpt a magical nexus that allows those within to take actions and [bonus actions](../../core-rules/resources.md) interchangeably.
 
-**(Honour Mode only)** Instead of allowing bonus actions and actions to be used interchangeably, Mind Sanctuary just grants [Mind Sanctuary: Haste](https://bg3.wiki/wiki/Mind_Sanctuary:_Haste). The Mind Sanctuary removes and prevents other sources of [Slowed](../../conditions/slowed.md) or [Hastened](../../conditions/hastened-condition.md) conditions affecting creatures within it.
+**(Honour Mode only)** Instead of allowing bonus actions and actions to be used interchangeably, Mind Sanctuary just grants [Mind Sanctuary: Haste](../../conditions/mind-sanctuary-haste.md). The Mind Sanctuary removes and prevents other sources of [Slowed](../../conditions/slowed.md) or [Hastened](../../conditions/hastened-condition.md) conditions affecting creatures within it.
 
 ## Properties
 
@@ -57,11 +57,11 @@ Full illithid version without a cooldown
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Area: Mind Sanctuary
 
-**[Mind Sanctuary](https://bg3.wiki/wiki/Mind_Sanctuary_(area))**Duration: 3 turnsAoE: 3 m (10 ft) Radius Anyone within the Mind Sanctuary can take actions and bonus actions interchangeably. Type: [Summoned](../../core-rules/areas.md) Condition: Within the Mind Sanctuary **[Within the Mind Sanctuary](https://bg3.wiki/wiki/Within_the_Mind_Sanctuary)** • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](https://bg3.wiki/wiki/Mind_Sanctuary:_Depleted) condition.
+**[Mind Sanctuary](../../spells/areas/mind-sanctuary-area.md)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Anyone within the Mind Sanctuary can take actions and bonus actions interchangeably. Type: [Summoned](../../core-rules/areas.md) Condition: Within the Mind Sanctuary **[Within the Mind Sanctuary](../../conditions/within-the-mind-sanctuary.md)** • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](../../conditions/mind-sanctuary-depleted.md) condition.
 
 ## How to learn
 
@@ -80,5 +80,5 @@ Other ways to learn:
 
 ## Bugs
 
-- Using [Opportunity Attack](../passive/opportunity-attack.md), [Shield Blow](https://bg3.wiki/wiki/Shield_Blow), or [War Caster: Opportunity Spell](../passive/war-caster-opportunity-spell.md) while under the effects of Mind Sanctuary on any difficulty other than Honour Mode takes away an action from the character's current turn if used during their turn or their next turn if it isn't their turn.
+- Using [Opportunity Attack](../passive/opportunity-attack.md), [Shield Blow](../actions/shield-blow.md), or [War Caster: Opportunity Spell](../passive/war-caster-opportunity-spell.md) while under the effects of Mind Sanctuary on any difficulty other than Honour Mode takes away an action from the character's current turn if used during their turn or their next turn if it isn't their turn.
 - Ending the character's turn with an action while the animation is still ongoing may take an action away from their next turn. Despite this, doing the timing correctly causes the character to not consume class resources.

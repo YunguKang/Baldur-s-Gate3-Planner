@@ -15,11 +15,11 @@ uids:
 
 # Turn Resistance
 
-**Turn Resistance** gives [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against any effect that turns undead.
+**Turn Resistance** gives [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Description
 
-**Turn Resistance** gives [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+**Turn Resistance** gives [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Ansur](https://bg3.wiki/wiki/Ansur), [Balthazar](https://bg3.wiki/wiki/Balthazar), [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Greater Zombie](https://bg3.wiki/wiki/Greater_Zombie), [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm), [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion), [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm), [Thrumbo](https://bg3.wiki/wiki/Thrumbo), [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice), [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed), [Visage of Guilt](https://bg3.wiki/wiki/Visage_of_Guilt), [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness), [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience), [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Ansur](../../creatures/ansur.md), [Balthazar](../../creatures/balthazar.md), [Echo of Abazigal](../../creatures/echo-of-abazigal.md), [Echo of Amelyssan](../../creatures/echo-of-amelyssan.md), [Echo of Illasera](../../creatures/echo-of-illasera.md), [Echo of Sendai](../../creatures/echo-of-sendai.md), [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Ghislev](../../creatures/ghislev.md), [Greater Zombie](../../creatures/greater-zombie.md), [Malus Thorm](../../creatures/malus-thorm.md), [Mystic Carrion](../../creatures/mystic-carrion.md), [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), [Thisobald Thorm](../../creatures/thisobald-thorm.md), [Thrumbo](../../creatures/thrumbo.md), [Visage of Cowardice](../../creatures/visage-of-cowardice.md), [Visage of Greed](../../creatures/visage-of-greed.md), [Visage of Guilt](../../creatures/visage-of-guilt.md), [Visage of Heartlessness](../../creatures/visage-of-heartlessness.md), [Visage of Obedience](../../creatures/visage-of-obedience.md), [Visage of Regret](../../creatures/visage-of-regret.md)
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+[Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against any effect that turns undead.

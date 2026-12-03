@@ -19,15 +19,15 @@ properties:
 
 # Astral Knowledge: Dexterity
 
-**Astral Knowledge: Dexterity** is a class action for [Githyanki](https://bg3.wiki/wiki/Githyanki). It grants them the ability to gain proficiency in all skills using Dexterity.
+**Astral Knowledge: Dexterity** is a class action for [Githyanki](../../races/githyanki.md). It grants them the ability to gain proficiency in all skills using Dexterity.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics), [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand), and [Stealth](https://bg3.wiki/wiki/Stealth).
+Gain [Proficiency](../../core-rules/proficiency.md) in [Acrobatics](../../core-rules/skills/acrobatics.md), [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md), and [Stealth](../../core-rules/skills/stealth.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -38,18 +38,18 @@ UID
 
 ## Condition: Astral Knowledge: Dexterity
 
-**[Astral Knowledge: Dexterity](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity_(condition))**
+**[Astral Knowledge: Dexterity](../../conditions/astral-knowledge-dexterity-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Acrobatics, Sleight of Hand, and Stealth.
+- Has [Proficiency](../../core-rules/proficiency.md) in Acrobatics, Sleight of Hand, and Stealth.
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Githyanki](https://bg3.wiki/wiki/Githyanki)
+- Character level 1: [Githyanki](../../races/githyanki.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-This spell is a variation of:<br>[Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge)
+This spell is a variation of:<br>[Astral Knowledge](astral-knowledge.md)

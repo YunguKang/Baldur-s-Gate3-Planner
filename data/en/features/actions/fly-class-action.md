@@ -76,7 +76,7 @@ UIDs
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## How to learn
 
@@ -91,9 +91,9 @@ Granted by spells:
 - [Grant Flight](../../spells/level-3/grant-flight.md)
 - [Ride the Wind](ride-the-wind.md)
 
-Used by creatures: [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Air Elemental](../../creatures/air-elemental.md), [Bat](../../races/bat.md), [Blue Jay](https://bg3.wiki/wiki/Blue_Jay), [Cambion](../../races/cambion.md), [Cazador Szarr](../../creatures/cazador-szarr.md), [Cloaker](../../races/cloaker.md), [Dame Aylin](../../creatures/aylin.md), [Dire Raven](../../creatures/dire-raven.md), [Flying Ghoul](https://bg3.wiki/wiki/Flying_Ghoul), [Ghost](../../races/ghost.md), [Giant Eagle](https://bg3.wiki/wiki/Giant_Eagle), [Gilded Imp](../../creatures/gilded-imp.md), [Haarlep](https://bg3.wiki/wiki/Haarlep), [Harpy](../../races/harpy.md), [Imp](../../races/imp.md), [Krank](https://bg3.wiki/wiki/Krank), [Lorroakan](../../creatures/lorroakan.md), [Mage Hand](../../spells/level-0/mage-hand.md), [Mephit](../../races/mephit.md), [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu'narath), [Mizora](../../creatures/mizora.md), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Myrmidon](../../creatures/myrmidon.md), [Phantasm](https://bg3.wiki/wiki/Phantasm), [Poltergeist](../../creatures/poltergeist.md), [Raven](../../races/raven.md), [Spectator](../../creatures/spectator.md), and [Winged Horror](https://bg3.wiki/wiki/Winged_Horror)
+Used by creatures: [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Air Elemental](../../creatures/air-elemental.md), [Bat](../../races/bat.md), [Blue Jay](../../creatures/blue-jay.md), [Cambion](../../races/cambion.md), [Cazador Szarr](../../creatures/cazador-szarr.md), [Cloaker](../../races/cloaker.md), [Dame Aylin](../../creatures/aylin.md), [Dire Raven](../../creatures/dire-raven.md), [Flying Ghoul](https://bg3.wiki/wiki/Flying_Ghoul), [Ghost](../../races/ghost.md), [Giant Eagle](https://bg3.wiki/wiki/Giant_Eagle), [Gilded Imp](../../creatures/gilded-imp.md), [Haarlep](../../creatures/haarlep.md), [Harpy](../../races/harpy.md), [Imp](../../races/imp.md), [Krank](../../creatures/krank.md), [Lorroakan](../../creatures/lorroakan.md), [Mage Hand](../../spells/level-0/mage-hand.md), [Mephit](../../races/mephit.md), [Mind-Claw of Tu'narath](../../creatures/mind-claw-of-tunarath.md), [Mizora](../../creatures/mizora.md), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Myrmidon](../../creatures/myrmidon.md), [Phantasm](../../creatures/phantasm.md), [Poltergeist](../../creatures/poltergeist.md), [Raven](../../races/raven.md), [Spectator](../../creatures/spectator.md), and [Winged Horror](../../creatures/winged-horror.md)
 
 ## Notes
 
-- This is the action granted by [Flight](https://bg3.wiki/wiki/Flight).
+- This is the action granted by [Flight](../../conditions/flight.md).
 - There are many similar Fly actions aside from this one. Refer to [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)) for a list.

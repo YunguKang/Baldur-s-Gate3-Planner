@@ -24,7 +24,7 @@ properties:
 
 > This article is about the upgraded full-illithid power. For the base illitihid power, see [Shield of Thralls](shield-of-thralls.md).
 
-**Augmented Shield of Thralls** is an action and [illithid power](illithid-powers.md) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). When used, this ability applies the [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield) condition to the character or an ally, granting 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points). If the hit points are removed by incoming damage, all nearby enemies must make an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) for 1 turn.
+**Augmented Shield of Thralls** is an action and [illithid power](illithid-powers.md) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). When used, this ability applies the [Volatile Shield](../../conditions/volatile-shield.md) condition to the character or an ally, granting 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points). If the hit points are removed by incoming damage, all nearby enemies must make an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) for 1 turn.
 
 ## Description
 
@@ -53,7 +53,7 @@ DisableBlood, Wildshape
 
 ## Condition: Volatile Shield
 
-**[Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)**
+**[Volatile Shield](../../conditions/volatile-shield.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

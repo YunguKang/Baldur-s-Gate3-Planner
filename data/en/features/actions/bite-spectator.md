@@ -27,7 +27,7 @@ properties:
 
 > This article is about the variant of Bite used by Spectators. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is a basic attack available to [Spectators](https://bg3.wiki/wiki/Spectator) which it can use it conjunction with its ray attacks, particularly [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray).
+**Bite** is a basic attack available to [Spectators](../../creatures/spectator.md) which it can use it conjunction with its ray attacks, particularly [Paralysing Ray](paralysing-ray.md).
 
 ## Description
 
@@ -35,10 +35,10 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16 + modifiers**: 2d8 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 2 m (7 ft)
 
 ## Technical details
@@ -55,8 +55,8 @@ Variant used by the spectator encountered in the Underdark
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Spectator](https://bg3.wiki/wiki/Spectator)
+Used by creatures: [Spectator](../../creatures/spectator.md)

@@ -20,16 +20,16 @@ properties:
 
 # Narcoleptic Burst
 
-**Narcoleptic Burst** is a free action used by [Soporific Rats](https://bg3.wiki/wiki/Soporific_Rat). On death, these rats explode, potentially putting nearby creatures asleep.
+**Narcoleptic Burst** is a free action used by [Soporific Rats](../../creatures/soporific-rat.md). On death, these rats explode, potentially putting nearby creatures asleep.
 
 ## Description
 
-Explode upon death, releasing toxins that put nearby creatures to [Sleep](https://bg3.wiki/wiki/Sleeping).
+Explode upon death, releasing toxins that put nearby creatures to [Sleep](../../conditions/sleeping.md).
 
 ## Properties
 
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - AoE: 6 m (20 ft) Radius
   - Targets: Creatures
 
@@ -41,19 +41,19 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Sleeping
 
-**[Sleeping](https://bg3.wiki/wiki/Sleeping)**
+**[Sleeping](../../conditions/sleeping.md)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), and any attack that hits the creature is a [critical hit](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 1.5 m (5 ft) of the creature.
-- Removed by taking damage, becoming [Wet](https://bg3.wiki/wiki/Wet), receiving [Help](https://bg3.wiki/wiki/Help) or being [Shoved](https://bg3.wiki/wiki/Shove).
+- Moreover, the creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
+- Removed by taking damage, becoming [Wet](../../conditions/wet.md), receiving [Help](help.md) or being [Shoved](shove.md).
 
 ## How to learn
 
-Used by creatures: [Soporific Rat](https://bg3.wiki/wiki/Soporific_Rat)
+Used by creatures: [Soporific Rat](../../creatures/soporific-rat.md)

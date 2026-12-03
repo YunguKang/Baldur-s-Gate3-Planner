@@ -33,7 +33,7 @@ Stats functor context: `OnDamaged`, `OnHealed`, `OnStatusApplied`, `OnStatusRemo
 
 ## Condition: Extra Bonus Action
 
-**[Extra Bonus Action](https://bg3.wiki/wiki/Extra_Bonus_Action)**
+**[Extra Bonus Action](../../conditions/extra-bonus-action.md)**
 
 Duration: 1 turn
 

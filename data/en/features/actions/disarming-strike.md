@@ -58,11 +58,11 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
 [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
@@ -78,4 +78,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 - Target must have an actual weapon equipped; claws and the like do not count and cannot be dropped.
 - A successful [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) prevents the weapon from being dropped, but the damage still applies.
-- This action is essentially a weaker variant of the [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) action available to [Battle Master](../../classes/subclasses/battle-master.md) fighters.
+- This action is essentially a weaker variant of the [Disarming Attack (Melee)](disarming-attack-melee.md) action available to [Battle Master](../../classes/subclasses/battle-master.md) fighters.

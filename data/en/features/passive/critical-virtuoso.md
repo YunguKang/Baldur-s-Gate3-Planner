@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) you can spend a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to make an additional attack.
+When you score a [Critical Hit](../../core-rules/critical-hit.md) you can spend a [Bonus Action](../../core-rules/resources.md) to make an additional attack.
 
 ## Technical details
 
@@ -36,14 +36,14 @@ Stats functor context: `OnDamage`
 
 ## Condition: Critical Hit!
 
-**[Critical Hit!](https://bg3.wiki/wiki/Critical_Hit!)**
+**[Critical Hit!](../../conditions/critical-hit.md)**
 
 Duration: 1 turn
 
-- You've [critically hit](https://bg3.wiki/wiki/Critical_hit) an opponent, dealing more damage.
+- You've [critically hit](../../core-rules/critical-hit.md) an opponent, dealing more damage.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Combination Axe](https://bg3.wiki/wiki/Combination_Axe) *(unobtainable)*
+- [Combination Axe](../../equipment/weapons/combination-axe.md) *(unobtainable)*

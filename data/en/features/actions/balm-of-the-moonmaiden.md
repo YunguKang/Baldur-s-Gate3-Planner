@@ -22,7 +22,7 @@ properties:
 
 # Balm of the Moonmaiden
 
-**Balm of the Moonmaiden** is a unique Class Action only available during the [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) quest that allows the party member to heal several of their allies.
+**Balm of the Moonmaiden** is a unique Class Action only available during the [Confront the Elder Brain](../../quests/confront-the-elder-brain.md) quest that allows the party member to heal several of their allies.
 
 ## Description
 
@@ -32,8 +32,8 @@ Available only in combat.<br>The caster can only use this feature once in their 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 14~84**: 14d6 [Healing](https://bg3.wiki/wiki/Healing) (Per target)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 14~84**: 14d6 [Healing](../../core-rules/healing.md) (Per target)
 - **Details**
   - Range: 24 m (80 ft)
   - Targets: 6 allies
@@ -46,16 +46,16 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), Wildshape
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), Wildshape
 
 ## How to learn
 
-This spell is a variation of:<br>[Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action))
+This spell is a variation of:<br>[Gather Your Allies](gather-your-allies-class-action.md)
 
 Other ways to learn:
 
-- By siding with [Isobel Thorm](https://bg3.wiki/wiki/Isobel) during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- By siding with [Isobel Thorm](../../creatures/isobel.md) during [Gather Your Allies](../../quests/gather-your-allies-quest.md).
 
 ## Notes
 
-- Unlike similar spells such as [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds), the targets of this action do not need to be distinct. This means a single ally can be selected multiple times to receive multiple instances of healing.
+- Unlike similar spells such as [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md), the targets of this action do not need to be distinct. This means a single ally can be selected multiple times to receive multiple instances of healing.

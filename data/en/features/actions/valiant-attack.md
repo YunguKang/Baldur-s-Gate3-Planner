@@ -20,23 +20,23 @@ properties:
 
 # Valiant Attack
 
-**Valiant Attack** is a reaction granted by having a [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration).
+**Valiant Attack** is a reaction granted by having a [Combat Inspiration](combat-inspiration.md).
 
 ## Description
 
-Add a +1d6 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Add a +1d6 bonus to your [Attack Roll](../../core-rules/attacks.md).
 
-You will expend your [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition)) when the effect triggers.
+You will expend your [Combat Inspiration](../../conditions/combat-inspiration-condition.md) when the effect triggers.
 
 ## Properties
 
-- **Cost**: [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
+- **Cost**: [Bardic Inspiration](../other/bardic-inspiration-resource.md)
 
 ## At higher levels
 
-When the [College of Valour](https://bg3.wiki/wiki/College_of_Valour) [Bard](https://bg3.wiki/wiki/Bard) reaches Level 5, the bonus increases to +1d8
+When the [College of Valour](../../classes/subclasses/college-of-valour.md) [Bard](../../classes/bard.md) reaches Level 5, the bonus increases to +1d8
 
-When the [College of Valour](https://bg3.wiki/wiki/College_of_Valour) [Bard](https://bg3.wiki/wiki/Bard) reaches Level 10, the bonus increases to +1d10
+When the [College of Valour](../../classes/subclasses/college-of-valour.md) [Bard](../../classes/bard.md) reaches Level 10, the bonus increases to +1d10
 
 ## Technical details
 
@@ -64,8 +64,8 @@ Stack
 
 Granted by conditions:
 
-- [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition))
+- [Combat Inspiration](../../conditions/combat-inspiration-condition.md)
 
 ## Notes
 
-- *Valiant Attack* is only available as long as the [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition)) condition is active.
+- *Valiant Attack* is only available as long as the [Combat Inspiration](../../conditions/combat-inspiration-condition.md) condition is active.

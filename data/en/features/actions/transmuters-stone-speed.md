@@ -16,13 +16,13 @@ properties:
 
 # Transmuter's Stone: Speed
 
-> This article is about the ability. For the item created by it, see [Transmuter's Stone (Speed)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Speed)). For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(disambiguation)).
+> This article is about the ability. For the item created by it, see [Transmuter's Stone (Speed)](../../items/other/transmuters-stone-speed.md). For other uses, see [Transmuter's Stone (disambiguation)](../../disambiguation/transmuters-stone-disambiguation.md).
 
-**Transmuter's Stone: Speed** is a variation of [Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone). It allows a [Transmutation](https://bg3.wiki/wiki/Transmutation_School) Wizard to create a stone that provides increased movement speed.
+**Transmuter's Stone: Speed** is a variation of [Transmuter's Stone](transmuters-stone.md). It allows a [Transmutation](../../classes/subclasses/transmutation-school.md) Wizard to create a stone that provides increased movement speed.
 
 ## Description
 
-Create a [stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Speed)) that increases the carrier's [movement speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Create a [stone](../../items/other/transmuters-stone-speed.md) that increases the carrier's [movement speed](../../core-rules/resources.md) by 3 m (10 ft).
 
 ## Properties
 
@@ -30,15 +30,15 @@ Create a [stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Speed)) that increa
 
 ## Item: Transmuter's Stone (Speed)
 
-**[Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Speed))** (1x) – Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+**[Transmuter's Stone](../../items/other/transmuters-stone-speed.md)** (1x) – Duration: Until [long rest](../../core-rules/resting.md)
 
 **Effect**
 
-The holder's [movement speed](https://bg3.wiki/wiki/Movement_speed) is increased by 3 m (10 ft).
+The holder's [movement speed](../../core-rules/resources.md) is increased by 3 m (10 ft).
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 1 gp
 - Weight: 0.2 kg (0.4 lb)
 
@@ -46,6 +46,6 @@ The holder's [movement speed](https://bg3.wiki/wiki/Movement_speed) is increased
 
 Classes:
 
-- Class level 6: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 6: [Transmutation School](../../classes/subclasses/transmutation-school.md)
 
-This spell is a variation of:<br>[Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone)
+This spell is a variation of:<br>[Transmuter's Stone](transmuters-stone.md)

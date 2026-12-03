@@ -23,7 +23,7 @@ properties:
 
 # Explosion (Smokepowder Barrel)
 
-**Explosion** is an item action used by [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) when it explodes.
+**Explosion** is an item action used by [Smokepowder Barrel](../../items/consumables/smokepowder-barrel.md) when it explodes.
 
 ## Description
 
@@ -31,10 +31,10 @@ The smokepowder inside explodes when ignited, damaging everything in the vicinit
 
 ## Properties
 
-Damage: 22~344d4 + 18 [Force](https://bg3.wiki/wiki/Force) (halved on save)
+Damage: 22~344d4 + 18 [Force](../../core-rules/damage-types/force.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets take half damage)
   - AoE: 6 m (20 ft) Radius
   - Pushes: 6 m (20 ft)
 
@@ -46,14 +46,14 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) when ignited.
+- Triggered by [Smokepowder Barrel](../../items/consumables/smokepowder-barrel.md) when ignited.
 
 ## Notes
 
-- Deals double damage against any object with [Sturdy](https://bg3.wiki/wiki/Sturdy), [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+- Deals double damage against any object with [Sturdy](../../conditions/sturdy.md), [Medium Toughness](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).

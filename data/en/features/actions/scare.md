@@ -24,19 +24,19 @@ properties:
 
 # Scare
 
-**Scare** is a [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) Action which can frighten an enemy for 2 turns.
+**Scare** is a [Find Familiar: Quasit](../../spells/level-1/find-familiar-quasit.md) Action which can frighten an enemy for 2 turns.
 
 ## Description
 
-Lash at a creature to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Lash at a creature to [Frighten](../../conditions/frightened.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
   - Range: 6 m (20 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 2 turns
 
 ## Technical details
@@ -47,14 +47,14 @@ UID
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit) and [Shovel (familiar)](https://bg3.wiki/wiki/Shovel_(familiar))
+Used by creatures: [Conjured Quasit](../../creatures/conjured-quasit.md) and [Shovel (familiar)](../../creatures/shovel-familiar.md)

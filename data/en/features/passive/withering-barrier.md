@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When you deal [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, you gain 1d6 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If a melee attack hits you while you still have temporary hit points, you deal 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) to all creatures within 3 m (10 ft).
+When you deal [Necrotic](../../core-rules/damage-types/necrotic.md) damage, you gain 1d6 [temporary hit points](../../core-rules/hit-points.md). If a melee attack hits you while you still have temporary hit points, you deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) to all creatures within 3 m (10 ft).
 
 ## Technical details
 
@@ -38,12 +38,12 @@ Stats functor context: `OnDamage`
 
 ## Condition: Withering Barrier
 
-**[Withering Barrier](https://bg3.wiki/wiki/Withering_Barrier_(condition))**
+**[Withering Barrier](../../conditions/withering-barrier-condition.md)**
 
-- If the affected entity is hit with a melee attack while it still has temporary hit points, it deals 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) to creatures within 3 m (10 ft).
+- If the affected entity is hit with a melee attack while it still has temporary hit points, it deals 1d6 [Piercing](../../core-rules/damage-types/piercing.md) to creatures within 3 m (10 ft).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Sarevok's Wretched Armour](https://bg3.wiki/wiki/Sarevok%27s_Wretched_Armour) *(unobtainable)*
+- [Sarevok's Wretched Armour](../../equipment/armour/sarevoks-wretched-armour.md) *(unobtainable)*

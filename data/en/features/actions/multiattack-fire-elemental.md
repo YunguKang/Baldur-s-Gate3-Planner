@@ -28,26 +28,26 @@ properties:
 
 > This article is about the Multiattack action used by Fire Elementals. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an attack used by [Fire Elementals](https://bg3.wiki/wiki/Fire_Elemental). It allows them to attack a target twice, dealing double damage on targets that are [Burning](https://bg3.wiki/wiki/Burning).
+**Multiattack** is an attack used by [Fire Elementals](../../creatures/fire-elemental.md). It allows them to attack a target twice, dealing double damage on targets that are [Burning](../../conditions/burning.md).
 
 ## Description
 
 Descend on a creature to scorch it with a multitude of primordial flames.
 
-[Burning](https://bg3.wiki/wiki/Burning) targets take double damage.
+[Burning](../../conditions/burning.md) targets take double damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~32 + modifiers**: 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d4 [Fire](https://bg3.wiki/wiki/Fire)+ 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d4 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~32 + modifiers**: 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d4 [Fire](../../core-rules/damage-types/fire.md)+ 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d4 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
-Against [Burning](https://bg3.wiki/wiki/Burning) targets, the damage dice are doubled to:
+Against [Burning](../../conditions/burning.md) targets, the damage dice are doubled to:
 
-Damage: 16~64 + modifiers4d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 4d4 [Fire](https://bg3.wiki/wiki/Fire)+ 4d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 4d4 [Fire](https://bg3.wiki/wiki/Fire)
+Damage: 16~64 + modifiers4d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 4d4 [Fire](../../core-rules/damage-types/fire.md)+ 4d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 4d4 [Fire](../../core-rules/damage-types/fire.md)
 
 ## Technical details
 
@@ -57,8 +57,8 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental)
+Used by creatures: [Fire Elemental](../../creatures/fire-elemental.md)

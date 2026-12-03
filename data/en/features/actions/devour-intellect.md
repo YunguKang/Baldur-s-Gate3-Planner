@@ -53,7 +53,7 @@ Version used by Us with using SourceSpellDC()
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Devoured Intellect
 
@@ -85,7 +85,7 @@ Used by creatures: [Intellect Devourer](../../creatures/intellect-devourer.md) a
 
 ## Notes
 
-- When used by normal Intellect Devourers, the DC is fixed at 12. For [Us](../../creatures/us.md), it uses [spell save DC](../../core-rules/dice-rolls.md) which is normally 11, but reduced to 9 if Us is [Lobotomised](https://bg3.wiki/wiki/Lobotomised).
+- When used by normal Intellect Devourers, the DC is fixed at 12. For [Us](../../creatures/us.md), it uses [spell save DC](../../core-rules/dice-rolls.md) which is normally 11, but reduced to 9 if Us is [Lobotomised](../../conditions/lobotomised.md).
 - The duration and effect of subsequent applications of [Devoured Intellect](../../conditions/devoured-intellect.md) stack, though cannot reduce Intelligence below 2.
-- This ability was available to [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape) [Druids](../../classes/druid.md) in [Early Access](../../meta/early-access.md).
+- This ability was available to [Aberrant Shape](aberrant-shape.md) [Druids](../../classes/druid.md) in [Early Access](../../meta/early-access.md).
   - In Early Access it reduced INT greater than 4 by 11, did no damage, and did not cause the Devoured Intellect condition.

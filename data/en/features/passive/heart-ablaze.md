@@ -15,15 +15,15 @@ uids:
 
 # Heart Ablaze
 
-> See also: [Heart of Iron](https://bg3.wiki/wiki/Heart_of_Iron)
+> See also: [Heart of Iron](heart-of-iron.md)
 
-**Heart Ablaze** grants Karlach Immunity to [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) effects.
+**Heart Ablaze** grants Karlach Immunity to [Charmed](../../conditions/technical/charmed-status-group.md) effects.
 
 ## Description
 
-Infernal iron has anchored the war machine that is [Karlach's](https://bg3.wiki/wiki/Karlach) heart.
+Infernal iron has anchored the war machine that is [Karlach's](../../creatures/karlach.md) heart.
 
-She can touch others without burning them, and can no longer be [Charmed](https://bg3.wiki/wiki/Charmed).
+She can touch others without burning them, and can no longer be [Charmed](../../conditions/charmed.md).
 
 ## Technical details
 
@@ -37,8 +37,8 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Bring [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) to [Dammon](https://bg3.wiki/wiki/Dammon) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), as part of the quest [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart).
+- Bring [Infernal Iron](../../items/other/infernal-iron.md) to [Dammon](../../creatures/dammon.md) in the [Last Light Inn](../../locations/last-light-inn.md), as part of the quest [The Hellion's Heart](../../quests/the-hellions-heart.md).
 
 ## Notes
 
-- This feature grants immunity to any effect in the [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) status group, including [Dominated](https://bg3.wiki/wiki/Dominated) and [Hypnotised](https://bg3.wiki/wiki/Hypnotised).
+- This feature grants immunity to any effect in the [Charmed](../../conditions/technical/charmed-status-group.md) status group, including [Dominated](../../conditions/dominated.md) and [Hypnotised](../../conditions/hypnotised.md).

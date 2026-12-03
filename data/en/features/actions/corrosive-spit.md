@@ -59,7 +59,7 @@ UID
 
 ## Condition: Corrosive Spit: Dissolving (-1)
 
-**[Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-1))**
+**[Corrosive Spit: Dissolving](../../conditions/corrosive-spit-dissolving-1.md)**
 
 Duration: 5 turns
 
@@ -79,4 +79,4 @@ Used by creatures: [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md)
 
 ## Bugs
 
-- This action lacks the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) [spell flag](https://bg3.wiki/wiki/Spell_flags), and as such is able to target creatures affected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- This action lacks the [IsHarmful](../../spells/technical/isharmful-spell-flag.md) [spell flag](../../spells/technical/spell-flags.md), and as such is able to target creatures affected by [Sanctuary](../../conditions/sanctuary-condition.md).

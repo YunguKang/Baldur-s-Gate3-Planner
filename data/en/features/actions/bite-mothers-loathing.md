@@ -27,7 +27,7 @@ properties:
 
 > This article is about the variant of Bite granted by Mother's Loathing. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is an attack temporarily granted by [A Mother's Loathing](https://bg3.wiki/wiki/A_Mother%27s_Loathing).
+**Bite** is an attack temporarily granted by [A Mother's Loathing](../../items/consumables/a-mothers-loathing.md).
 
 ## Description
 
@@ -35,10 +35,10 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8**: 2d4 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8**: 2d4 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Once per turn
 
@@ -50,15 +50,15 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## How to learn
 
 Granted by items:
 
-- [A Mother's Loathing](https://bg3.wiki/wiki/A_Mother%27s_Loathing)
+- [A Mother's Loathing](../../items/consumables/a-mothers-loathing.md)
 
 ## Notes
 
-- Cannot be used on [Undead](https://bg3.wiki/wiki/Undead), [Plant](https://bg3.wiki/wiki/Plant), [Elemental](https://bg3.wiki/wiki/Elemental), [Ooze](https://bg3.wiki/wiki/Ooze), and [Construct](https://bg3.wiki/wiki/Construct) creature types.
-- Cannot be used on creatures that are [Petrified](https://bg3.wiki/wiki/Petrified).
+- Cannot be used on [Undead](../../races/undead.md), [Plant](../../races/plant.md), [Elemental](../../races/elemental.md), [Ooze](../../creatures/ooze.md), and [Construct](../../creatures/construct.md) creature types.
+- Cannot be used on creatures that are [Petrified](../../conditions/petrified.md).

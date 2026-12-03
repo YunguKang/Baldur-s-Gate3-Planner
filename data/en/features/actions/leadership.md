@@ -22,17 +22,17 @@ properties:
 
 # Leadership
 
-> See also: [Leadership (tactician)](https://bg3.wiki/wiki/Leadership_(tactician))
+> See also: [Leadership (tactician)](leadership-tactician.md)
 
-**Leadership** is a class action used by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin). It allows him to inspire nearby allies to deal extra force damage.
+**Leadership** is a class action used by [Dror Ragzlin](../../creatures/dror-ragzlin.md). It allows him to inspire nearby allies to deal extra force damage.
 
 ## Description
 
-Bolster nearby allies with a supernatural resolve. Their attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force).
+Bolster nearby allies with a supernatural resolve. Their attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 6 m (20 ft) Radius
@@ -46,16 +46,16 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Leadership Aura
 
-**[Leadership Aura](https://bg3.wiki/wiki/Leadership_Aura)**
+**[Leadership Aura](../../conditions/leadership-aura.md)**
 
 Duration: 5 turns
 
-- Nearby allies deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force), as long as the hobgoblin isn't incapacitated.
+- Nearby allies deal an additional 1d4 [Force](../../core-rules/damage-types/force.md), as long as the hobgoblin isn't incapacitated.
 
 ## How to learn
 
-Used by creatures: [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+Used by creatures: [Dror Ragzlin](../../creatures/dror-ragzlin.md)

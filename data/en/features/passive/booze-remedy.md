@@ -39,4 +39,4 @@ Granted by the equipment:
 ## Notes
 
 - The initial tick of healing applies immediately, in or out of combat; healing over time only applies in combat.
-- Booze Remedy also works with the unique [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)). With the duration increase from [Cheeky Tipple](cheeky-tipple.md) and this passive, a single alcohol consumable lasts for 10 rounds.
+- Booze Remedy also works with the unique [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) version of [Drunk](../../conditions/drunk-drunken-master.md). With the duration increase from [Cheeky Tipple](cheeky-tipple.md) and this passive, a single alcohol consumable lasts for 10 rounds.

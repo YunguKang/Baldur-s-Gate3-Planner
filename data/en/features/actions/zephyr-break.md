@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), IsDefaultWeaponAction
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), IsDefaultWeaponAction
 
 ## Condition: Off Balance
 

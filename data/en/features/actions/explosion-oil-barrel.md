@@ -23,7 +23,7 @@ properties:
 
 # Explosion (Oil Barrel)
 
-**Explosion** is an item action used by [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel) or [Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank) when it explodes.
+**Explosion** is an item action used by [Oil Barrel](../../items/consumables/oil-barrel.md) or [Nautiloid Tank](../../items/consumables/nautiloid-tank.md) when it explodes.
 
 ## Description
 
@@ -31,10 +31,10 @@ The oil inside explodes when ignited, damaging everything in the vicinity.
 
 ## Properties
 
-Damage: 6~366d6 [Fire](https://bg3.wiki/wiki/Fire) (halved on save)
+Damage: 6~366d6 [Fire](../../core-rules/damage-types/fire.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets take half damage)
   - AoE: 6 m (20 ft) Radius
   - Pushes: 3 m (10 ft)
 
@@ -46,10 +46,10 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), ImmediateCastImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), ImmediateCastImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel) or [Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank) when ignited.
+- Triggered by [Oil Barrel](../../items/consumables/oil-barrel.md) or [Nautiloid Tank](../../items/consumables/nautiloid-tank.md) when ignited.

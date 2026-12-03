@@ -27,7 +27,7 @@ properties:
 
 # Right Coin Whip
 
-**Right Coin Whip** is a [class action](https://bg3.wiki/wiki/Class_action) available to [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) while she has her [Right Coin Vambrace](https://bg3.wiki/wiki/Coin_Vambrace_(R)). It whips a target, dealing slashing damage and pulling the target 2 m (7 ft) closer. The vambrace is destroyed and this action is removed after the second [Grim Visage](https://bg3.wiki/wiki/Grim_Visage) is killed or 200 damage is dealt to Gerringothe.
+**Right Coin Whip** is a [class action](../../core-rules/actions.md) available to [Gerringothe Thorm](../../creatures/gerringothe-thorm.md) while she has her [Right Coin Vambrace](../../conditions/coin-vambrace-r.md). It whips a target, dealing slashing damage and pulling the target 2 m (7 ft) closer. The vambrace is destroyed and this action is removed after the second [Grim Visage](../../races/grim-visage.md) is killed or 200 damage is dealt to Gerringothe.
 
 ## Description
 
@@ -39,10 +39,10 @@ The target can't be pulled if it is Huge in size.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 4~32 + modifiers**: 4d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 4~32 + modifiers**: 4d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 4 m (13 ft)
   - Pushes: 2 m (7 ft)
   - Recharge: Per turn
@@ -55,8 +55,8 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+Used by creatures: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)

@@ -38,4 +38,4 @@ Stats functor context: `OnAttack`, `OnCast`, `OnCastResolved`
 
 Granted by the equipment:
 
-- [Lofty Sorcerer's Amulet](https://bg3.wiki/wiki/Lofty_Sorcerer%27s_Amulet) *(unobtainable)*
+- [Lofty Sorcerer's Amulet](../../equipment/amulets/lofty-sorcerers-amulet.md) *(unobtainable)*

@@ -48,11 +48,11 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Drunken Technique
 
-**[Drunken Technique](https://bg3.wiki/wiki/Drunken_Technique_(condition))**
+**[Drunken Technique](../../conditions/drunken-technique-condition.md)**
 
 Duration: 1 turn
 

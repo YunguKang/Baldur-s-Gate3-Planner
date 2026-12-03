@@ -45,13 +45,13 @@ Used by creatures:
 
 Blocks the following conditions:
 
-- [Blood-Sapped](https://bg3.wiki/wiki/Blood-Sapped)
+- [Blood-Sapped](../../conditions/blood-sapped.md)
 - [Harm](../../conditions/harm-condition.md)
-- [Life Drain](https://bg3.wiki/wiki/Life_Drain_(condition))
-- [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot)
-- [Spell Rot](https://bg3.wiki/wiki/Spell_Rot)
-- [Sumptuously Drained](https://bg3.wiki/wiki/Sumptuously_Drained)
+- [Life Drain](../../conditions/life-drain-condition.md)
+- [Mummy Rot](../../conditions/mummy-rot.md)
+- [Spell Rot](../../conditions/spell-rot.md)
+- [Sumptuously Drained](../../conditions/sumptuously-drained.md)
 
 ## Bugs
 
-- This does not protect against [Drained](https://bg3.wiki/wiki/Drained).
+- This does not protect against [Drained](../../conditions/drained.md).

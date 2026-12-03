@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
@@ -72,7 +72,7 @@ Deal an additional 1d8 [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## Reaction: Divine Strike on Critical: Radiant
 
-[Divine Strike on Critical: Radiant](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Radiant)
+[Divine Strike on Critical: Radiant](divine-strike-on-critical-radiant.md)
 
 Deal an additional 2d8 [Radiant](../../core-rules/damage-types/radiant.md).
 

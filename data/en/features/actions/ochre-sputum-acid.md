@@ -26,20 +26,20 @@ properties:
 
 # Ochre Sputum (acid)
 
-> This article is about the version of the ability used by Ochre Jellies. For the version used by Greaseballs, see [Ochre Sputum (grease)](https://bg3.wiki/wiki/Ochre_Sputum_(grease)).
+> This article is about the version of the ability used by Ochre Jellies. For the version used by Greaseballs, see [Ochre Sputum (grease)](ochre-sputum-grease.md).
 
-**Ochre Sputum** is a class action available to [Ochre Jellies](https://bg3.wiki/wiki/Ochre_Jelly) that allows them to spit acid at a target, leaving a surface.
+**Ochre Sputum** is a class action available to [Ochre Jellies](../../creatures/ochre-jelly.md) that allows them to spit acid at a target, leaving a surface.
 
 ## Description
 
-Spit out an acidic substance and create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+Spit out an acidic substance and create an [Acid](../../core-rules/surfaces/acid-surface.md) surface on impact.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - Ranged Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 12 m (40 ft)
   - Creates Area: Acid
 
@@ -51,16 +51,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md)
 
 ## Area: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(surface))**Duration: 3 turnsAoE: 1 m (3 ft) Radius Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Acid **[Acid](https://bg3.wiki/wiki/Acid_(condition))**Duration: Whilst on surface • Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**[Acid](../../core-rules/surfaces/acid-surface.md)**Duration: 3 turnsAoE: 1 m (3 ft) Radius Reduces [Armour Class](../../core-rules/armour-class.md) by 2. Type: [Surface](../../core-rules/areas.md) Condition: Acid **[Acid](../../conditions/acid-condition.md)**Duration: Whilst on surface • Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
-Used by creatures: [Ochre Jelly](https://bg3.wiki/wiki/Ochre_Jelly)
+Used by creatures: [Ochre Jelly](../../creatures/ochre-jelly.md)
 
 ## Bugs
 
-- The in-game tooltip indicates that this attack can inflict [Poisoned](https://bg3.wiki/wiki/Poisoned) and involves a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), but this is not true.
+- The in-game tooltip indicates that this attack can inflict [Poisoned](../../conditions/poisoned.md) and involves a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), but this is not true.

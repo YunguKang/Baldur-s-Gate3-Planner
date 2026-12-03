@@ -16,11 +16,11 @@ uids:
 
 # Muscular
 
-**Muscular** is a passive feature that grants [Advantage](https://bg3.wiki/wiki/Advantage) when using [Athletics](https://bg3.wiki/wiki/Athletics).
+**Muscular** is a passive feature that grants [Advantage](../../core-rules/advantage.md) when using [Athletics](../../core-rules/skills/athletics.md).
 
 ## Description
 
-This creature is very strong. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Athletics](https://bg3.wiki/wiki/Athletics).
+This creature is very strong. It has [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Athletics](../../core-rules/skills/athletics.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Used by creatures:
 
-- [Gilded Minotaur](https://bg3.wiki/wiki/Gilded_Minotaur), [Glut](https://bg3.wiki/wiki/Glut), [Minotaur](https://bg3.wiki/wiki/Minotaur), [Nere](https://bg3.wiki/wiki/Nere), [Spaw](https://bg3.wiki/wiki/Spaw)
+- [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Glut](../../creatures/glut.md), [Minotaur](../../creatures/minotaur.md), [Nere](../../creatures/nere.md), [Spaw](../../creatures/spaw.md)
 
 ## Bugs
 

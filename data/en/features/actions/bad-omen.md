@@ -25,9 +25,9 @@ properties:
 
 # Bad Omen
 
-> This article is about the Beast Master companion's action. For the cursed voodoo doll related to Help the Hag Survivors, see [Help the Hag Survivors#Finding the Doll](https://bg3.wiki/wiki/Help_the_Hag_Survivors#Finding_the_Doll).
+> This article is about the Beast Master companion's action. For the cursed voodoo doll related to Help the Hag Survivors, see [Help the Hag Survivors#Finding the Doll](../../quests/help-the-hag-survivors.md).
 
-**Bad Omen** is an action gained by the [Beast Master](https://bg3.wiki/wiki/Beast_Master) Ranger's [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Companion) at level 5.
+**Bad Omen** is an action gained by the [Beast Master](../../classes/subclasses/beast-master.md) Ranger's [Dire Raven Companion](dire-raven-companion.md) at level 5.
 
 ## Description
 
@@ -35,10 +35,10 @@ Hurl one of your feathers at a target to mark it as cursed.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 9 m (30 ft)
   - Recharge: Per turn
 
@@ -50,25 +50,25 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Curse of the Dire Raven
 
-**[Curse of the Dire Raven](https://bg3.wiki/wiki/Curse_of_the_Dire_Raven)**
+**[Curse of the Dire Raven](../../conditions/curse-of-the-dire-raven.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Marked by the feather of a dire raven. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Marked by the feather of a dire raven. [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer) and [Corvus Major](https://bg3.wiki/wiki/Corvus_Major)
+Used by creatures: [Corvus Celer](../../creatures/corvus-celer.md) and [Corvus Major](../../creatures/corvus-major.md)
 
 ## Notes
 

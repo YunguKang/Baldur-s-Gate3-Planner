@@ -28,7 +28,7 @@ properties:
 
 > See also: [Charger: Shove](charger-shove.md)
 
-**Charger: Weapon Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by the [Charger](https://bg3.wiki/wiki/Charger) feat. The attacker charges forward in a straight line and makes a powerful weapon attack against the first creature in its path.
+**Charger: Weapon Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by the [Charger](../passive/charger.md) feat. The attacker charges forward in a straight line and makes a powerful weapon attack against the first creature in its path.
 
 ## Description
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Granted by feats: [Charger](https://bg3.wiki/wiki/Charger)
+Granted by feats: [Charger](../passive/charger.md)
 
 ## Notes
 

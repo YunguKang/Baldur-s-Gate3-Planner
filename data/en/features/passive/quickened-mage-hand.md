@@ -16,11 +16,11 @@ uids:
 
 # Quickened Mage Hand
 
-**Quickened Mage Hand** is a passive feature that modifies the cantrip [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) to cost a bonus action instead of a regular action.
+**Quickened Mage Hand** is a passive feature that modifies the cantrip [Mage Hand](../../spells/level-0/mage-hand.md) to cost a bonus action instead of a regular action.
 
 ## Description
 
-You can cast [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+You can cast [Mage Hand](../../spells/level-0/mage-hand.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the equipment:
 
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr%27a%27cknir_Bracers)
+- [Hr'a'cknir Bracers](../../equipment/handwear/hracknir-bracers.md)
 
 ## Notes
 

@@ -20,13 +20,13 @@ properties:
 
 **Toggle Non-Lethal Attacks** is a common toggleable passive feature that allows users to knock targets out instead of killing them. Toggling on/off will apply to the entire party of playable characters, but not to summons such as familiars.
 
-While this passive is turned on, when an [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) or melee weapon attack reduces a creatures [hit points](https://bg3.wiki/wiki/Hit_points) to zero or one, it becomes [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) or [Knocked Out (Temporary)](https://bg3.wiki/wiki/Knocked_Out_(Temporary)).
+While this passive is turned on, when an [Unarmed Strike](../actions/unarmed-strike.md) or melee weapon attack reduces a creatures [hit points](../../core-rules/hit-points.md) to zero or one, it becomes [Knocked Out](../../conditions/knocked-out.md) or [Knocked Out (Temporary)](../../conditions/knocked-out-temporary.md).
 
 ## Description
 
-Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+Knock someone [Unconscious](../../conditions/knocked-out.md) instead of killing them.
 
-Must be unarmed or using a melee weapon. Does not work [undead](https://bg3.wiki/wiki/Undead), [constructs](https://bg3.wiki/wiki/Constructs) or [oozes](https://bg3.wiki/wiki/Oozes).
+Must be unarmed or using a melee weapon. Does not work [undead](../../races/undead.md), [constructs](https://bg3.wiki/wiki/Constructs) or [oozes](https://bg3.wiki/wiki/Oozes).
 
 ## Properties
 
@@ -44,7 +44,7 @@ Property flags: IsToggled, ToggleForParty, ToggledDefaultAddToHotbar
 
 ## Condition: Non-Lethal Damage
 
-**[Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage)**
+**[Non-Lethal Damage](../../conditions/non-lethal-damage.md)**
 
 - Non-lethal damage does not kill creatures if it reduces their hit points to 0, it instead leaves them unconscious.
 
@@ -52,22 +52,22 @@ Property flags: IsToggled, ToggleForParty, ToggledDefaultAddToHotbar
 
 Used by creatures:
 
-- [Amphol](https://bg3.wiki/wiki/Amphol), [Augur Harxkellan](https://bg3.wiki/wiki/Augur_Harxkellan), [Drybeldiyx](https://bg3.wiki/wiki/Drybeldiyx), [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn), [Gaheid Slickjaw](https://bg3.wiki/wiki/Gaheid_Slickjaw), [Klarrvox](https://bg3.wiki/wiki/Klarrvox), [Pritt Yellowbreath](https://bg3.wiki/wiki/Pritt_Yellowbreath), [Pythonicus](https://bg3.wiki/wiki/Pythonicus), [Surixana](https://bg3.wiki/wiki/Surixana), [Thomas C. Quirkilious](https://bg3.wiki/wiki/Thomas_C._Quirkilious), [Zgorrellik](https://bg3.wiki/wiki/Zgorrellik)
+- [Amphol](../../creatures/amphol.md), [Augur Harxkellan](../../creatures/augur-harxkellan.md), [Drybeldiyx](../../creatures/drybeldiyx.md), [Fallen Bhaalspawn](../../creatures/fallen-bhaalspawn.md), [Gaheid Slickjaw](../../creatures/gaheid-slickjaw.md), [Klarrvox](../../creatures/klarrvox.md), [Pritt Yellowbreath](../../creatures/pritt-yellowbreath.md), [Pythonicus](../../creatures/pythonicus.md), [Surixana](../../creatures/surixana.md), [Thomas C. Quirkilious](../../creatures/thomas-c-quirkilious.md), [Zgorrellik](../../creatures/zgorrellik.md)
 
 ## Notes
 
-- While in combat with a creature, if they have the condition [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile), they become [Knocked Out (Temporary)](https://bg3.wiki/wiki/Knocked_Out_(Temporary)); after a long rest they regain consciousness. If the creature does not have this condition, it disappears permanently after a long rest, and in some cases may be treated as dead by the game. Healing a knocked-out character does not restore them to consciousness; only a long rest does so.
-- It is still possible to loot most things from a [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) except tadpoles, heads, etc.
+- While in combat with a creature, if they have the condition [Temporarily Hostile](../../conditions/temporarily-hostile.md), they become [Knocked Out (Temporary)](../../conditions/knocked-out-temporary.md); after a long rest they regain consciousness. If the creature does not have this condition, it disappears permanently after a long rest, and in some cases may be treated as dead by the game. Healing a knocked-out character does not restore them to consciousness; only a long rest does so.
+- It is still possible to loot most things from a [Knocked Out](../../conditions/knocked-out.md) except tadpoles, heads, etc.
 - The feature can be found under the "Passives" section of the hotbar (or by expanding the action radial if using a controller). The icon that shows *"Toggle Non-Lethal Attacks"* must be pressed.
-- Curiously enough, some non-melee attacks, like Monk's [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles:_Redirect) are capable of taking benefit from this passive, knocking targets out instead of killing them.
-- Most forms of damage caused by a melee attack still knock the creature out instead of killing it ([Smite](https://bg3.wiki/wiki/Divine_Smite), thunder damage from [Cacophony](https://bg3.wiki/wiki/Cacophony), etc); but all spell damage kills it.
+- Curiously enough, some non-melee attacks, like Monk's [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md) are capable of taking benefit from this passive, knocking targets out instead of killing them.
+- Most forms of damage caused by a melee attack still knock the creature out instead of killing it ([Smite](../actions/divine-smite.md), thunder damage from [Cacophony](../../equipment/weapons/cacophony.md), etc); but all spell damage kills it.
 - Damage boosts that are directly added to the melee weapon or unarmed attack damage will knock the entity unconcious but any boosts that add to the damage calculation are not considered non-lethal and will still kill the damaged entity.
-- Under most circumstances, the game treats [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) characters as if they are [Dead](https://bg3.wiki/wiki/Dead). However, there are a couple of instances where the game treats knocking out characters as a legitimate outcome.
-  - Normally, while playing as the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), [Alfira](https://bg3.wiki/wiki/Alfira) is to be unwittingly murdered upon Long Resting, after she she arrived at the camp. If Alfira is killed or knocked out before, [Quil Grootslang](https://bg3.wiki/wiki/Quil_Grootslang) appears in her stead. If Alfira survives until the end of the game, which is only possible by knocking her out before the murder event, she recognizes that the Dark Urge has stayed their hand and is grateful to them for sparing her.
-  - In both circumstances where [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) is fought, her Mask servants can be knocked out and after a Long Rest after Ethel is killed, they are shown to be free from her control.
-  - It is possible to recruit [Minthara](https://bg3.wiki/wiki/Minthara) while siding with the tiefling refugees by knocking her out. This allows her to show up in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) where she can be recruited, while the party can still complete [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees).
-  - If demanded by [Kethk](https://bg3.wiki/wiki/Kethk) to kill [Varrl](https://bg3.wiki/wiki/Varrl), the player character can spare him by knocking him out, allowing him to be healed after he is dragged out of the classroom.
-  - [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) and his Imps always try to knock out [Isobel](https://bg3.wiki/wiki/Isobel) when attempting to capture her in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Helping them kidnap her makes [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) grateful for bringing her back to him, and allows the player character to be rewarded by the Absolute. Should Isobel be killed, however, Ketheric instead is greatly upset, and sends the party to the Absolute as punishment.
-  - When fought in the sewers, [Minsc](https://bg3.wiki/wiki/Minsc) must be knocked out in order to recruit him as well as to prevent [Jaheira](https://bg3.wiki/wiki/Jaheira) from permanently leaving the party.
-  - As long as [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) has [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz) in her stomach, killing her leads to Vanra's death as well, unless the player character threw a [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane) on her beforehand. Alternatively, Vanra can still be freed by knocking Ethel out, which allows the player character to cut her stomach open to release the child from her confinement.
-  - If [Korilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) is knocked out rather than killed during the fight against [Raphael](https://bg3.wiki/wiki/Raphael) in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), [Hope](https://bg3.wiki/wiki/Hope) is grateful to the player character for sparing her.
+- Under most circumstances, the game treats [Knocked Out](../../conditions/knocked-out.md) characters as if they are [Dead](../../conditions/dead.md). However, there are a couple of instances where the game treats knocking out characters as a legitimate outcome.
+  - Normally, while playing as the [Dark Urge](../../creatures/the-dark-urge-origin.md), [Alfira](../../creatures/alfira.md) is to be unwittingly murdered upon Long Resting, after she she arrived at the camp. If Alfira is killed or knocked out before, [Quil Grootslang](../../creatures/quil-grootslang.md) appears in her stead. If Alfira survives until the end of the game, which is only possible by knocking her out before the murder event, she recognizes that the Dark Urge has stayed their hand and is grateful to them for sparing her.
+  - In both circumstances where [Auntie Ethel](../../creatures/auntie-ethel.md) is fought, her Mask servants can be knocked out and after a Long Rest after Ethel is killed, they are shown to be free from her control.
+  - It is possible to recruit [Minthara](../../creatures/minthara.md) while siding with the tiefling refugees by knocking her out. This allows her to show up in [Moonrise Towers](../../locations/moonrise-towers.md) where she can be recruited, while the party can still complete [Save the Refugees](../../quests/save-the-refugees.md).
+  - If demanded by [Kethk](../../creatures/kethk.md) to kill [Varrl](../../creatures/varrl.md), the player character can spare him by knocking him out, allowing him to be healed after he is dragged out of the classroom.
+  - [Marcus](../../creatures/marcus-falgor.md) and his Imps always try to knock out [Isobel](../../creatures/isobel.md) when attempting to capture her in the [Last Light Inn](../../locations/last-light-inn.md). Helping them kidnap her makes [Ketheric](../../creatures/ketheric-thorm.md) grateful for bringing her back to him, and allows the player character to be rewarded by the Absolute. Should Isobel be killed, however, Ketheric instead is greatly upset, and sends the party to the Absolute as punishment.
+  - When fought in the sewers, [Minsc](../../creatures/minsc.md) must be knocked out in order to recruit him as well as to prevent [Jaheira](../../creatures/jaheira.md) from permanently leaving the party.
+  - As long as [Auntie Ethel](../../creatures/auntie-ethel.md) has [Vanra](../../creatures/vanra-bergauz.md) in her stomach, killing her leads to Vanra's death as well, unless the player character threw a [Hag's Bane](../../items/consumables/hags-bane.md) on her beforehand. Alternatively, Vanra can still be freed by knocking Ethel out, which allows the player character to cut her stomach open to release the child from her confinement.
+  - If [Korilla](../../creatures/korrilla-hearthflame.md) is knocked out rather than killed during the fight against [Raphael](../../creatures/raphael.md) in the [House of Hope](../../locations/house-of-hope.md), [Hope](../../creatures/hope.md) is grateful to the player character for sparing her.

@@ -37,4 +37,4 @@ Granted by the weapons:
 
 ## Bugs
 
-- The in-game description also says "A Frostbitten creature that takes Cold damage will take an additional 1 Cold damage per turn of Frostbite remaining." However, it has no interaction or relation with the inaccessible [Frostbite](https://bg3.wiki/wiki/Frostbite) condition.
+- The in-game description also says "A Frostbitten creature that takes Cold damage will take an additional 1 Cold damage per turn of Frostbite remaining." However, it has no interaction or relation with the inaccessible [Frostbite](../../conditions/frostbite.md) condition.

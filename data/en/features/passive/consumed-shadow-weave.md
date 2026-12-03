@@ -16,7 +16,7 @@ uids:
 
 # Consumed Shadow Weave
 
-**Consumed Shadow Weave** is a passive feature unique to [Gale](https://bg3.wiki/wiki/Gale) Origin that grants him a [Level 3 Shadow Spell Slot](../../core-rules/permanent-bonuses.md).
+**Consumed Shadow Weave** is a passive feature unique to [Gale](../../creatures/gale.md) Origin that grants him a [Level 3 Shadow Spell Slot](../../core-rules/permanent-bonuses.md).
 
 ## Description
 
@@ -36,7 +36,7 @@ Other ways to learn:
 
 ## Notes
 
-- Gale cannot use Consume the Shadow Weave if he has not [stabilised](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) the [Netherese Orb](https://bg3.wiki/wiki/Netherese_Orb).
+- Gale cannot use Consume the Shadow Weave if he has not [stabilised](../../quests/the-wizard-of-waterdeep.md) the [Netherese Orb](https://bg3.wiki/wiki/Netherese_Orb).
 
 ## Bugs
 

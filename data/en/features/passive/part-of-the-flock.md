@@ -30,12 +30,12 @@ UID
 
 ## Condition: Ephemeral Whispers
 
-**[Ephemeral Whispers](https://bg3.wiki/wiki/Ephemeral_Whispers)**
+**[Ephemeral Whispers](../../conditions/ephemeral-whispers.md)**
 
 [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
 - Tempted by Ethel's whispers.
-- This creature must succeed a [DC](../../core-rules/dice-rolls.md) 13 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag's_Pawn).
+- This creature must succeed a [DC](../../core-rules/dice-rolls.md) 13 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../../conditions/hags-pawn.md).
 
 ## How to learn
 
@@ -45,4 +45,4 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Mask of Regret (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)), [Mask of Servitude (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Servitude_(Overgrown_Tunnel)), [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), [Mask of Terror (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Terror_(Overgrown_Tunnel)), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mask of Vengeance (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel)), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid))
+- [Mask of Regret (Overgrown Tunnel)](../../creatures/mask-of-regret-overgrown-tunnel.md), [Mask of Servitude (Overgrown Tunnel)](../../creatures/mask-of-servitude-overgrown-tunnel.md), [Mask of Servitude (The Blushing Mermaid)](../../creatures/mask-of-servitude-the-blushing-mermaid.md), [Mask of Terror (Overgrown Tunnel)](../../creatures/mask-of-terror-overgrown-tunnel.md), [Mask of Terror (The Blushing Mermaid)](../../creatures/mask-of-terror-the-blushing-mermaid.md), [Mask of Vengeance (Overgrown Tunnel)](../../creatures/mask-of-vengeance-overgrown-tunnel.md), [Mask of Vengeance (The Blushing Mermaid)](../../creatures/mask-of-vengeance-the-blushing-mermaid.md)

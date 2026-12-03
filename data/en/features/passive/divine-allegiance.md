@@ -56,4 +56,4 @@ Classes:
 ## Bugs
 
 - Some damage riders such as [Lightning Charges](../../conditions/lightning-charges.md) and radiant damage from the [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md) increase the self-damage.
-- Wearing [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves) self-inflicts 2 turns of [Radiating Orb](../../conditions/radiating-orb.md).
+- Wearing [Luminous Gloves](../../equipment/handwear/luminous-gloves.md) self-inflicts 2 turns of [Radiating Orb](../../conditions/radiating-orb.md).

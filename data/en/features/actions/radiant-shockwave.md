@@ -39,7 +39,7 @@ UID
 
 Spell flags
 
-[IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## Condition: Radiating Orb
 

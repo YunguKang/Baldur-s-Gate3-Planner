@@ -37,5 +37,5 @@ Granted by the feats: [Dungeon Delver](../../feats/feats.md)
 
 ## Notes
 
-- This passive works against any action using the [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag)) spell flag.
+- This passive works against any action using the [IsTrap](../../spells/technical/istrap-spell-flag.md) spell flag.
 - Prior to [Patch 6](https://bg3.wiki/wiki/Patch_6), this passive had no programmed effects.

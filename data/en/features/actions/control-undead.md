@@ -46,7 +46,7 @@ UID
 
 ## Condition: Controlled
 
-**[Controlled](https://bg3.wiki/wiki/Controlled)**
+**[Controlled](../../conditions/controlled.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -56,7 +56,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Controlling Undead
 
-**[Controlling Undead](https://bg3.wiki/wiki/Controlling_Undead)**
+**[Controlling Undead](../../conditions/controlling-undead.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -72,6 +72,6 @@ Classes:
 
 - Despite the name, Control Undead does not allow a character to control the targeted creature. It causes the creature to become an allied NPC that simply attacks the nearest enemy of the caster or follows the caster around if there are no enemies nearby.
 - Control of the target is lost if the paladin is [Downed](../../conditions/downed.md) and does not come back if the paladin recovers.
-- This can be used on several undead creatures – including some bosses – so long as they are "alive", [undead](../../races/undead.md), a lower level than the caster, and don't have the [Immune to Control Undead](https://bg3.wiki/wiki/Immune_to_Control_Undead) passive.
-- NPCs that die due to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) will revive a turn or two later as a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), gaining the undead type and making them susceptible to Control Undead. This, interestingly, can be exploited to capture certain NPCs as a "pet" of sorts until the next long rest.
+- This can be used on several undead creatures – including some bosses – so long as they are "alive", [undead](../../races/undead.md), a lower level than the caster, and don't have the [Immune to Control Undead](../passive/immune-to-control-undead.md) passive.
+- NPCs that die due to the [Shadow Curse](../../conditions/shadow-curse-condition.md) will revive a turn or two later as a [Shadow-Cursed Undead](../../conditions/shadow-cursed-undead-condition.md), gaining the undead type and making them susceptible to Control Undead. This, interestingly, can be exploited to capture certain NPCs as a "pet" of sorts until the next long rest.
   - Any Shadow-Cursed Undead NPC under the effect of Control Undead can be pickpocketed without turning hostile until a success. This means that any Act One or Act Two [vendor](https://bg3.wiki/wiki/Vendor) can be killed and then carried or pushed to the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) and then pickpocketed of all their equipment for free.

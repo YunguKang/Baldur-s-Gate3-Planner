@@ -28,7 +28,7 @@ properties:
 
 # Repulsor (Illithid Power)
 
-> This article is about the illithid power. For the action used by Dror Ragzlin, see [Repulsor (Dror Ragzlin)](https://bg3.wiki/wiki/Repulsor_(Dror_Ragzlin)).
+> This article is about the illithid power. For the action used by Dror Ragzlin, see [Repulsor (Dror Ragzlin)](../actions/repulsor-dror-ragzlin.md).
 
 **Repulsor** is an action and [illithid power](illithid-powers.md). It damages and pushes back all creatures and objects in range.
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 

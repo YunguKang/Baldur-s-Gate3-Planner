@@ -24,9 +24,9 @@ properties:
 
 # Multiattack (Ranged)
 
-> This article is about the ranged Multiattack action used Flind and Gnoll Hunters. For the melee multiattack used by Flind, see [Multiattack (Flind)](https://bg3.wiki/wiki/Multiattack_(Flind)). For the melee multiattack used by other gnolls, see [Multiattack (Gnoll)](https://bg3.wiki/wiki/Multiattack_(Gnoll)). For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
+> This article is about the ranged Multiattack action used Flind and Gnoll Hunters. For the melee multiattack used by Flind, see [Multiattack (Flind)](multiattack-flind.md). For the melee multiattack used by other gnolls, see [Multiattack (Gnoll)](multiattack-gnoll.md). For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is a class action that allows [Flind](https://bg3.wiki/wiki/Flind) and [Gnoll Hunters](https://bg3.wiki/wiki/Gnoll_Hunter) to make three rapid ranged weapon attacks at a target after first entering a [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury_(condition)).
+**Multiattack** is a class action that allows [Flind](../../creatures/flind.md) and [Gnoll Hunters](../../creatures/gnoll-hunter.md) to make three rapid ranged weapon attacks at a target after first entering a [Frenzied Fury](../../conditions/frenzied-fury-condition.md).
 
 ## Description
 
@@ -34,10 +34,10 @@ Aim three attacks at a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage + Normal weapon damage + Normal weapon damage
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -49,12 +49,12 @@ UID
 
 Spell flags
 
-CanDualWield, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CanDualWield, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Seething Fury](https://bg3.wiki/wiki/Seething_Fury)
+- [Seething Fury](seething-fury.md)
 
-Used by creatures: [Flind](https://bg3.wiki/wiki/Flind) and [Gnoll Hunter](https://bg3.wiki/wiki/Gnoll_Hunter)
+Used by creatures: [Flind](../../creatures/flind.md) and [Gnoll Hunter](../../creatures/gnoll-hunter.md)

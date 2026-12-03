@@ -28,26 +28,26 @@ properties:
 
 > This article is about the Multiattack action used by Air Elementals. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an attack used by [Air Elementals](https://bg3.wiki/wiki/Air_Elemental). It allows them to attack a target twice, dealing double damage on targets that are [Shocked](https://bg3.wiki/wiki/Shocked).
+**Multiattack** is an attack used by [Air Elementals](../../creatures/air-elemental.md). It allows them to attack a target twice, dealing double damage on targets that are [Shocked](../../conditions/shocked.md).
 
 ## Description
 
 Descend on a creature to buffet it with charged swipes.
 
-[Shocked](https://bg3.wiki/wiki/Shocked) targets take double damage.
+[Shocked](../../conditions/shocked.md) targets take double damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~32 + modifiers**: 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 2d4 [Lightning](https://bg3.wiki/wiki/Lightning)+ 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 2d4 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~32 + modifiers**: 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 2d4 [Lightning](../../core-rules/damage-types/lightning.md)+ 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 2d4 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
-Against [Shocked](https://bg3.wiki/wiki/Shocked) targets, the damage dice are doubled to:
+Against [Shocked](../../conditions/shocked.md) targets, the damage dice are doubled to:
 
-Damage: 16~64 + modifiers4d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 4d4 [Lightning](https://bg3.wiki/wiki/Lightning)+ 4d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 4d4 [Lightning](https://bg3.wiki/wiki/Lightning)
+Damage: 16~64 + modifiers4d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 4d4 [Lightning](../../core-rules/damage-types/lightning.md)+ 4d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 4d4 [Lightning](../../core-rules/damage-types/lightning.md)
 
 ## Technical details
 
@@ -57,8 +57,8 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Air Elemental](https://bg3.wiki/wiki/Air_Elemental)
+Used by creatures: [Air Elemental](../../creatures/air-elemental.md)

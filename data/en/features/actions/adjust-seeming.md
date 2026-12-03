@@ -19,7 +19,7 @@ properties:
 
 # Adjust Seeming
 
-**Adjust Seeming** is a class action that allows the user to change their appearance a single time after [Seeming](https://bg3.wiki/wiki/Seeming) has been cast on them.
+**Adjust Seeming** is a class action that allows the user to change their appearance a single time after [Seeming](../../spells/level-5/seeming.md) has been cast on them.
 
 ## Description
 
@@ -27,7 +27,7 @@ Select a different appearance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -38,48 +38,48 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Variants
 
-- [Disguise Self: Femme Dragonborn](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dragonborn)
-- [Disguise Self: Masc Dragonborn](https://bg3.wiki/wiki/Disguise_Self:_Masc_Dragonborn)
-- [Disguise Self: Femme Drow](https://bg3.wiki/wiki/Disguise_Self:_Femme_Drow)
-- [Disguise Self: Masc Drow](https://bg3.wiki/wiki/Disguise_Self:_Masc_Drow)
-- [Disguise Self: Femme Strong Drow](https://bg3.wiki/wiki/Disguise_Self:_Femme_Strong_Drow)
-- [Disguise Self: Masc Strong Drow](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Drow)
-- [Disguise Self: Femme Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dwarf)
-- [Disguise Self: Masc Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Dwarf)
-- [Disguise Self: Femme Elf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Elf)
-- [Disguise Self: Masc Elf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Elf)
-- [Disguise Self: Femme Strong Elf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Strong_Elf)
-- [Disguise Self: Masc Strong Elf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Elf)
-- [Disguise Self: Femme Githyanki](https://bg3.wiki/wiki/Disguise_Self:_Femme_Githyanki)
-- [Disguise Self: Masc Githyanki](https://bg3.wiki/wiki/Disguise_Self:_Masc_Githyanki)
-- [Disguise Self: Femme Gnome](https://bg3.wiki/wiki/Disguise_Self:_Femme_Gnome)
-- [Disguise Self: Masc Gnome](https://bg3.wiki/wiki/Disguise_Self:_Masc_Gnome)
-- [Disguise Self: Femme Half-Elf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Half-Elf)
-- [Disguise Self: Masc Half-Elf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Half-Elf)
-- [Disguise Self: Femme Strong Half-Elf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Strong_Half-Elf)
-- [Disguise Self: Masc Strong Half-Elf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Half-Elf)
-- [Disguise Self: Femme Half-Orc](https://bg3.wiki/wiki/Disguise_Self:_Femme_Half-Orc)
-- [Disguise Self: Masc Half-Orc](https://bg3.wiki/wiki/Disguise_Self:_Masc_Half-Orc)
-- [Disguise Self: Femme Halfling](https://bg3.wiki/wiki/Disguise_Self:_Femme_Halfling)
-- [Disguise Self: Masc Halfling](https://bg3.wiki/wiki/Disguise_Self:_Masc_Halfling)
-- [Disguise Self: Femme Human](https://bg3.wiki/wiki/Disguise_Self:_Femme_Human)
-- [Disguise Self: Masc Human](https://bg3.wiki/wiki/Disguise_Self:_Masc_Human)
-- [Disguise Self: Femme Strong Human](https://bg3.wiki/wiki/Disguise_Self:_Femme_Strong_Human)
-- [Disguise Self: Masc Strong Human](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Human)
-- [Disguise Self: Femme Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Femme_Tiefling)
-- [Disguise Self: Masc Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Masc_Tiefling)
-- [Disguise Self: Femme Strong Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Femme_Strong_Tiefling)
-- [Disguise Self: Masc Strong Tiefling](https://bg3.wiki/wiki/Disguise_Self:_Masc_Strong_Tiefling)
+- [Disguise Self: Femme Dragonborn](../../spells/level-1/disguise-self-femme-dragonborn.md)
+- [Disguise Self: Masc Dragonborn](../../spells/level-1/disguise-self-masc-dragonborn.md)
+- [Disguise Self: Femme Drow](../../spells/level-1/disguise-self-femme-drow.md)
+- [Disguise Self: Masc Drow](../../spells/level-1/disguise-self-masc-drow.md)
+- [Disguise Self: Femme Strong Drow](../../spells/level-1/disguise-self-femme-strong-drow.md)
+- [Disguise Self: Masc Strong Drow](../../spells/level-1/disguise-self-masc-strong-drow.md)
+- [Disguise Self: Femme Dwarf](../../spells/level-1/disguise-self-femme-dwarf.md)
+- [Disguise Self: Masc Dwarf](../../spells/level-1/disguise-self-masc-dwarf.md)
+- [Disguise Self: Femme Elf](../../spells/level-1/disguise-self-femme-elf.md)
+- [Disguise Self: Masc Elf](../../spells/level-1/disguise-self-masc-elf.md)
+- [Disguise Self: Femme Strong Elf](../../spells/level-1/disguise-self-femme-strong-elf.md)
+- [Disguise Self: Masc Strong Elf](../../spells/level-1/disguise-self-masc-strong-elf.md)
+- [Disguise Self: Femme Githyanki](../../spells/level-1/disguise-self-femme-githyanki.md)
+- [Disguise Self: Masc Githyanki](../../spells/level-1/disguise-self-masc-githyanki.md)
+- [Disguise Self: Femme Gnome](../../spells/level-1/disguise-self-femme-gnome.md)
+- [Disguise Self: Masc Gnome](../../spells/level-1/disguise-self-masc-gnome.md)
+- [Disguise Self: Femme Half-Elf](../../spells/level-1/disguise-self-femme-half-elf.md)
+- [Disguise Self: Masc Half-Elf](../../spells/level-1/disguise-self-masc-half-elf.md)
+- [Disguise Self: Femme Strong Half-Elf](../../spells/level-1/disguise-self-femme-strong-half-elf.md)
+- [Disguise Self: Masc Strong Half-Elf](../../spells/level-1/disguise-self-masc-strong-half-elf.md)
+- [Disguise Self: Femme Half-Orc](../../spells/level-1/disguise-self-femme-half-orc.md)
+- [Disguise Self: Masc Half-Orc](../../spells/level-1/disguise-self-masc-half-orc.md)
+- [Disguise Self: Femme Halfling](../../spells/level-1/disguise-self-femme-halfling.md)
+- [Disguise Self: Masc Halfling](../../spells/level-1/disguise-self-masc-halfling.md)
+- [Disguise Self: Femme Human](../../spells/level-1/disguise-self-femme-human.md)
+- [Disguise Self: Masc Human](../../spells/level-1/disguise-self-masc-human.md)
+- [Disguise Self: Femme Strong Human](../../spells/level-1/disguise-self-femme-strong-human.md)
+- [Disguise Self: Masc Strong Human](../../spells/level-1/disguise-self-masc-strong-human.md)
+- [Disguise Self: Femme Tiefling](../../spells/level-1/disguise-self-femme-tiefling.md)
+- [Disguise Self: Masc Tiefling](../../spells/level-1/disguise-self-masc-tiefling.md)
+- [Disguise Self: Femme Strong Tiefling](../../spells/level-1/disguise-self-femme-strong-tiefling.md)
+- [Disguise Self: Masc Strong Tiefling](../../spells/level-1/disguise-self-masc-strong-tiefling.md)
 
 ## Condition: Disguise Self
 
-**[Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition))**
+**[Disguise Self](../../conditions/disguise-self-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
@@ -87,4 +87,4 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Granted by spells:
 
-- [Seeming](https://bg3.wiki/wiki/Seeming)
+- [Seeming](../../spells/level-5/seeming.md)

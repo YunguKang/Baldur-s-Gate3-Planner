@@ -42,7 +42,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Baretha](../../creatures/baretha.md), [Har'rak](../../creatures/harrak.md), [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- [Baretha](../../creatures/baretha.md), [Har'rak](../../creatures/harrak.md), [Therezzyn](../../creatures/therezzyn.md)
 
 ## Notes
 

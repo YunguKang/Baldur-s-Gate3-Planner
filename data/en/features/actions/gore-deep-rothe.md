@@ -27,7 +27,7 @@ properties:
 
 # Gore (Deep Rothé)
 
-> This article is about the version of the action used by Deep Rothé. For the version used by Minotaurs, see [Gore (Minotaur)](https://bg3.wiki/wiki/Gore_(Minotaur)). For the version used by Wild Shapes, see [Gore (Wild Shape)](https://bg3.wiki/wiki/Gore_(Wild_Shape)).
+> This article is about the version of the action used by Deep Rothé. For the version used by Minotaurs, see [Gore (Minotaur)](gore-minotaur.md). For the version used by Wild Shapes, see [Gore (Wild Shape)](gore-wild-shape.md).
 
 **Gore** is an action used by Deep Rothé. Deep Rothé use this ability to make a melee attack that deals piercing damage to enemies and can help break down walls and other sturdy objects.
 
@@ -35,14 +35,14 @@ properties:
 
 Impale a target
 
-Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../../core-rules/damage-types/force.md) damage to targets with [Lesser](../../conditions/sturdy.md), [Medium](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 12~17 + modifiers**: 1d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 11 [Force](https://bg3.wiki/wiki/Force) (Against objects with [toughness](https://bg3.wiki/wiki/Resistances#Toughness))
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 12~17 + modifiers**: 1d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 11 [Force](../../core-rules/damage-types/force.md) (Against objects with [toughness](../../core-rules/resistances.md))
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Pushes: 1.5 m (5 ft)
 
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
+Used by creatures: [Deep Rothé](../../creatures/deep-rothe.md)

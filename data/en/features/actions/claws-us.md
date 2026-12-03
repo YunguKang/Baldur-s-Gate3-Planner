@@ -24,9 +24,9 @@ properties:
 
 # Claws (Us)
 
-> This article is about the version of the ability used by Us when not lobotomised. For the weaker version used by normal Intellect Devourers and Us when lobotomised, see [Claws (Intellect Devourer)](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)). For other uses, see [Claws (disambiguation)](https://bg3.wiki/wiki/Claws_(disambiguation)).
+> This article is about the version of the ability used by Us when not lobotomised. For the weaker version used by normal Intellect Devourers and Us when lobotomised, see [Claws (Intellect Devourer)](claws-intellect-devourer.md). For other uses, see [Claws (disambiguation)](https://bg3.wiki/wiki/Claws_(disambiguation)).
 
-**Claws** is the basic attack available to [Us](https://bg3.wiki/wiki/Us) when summoned through [Conjure Us](https://bg3.wiki/wiki/Conjure_Us). If Us was [Lobotomised](https://bg3.wiki/wiki/Lobotomised) in the prologue, it will instead have the [weaker version](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) used by normal [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer).
+**Claws** is the basic attack available to [Us](../../creatures/us.md) when summoned through [Conjure Us](../../spells/level-0/conjure-us.md). If Us was [Lobotomised](../../conditions/lobotomised.md) in the prologue, it will instead have the [weaker version](claws-intellect-devourer.md) used by normal [Intellect Devourers](../../creatures/intellect-devourer.md).
 
 ## Description
 
@@ -34,10 +34,10 @@ Lash out with deadly claws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16 + modifiers**: 2d8 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Us](https://bg3.wiki/wiki/Us)
+Used by creatures: [Us](../../creatures/us.md)

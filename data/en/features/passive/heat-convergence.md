@@ -18,13 +18,13 @@ properties:
 
 # Heat Convergence
 
-**Heat Convergence** is a toggleable passive feature available to entities with the [Heat](https://bg3.wiki/wiki/Heat) condition. It allows them to consume all turns of [Heat](https://bg3.wiki/wiki/Heat) to deal extra Fire damage on their next spell or attack.
+**Heat Convergence** is a toggleable passive feature available to entities with the [Heat](../../conditions/heat.md) condition. It allows them to consume all turns of [Heat](../../conditions/heat.md) to deal extra Fire damage on their next spell or attack.
 
 ## Description
 
-Consume your [Heat](https://bg3.wiki/wiki/Heat) to fuel a powerful attack.
+Consume your [Heat](../../conditions/heat.md) to fuel a powerful attack.
 
-The next time you deal Fire damage, you deal an additional 1 [Fire](https://bg3.wiki/wiki/Fire) damage for every turn of [Heat](https://bg3.wiki/wiki/Heat) remaining.
+The next time you deal Fire damage, you deal an additional 1 [Fire](../../core-rules/damage-types/fire.md) damage for every turn of [Heat](../../conditions/heat.md) remaining.
 
 ## Properties
 
@@ -44,17 +44,17 @@ Stats functor context: `OnDamage`
 
 ## Condition: Heat Convergence
 
-**[Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence_(condition))**
+**[Heat Convergence](../../conditions/heat-convergence-condition.md)**
 
-- The next time the affected entity deals Fire damage, it deals an additional 1 for every turn of [Heat](https://bg3.wiki/wiki/Heat) still affecting them.
+- The next time the affected entity deals Fire damage, it deals an additional 1 for every turn of [Heat](../../conditions/heat.md) still affecting them.
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted by the [Heat](https://bg3.wiki/wiki/Heat) condition.
+- Granted by the [Heat](../../conditions/heat.md) condition.
 
 ## Notes
 
-- Spells that hit multiple times, such as [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray), will consume [Heat](https://bg3.wiki/wiki/Heat) on the first hit and deal extra damage **only** on that first hit.
-- Area of effect spells, such as [Fireball](https://bg3.wiki/wiki/Fireball), will deal the bonus damage to all affected targets.
+- Spells that hit multiple times, such as [Scorching Ray](../../spells/level-2/scorching-ray.md), will consume [Heat](../../conditions/heat.md) on the first hit and deal extra damage **only** on that first hit.
+- Area of effect spells, such as [Fireball](../../spells/level-3/fireball.md), will deal the bonus damage to all affected targets.

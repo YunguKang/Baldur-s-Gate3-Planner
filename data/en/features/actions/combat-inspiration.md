@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Combat Inspiration
 
-**[Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition))**
+**[Combat Inspiration](../../conditions/combat-inspiration-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

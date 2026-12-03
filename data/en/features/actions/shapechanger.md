@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Polymorph Self
 
-**[Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self)**
+**[Polymorph Self](../../conditions/polymorph-self.md)**
 
 Duration: 5 turns
 
@@ -67,7 +67,7 @@ Duration: 5 turns
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
+- **[Beak Attack](beak-attack-dire-raven.md) (Action)**: Peck at a target.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
@@ -83,4 +83,4 @@ Classes:
 
 ## Bugs
 
-- Due to incorrectly coded shapeshift rules, [Beak Attack](https://bg3.wiki/wiki/Beak_Attack) cannot be used as a normal attack and can only be used as an [Opportunity Attack](../passive/opportunity-attack.md).
+- Due to incorrectly coded shapeshift rules, [Beak Attack](../../disambiguation/beak-attack.md) cannot be used as a normal attack and can only be used as an [Opportunity Attack](../passive/opportunity-attack.md).

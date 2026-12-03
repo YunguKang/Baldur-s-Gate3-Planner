@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Bolt of Light
 
-**Wild Magic: Bolt of Light** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it allows the user to shoot a [bolt of light](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light_(Activate)) from their chest at a target for up to ten turns while raging.
+**Wild Magic: Bolt of Light** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it allows the user to shoot a [bolt of light](wild-magic-bolt-of-light-activate.md) from their chest at a target for up to ten turns while raging.
 
 ## Description
 
-Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), you can shoot a Bolt of Light from your chest each turn.
+Until the end of your [Rage](../../conditions/rage-condition.md), you can shoot a Bolt of Light from your chest each turn.
 
 ## Technical details
 
@@ -29,14 +29,14 @@ UID
 
 ## Condition: Wild Magic: Light Bolt
 
-**[Wild Magic: Light Bolt](https://bg3.wiki/wiki/Wild_Magic:_Light_Bolt_(condition))**
+**[Wild Magic: Light Bolt](../../conditions/wild-magic-light-bolt-condition.md)**
 
 Duration: 10 turns
 
-- Can shoot a [Bolt of Light](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light_(Activate)) from their chest each turn, until the end of their [Rage](https://bg3.wiki/wiki/Rage_(condition)).
+- Can shoot a [Bolt of Light](wild-magic-bolt-of-light-activate.md) from their chest each turn, until the end of their [Rage](../../conditions/rage-condition.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

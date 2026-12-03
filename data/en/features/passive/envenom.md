@@ -16,11 +16,11 @@ uids:
 
 # Envenom
 
-**Envenom** is a passive feature that inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) on targets whenever the wearer deals poison type damage.
+**Envenom** is a passive feature that inflicts [Poisoned](../../conditions/poisoned.md) on targets whenever the wearer deals poison type damage.
 
 ## Description
 
-Whenever you deal [Poison](https://bg3.wiki/wiki/Poison) damage, the target needs to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Poisoned](https://bg3.wiki/wiki/Poisoned).
+Whenever you deal [Poison](../../core-rules/damage-types/poison.md) damage, the target needs to succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Poisoner's Gloves](https://bg3.wiki/wiki/Poisoner%27s_Gloves)
+- [Poisoner's Gloves](../../equipment/handwear/poisoners-gloves.md)
 
 ## Notes
 
-- [Poisoned](https://bg3.wiki/wiki/Poisoned) successfully applied by Envenom triggers [Deadly Derivation](https://bg3.wiki/wiki/Deadly_Derivation) on the [Derivation Cloak](https://bg3.wiki/wiki/Derivation_Cloak). Because of this, this passive has combat synergy with [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother%27s_Revenge), especially when used in conjunction with [Bestow Curse: Constitution Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Constitution_Disadvantage) and by those with high attack ratings and / or multiple attacks per round.
+- [Poisoned](../../conditions/poisoned.md) successfully applied by Envenom triggers [Deadly Derivation](deadly-derivation.md) on the [Derivation Cloak](../../equipment/cloaks/derivation-cloak.md). Because of this, this passive has combat synergy with [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md), especially when used in conjunction with [Bestow Curse: Constitution Disadvantage](../../spells/level-3/bestow-curse-constitution-disadvantage.md) and by those with high attack ratings and / or multiple attacks per round.

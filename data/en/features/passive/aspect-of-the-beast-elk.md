@@ -22,7 +22,7 @@ uids:
 
 The Aspect of the Elk grants you astounding swiftness.
 
-You can use [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk), giving yourself and nearby allies extra [Movement Speed](../../core-rules/resources.md).
+You can use [Aspect of the Elk](../actions/aspect-of-the-elk.md), giving yourself and nearby allies extra [Movement Speed](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk)
+- [Aspect of the Elk](../actions/aspect-of-the-elk.md)
 
 ## How to learn
 

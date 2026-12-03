@@ -25,7 +25,7 @@ properties:
 
 Take the shape of an Earth Myrmidon.
 
-Your earth myrmidon shape has a starting health of 103 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
+Your earth myrmidon shape has a starting health of 103 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](muck-to-metal.md), [Sludgy Sling](sludgy-sling.md), and [Burrow](burrow-earth-myrmidon.md).
 
 ## Properties
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Earth Myrmidon
 
@@ -65,19 +65,19 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Hit Points | Hit Points | 127 |
 | Armour Class | Armour Class | 18 |
 
-- **[Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)) (Bonus Action + Movement Speed)**: Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
+- **[Burrow](burrow-earth-myrmidon.md) (Bonus Action + Movement Speed)**: Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../../conditions/prone.md).
+- **[Grounded Thunder Strike](grounded-thunder-strike.md) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../../conditions/prone.md).
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](../../core-rules/armour-class.md) by 2.
+- **[Muck to Metal](muck-to-metal.md) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](../../core-rules/armour-class.md) by 2.
 
-- **[Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling) (Action)**: Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
+- **[Sludgy Sling](sludgy-sling.md) (Action)**: Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
 
 ## How to learn
 
@@ -90,4 +90,4 @@ This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 ## Notes
 
 - This shape consumes 2 Wild Shape charges
-- The tooltip for [Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) incorrectly shows the damage as 1d10 + Strength Modifier [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) + 1d10 [Thunder](../../core-rules/damage-types/thunder.md) damage.
+- The tooltip for [Grounded Thunder Strike](grounded-thunder-strike.md) incorrectly shows the damage as 1d10 + Strength Modifier [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) + 1d10 [Thunder](../../core-rules/damage-types/thunder.md) damage.

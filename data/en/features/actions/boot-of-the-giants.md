@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CombatLogSetSingleLineRoll, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CombatLogSetSingleLineRoll, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
@@ -58,11 +58,11 @@ Classes:
 - This ability uses your unarmed damage and can be increased by anything that normally increases unarmed damage such as:
   - [Tavern Brawler](../passive/tavern-brawler.md) will add your Strength modifier to the damage.
   - [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md) will increase it to 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) when multiclassing into [Monk](../../classes/monk.md).
-  - [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing) and similar items will increase the damage.
-- This ability cannot target enemies who are too heavy or immune to shoving such as [Ethereal](https://bg3.wiki/wiki/Ethereal) creatures. Thus, the kick cannot even be used to deal damage against such targets.
+  - [Gloves of Crushing](../../equipment/handwear/gloves-of-crushing.md) and similar items will increase the damage.
+- This ability cannot target enemies who are too heavy or immune to shoving such as [Ethereal](../passive/ethereal.md) creatures. Thus, the kick cannot even be used to deal damage against such targets.
 - As with shove, the maximum weight of a creature that can be moved is Strength score × Multiplier.
   - For Boot of the Giants, this multiplier is 24 always.[1]
-  - For Shove, the multiplier is 12 normally, 5.1 when [Reduced](https://bg3.wiki/wiki/Reduced), and 28.2 when [Enlarged](https://bg3.wiki/wiki/Enlarged).
+  - For Shove, the multiplier is 12 normally, 5.1 when [Reduced](../../conditions/reduced.md), and 28.2 when [Enlarged](../../conditions/enlarged.md).
 
 ## References
 

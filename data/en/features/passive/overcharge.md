@@ -52,7 +52,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Bernard](../../creatures/bernard.md)
 
 ## Notes
 

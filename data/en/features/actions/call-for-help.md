@@ -18,7 +18,7 @@ properties:
 
 # Call for Help
 
-**Call for Help** is an action available to [Gut](https://bg3.wiki/wiki/Gut). She will use this ability to call for reinforcements if she has relocated to the [chapel](https://bg3.wiki/wiki/Shattered_Sanctum#Gut's_room).
+**Call for Help** is an action available to [Gut](../../creatures/gut.md). She will use this ability to call for reinforcements if she has relocated to the [chapel](../../locations/shattered-sanctum.md).
 
 ## Description
 
@@ -36,22 +36,22 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Gut](https://bg3.wiki/wiki/Gut)
+Used by creatures: [Gut](../../creatures/gut.md)
 
 ## Notes
 
 - The goblins who will respond to the call are:
-  - [Booyahg Shekt](https://bg3.wiki/wiki/Shekt)
-  - [Devout Mrak](https://bg3.wiki/wiki/Mrak)
-  - [Devout Muzul](https://bg3.wiki/wiki/Muzul)
-  - [Tracker Azak](https://bg3.wiki/wiki/Azak)
-  - [Tracker Tozad](https://bg3.wiki/wiki/Tozad)
-  - [Warlock Greez](https://bg3.wiki/wiki/Greez)
+  - [Booyahg Shekt](../../creatures/shekt.md)
+  - [Devout Mrak](../../creatures/mrak.md)
+  - [Devout Muzul](../../creatures/muzul.md)
+  - [Tracker Azak](../../creatures/azak.md)
+  - [Tracker Tozad](../../creatures/tozad.md)
+  - [Warlock Greez](../../creatures/greez.md)
 
 ## Bugs
 
-- Despite what is shown in the tooltip, this action does not grant [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)).
+- Despite what is shown in the tooltip, this action does not grant [Action Surge](../../conditions/action-surge-condition.md).

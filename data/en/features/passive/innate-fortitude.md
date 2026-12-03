@@ -31,7 +31,7 @@ UID
 
 ## Reaction: Second Chance
 
-[Second Chance](https://bg3.wiki/wiki/Second_Chance) (Reaction)
+[Second Chance](../actions/second-chance.md) (Reaction)
 
 Once per [Long Rest](../../core-rules/resting.md), you can spend a [Reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 

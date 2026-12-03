@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
@@ -66,7 +66,7 @@ Spell flags
 
 ## Condition: Defensive Flourish
 
-**[Defensive Flourish](https://bg3.wiki/wiki/Defensive_Flourish_(condition))**
+**[Defensive Flourish](../../conditions/defensive-flourish-condition.md)**
 
 Duration: 1 turn
 

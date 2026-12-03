@@ -25,25 +25,25 @@ properties:
 
 # Wild Magic: Intangible Spirit (Activate)
 
-**Wild Magic: Intangible Spirit** is a special [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action that is randomly used when you trigger a [Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll. It allows you to summon a spectral flumph that explodes at the end of your turn, dealing damage in an area.
+**Wild Magic: Intangible Spirit** is a special [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action that is randomly used when you trigger a [Wild Magic](rage-wild-magic.md) roll. It allows you to summon a spectral flumph that explodes at the end of your turn, dealing damage in an area.
 
 ## Description
 
-Summon a [spectral flumph](https://bg3.wiki/wiki/Spectral_Flumph). The flumph explodes at the end of your turn, dealing 1d6 [Force](https://bg3.wiki/wiki/Force) damage to each creature within 2 m (7 ft).
+Summon a [spectral flumph](../../creatures/spectral-flumph.md). The flumph explodes at the end of your turn, dealing 1d6 [Force](../../core-rules/damage-types/force.md) damage to each creature within 2 m (7 ft).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Range: 9 m (30 ft)
   - AoE: 2 m (7 ft) Radius
   - Recharge: Per turn
 
 ## Creature: Spectral Flumph
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 1 turn | 1 turn | 1 turn |
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
@@ -54,4 +54,4 @@ Summon a [spectral flumph](https://bg3.wiki/wiki/Spectral_Flumph). The flumph ex
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

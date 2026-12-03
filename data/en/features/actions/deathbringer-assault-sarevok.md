@@ -24,9 +24,9 @@ properties:
 
 # Deathbringer Assault (Sarevok)
 
-> This article is about the version of the ability used by Sarevok Anchev. For the version used by Orin, see [Deathbringer Assault (Orin)](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin)).
+> This article is about the version of the ability used by Sarevok Anchev. For the version used by Orin, see [Deathbringer Assault (Orin)](deathbringer-assault-orin.md).
 
-**Deathbringer Assault** is a special class action used by [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev). He can only use it once he has 4 [Murderous Strikes](https://bg3.wiki/wiki/Murderous_Strikes_(Sarevok)) and receives the [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) condition.
+**Deathbringer Assault** is a special class action used by [Sarevok Anchev](../../creatures/sarevok-anchev.md). He can only use it once he has 4 [Murderous Strikes](../../conditions/murderous-strikes-sarevok.md) and receives the [Deathbringer's Legacy](../../conditions/deathbringers-legacy-condition-sarevok.md) condition.
 
 ## Description
 
@@ -36,10 +36,10 @@ A Bhaalist worships murder - a Deathbringer embodies it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 20~200**: 5d10 [Weapon](https://bg3.wiki/wiki/Weapon)+ 5d10 [Weapon](https://bg3.wiki/wiki/Weapon)+ 5d10 [Weapon](https://bg3.wiki/wiki/Weapon)+ 5d10 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 20~200**: 5d10 [Weapon](../../equipment/weapons/weapons.md)+ 5d10 [Weapon](../../equipment/weapons/weapons.md)+ 5d10 [Weapon](../../equipment/weapons/weapons.md)+ 5d10 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -51,12 +51,12 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+Used by creatures: [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Notes
 
-- Attacks with this action are excluded from increasing the [Murderous Strikes](https://bg3.wiki/wiki/Murderous_Strikes_(Sarevok)) counter.
+- Attacks with this action are excluded from increasing the [Murderous Strikes](../../conditions/murderous-strikes-sarevok.md) counter.

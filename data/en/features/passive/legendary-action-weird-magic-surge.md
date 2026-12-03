@@ -16,9 +16,9 @@ uids:
 
 # Legendary Action: Weird Magic Surge
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Weird Magic Surge** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) available to [Ethel](https://bg3.wiki/wiki/Ethel) in Honour mode, which lets her use the legendary action [Weird Magic Surge](https://bg3.wiki/wiki/Weird_Magic_Surge) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
+**Legendary Action: Weird Magic Surge** is a [passive feature](../../core-rules/passive-feature.md) available to [Ethel](https://bg3.wiki/wiki/Ethel) in Honour mode, which lets her use the legendary action [Weird Magic Surge](../actions/weird-magic-surge.md) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
 
 ## Description
 
@@ -38,12 +38,12 @@ Stats functor context: `OnCombatStarted`, `OnCreate`, `OnRound`
 
 ## Condition: Legendary Action: Weird Magic Surge
 
-**[Legendary Action: Weird Magic Surge](https://bg3.wiki/wiki/Legendary_Action:_Weird_Magic_Surge_(condition))**
+**[Legendary Action: Weird Magic Surge](../../conditions/legendary-action-weird-magic-surge-condition.md)**
 
-- Auntie Ethel can use her [Weird Magic Surge](https://bg3.wiki/wiki/Weird_Magic_Surge) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
+- Auntie Ethel can use her [Weird Magic Surge](../actions/weird-magic-surge.md) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
 
 ## How to learn
 
 Used by creatures:
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../../creatures/auntie-ethel.md)

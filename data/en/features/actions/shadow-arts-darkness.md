@@ -47,7 +47,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Area: Darkness
 

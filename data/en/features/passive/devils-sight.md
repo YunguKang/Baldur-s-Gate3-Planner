@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp), [Cruor](https://bg3.wiki/wiki/Cruor), [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp), [Gilded Imp](../../creatures/gilded-imp.md), [Helsik](../../creatures/helsik.md), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Lesser Imp](../../creatures/lesser-imp.md), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Raphael](https://bg3.wiki/wiki/Raphael), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Vengeful Merregon](../../creatures/vengeful-merregon.md), [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Conjured Imp](../../creatures/conjured-imp.md), [Cruor](../../creatures/cruor.md), [Cursed Imp](../../creatures/cursed-imp.md), [Gilded Imp](../../creatures/gilded-imp.md), [Helsik](../../creatures/helsik.md), [Hoarding Merregon](../../creatures/hoarding-merregon.md), [Lesser Imp](../../creatures/lesser-imp.md), [Merregon Legionnaire](../../creatures/merregon-legionnaire.md), [Pactsplitter](../../creatures/pactsplitter.md), [Raphael](../../creatures/raphael.md), [Sceleritas Fel](../../creatures/sceleritas-fel.md), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Vengeful Merregon](../../creatures/vengeful-merregon.md), [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

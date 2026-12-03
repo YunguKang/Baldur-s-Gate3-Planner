@@ -21,20 +21,20 @@ properties:
 
 # Death Burst (Ghoul)
 
-> This article is about the version of the ability given to ghouls conjured with Danse Macabre. For the versions used by mephits, see [Death Burst](https://bg3.wiki/wiki/Death_Burst).
+> This article is about the version of the ability given to ghouls conjured with Danse Macabre. For the versions used by mephits, see [Death Burst](../passive/death-burst.md).
 
-**Death Burst** is a free action used by [ghouls](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre)) summoned with [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre). On death, these ghouls will explode, damaging everything nearby with 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+**Death Burst** is a free action used by [ghouls](../../creatures/ghoul-danse-macabre.md) summoned with [Danse Macabre](../../spells/level-5/danse-macabre.md). On death, these ghouls will explode, damaging everything nearby with 6d6 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Description
 
-Explode and deal 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to all creatures within 3 m (10 ft).
+Explode and deal 6d6 [Necrotic](../../core-rules/damage-types/necrotic.md) to all creatures within 3 m (10 ft).
 
 ## Properties
 
-Damage: 6~366d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+Damage: 6~366d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - AoE: 3 m (10 ft) Radius
 
 ## Technical details
@@ -45,11 +45,11 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Ghoul (Danse Macabre)](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre))
+Used by creatures: [Ghoul (Danse Macabre)](../../creatures/ghoul-danse-macabre.md)
 
 ## Notes
 

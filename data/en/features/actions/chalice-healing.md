@@ -20,7 +20,7 @@ properties:
 
 # Chalice Healing
 
-**Chalice Healing** is a class action available to [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids using [Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice) which lets them heal themselves or other creatures. This ability can only be used once per turn after casting a healing spell, but is otherwise a completely free action.
+**Chalice Healing** is a class action available to [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids using [Starry Form: Chalice](starry-form-chalice.md) which lets them heal themselves or other creatures. This ability can only be used once per turn after casting a healing spell, but is otherwise a completely free action.
 
 ## Description
 
@@ -30,7 +30,7 @@ Must cast a healing spell in order to use this spell.
 
 ## Properties
 
-Healing: 1~8 + modifiers1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+Healing: 1~8 + modifiers1d8 + [Spellcasting modifier](../../spells/spells.md) [Healing](../../core-rules/healing.md)
 
 - **Details**
   - Range: 9 m (30 ft)
@@ -38,7 +38,7 @@ Healing: 1~8 + modifiers1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spel
 
 ## At higher levels
 
-At Level 10, [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations) increases the base healing to 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+At Level 10, [Twinkling Constellations](../passive/twinkling-constellations.md) increases the base healing to 2d8 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -48,31 +48,31 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag)), Wildshape
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md), Wildshape
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 ## Notes
 
 - The criteria for refreshing this action are somewhat restrictive. The following spells work:
-  - [Healing Word](https://bg3.wiki/wiki/Healing_Word)
-  - [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word)
-  - [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds)
-  - [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds)
-  - [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) (including its free recasts)
-  - [Prayer of Healing](https://bg3.wiki/wiki/Prayer_of_Healing)
-  - [Heal](https://bg3.wiki/wiki/Heal)
+  - [Healing Word](../../spells/level-1/healing-word.md)
+  - [Mass Healing Word](../../spells/level-3/mass-healing-word.md)
+  - [Cure Wounds](../../spells/level-1/cure-wounds.md)
+  - [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md)
+  - [Vampiric Touch](../../spells/level-3/vampiric-touch.md) (including its free recasts)
+  - [Prayer of Healing](../../spells/level-2/prayer-of-healing.md)
+  - [Heal](../../spells/level-6/heal.md)
 - It will not work with:
-  - [Goodberry](https://bg3.wiki/wiki/Goodberry)
-  - [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality) or [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
-  - [Aid](https://bg3.wiki/wiki/Aid)
-  - The versions of [Healing Word](https://bg3.wiki/wiki/Healing_Word) and [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) granted by [Amulet of Restoration](https://bg3.wiki/wiki/Amulet_of_Restoration)
-  - [Selûne's Dream](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Dream) from [Amulet of Selûne's Chosen](https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen)
-  - Any spell that grants [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) instead of healing
-  - Any non-spell actions which heal such as [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands) or [Transfuse Health](https://bg3.wiki/wiki/Transfuse_Health)
-  - Healing with a non-healing spell through an effect like [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes) or [Circlet of Mental Anguish](https://bg3.wiki/wiki/Circlet_of_Mental_Anguish)
-- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](https://bg3.wiki/wiki/Wisdom) as its [spellcasting modifier](https://bg3.wiki/wiki/Spells#Spell_saves), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.
+  - [Goodberry](../../spells/level-1/goodberry.md)
+  - [Warden of Vitality](../../spells/level-3/warden-of-vitality.md) or [Restore Vitality](../../spells/level-3/restore-vitality.md)
+  - [Aid](../../spells/level-2/aid.md)
+  - The versions of [Healing Word](../../spells/level-1/healing-word.md) and [Mass Healing Word](../../spells/level-3/mass-healing-word.md) granted by [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md)
+  - [Selûne's Dream](../../spells/level-0/selunes-dream.md) from [Amulet of Selûne's Chosen](../../equipment/amulets/amulet-of-selunes-chosen.md)
+  - Any spell that grants [temporary hit points](../../core-rules/hit-points.md) instead of healing
+  - Any non-spell actions which heal such as [Lay on Hands](lay-on-hands.md) or [Transfuse Health](../illithid-powers/transfuse-health.md)
+  - Healing with a non-healing spell through an effect like [Perilous Stakes](../illithid-powers/perilous-stakes.md) or [Circlet of Mental Anguish](../../equipment/headwear/circlet-of-mental-anguish.md)
+- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](../../core-rules/abilities/wisdom.md) as its [spellcasting modifier](../../spells/spells.md), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.

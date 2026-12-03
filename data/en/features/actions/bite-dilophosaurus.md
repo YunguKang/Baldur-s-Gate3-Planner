@@ -27,7 +27,7 @@ properties:
 
 > This article is about the variant of Bite used in Dilophosaurus wild shape form. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available in [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus) form. It deals bonus [Acid](https://bg3.wiki/wiki/Acid) damage in addition to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Bite** is the basic attack available in [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md) form. It deals bonus [Acid](../../core-rules/damage-types/acid.md) damage in addition to [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
@@ -35,17 +35,17 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~18 + modifiers**: 1d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 1d8 [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~18 + modifiers**: 1d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 1d8 [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At Level 4, this attack deals an additional 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- At Level 8, this additional damage becomes 1d8 [Piercing](https://bg3.wiki/wiki/Piercing).
-- At Level 12, this additional damage becomes 1d10 [Piercing](https://bg3.wiki/wiki/Piercing).
+- At Level 4, this attack deals an additional 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- At Level 8, this additional damage becomes 1d8 [Piercing](../../core-rules/damage-types/piercing.md).
+- At Level 12, this additional damage becomes 1d10 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -55,8 +55,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus)
+Used by creatures: [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md)

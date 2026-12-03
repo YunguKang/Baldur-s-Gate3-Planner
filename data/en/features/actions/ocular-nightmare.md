@@ -25,20 +25,20 @@ properties:
 
 # Ocular Nightmare
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Ocular Nightmare** is a legendary action available to the [Spectator](https://bg3.wiki/wiki/Spectator) in [Honour mode](https://bg3.wiki/wiki/Honour_mode) that lets it flail around, shooting everything with each of its rays. The spectator can use this action when attacked after accumulating 5 stacks of [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams).
+**Ocular Nightmare** is a legendary action available to the [Spectator](../../creatures/spectator.md) in [Honour mode](../../core-rules/difficulty.md) that lets it flail around, shooting everything with each of its rays. The spectator can use this action when attacked after accumulating 5 stacks of [Paranoid Dreams](../../conditions/paranoid-dreams.md).
 
 ## Description
 
-Possibly [Wound](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)), [Confuse](https://bg3.wiki/wiki/Confusion_Ray), [Paralyse](https://bg3.wiki/wiki/Paralysing_Ray) and [Frighten](https://bg3.wiki/wiki/Fear_Ray) all foes within 20 m (67 ft) with your flailing Eye Rays.
+Possibly [Wound](wounding-ray-spectator.md), [Confuse](confusion-ray.md), [Paralyse](paralysing-ray.md) and [Frighten](fear-ray.md) all foes within 20 m (67 ft) with your flailing Eye Rays.
 
 ## Properties
 
-Damage: 7~354d8 + 3 [Necrotic](https://bg3.wiki/wiki/Necrotic) ([Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+Damage: 7~354d8 + 3 [Necrotic](../../core-rules/damage-types/necrotic.md) ([Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - AoE: 20 m (67 ft) Radius
 
 ## Technical details
@@ -55,18 +55,18 @@ Reaction which triggers the action
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
 Granted by features:
 
-- [Legendary Action: Ocular Nightmare](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare)
+- [Legendary Action: Ocular Nightmare](../passive/legendary-action-ocular-nightmare.md)
 
-Used by creatures: [Spectator](https://bg3.wiki/wiki/Spectator)
+Used by creatures: [Spectator](../../creatures/spectator.md)
 
 ## Notes
 
-- Multi-hit abilities like [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) will apply one stack of [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams) per hit.
-- Each ray involves a separate [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to apply their effects.
-- It is not mentioned in the tooltip, but this action additionally applies the effect of [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) to everything in the radius as well.
+- Multi-hit abilities like [Magic Missile](../../spells/level-1/magic-missile.md) will apply one stack of [Paranoid Dreams](../../conditions/paranoid-dreams.md) per hit.
+- Each ray involves a separate [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to apply their effects.
+- It is not mentioned in the tooltip, but this action additionally applies the effect of [Unpetrification Ray](unpetrification-ray.md) to everything in the radius as well.

@@ -30,20 +30,20 @@ properties:
 
 # Throat Punch
 
-**Throat Punch** is a unique weapon action used by [Strangler Luke](https://bg3.wiki/wiki/Luke). It allows him to possibly [Daze](https://bg3.wiki/wiki/Dazed), [Silence](https://bg3.wiki/wiki/Silenced), and knock an enemy [Prone](https://bg3.wiki/wiki/Prone).
+**Throat Punch** is a unique weapon action used by [Strangler Luke](../../creatures/luke.md). It allows him to possibly [Daze](../../conditions/dazed.md), [Silence](../../conditions/silenced.md), and knock an enemy [Prone](../../conditions/prone.md).
 
 ## Description
 
-Throw a ki-empowered punch to a foe's throat, wounding and possibly [Dazing](https://bg3.wiki/wiki/Dazed) them, knocking them [Prone](https://bg3.wiki/wiki/Prone), and [Silencing](https://bg3.wiki/wiki/Silenced) them.
+Throw a ki-empowered punch to a foe's throat, wounding and possibly [Dazing](../../conditions/dazed.md) them, knocking them [Prone](../../conditions/prone.md), and [Silencing](../../conditions/silenced.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 1~6 + modifiers**: 1d6 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Ki Point](../other/ki-point.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -54,42 +54,42 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](help.md) this creature.
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
@@ -101,4 +101,4 @@ Used by creatures: [Strangler Luke](https://bg3.wiki/wiki/Strangler_Luke)
 
 ## Bugs
 
-- The combat log tooltip for this attack incorrectly states it applies [Disarmed](https://bg3.wiki/wiki/Disarmed) instead of [Silenced](https://bg3.wiki/wiki/Silenced).
+- The combat log tooltip for this attack incorrectly states it applies [Disarmed](../../conditions/disarmed.md) instead of [Silenced](../../conditions/silenced.md).

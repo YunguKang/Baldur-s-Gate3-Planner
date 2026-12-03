@@ -45,11 +45,11 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Scarlet Saturation
 
-**[Scarlet Saturation](https://bg3.wiki/wiki/Scarlet_Saturation_(condition))**
+**[Scarlet Saturation](../../conditions/scarlet-saturation-condition.md)**
 
 Duration: 2 turns
 

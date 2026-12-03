@@ -19,17 +19,17 @@ properties:
 
 # Dash (bonus action)
 
-> This article is about a bonus action Dash granted by Expeditious Retreat and Eagle Heart. For the basic version of this action, see [Dash](https://bg3.wiki/wiki/Dash). For the rogue's bonus action dash, see [Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash). For the monk's bonus action dash, see [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash).
+> This article is about a bonus action Dash granted by Expeditious Retreat and Eagle Heart. For the basic version of this action, see [Dash](dash.md). For the rogue's bonus action dash, see [Cunning Action: Dash](cunning-action-dash.md). For the monk's bonus action dash, see [Step of the Wind: Dash](step-of-the-wind-dash.md).
 
-**Dash** is a bonus action version of the common [Dash](https://bg3.wiki/wiki/Dash) ability. This ability allow characters to double their movement speed.
+**Dash** is a bonus action version of the common [Dash](dash.md) ability. This ability allow characters to double their movement speed.
 
 ## Description
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -40,23 +40,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Dash
 
-**[Dash](https://bg3.wiki/wiki/Dash_(condition))**
+**[Dash](../../conditions/dash-condition.md)**
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
+- [Movement Speed](../../core-rules/resources.md) is doubled.
 
 ## How to learn
 
 Granted by spells:
 
-- [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat)
-- [Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart)
+- [Expeditious Retreat](../../spells/level-1/expeditious-retreat.md)
+- [Rage: Eagle Heart](rage-eagle-heart.md)
 
 ## Notes
 
-- Refer to the main [Dash](https://bg3.wiki/wiki/Dash) page for details that also apply to this version of Dash.
+- Refer to the main [Dash](dash.md) page for details that also apply to this version of Dash.

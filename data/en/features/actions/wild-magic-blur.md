@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Blur
 
-**Wild Magic: Blur** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it allows them to blur the body of every creature in the vicinity, making them harder to hit.
+**Wild Magic: Blur** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it allows them to blur the body of every creature in the vicinity, making them harder to hit.
 
 ## Description
 
-Each creature within 9 m (30 ft) becomes [Blurred](https://bg3.wiki/wiki/Blurred).
+Each creature within 9 m (30 ft) becomes [Blurred](../../conditions/blurred.md).
 
 ## Properties
 
@@ -35,14 +35,14 @@ UID
 
 ## Condition: Blurred
 
-**[Blurred](https://bg3.wiki/wiki/Blurred)**
+**[Blurred](../../conditions/blurred.md)**
 
 Duration: 3 turns
 
-- Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature, unless they do not rely on sight or can see through illusions.
+- Attackers have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature, unless they do not rely on sight or can see through illusions.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

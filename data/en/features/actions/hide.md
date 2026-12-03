@@ -41,7 +41,7 @@ UID
 
 Spell flags
 
-AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), UnavailableInDialogs
+AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Hiding
 
@@ -57,7 +57,7 @@ AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](https:/
 - The line of sight of creatures without darkvision does not extend into [Heavily Obscured](../../conditions/heavily-obscured.md) areas, so they cannot detect a character hiding in such an area.
 - Attacking automatically ends hiding, meaning that undetected [stealth attacks](../../core-rules/skills/stealth.md) cannot be made from within an enemies' line of sight, even if successfully hiding in obscurity prior to the attack. However, attacking from hiding is still beneficial, because it confers [Advantage](../../core-rules/advantage.md) on the [attack roll](../../core-rules/attacks.md).
 - Lines of sight (aka 'vision cones') are shown with a red overlay when the selected player character is currently in hiding. They can be manipulated using distractions such as [Minor Illusion](../../spells/level-0/minor-illusion.md) or [Meow](meow.md), which compel creatures to turn towards a specific direction and / or walk to another location. This can create an opening for a [pickpocketing](../../core-rules/skills/sleight-of-hand.md) attempt or a stealth attack.
-- Hiding inside a [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) is an automatic success as sight cones of enemies do not reach inside unless they have a passive that grants sight through magical darkness like [Devil's Sight](../passive/devils-sight.md) or [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness). This also makes up for the [Blind](../../conditions/blinded.md) debuff, as enemies cannot target the player character from outside the cloud if they are hiding.
+- Hiding inside a [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) is an automatic success as sight cones of enemies do not reach inside unless they have a passive that grants sight through magical darkness like [Devil's Sight](../passive/devils-sight.md) or [Born into Darkness](../passive/born-into-darkness.md). This also makes up for the [Blind](../../conditions/blinded.md) debuff, as enemies cannot target the player character from outside the cloud if they are hiding.
 - In Early Access patch 9, Hide was a Bonus Action, but it was changed to an [Action](../../core-rules/resources.md) in the full release of the game. However, the [Way of Shadow](../../classes/subclasses/way-of-shadow.md) Monk subclass, the [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger subclass, and the [Rogue](../../classes/rogue.md) class are still able to Hide as a [Bonus Action](../../core-rules/resources.md) via class features.
 
 ## See also

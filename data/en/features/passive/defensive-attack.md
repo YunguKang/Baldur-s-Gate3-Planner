@@ -44,7 +44,7 @@ At the start of a round, you can reduce the weapon's additional attack bonus by 
 
 ## Condition: Defensive Stance
 
-**[Defensive Stance](https://bg3.wiki/wiki/Defensive_Stance)**
+**[Defensive Stance](../../conditions/defensive-stance.md)**
 
 Duration: 1 turn
 

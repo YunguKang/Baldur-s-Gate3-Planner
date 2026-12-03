@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While imbued with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), attacks against metal [constructs](https://bg3.wiki/wiki/Construct) and foes wearing metal armour gain [Advantage](https://bg3.wiki/wiki/Advantage).
+While imbued with [Lightning Charges](../../conditions/lightning-charges.md), attacks against metal [constructs](../../creatures/construct.md) and foes wearing metal armour gain [Advantage](../../core-rules/advantage.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands)
+- [The Sparkle Hands](../../equipment/handwear/the-sparkle-hands.md)
 
 ## Notes
 
-- Spells/cantrips that use an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), as opposed to a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), also count for the purposes of the **Effective Transmitter** effect.
+- Spells/cantrips that use an [Attack Roll](../../core-rules/attacks.md), as opposed to a [Saving Throw](../../core-rules/saving-throws.md), also count for the purposes of the **Effective Transmitter** effect.

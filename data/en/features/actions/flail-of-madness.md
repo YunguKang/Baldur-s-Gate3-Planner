@@ -23,7 +23,7 @@ properties:
 
 # Flail of Madness
 
-**Flail of Madness** is a weapon action that allows [Flind](https://bg3.wiki/wiki/Flind) to deal [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage and possibly turn a creature [Mad](https://bg3.wiki/wiki/Madness).
+**Flail of Madness** is a weapon action that allows [Flind](../../creatures/flind.md) to deal [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage and possibly turn a creature [Mad](../../conditions/madness.md).
 
 ## Description
 
@@ -31,10 +31,10 @@ Strike a creature with the Flail of Dread Skulls and possibly drive it Mad.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -45,18 +45,18 @@ UID
 
 Spell flags
 
-CanDualWield, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+CanDualWield, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Madness
 
-**[Madness](https://bg3.wiki/wiki/Madness)**
+**[Madness](../../conditions/madness.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity.
+- [Hostile](../../core-rules/hostile.md) to everyone in the vicinity.
 
 ## How to learn
 
-Used by creatures: [Flind](https://bg3.wiki/wiki/Flind)
+Used by creatures: [Flind](../../creatures/flind.md)

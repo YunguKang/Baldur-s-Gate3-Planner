@@ -25,7 +25,7 @@ properties:
 
 > This article is about the variant of Bite used by dogs. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available to [dogs](https://bg3.wiki/wiki/Dog) which deals [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Bite** is the basic attack available to [dogs](../../creatures/dog.md) which deals [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
@@ -33,10 +33,10 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Biscotti](https://bg3.wiki/wiki/Biscotti), [Gustav](https://bg3.wiki/wiki/Gustav), [Scratch](https://bg3.wiki/wiki/Scratch), [Sparky](https://bg3.wiki/wiki/Sparky), and [Zola](https://bg3.wiki/wiki/Zola)
+Used by creatures: [Biscotti](../../creatures/biscotti.md), [Gustav](../../creatures/gustav.md), [Scratch](../../creatures/scratch.md), [Sparky](../../creatures/sparky.md), and [Zola](../../creatures/zola.md)

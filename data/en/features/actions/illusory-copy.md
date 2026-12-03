@@ -20,7 +20,7 @@ properties:
 
 # Illusory Copy
 
-**Illusory Copy** is a class action available to [displacer beasts](https://bg3.wiki/wiki/Displacer_beast), including in [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape). It summons an [illusory copy](https://bg3.wiki/wiki/Displacer_Beast_(illusion)) of the displacer beast to attack and distract nearby enemies. These copies cannot be directly controlled when created by a player.
+**Illusory Copy** is a class action available to [displacer beasts](../../races/displacer-beast.md), including in [Displacer Beast Shape](../illithid-powers/displacer-beast-shape.md). It summons an [illusory copy](../../creatures/displacer-beast-illusion.md) of the displacer beast to attack and distract nearby enemies. These copies cannot be directly controlled when created by a player.
 
 ## Description
 
@@ -30,7 +30,7 @@ Available only in combat.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -41,14 +41,14 @@ UID
 
 ## Creature: Displacer Beast (illusion)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 3 turns | 3 turns | 3 turns |
 | Hit Points | Hit Points | Hit Points | 85 | 85 | 85 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Movement Speed | Movement Speed | Movement Speed | 0 m (0 ft) | 0 m (0 ft) | 0 m (0 ft) |
 
-- **[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)**: Lash out with a sleek, spinous tentacle.
+- **[Tentacle Whip](tentacle-whip-displacer-beast.md) (Action)**: Lash out with a sleek, spinous tentacle.
 
 ## How to learn
 
@@ -56,4 +56,4 @@ Used by creatures: [Displacer Beast](https://bg3.wiki/wiki/Displacer_Beast)
 
 Other ways to learn:
 
-- Granted by the [illithid power](https://bg3.wiki/wiki/Illithid_power) [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape).
+- Granted by the [illithid power](../illithid-powers/illithid-powers.md) [Displacer Beast Shape](../illithid-powers/displacer-beast-shape.md).

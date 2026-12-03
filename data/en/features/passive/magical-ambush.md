@@ -34,7 +34,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Magical Ambush
 
-**[Magical Ambush](https://bg3.wiki/wiki/Magical_Ambush_(condition))**
+**[Magical Ambush](../../conditions/magical-ambush-condition.md)**
 
 - Affected entity is [hidden](../../conditions/hiding.md). Creatures have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against its spells.
 
@@ -49,4 +49,4 @@ Classes:
 - Most direct damage saving throw spells like [Burning Hands](../../spells/level-1/burning-hands.md) *do* apply the effect.
 - Most direct control saving throw spells like [Hold Person](../../spells/level-2/hold-person.md) *do* apply the effect, but on the initial saving throw only.
 - Most ground spells like [Wall of Fire](../../spells/level-4/wall-of-fire.md) and [Glyph of Warding](../../spells/level-3/glyph-of-warding.md) do *not* apply the effect.
-- [Reduce](https://bg3.wiki/wiki/Reduce) and [Telekinesis](../../spells/level-5/telekinesis.md) are exceptions that do *not* apply the effect due to how they are coded.
+- [Reduce](../../spells/level-2/reduce.md) and [Telekinesis](../../spells/level-5/telekinesis.md) are exceptions that do *not* apply the effect due to how they are coded.

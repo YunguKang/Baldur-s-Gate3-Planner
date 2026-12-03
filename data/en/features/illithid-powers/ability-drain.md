@@ -48,7 +48,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Ability Drain: Strength
 
-**[Ability Drain: Strength](https://bg3.wiki/wiki/Ability_Drain:_Strength)**
+**[Ability Drain: Strength](../../conditions/ability-drain-strength.md)**
 
 Duration: 1 turn
 
@@ -56,7 +56,7 @@ Duration: 1 turn
 
 ## Condition: Ability Drain: Dexterity
 
-**[Ability Drain: Dexterity](https://bg3.wiki/wiki/Ability_Drain:_Dexterity)**
+**[Ability Drain: Dexterity](../../conditions/ability-drain-dexterity.md)**
 
 Duration: 1 turn
 

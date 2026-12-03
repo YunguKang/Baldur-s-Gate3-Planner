@@ -16,7 +16,7 @@ uids:
 
 # Domain Spells
 
-**Domain Spells** is a [cleric](https://bg3.wiki/wiki/Cleric) passive feature.
+**Domain Spells** is a [cleric](../../classes/cleric.md) passive feature.
 
 ## Description
 
@@ -34,8 +34,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 1: [Cleric](../../classes/cleric.md)
 
 Used by creatures:
 
-- [Zenith Feur'sel](https://bg3.wiki/wiki/Zenith_Feur%27sel)
+- [Zenith Feur'sel](../../creatures/zenith-feursel.md)

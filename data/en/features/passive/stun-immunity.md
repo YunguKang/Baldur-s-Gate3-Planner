@@ -37,4 +37,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Stun Immunity does *not* protect against [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (as cast by the Bhaal cultists) or [Stunner Vent](https://bg3.wiki/wiki/Stunner_Vent) but does protect against [Mind Blast](../illithid-powers/mind-blast.md), [Stunning Strike (Melee)](../actions/stunning-strike-melee.md), and [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md).
+- Stun Immunity does *not* protect against [Stunning Gaze](../actions/stunning-gaze.md) (as cast by the Bhaal cultists) or [Stunner Vent](../../world/stunner-vent.md) but does protect against [Mind Blast](../illithid-powers/mind-blast.md), [Stunning Strike (Melee)](../actions/stunning-strike-melee.md), and [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md).

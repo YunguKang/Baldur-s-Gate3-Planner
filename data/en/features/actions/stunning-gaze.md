@@ -29,23 +29,23 @@ properties:
 
 # Stunning Gaze
 
-**Stunning Gaze** is a bonus action used by some [Bhaalists](https://bg3.wiki/wiki/Bhaal) which stuns a target. It can also be acquired by [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) from [A Most Bloody Inheritance](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance).
+**Stunning Gaze** is a bonus action used by some [Bhaalists](../../creatures/bhaal.md) which stuns a target. It can also be acquired by [The Dark Urge](../../creatures/the-dark-urge-origin.md) from [A Most Bloody Inheritance](../../conditions/a-most-bloody-inheritance.md).
 
 ## Description
 
-Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) until the end of its next turn.
+Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) until the end of its next turn.
 
-**Tactician difficulty:** This action does not require [concentration](https://bg3.wiki/wiki/Concentration).
+**Tactician difficulty:** This action does not require [concentration](../../core-rules/concentration.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - Targets: 1 creature not recently affected by Stunning Gaze
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 1 turn
 
 ## Technical details
@@ -66,33 +66,33 @@ Dark Urge version with once per short rest limit
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
-Used by creatures: [Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal)
+Used by creatures: [Death's Head of Bhaal](../../creatures/deaths-head-of-bhaal.md)
 
-Other ways to learn:<br>Granted by having the [A Most Bloody Inheritance](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance) condition.
+Other ways to learn:<br>Granted by having the [A Most Bloody Inheritance](../../conditions/a-most-bloody-inheritance.md) condition.
 
 ## Notes
 
-- The version that can be acquired by [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) is limited to once per [short rest](https://bg3.wiki/wiki/Short_rest).
+- The version that can be acquired by [The Dark Urge](../../creatures/the-dark-urge-origin.md) is limited to once per [short rest](../../core-rules/resting.md).
 - A creature cannot be affected by Stunning Gaze for multiple turns in a row. When the stun is applied, it is also given a two turn grace period during which it cannot be targeted by Stunning Gaze again.
 
 ## Bugs
 
-- The [Stunned](https://bg3.wiki/wiki/Stunned) condition applied by this action is technically distinct from the normal version of the condition. As such, [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran) does not grant immunity to Stunning Gaze.
+- The [Stunned](../../conditions/stunned.md) condition applied by this action is technically distinct from the normal version of the condition. As such, [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md) does not grant immunity to Stunning Gaze.

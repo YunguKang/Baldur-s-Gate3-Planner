@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When attacked, the affected entity can draw on [Siphoned](https://bg3.wiki/wiki/Elemental_Siphon) magic to cast [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+When attacked, the affected entity can draw on [Siphoned](elemental-siphon.md) magic to cast [Elemental Retort](../../spells/level-5/elemental-retort.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Elemental Retort (Reaction)
 
-When attacked, the affected entity can draw on Siphoned magic to cast [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+When attacked, the affected entity can draw on Siphoned magic to cast [Elemental Retort](../../spells/level-5/elemental-retort.md).
 
 - Targets: Attacking enemy
 - UID `Interrupt_LOW_RamazithsTower_ElementalRebuke`
@@ -44,8 +44,8 @@ When attacked, the affected entity can draw on Siphoned magic to cast [Elemental
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Brief preview
 
-When attacked, can use [siphoned](https://bg3.wiki/wiki/Elemental_Siphon) magic to cast [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+When attacked, can use [siphoned](elemental-siphon.md) magic to cast [Elemental Retort](../../spells/level-5/elemental-retort.md).

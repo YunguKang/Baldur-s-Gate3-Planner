@@ -36,7 +36,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Displace
 
-**[Displace](https://bg3.wiki/wiki/Displace_(condition))**
+**[Displace](../../conditions/displace-condition.md)**
 
 Duration: 1 turn
 

@@ -20,7 +20,7 @@ properties:
 
 # Disengage
 
-> See also: [Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape)
+> See also: [Nimble Escape](nimble-escape.md)
 
 **Disengage** is a common [action](../../core-rules/resources.md) that allows the user to safely move out of melee range of a threatening enemy without being attacked.
 
@@ -45,7 +45,7 @@ NoCameraMove
 
 ## Condition: Disengage
 
-**[Disengage](https://bg3.wiki/wiki/Disengage_(condition))**
+**[Disengage](../../conditions/disengage-condition.md)**
 
 Duration: 1 turn
 

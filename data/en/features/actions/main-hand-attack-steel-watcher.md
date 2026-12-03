@@ -23,47 +23,47 @@ properties:
 
 # Main Hand Attack (Steel Watcher)
 
-**Main Hand Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) unique to the [Watcher Greatsword](https://bg3.wiki/wiki/Watcher_Greatsword) wielded by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)). There are no weapons wieldable by playable characters that can use this move.
+**Main Hand Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) unique to the [Watcher Greatsword](../../equipment/weapons/watcher-greatsword.md) wielded by [Steel Watchers](../../creatures/steel-watcher-creature.md). There are no weapons wieldable by playable characters that can use this move.
 
 ## Description
 
-Strike with a colossal blade to knock a target [Prone](https://bg3.wiki/wiki/Prone) and [Maim](https://bg3.wiki/wiki/Maimed) them.
+Strike with a colossal blade to knock a target [Prone](../../conditions/prone.md) and [Maim](../../conditions/maimed.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~36**: 3d12 [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~36**: 3d12 [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 3 m (10 ft)
   - AoE: 2 m (7 ft) Radius
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Condition: Maimed
 
-**[Maimed](https://bg3.wiki/wiki/Maimed)**
+**[Maimed](../../conditions/maimed.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced to 0.
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) is reduced to 0.
+- The affected creature has [Disadvantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 - The condition is removed by healing.
 
 ## How to learn
 
-Used by creatures: [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher)
+Used by creatures: [Steel Watcher](../../races/steel-watcher.md)

@@ -57,11 +57,11 @@ NPC-exclusive version used by undead Sharrans in the Shadow-Cursed Lands
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Shadow Step
 
-**[Shadow Step](https://bg3.wiki/wiki/Shadow_Step_(condition))**
+**[Shadow Step](../../conditions/shadow-step-condition.md)**
 
 Duration: 1 turn
 
@@ -73,7 +73,7 @@ Classes:
 
 - Class level 6: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
-Used by creatures: [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver), [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter), [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor), [Mirie](https://bg3.wiki/wiki/Mirie), [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian), [Viconia DeVir](../../creatures/viconia-devir.md), and [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
+Used by creatures: [Charismatic Sentinel](../../creatures/charismatic-sentinel.md), [Fredrichk](../../creatures/fredrichk.md), [Intelligent Sentinel](../../creatures/intelligent-sentinel.md), [Justiciar Nightweaver](../../creatures/justiciar-nightweaver.md), [Justiciar Soulhunter](../../creatures/justiciar-soulhunter.md), [Lyrthindor](../../creatures/lyrthindor.md), [Mirie](../../creatures/mirie.md), [Sharran Fidelian](../../creatures/sharran-fidelian.md), [Viconia DeVir](../../creatures/viconia-devir.md), and [Wise Sentinel](../../creatures/wise-sentinel.md)
 
 ## Notes
 
@@ -82,7 +82,7 @@ Used by creatures: [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sent
 
 ## Related features
 
-- [Shadow Teleport (Meazel)](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) - Similar action used by [meazels](../../races/meazel.md)
-- [Shadow Teleport (Meenlock)](https://bg3.wiki/wiki/Shadow_Teleport_(Meenlock)) - Similar action used by [meenlocks](../../races/meenlock.md)
+- [Shadow Teleport (Meazel)](shadow-teleport-meazel.md) - Similar action used by [meazels](../../races/meazel.md)
+- [Shadow Teleport (Meenlock)](shadow-teleport-meenlock.md) - Similar action used by [meenlocks](../../races/meenlock.md)
 - [Shadow Teleportation](shadow-teleportation.md) - Similar action granted by the [Dark Justiciar Boots](../../equipment/footwear/dark-justiciar-boots.md)
 - [Shadow Walk](shadow-walk.md) - Similar action available to [Shadow Magic](../../classes/subclasses/shadow-magic.md) sorcerers at level 11

@@ -27,7 +27,7 @@ properties:
 
 Invoke the Bladesong. You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and your [movement speed](../../core-rules/resources.md) increases by 3 m (10 ft). You also gain [Advantage](../../core-rules/advantage.md) in [Acrobatics](../../core-rules/skills/acrobatics.md) and a +2 to [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-You also unlock [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax) and the ability to accumulate Bladesong charges in combat.
+You also unlock [Bladesong Climax](bladesong-climax.md) and the ability to accumulate Bladesong charges in combat.
 
 You can't wear Medium or Heavy Armour or Shields while Bladesinging
 
@@ -50,11 +50,11 @@ UID
 
 ## Grants:
 
-- [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax)
+- [Bladesong Climax](bladesong-climax.md)
 
 ## Condition: Bladesinging
 
-**[Bladesinging](https://bg3.wiki/wiki/Bladesinging_(condition))**
+**[Bladesinging](../../conditions/bladesinging-condition.md)**
 
 Duration: 10 turns
 
@@ -63,35 +63,35 @@ Duration: 10 turns
 
 ## Condition: Bladesong Damage Charge
 
-**[Bladesong Damage Charge](https://bg3.wiki/wiki/Bladesong_Damage_Charge)**
+**[Bladesong Damage Charge](../../conditions/bladesong-damage-charge.md)**
 
-- A charge that will increase how much damage you deal to enemies by 1d6 [Force](../../core-rules/damage-types/force.md) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
+- A charge that will increase how much damage you deal to enemies by 1d6 [Force](../../core-rules/damage-types/force.md) when using [Bladesong Climax](bladesong-climax.md).
 - You can accumulate these charges by casting Level 1 spells or above that are not weapon attacks.
 
 ## Condition: Bladesong Healing Charge
 
-**[Bladesong Healing Charge](https://bg3.wiki/wiki/Bladesong_Healing_Charge)**
+**[Bladesong Healing Charge](../../conditions/bladesong-healing-charge.md)**
 
-- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](../../core-rules/hit-points.md) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
+- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](../../core-rules/hit-points.md) when using [Bladesong Climax](bladesong-climax.md).
 - You can accumulate these charges by attacking with weapons.
 
 ## Condition: Bladesong Impeded (armour)
 
-**[Bladesong Impeded](https://bg3.wiki/wiki/Bladesong_Impeded_(armour))**
+**[Bladesong Impeded](../../conditions/bladesong-impeded-armour.md)**
 
-- Bladesinging impeded by armour. Until the armour is removed, your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)) won't grant any benefits or let you generate Bladesong Charges.
+- Bladesinging impeded by armour. Until the armour is removed, your [Bladesong](../../conditions/bladesinging-condition.md) won't grant any benefits or let you generate Bladesong Charges.
 
 ## Condition: Bladesong Impeded (shield)
 
-**[Bladesong Impeded](https://bg3.wiki/wiki/Bladesong_Impeded_(shield))**
+**[Bladesong Impeded](../../conditions/bladesong-impeded-shield.md)**
 
-- Bladesinging impeded by a shield. Until the shield is removed, your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)) won't grant any benefits or let you generate Bladesong Charges.
+- Bladesinging impeded by a shield. Until the shield is removed, your [Bladesong](../../conditions/bladesinging-condition.md) won't grant any benefits or let you generate Bladesong Charges.
 
 ## Condition: Bladesong Impeded (weapon)
 
-**[Bladesong Impeded](https://bg3.wiki/wiki/Bladesong_Impeded_(weapon))**
+**[Bladesong Impeded](../../conditions/bladesong-impeded-weapon.md)**
 
-- Bladesinging impeded by a weapon. Until the weapon is removed, your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)) won't grant any benefits or let you generate Bladesong Charges.
+- Bladesinging impeded by a weapon. Until the weapon is removed, your [Bladesong](../../conditions/bladesinging-condition.md) won't grant any benefits or let you generate Bladesong Charges.
 
 ## How to learn
 
@@ -102,7 +102,7 @@ Classes:
 ## Notes
 
 - While Bladesong can be activated outside of combat, Bladesong charges can only be generated in combat.
-- Some recastable spells like [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam) do not count towards generating [Bladesong Damage Charges](https://bg3.wiki/wiki/Bladesong_Damage_Charge). However, the list of exclusions is not comprehensive and other free recasts *do* generate charges such as [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning).[1]
+- Some recastable spells like [Move Moonbeam](../../spells/level-2/move-moonbeam.md) do not count towards generating [Bladesong Damage Charges](../../conditions/bladesong-damage-charge.md). However, the list of exclusions is not comprehensive and other free recasts *do* generate charges such as [Activate Call Lightning](../../spells/level-3/activate-call-lightning.md).[1]
 
 ## Bugs
 

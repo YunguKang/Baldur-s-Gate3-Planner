@@ -42,4 +42,4 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- [Therezzyn](../../creatures/therezzyn.md)

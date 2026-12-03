@@ -39,7 +39,7 @@ UID
 
 ## Condition: Aura of Warding (aura)
 
-**[Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding_(aura))**
+**[Aura of Warding](../../conditions/aura-of-warding-aura.md)**
 
 Duration: Permanent
 

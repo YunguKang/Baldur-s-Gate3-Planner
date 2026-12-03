@@ -17,15 +17,15 @@ properties:
 
 # Second Chance
 
-**Second Chance** is a reaction that lets the wearer of [Chancer's Carcanet](https://bg3.wiki/wiki/Chancer%27s_Carcanet) reroll a missed attack roll or failed saving throw once per rest.
+**Second Chance** is a reaction that lets the wearer of [Chancer's Carcanet](../../equipment/amulets/chancers-carcanet.md) reroll a missed attack roll or failed saving throw once per rest.
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can spend a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+Once per [Long Rest](../../core-rules/resting.md), you can spend a [Reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Granted by features:
 
-- [Innate Fortitude](https://bg3.wiki/wiki/Innate_Fortitude)
+- [Innate Fortitude](../passive/innate-fortitude.md)

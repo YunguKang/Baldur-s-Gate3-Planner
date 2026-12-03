@@ -63,5 +63,5 @@ Other ways to learn:
 
 ## Bugs
 
-- Freecast can be easily reset by having another character apply a condition (such as [Guidance](https://bg3.wiki/wiki/Guidance_(condition)) or [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection_(aura))) on the character seeking to (re)use Freecast. This includes conditions applied by items, such as the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus) or a [Moonlantern](../../equipment/weapons/moonlantern.md).
+- Freecast can be easily reset by having another character apply a condition (such as [Guidance](../../conditions/guidance-condition.md) or [Aura of Protection](../../conditions/aura-of-protection-aura.md)) on the character seeking to (re)use Freecast. This includes conditions applied by items, such as the [Idol of Silvanus](../../items/other/idol-of-silvanus.md) or a [Moonlantern](../../equipment/weapons/moonlantern.md).
 - Freecast becomes disabled when equipping or unequipping a weapon from the ranged weapon slot. It can be re-enabled by re-equipping a melee weapon.

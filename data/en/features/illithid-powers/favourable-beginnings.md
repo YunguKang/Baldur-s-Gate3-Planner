@@ -39,7 +39,7 @@ Stats functor context: `OnAbilityCheck`, `OnAttack`
 
 Used by creatures:
 
-- [Blasphemous Acolyte](https://bg3.wiki/wiki/Blasphemous_Acolyte), [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md)
+- [Blasphemous Acolyte](../../creatures/blasphemous-acolyte.md), [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md)
 
 Other ways to learn:
 

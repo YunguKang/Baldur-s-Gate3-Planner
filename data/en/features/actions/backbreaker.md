@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
@@ -80,4 +80,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Bugs
 
-- This attack may only target characters that are [Large](https://bg3.wiki/wiki/Large) size or smaller, and is missing the related tooltip warning found on similar attacks, such as [Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)).
+- This attack may only target characters that are [Large](https://bg3.wiki/wiki/Large) size or smaller, and is missing the related tooltip warning found on similar attacks, such as [Trip Attack (Melee)](trip-attack-melee.md).

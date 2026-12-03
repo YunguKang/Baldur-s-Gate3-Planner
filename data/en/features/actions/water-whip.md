@@ -60,12 +60,12 @@ Version used by Allandra Grey that does not used Ki points or grant a bonus unar
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Water Whip: Knock Prone](https://bg3.wiki/wiki/Water_Whip:_Knock_Prone)
-- [Water Whip: Pull](https://bg3.wiki/wiki/Water_Whip:_Pull)
+- [Water Whip: Knock Prone](water-whip-knock-prone.md)
+- [Water Whip: Pull](water-whip-pull.md)
 
 ## Grants:
 
@@ -80,7 +80,7 @@ Classes:
 ## Notes
 
 - Along with [Fangs of the Fire Snake](fangs-of-the-fire-snake.md) (which uses an unarmed attack roll), this is the only other Way of Four Elements abilities that scales with Strength or Dexterity rather than Wisdom.
-- Since this uses weapon action DC, [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre) from the [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster) will apply. Conversely, bonuses to spell save DC such as [Lay Bare Their Weakness](../passive/lay-bare-their-weakness.md) from the [Hat of Uninhibited Kushigo](../../equipment/headwear/hat-of-uninhibited-kushigo.md) *will not* apply.
+- Since this uses weapon action DC, [Heightened Manoeuvre](../passive/heightened-manoeuvre.md) from the [Gauntlets of the Warmaster](../../equipment/handwear/gauntlets-of-the-warmaster.md) will apply. Conversely, bonuses to spell save DC such as [Lay Bare Their Weakness](../passive/lay-bare-their-weakness.md) from the [Hat of Uninhibited Kushigo](../../equipment/headwear/hat-of-uninhibited-kushigo.md) *will not* apply.
 
 ## Bugs
 

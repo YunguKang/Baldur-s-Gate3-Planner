@@ -15,11 +15,11 @@ uids:
 
 # Blazing Hide
 
-**Blazing Hide** is a passive feature found on [Hellsboars](https://bg3.wiki/wiki/Hellsboar) that causes melee attackers to start burning.
+**Blazing Hide** is a passive feature found on [Hellsboars](../../races/hellsboar.md) that causes melee attackers to start burning.
 
 ## Description
 
-When the hellsboar is hit with a melee attack, the attacker starts [Burning](https://bg3.wiki/wiki/Burning) for 3 turns.
+When the hellsboar is hit with a melee attack, the attacker starts [Burning](../../conditions/burning.md) for 3 turns.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 3 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Used by creatures:
 
-- [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar), [Hellsboar (creature)](https://bg3.wiki/wiki/Hellsboar_(creature)), [Vengeful Boar (creature)](https://bg3.wiki/wiki/Vengeful_Boar_(creature))
+- [Gilded Hellsboar](../../creatures/gilded-hellsboar.md), [Hellsboar (creature)](../../creatures/hellsboar-creature.md), [Vengeful Boar (creature)](../../creatures/vengeful-boar-creature.md)
 
 ## Brief preview
 
-When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
+When hit with a melee attack, attacker starts [burning](../../conditions/burning.md) for 3 turns.

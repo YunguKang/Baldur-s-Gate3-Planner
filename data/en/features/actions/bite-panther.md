@@ -26,7 +26,7 @@ properties:
 
 > This article is about the variant of Bite used by panthers. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available in [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) form.
+**Bite** is the basic attack available in [Wild Shape: Panther](wild-shape-panther.md) form.
 
 ## Description
 
@@ -34,17 +34,17 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~18 + modifiers**: 3d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~18 + modifiers**: 3d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At Level 4, this attack deals an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- At Level 8, this additional damage becomes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing).
-- At Level 12, this additional damage becomes 1d8 [Piercing](https://bg3.wiki/wiki/Piercing).
+- At Level 4, this attack deals an additional 1d4 [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- At Level 8, this additional damage becomes 1d6 [Piercing](../../core-rules/damage-types/piercing.md).
+- At Level 12, this additional damage becomes 1d8 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther)
+Used by creatures: [Wild Shape: Panther](wild-shape-panther.md)

@@ -24,18 +24,18 @@ properties:
 
 # Wild Magic: Bolt of Light (Activate)
 
-**Wild Magic: Bolt of Light** is a special [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) action that is randomly used when they trigger a [Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll and can be reactivated for a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) on subsequent turns. It allows them to shoot a bolt of light from their chest that deals [Radiant](https://bg3.wiki/wiki/Radiant) damage and has a chance to [Blind](https://bg3.wiki/wiki/Blinded) the target.
+**Wild Magic: Bolt of Light** is a special [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) action that is randomly used when they trigger a [Wild Magic](rage-wild-magic.md) roll and can be reactivated for a [Bonus Action](../../core-rules/resources.md) on subsequent turns. It allows them to shoot a bolt of light from their chest that deals [Radiant](../../core-rules/damage-types/radiant.md) damage and has a chance to [Blind](../../conditions/blinded.md) the target.
 
 ## Description
 
-Shoot a bolt of light from your chest that [Blinds](https://bg3.wiki/wiki/Blinded) the target
+Shoot a bolt of light from your chest that [Blinds](../../conditions/blinded.md) the target
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -46,21 +46,21 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

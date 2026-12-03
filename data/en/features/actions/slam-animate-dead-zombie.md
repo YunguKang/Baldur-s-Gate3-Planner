@@ -24,22 +24,22 @@ properties:
 
 # Slam (Animate Dead Zombie)
 
-> This article is about the version of the attack used by zombies summoned by Animate Dead. For the weaker version used by normal zombies, see [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)). For other uses, see [Slam (disambiguation)](https://bg3.wiki/wiki/Slam_(disambiguation)).
+> This article is about the version of the attack used by zombies summoned by Animate Dead. For the weaker version used by normal zombies, see [Slam (Zombie)](slam-zombie.md). For other uses, see [Slam (disambiguation)](https://bg3.wiki/wiki/Slam_(disambiguation)).
 
-**Slam** is a the basic attack used by zombies reanimated with [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) or [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) which hits the target for bludgeoning damage and possibly infects it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw), a disease that can spawn new zombies if the target dies.
+**Slam** is a the basic attack used by zombies reanimated with [Animate Dead](../../spells/level-3/animate-dead.md) or [Fungal Infestation](fungal-infestation.md) which hits the target for bludgeoning damage and possibly infects it with the [Crawling Gnaw](../../conditions/crawling-gnaw.md), a disease that can spawn new zombies if the target dies.
 
 ## Description
 
-Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw).
+Hit a target with your bare fists and infect it with the [Crawling Gnaw](../../conditions/crawling-gnaw.md).
 
 Constructs, elementals, oozes, plants, undead, and members of your adventuring party can't be infected.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12 + modifiers**: 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12 + modifiers**: 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -50,18 +50,18 @@ UID
 
 Spell flags
 
-DisableBlood, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Crawling Gnaw
 
-**[Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw)**
+**[Crawling Gnaw](../../conditions/crawling-gnaw.md)**
 
 Duration: 1 turn
 
-- Target is inflicted with zombie mucus. If the affected entity dies before the infection wears off, it will temporarily rise as a [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie).
-- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](https://bg3.wiki/wiki/Hit_Points), and they have the condition [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie), causing them to take 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn.
+- Target is inflicted with zombie mucus. If the affected entity dies before the infection wears off, it will temporarily rise as a [Newborn Zombie](../../conditions/newborn-zombie.md).
+- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](../../core-rules/hit-points.md), and they have the condition [Newborn Zombie](../../conditions/newborn-zombie.md), causing them to take 1 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn.
 - Newborn Zombies will follow the original Summoned Zombie.
 
 ## How to learn
 
-Used by creatures: [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) and [Zombie (Animate Dead)](https://bg3.wiki/wiki/Zombie_(Animate_Dead))
+Used by creatures: [Fungal Zombie](../../creatures/fungal-zombie.md) and [Zombie (Animate Dead)](../../creatures/zombie-animate-dead.md)

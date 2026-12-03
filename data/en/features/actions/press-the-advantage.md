@@ -49,13 +49,13 @@ UID
 
 Spell flags
 
-CanDualWield, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+CanDualWield, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Granted by conditions:
 
-- [Critical Hit!](https://bg3.wiki/wiki/Critical_Hit!)
+- [Critical Hit!](../../conditions/critical-hit.md)
 
 Granted by items:
 
@@ -63,4 +63,4 @@ Granted by items:
 
 ## Notes
 
-- This weapon action requires and consumes the [Critical Hit!](https://bg3.wiki/wiki/Critical_Hit!) condition which is applied for 1 turn by landing a critical hit with the Combination Axe.
+- This weapon action requires and consumes the [Critical Hit!](../../conditions/critical-hit.md) condition which is applied for 1 turn by landing a critical hit with the Combination Axe.

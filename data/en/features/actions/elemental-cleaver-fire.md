@@ -21,17 +21,17 @@ properties:
 
 # Elemental Cleaver (fire)
 
-**Elemental Cleaver (fire)** is a free class action available to [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarians that allows them to temporarily enchant their weapons to add fire damage, apply the [Thrown](https://bg3.wiki/wiki/Thrown) property, and make their weapons return when thrown. It is a specific variant of [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver).
+**Elemental Cleaver (fire)** is a free class action available to [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarians that allows them to temporarily enchant their weapons to add fire damage, apply the [Thrown](../../equipment/weapon-properties/thrown.md) property, and make their weapons return when thrown. It is a specific variant of [Elemental Cleaver](elemental-cleaver.md).
 
 ## Description
 
-Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage, and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand.
+Channel primordial might into your weapon. Until the end of your [Rage](../../conditions/rage-condition.md), your weapon will deal additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage, and gain the [Thrown](../../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 Must be Enraged.
 
 ## Properties
 
-Damage: 1~61d6 [Fire](https://bg3.wiki/wiki/Fire)
+Damage: 1~61d6 [Fire](../../core-rules/damage-types/fire.md)
 
 - **Details**
   - Range: Self
@@ -45,16 +45,16 @@ UID
 
 ## Condition: Elemental Cleaver: Fire
 
-**[Elemental Cleaver: Fire](https://bg3.wiki/wiki/Elemental_Cleaver:_Fire)**
+**[Elemental Cleaver: Fire](../../conditions/elemental-cleaver-fire.md)**
 
 Duration: 10 turns
 
-- Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand.
+- Channelling primordial might. Until the end of your [Rage](../../conditions/rage-condition.md), your weapon will deal an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) and gain the [Thrown](../../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 6: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
-This spell is a variation of:<br>[Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver)
+This spell is a variation of:<br>[Elemental Cleaver](elemental-cleaver.md)

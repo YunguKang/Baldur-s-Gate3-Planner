@@ -29,21 +29,21 @@ properties:
 
 > This article is about the variant of Bite used by spider familiars. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available to [Find Familiar: Spider](https://bg3.wiki/wiki/Find_Familiar:_Spider) which deals minimal [Piercing](https://bg3.wiki/wiki/Piercing) damage but potentially also extra [Poison](https://bg3.wiki/wiki/Poison) damage.
+**Bite** is the basic attack available to [Find Familiar: Spider](../../spells/level-1/find-familiar-spider.md) which deals minimal [Piercing](../../core-rules/damage-types/piercing.md) damage but potentially also extra [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Description
 
 Bite a target.
 
-Deals 1 [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1 [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~5**: 1 [Piercing](https://bg3.wiki/wiki/Piercing)+ 1d4 [Poison](https://bg3.wiki/wiki/Poison) (On failed save)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~5**: 1 [Piercing](../../core-rules/damage-types/piercing.md)+ 1d4 [Poison](../../core-rules/damage-types/poison.md) (On failed save)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Conjured Spider (Find Familiar)](https://bg3.wiki/wiki/Conjured_Spider_(Find_Familiar))
+Used by creatures: [Conjured Spider (Find Familiar)](../../creatures/conjured-spider-find-familiar.md)

@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Exposing Bite
 
@@ -67,7 +67,7 @@ Duration: 2 turns
 
 ## How to learn
 
-Used by creatures: [D'hak](https://bg3.wiki/wiki/D'hak), [Ur'uth](https://bg3.wiki/wiki/Ur'uth), and [Wild Shape: Wolf](wild-shape-wolf.md)
+Used by creatures: [D'hak](../../creatures/dhak.md), [Ur'uth](../../creatures/uruth.md), and [Wild Shape: Wolf](wild-shape-wolf.md)
 
 ## Bugs
 

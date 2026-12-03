@@ -24,9 +24,9 @@ properties:
 
 # Tusk Attack (Gilded Hellsboar)
 
-> See also: [Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack)
+> See also: [Tusk Attack](../../disambiguation/tusk-attack.md)
 
-**Tusk Attack** is an attack available to [Gilded Hellsboars](https://bg3.wiki/wiki/Gilded_Hellsboar) significantly more powerful than the normal [Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) available to other Hellsboars.
+**Tusk Attack** is an attack available to [Gilded Hellsboars](../../creatures/gilded-hellsboar.md) significantly more powerful than the normal [Tusk Attack](tusk-attack-boar.md) available to other Hellsboars.
 
 ## Description
 
@@ -34,10 +34,10 @@ Gore a target
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30 + modifiers**: 3d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30 + modifiers**: 3d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar)
+Used by creatures: [Gilded Hellsboar](../../creatures/gilded-hellsboar.md)

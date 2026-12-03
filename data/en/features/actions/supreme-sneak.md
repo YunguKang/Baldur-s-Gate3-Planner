@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Invisible
 

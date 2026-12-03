@@ -20,16 +20,16 @@ properties:
 
 # Sprint
 
-> Not to be confused with [Dash](https://bg3.wiki/wiki/Dash)
+> Not to be confused with [Dash](dash.md)
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Sprint** is an action granted by the inaccessible armour [Chain of Liberation](https://bg3.wiki/wiki/Chain_of_Liberation). It allows the wearer to charge forward a short distance for the cost of 1 stack of [Momentum](https://bg3.wiki/wiki/Momentum).
+**Sprint** is an action granted by the inaccessible armour [Chain of Liberation](../../equipment/armour/chain-of-liberation.md). It allows the wearer to charge forward a short distance for the cost of 1 stack of [Momentum](../../conditions/momentum.md).
 
 ## Description
 
-Rush ahead in a straight line. Reduces the duration of your [Momentum](https://bg3.wiki/wiki/Momentum) by 1 turn.
+Rush ahead in a straight line. Reduces the duration of your [Momentum](../../conditions/momentum.md) by 1 turn.
 
 Doesn't provoke Opportunity Attacks.<br>Must have Momentum.
 
@@ -49,8 +49,8 @@ UID
 
 Granted by features:
 
-- [Sprint](https://bg3.wiki/wiki/Sprint_(passive_feature))
+- [Sprint](../passive/sprint-passive-feature.md)
 
 Granted by items:
 
-- [Chain of Liberation](https://bg3.wiki/wiki/Chain_of_Liberation)
+- [Chain of Liberation](../../equipment/armour/chain-of-liberation.md)

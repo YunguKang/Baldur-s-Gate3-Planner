@@ -23,12 +23,12 @@ properties:
 
 # Flammable Slime Bomb (action)
 
-**Flammable Slime Bomb** is an action used when an [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime) or [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb) is thrown.
+**Flammable Slime Bomb** is an action used when an [Ochre Jelly Slime](../../items/other/ochre-jelly-slime.md) or [Flammable Slime Bomb](../../items/consumables/flammable-slime-bomb.md) is thrown.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 3~6**: 1d4 + 2 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 3~6**: 1d4 + 2 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
@@ -41,18 +41,18 @@ UID
 
 Spell flags
 
-DisplayInItemTooltip, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag))
+DisplayInItemTooltip, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 5 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by throwing an [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime) or [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
+- Triggered by throwing an [Ochre Jelly Slime](../../items/other/ochre-jelly-slime.md) or [Flammable Slime Bomb](../../items/consumables/flammable-slime-bomb.md)

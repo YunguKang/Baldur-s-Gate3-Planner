@@ -15,18 +15,18 @@ wiki_categories:
 
 # Beholder Ray
 
-**Beholder Rays** are a set of actions used by [Spectator](https://bg3.wiki/wiki/Spectator) enemies. They use [Eyestalk actions](https://bg3.wiki/wiki/Eyestalk_Action) instead of normal actions.
+**Beholder Rays** are a set of actions used by [Spectator](../../creatures/spectator.md) enemies. They use [Eyestalk actions](../../core-rules/eyestalk-action.md) instead of normal actions.
 
 ## List of Beholder Rays
 
-- [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray)
-- [Fear Ray](https://bg3.wiki/wiki/Fear_Ray)
-- [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray)
-- [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray_(Spectator))
-- [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray)
+- [Confusion Ray](confusion-ray.md)
+- [Fear Ray](fear-ray.md)
+- [Paralysing Ray](paralysing-ray.md)
+- [Wounding Ray](wounding-ray-spectator.md)
+- [Unpetrification Ray](unpetrification-ray.md)
 
 Additionally, some rays are accessible to players through item spells:
 
-- [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear) - [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes)
-- [Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray) - [Burnished Ring](https://bg3.wiki/wiki/Burnished_Ring)
-- [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray) - [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes)
+- [Ray of Fear](../../spells/level-3/ray-of-fear.md) - [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md)
+- [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md) - [Burnished Ring](../../equipment/rings/burnished-ring.md)
+- [Wounding Ray](../../spells/level-3/wounding-ray.md) - [The Spectator Eyes](../../equipment/amulets/the-spectator-eyes.md)

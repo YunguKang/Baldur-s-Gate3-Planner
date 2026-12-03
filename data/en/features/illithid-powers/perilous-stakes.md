@@ -52,11 +52,11 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Perilous Stakes
 
-**[Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes_(condition))**
+**[Perilous Stakes](../../conditions/perilous-stakes-condition.md)**
 
 Duration: 3 turns
 
@@ -79,4 +79,4 @@ Other ways to learn:
 
 ## Bugs
 
-- [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes_(condition)) can be stacked multiple times upon the same character, providing multiple occurrences of healing without any additional negative effect.
+- [Perilous Stakes](../../conditions/perilous-stakes-condition.md) can be stacked multiple times upon the same character, providing multiple occurrences of healing without any additional negative effect.

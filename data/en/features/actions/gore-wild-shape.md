@@ -25,29 +25,29 @@ properties:
 
 # Gore (Wild Shape)
 
-> This article is about the version of the action used by Wild Shapes. For the version used by Minotaurs, see [Gore (Minotaur)](https://bg3.wiki/wiki/Gore_(Minotaur)). For the version used by Deep Rothé, see [Gore (Deep Rothé)](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)).
+> This article is about the version of the action used by Wild Shapes. For the version used by Minotaurs, see [Gore (Minotaur)](gore-minotaur.md). For the version used by Deep Rothé, see [Gore (Deep Rothé)](gore-deep-rothe.md).
 
-**Gore** is an action used by [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9) form. Deep Rothé use this ability to make a melee attack that deals piercing damage to enemies and can help break down walls and other sturdy objects.
+**Gore** is an action used by [Wild Shape: Deep Rothé](wild-shape-deep-rothe.md) form. Deep Rothé use this ability to make a melee attack that deals piercing damage to enemies and can help break down walls and other sturdy objects.
 
 ## Description
 
 Impale a target
 
-Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../../core-rules/damage-types/force.md) damage to targets with [Lesser](../../conditions/sturdy.md), [Medium](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 14~23 + modifiers**: 3d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 11 [Force](https://bg3.wiki/wiki/Force) (Against objects with [toughness](https://bg3.wiki/wiki/Resistances#Toughness))
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 14~23 + modifiers**: 3d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 11 [Force](../../core-rules/damage-types/force.md) (Against objects with [toughness](../../core-rules/resistances.md))
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At level 4, this attack deals an additional 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- At level 8, this additional damage becomes 1d8 [Piercing](https://bg3.wiki/wiki/Piercing).
-- At level 12, this additional damage becomes 1d10 [Piercing](https://bg3.wiki/wiki/Piercing).
+- At level 4, this attack deals an additional 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- At level 8, this additional damage becomes 1d8 [Piercing](../../core-rules/damage-types/piercing.md).
+- At level 12, this additional damage becomes 1d10 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -57,8 +57,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9)
+Used by creatures: [Wild Shape: Deep Rothé](wild-shape-deep-rothe.md)

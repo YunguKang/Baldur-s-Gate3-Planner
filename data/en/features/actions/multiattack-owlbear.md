@@ -32,21 +32,21 @@ properties:
 
 > This article is about the Multiattack action used by Owlbears. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an action that allows an [Owlbear](https://bg3.wiki/wiki/Owlbear) to hit an enemy twice after entering a [Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage). This attack is exclusive to Owlbear creatures and not available to [druids](https://bg3.wiki/wiki/Druid) in [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) form.
+**Multiattack** is an action that allows an [Owlbear](../../creatures/owlbear.md) to hit an enemy twice after entering a [Rage](../../conditions/owlbears-rage.md). This attack is exclusive to Owlbear creatures and not available to [druids](../../classes/druid.md) in [Wild Shape: Owlbear](wild-shape-owlbear.md) form.
 
 ## Description
 
-Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](https://bg3.wiki/wiki/Prone).
+Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](../../conditions/prone.md).
 
-Owlbear must be under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage).
+Owlbear must be under the effects of [Owlbear's Rage](../../conditions/owlbears-rage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~26 + modifiers**: 2d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~26 + modifiers**: 2d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
   - Pushes: 1.5 m (5 ft)
   - Recharge: Per turn
@@ -59,22 +59,22 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Owlbear](https://bg3.wiki/wiki/Owlbear)
+Used by creatures: [Owlbear](../../creatures/owlbear.md)

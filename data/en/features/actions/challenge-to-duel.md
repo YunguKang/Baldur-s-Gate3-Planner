@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Compelled to Duel
 
-**[Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel)**
+**[Compelled to Duel](../../conditions/compelled-to-duel.md)**
 
 Duration: 3 turns
 
@@ -67,9 +67,9 @@ Granted by items:
 
 ## Notes
 
-- This action itself does not inflict [Bleeding](../../conditions/bleeding.md). Instead, every time a target creature with [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) is hit with the [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md), the passive Elegant Duellist triggers a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to start bleeding. This saving throw roll is not shown in the combat log.
+- This action itself does not inflict [Bleeding](../../conditions/bleeding.md). Instead, every time a target creature with [Compelled to Duel](../../conditions/compelled-to-duel.md) is hit with the [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md), the passive Elegant Duellist triggers a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to start bleeding. This saving throw roll is not shown in the combat log.
 
 ## Bugs
 
 - Despite being listed as a level 1 [Enchantment](../../lists/enchantment-school.md) spell (inherited from parent spell [Compelled Duel](../../spells/level-1/compelled-duel.md)), this action is not technically a spell (the `IsSpell` flag and [concentration](../../core-rules/concentration.md) requirement from Compelled Duel has been removed). Thus, it does not interact with any spell-specific effects such as [Vivacious Cloak](../../equipment/cloaks/vivacious-cloak.md) or [Split Enchantment](../passive/split-enchantment.md).
-  - It also uses [weapon action DC](../../core-rules/dice-rolls.md) instead of spellcasting DC and hence benefits from [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre).
+  - It also uses [weapon action DC](../../core-rules/dice-rolls.md) instead of spellcasting DC and hence benefits from [Heightened Manoeuvre](../passive/heightened-manoeuvre.md).

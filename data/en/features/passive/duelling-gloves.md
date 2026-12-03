@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While only holding one weapon in your main hand and nothing in your free hand, gain a +2 bonus to melee weapon [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+While only holding one weapon in your main hand and nothing in your free hand, gain a +2 bonus to melee weapon [Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of The Duellist](https://bg3.wiki/wiki/Gloves_of_The_Duellist)
+- [Gloves of The Duellist](../../equipment/handwear/gloves-of-the-duellist.md)
 
 ## Notes
 
-- The description of effect is misleading. Like the [Duelling](https://bg3.wiki/wiki/Duelling) fighting style, the bonus from Duelling Gloves remains active even if the wearer has a shield in their off-hand, as long as they do not have a *weapon* in their offhand. It also deactivates if the wearer equips a [Versatile](https://bg3.wiki/wiki/Versatile) weapon alone, but remains active if they wield a Versatile weapon alongside a shield.
+- The description of effect is misleading. Like the [Duelling](duelling.md) fighting style, the bonus from Duelling Gloves remains active even if the wearer has a shield in their off-hand, as long as they do not have a *weapon* in their offhand. It also deactivates if the wearer equips a [Versatile](../../equipment/weapon-properties/versatile.md) weapon alone, but remains active if they wield a Versatile weapon alongside a shield.

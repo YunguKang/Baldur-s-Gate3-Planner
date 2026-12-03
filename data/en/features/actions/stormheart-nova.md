@@ -29,20 +29,20 @@ properties:
 
 # Stormheart Nova
 
-> See also: [Gather Power](https://bg3.wiki/wiki/Gather_Power)
+> See also: [Gather Power](gather-power.md)
 
-**Stormheart Nova** is a unique class action available only to [Ansur](https://bg3.wiki/wiki/Ansur). After [Gathering Power](https://bg3.wiki/wiki/Gather_Power), Ansur will use this action to unleash a devastating blast of lightning damage, hitting every creature who has not taken cover.
+**Stormheart Nova** is a unique class action available only to [Ansur](../../creatures/ansur.md). After [Gathering Power](gather-power.md), Ansur will use this action to unleash a devastating blast of lightning damage, hitting every creature who has not taken cover.
 
 ## Description
 
-Blast the entire arena with an explosion of lightning, possibly [Shocking](https://bg3.wiki/wiki/Shocked) your foes.
+Blast the entire arena with an explosion of lightning, possibly [Shocking](../../conditions/shocked.md) your foes.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 18~180**: 18d10 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 18~180**: 18d10 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage and are not pushed back.*[See: Bugs]*)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage and are not pushed back.*[See: Bugs]*)
   - Range: Self
   - AoE: 40 m (133 ft) Radius
   - Pushes: 2 m (7 ft)
@@ -56,35 +56,35 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), RangeIgnoreSourceBounds, RangeIgnoreTargetBounds, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), RangeIgnoreSourceBounds, RangeIgnoreTargetBounds, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Shocked
 
-**[Shocked](https://bg3.wiki/wiki/Shocked)**
+**[Shocked](../../conditions/shocked.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](https://bg3.wiki/wiki/Dexterity).
+- Cannot take [Reactions](../../core-rules/resources.md) and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Dexterity](../../core-rules/abilities/dexterity.md).
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Ansur](https://bg3.wiki/wiki/Ansur)
+Used by creatures: [Ansur](../../creatures/ansur.md)
 
 ## Bugs
 

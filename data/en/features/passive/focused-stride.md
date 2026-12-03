@@ -42,7 +42,7 @@ Duration: 1 turn
 
 ## Condition: Unmovable
 
-**[Unmovable](https://bg3.wiki/wiki/Unmovable)**
+**[Unmovable](../../conditions/unmovable.md)**
 
 - While concentrating on a spell, you can't be knocked [Prone](../../conditions/prone.md) or moved against your will.
 

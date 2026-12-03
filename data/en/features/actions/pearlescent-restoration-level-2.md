@@ -21,18 +21,18 @@ properties:
 
 # Pearlescent Restoration Level 2
 
-**Pearlescent Restoration Level 2** is a class action granted by [Pearl of Power Amulet](https://bg3.wiki/wiki/Pearl_of_Power_Amulet). This ability allows the wearer to restore a single level 2 spell slot once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Pearlescent Restoration Level 2** is a class action granted by [Pearl of Power Amulet](../../equipment/amulets/pearl-of-power-amulet.md). This ability allows the wearer to restore a single level 2 spell slot once per [Long Rest](../../core-rules/resting.md).
 
 ## Description
 
-Replenish a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+Replenish a [Level 2 Spell Slot](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,10 +44,10 @@ UID
 
 Granted by items:
 
-- [Pearl of Power Amulet](https://bg3.wiki/wiki/Pearl_of_Power_Amulet)
+- [Pearl of Power Amulet](../../equipment/amulets/pearl-of-power-amulet.md)
 
-This spell is a variation of:<br>[Pearlescent Restoration](https://bg3.wiki/wiki/Pearlescent_Restoration)
+This spell is a variation of:<br>[Pearlescent Restoration](pearlescent-restoration.md)
 
 ## Notes
 
-- If the wearer has both normal level 2 spell slots and level 2 [warlock spell slots](https://bg3.wiki/wiki/Spells#Pact_Magic), this action will restore a single spell slot of both types.
+- If the wearer has both normal level 2 spell slots and level 2 [warlock spell slots](../../spells/spells.md), this action will restore a single spell slot of both types.

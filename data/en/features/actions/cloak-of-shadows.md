@@ -26,7 +26,7 @@ properties:
 
 ## Description
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md).
+Wrap yourself in shadows to become [Invisible](../../conditions/cloak-of-shadows-condition.md) if you are [obscured](../../core-rules/obscurity.md).
 
 Area must be Lightly or Heavily Obscured.<br>Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
@@ -43,11 +43,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Cloak of Shadows
 
-**[Cloak of Shadows](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition))**
+**[Cloak of Shadows](../../conditions/cloak-of-shadows-condition.md)**
 
 Duration: 10 turns
 

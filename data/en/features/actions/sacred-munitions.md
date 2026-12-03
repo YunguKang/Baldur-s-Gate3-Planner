@@ -48,7 +48,7 @@ IsDefaultWeaponAction
 
 ## Condition: Sacred Munitions
 
-**[Sacred Munitions](https://bg3.wiki/wiki/Sacred_Munitions_(condition))**
+**[Sacred Munitions](../../conditions/sacred-munitions-condition.md)**
 
 Duration: 1 turn
 

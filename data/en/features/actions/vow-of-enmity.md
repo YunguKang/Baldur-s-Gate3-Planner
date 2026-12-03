@@ -44,7 +44,7 @@ UID
 
 ## Condition: Vow of Enmity
 
-**[Vow of Enmity](https://bg3.wiki/wiki/Vow_of_Enmity_(condition))**
+**[Vow of Enmity](../../conditions/vow-of-enmity-condition.md)**
 
 Duration: 10 turns
 

@@ -60,7 +60,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Reaction: Sneak Attack (reaction)
 
@@ -75,7 +75,7 @@ You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_
 
 ## Reaction: Sneak Attack (Critical Hit)
 
-[Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit))
+[Sneak Attack (Critical Hit)](sneak-attack-critical-hit.md)
 
 Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 

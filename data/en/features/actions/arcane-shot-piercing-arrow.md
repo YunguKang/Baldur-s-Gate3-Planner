@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -68,7 +68,7 @@ Classes:
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
   - [Arcane Synergy](../../conditions/arcane-synergy.md)
-  - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+  - [Gloves of Archery](../../equipment/handwear/gloves-of-archery.md)
   - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
   - [Sharpshooter: All In](../passive/sharpshooter-all-in.md)
   - [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)

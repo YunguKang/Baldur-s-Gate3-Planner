@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-Deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) to targets that still have all their [hit points](https://bg3.wiki/wiki/Hit_Points).
+Deals an additional 1d10 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Stats functor context: `OnAttack`
 
 Granted by the weapons:
 
-- [The Impaler](https://bg3.wiki/wiki/The_Impaler) *(unobtainable)*
+- [The Impaler](../../equipment/weapons/the-impaler.md) *(unobtainable)*

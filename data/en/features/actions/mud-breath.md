@@ -23,17 +23,17 @@ properties:
 
 # Mud Breath
 
-**Mud Breath** is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit) action. Mud Mephits use this ability to vomit mud at all enemies in a cone.
+**Mud Breath** is a [Mud Mephit](../../creatures/mud-mephit.md) action. Mud Mephits use this ability to vomit mud at all enemies in a cone.
 
 ## Description
 
-Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
+Belch viscid mud at a foe to [Restrain](../../conditions/muddy.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - AoE: 5 m (17 ft) Cone
   - Recharge: Per turn
 
@@ -45,25 +45,25 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Muddy
 
-**[Muddy](https://bg3.wiki/wiki/Muddy)**
+**[Muddy](../../conditions/muddy.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affect entity is covered in hardened mud and its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Affect entity is covered in hardened mud and its [Movement Speed](../../core-rules/resources.md) is halved.
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## How to learn
 
-Used by creatures: [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit)
+Used by creatures: [Mud Mephit](../../creatures/mud-mephit.md)
 
 ## Notes
 
-- Despite **Mud Breath** saying it [Restrains](https://bg3.wiki/wiki/Restrained) targets, it actually applies [Muddy](https://bg3.wiki/wiki/Muddy).
+- Despite **Mud Breath** saying it [Restrains](../../conditions/restrained.md) targets, it actually applies [Muddy](../../conditions/muddy.md).

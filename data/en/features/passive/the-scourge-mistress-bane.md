@@ -60,7 +60,7 @@ Granted by the weapons:
 ## Notes
 
 - The [Bane](../../conditions/bane-condition.md) condition applied by this weapon is the same as the [Bane](../../spells/level-1/bane-spell.md) spell and does not stack.
-- Because of the bug listed below, the Battle Master Fighter's [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) applies this debuff to every target within the cone's area of effect, hit or miss.
+- Because of the bug listed below, the Battle Master Fighter's [Sweeping Attack](../actions/sweeping-attack.md) applies this debuff to every target within the cone's area of effect, hit or miss.
 - Many situations increase the self-damage dealt by this passive feature:
   - The [Savage Attacker](savage-attacker.md) feat results in secondary damage being re-rolled higher.
   - A critical hit with this axe doubles the self-damage.
@@ -72,4 +72,4 @@ Granted by the weapons:
 ## Bugs
 
 - While the item description says 'chance,' [Bane](../../spells/level-1/bane-spell.md) is always inflicted on a hit.
-- If the wielder of this axe is at 50% health or higher and they use [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) to knock out an enemy with it, they will also be knocked out, even if at full HP.
+- If the wielder of this axe is at 50% health or higher and they use [Non-Lethal Damage](../../conditions/non-lethal-damage.md) to knock out an enemy with it, they will also be knocked out, even if at full HP.

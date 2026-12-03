@@ -16,7 +16,7 @@ uids:
 
 # Blindsight
 
-**Blindsight** is a passive feature that allows a creature to perceive its surroundings without sight. As an example, the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) has Blindsight.
+**Blindsight** is a passive feature that allows a creature to perceive its surroundings without sight. As an example, the [Strange Ox](../../creatures/strange-ox.md) has Blindsight.
 
 ## Description
 
@@ -32,7 +32,7 @@ UID
 
 Used by creatures:
 
-- [Crawling Claw (creature)](../../creatures/crawling-claw-creature.md), [Fetid Ooze](../../creatures/fetid-ooze.md), [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper), [Greaseball](../../creatures/greaseball.md), [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature)), [Hook Horror Spore Servant](https://bg3.wiki/wiki/Hook_Horror_Spore_Servant), [Intellect Devourer](../../creatures/intellect-devourer.md), [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened)), [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton), [Itchy](https://bg3.wiki/wiki/Itchy), [Ochre Jelly](../../creatures/ochre-jelly.md), [Scratchy](https://bg3.wiki/wiki/Scratchy), [Shadow Creeper](../../creatures/shadow-creeper.md), [Strange Ox](https://bg3.wiki/wiki/Strange_Ox), [Us](../../creatures/us.md)
+- [Crawling Claw (creature)](../../creatures/crawling-claw-creature.md), [Fetid Ooze](../../creatures/fetid-ooze.md), [Giant Shadow Creeper](../../creatures/giant-shadow-creeper.md), [Greaseball](../../creatures/greaseball.md), [Hook Horror (creature)](../../creatures/hook-horror-creature.md), [Hook Horror Spore Servant](../../creatures/hook-horror-spore-servant.md), [Intellect Devourer](../../creatures/intellect-devourer.md), [Intellect Devourer (Weakened)](../../creatures/intellect-devourer-weakened.md), [Intellect Glutton](../../creatures/intellect-glutton.md), [Itchy](../../creatures/itchy.md), [Ochre Jelly](../../creatures/ochre-jelly.md), [Scratchy](../../creatures/scratchy.md), [Shadow Creeper](../../creatures/shadow-creeper.md), [Strange Ox](../../creatures/strange-ox.md), [Us](../../creatures/us.md)
 
 ## Notes
 

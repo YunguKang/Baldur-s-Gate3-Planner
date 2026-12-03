@@ -18,13 +18,13 @@ properties:
 
 # Nature's Step
 
-**Nature's Step** is a [Dryad](https://bg3.wiki/wiki/Dryad) toggleable passive feature. You and your allies near the Dryad are protected from [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and Poison, and can't be Restrained or Paralysed.
+**Nature's Step** is a [Dryad](../../creatures/dryad.md) toggleable passive feature. You and your allies near the Dryad are protected from [Difficult Terrain](../../conditions/difficult-terrain.md) and Poison, and can't be Restrained or Paralysed.
 
 ## Description
 
 Alter the terrain around you, allowing nearby allies in the area to travel with ease.
 
-You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), can't be [Restrained](https://bg3.wiki/wiki/Restrained) or [Paralysed](https://bg3.wiki/wiki/Paralysed), and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](../../conditions/difficult-terrain.md), can't be [Restrained](../../conditions/restrained.md) or [Paralysed](../../conditions/paralysed.md), and gain [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Properties
 
@@ -42,13 +42,13 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar, ToggledDefaul
 
 ## Condition: Nature's Step
 
-**[Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step_(condition))**
+**[Nature's Step](../../conditions/natures-step-condition.md)**
 
-- Nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) against [Poison](https://bg3.wiki/wiki/Poison) damage.
-- Immune to all conditions in the [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), and [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) status groups.
+- Nearby allies have [Resistance](../../core-rules/resistances.md) against [Poison](../../core-rules/damage-types/poison.md) damage.
+- Immune to all conditions in the [Paralyzed](../../conditions/technical/paralyzed-status-group.md), [Restrained](../../conditions/technical/restrained-status-group.md), and [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) status groups.
 
 ## How to learn
 
 Used by creatures:
 
-- [Dryad (Conjure Woodland Being)](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being))
+- [Dryad (Conjure Woodland Being)](../../creatures/dryad-conjure-woodland-being.md)

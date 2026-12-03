@@ -60,7 +60,7 @@ Duration: 1 turn
 
 ## Condition: Instinctive Charm: Unaffected
 
-**[Instinctive Charm: Unaffected](https://bg3.wiki/wiki/Instinctive_Charm:_Unaffected)**
+**[Instinctive Charm: Unaffected](../../conditions/instinctive-charm-unaffected.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -82,5 +82,5 @@ Classes:
   - The attacker becomes [Charmed](../../conditions/charmed.md) by the Enchantment wizard for 1 turn.
   - The attacker is then given an [Extra Attack](extra-attack.md), even if the attacker normally would not have access to that feature and even if the triggering attack was a spell.
   - This extra attack can be spent freely, but it cannot target the wizard due to the [Charmed](../../conditions/charmed.md) condition. Contrary to the description, using this free attack does not require an [Reaction](../../core-rules/resources.md).
-  - On a successful save, the attacker gains the [Instinctive Charm: Unaffected](https://bg3.wiki/wiki/Instinctive_Charm:_Unaffected) condition which lasts indefinitely and the attack is performed as normal. Instinctive Charm can not trigger against attackers with this condition.
+  - On a successful save, the attacker gains the [Instinctive Charm: Unaffected](../../conditions/instinctive-charm-unaffected.md) condition which lasts indefinitely and the attack is performed as normal. Instinctive Charm can not trigger against attackers with this condition.
 - The way Instinctive Charm interrupts enemy attacks is very similar to [Counterspell](../../spells/level-3/counterspell.md) except that it works against attacks targetting the Enchantment wizard. It even uses identical animations, visuals, and sound as Counterspell.

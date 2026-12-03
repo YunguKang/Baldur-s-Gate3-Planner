@@ -21,9 +21,9 @@ properties:
 
 # Mind-Claw of Tu'narath (class action)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Mind-Claw of Tu'narath** is a class action provided by the passive feature [Legendary Action: Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Legendary_Action:_Mind-Claw_of_Tu%27narath). It summons a [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) directly adjacent to the attacker who triggered the ability.
+**Mind-Claw of Tu'narath** is a class action provided by the passive feature [Legendary Action: Mind-Claw of Tu'narath](../passive/legendary-action-mind-claw-of-tunarath.md). It summons a [Mind-Claw of Tu'narath](../../creatures/mind-claw-of-tunarath.md) directly adjacent to the attacker who triggered the ability.
 
 ## Description
 
@@ -43,18 +43,18 @@ Action triggered by the reaction
 
 ## Creature: Mind-Claw of Tu'narath
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Size | Size | Size | Small | Small | Small |
 
-- **[Mindbreak](https://bg3.wiki/wiki/Mindbreak) (Bonus Action)**: Slice at a foe's psyche, allowing Inquisitor W'wargaz to possibly [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) with the target if they are not already affected.
+- **[Mindbreak](mindbreak.md) (Bonus Action)**: Slice at a foe's psyche, allowing Inquisitor W'wargaz to possibly [Mindsteal Link](mindsteal-link.md) with the target if they are not already affected.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
-Used by creatures: [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz)
+Used by creatures: [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz)
 
 ## Notes
 
-- This ability is limited to triggering twice per round. The remaining uses are tracked using the condition [Mind-Claws Available](https://bg3.wiki/wiki/Mind-Claws_Available).
+- This ability is limited to triggering twice per round. The remaining uses are tracked using the condition [Mind-Claws Available](../../conditions/mind-claws-available.md).

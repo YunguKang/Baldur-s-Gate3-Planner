@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When the wearer has 50% [hit points](https://bg3.wiki/wiki/Hit_Points) or less and is damaged by a melee attack, they deal 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) to the attacker.
+When the wearer has 50% [hit points](../../core-rules/hit-points.md) or less and is damaged by a melee attack, they deal 1d4 [Piercing](../../core-rules/damage-types/piercing.md) to the attacker.
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Stats functor context: `OnDamaged`
 
 Granted by the equipment:
 
-- [Robust Chain Shirt](https://bg3.wiki/wiki/Robust_Chain_Shirt) *(unobtainable)*
+- [Robust Chain Shirt](../../equipment/armour/robust-chain-shirt.md) *(unobtainable)*

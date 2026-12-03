@@ -26,27 +26,27 @@ properties:
 
 # Distracting Strike (Melee)
 
-> This article is about the melee weapon action. For the ranged version, see [Distracting Strike (Ranged)](https://bg3.wiki/wiki/Distracting_Strike_(Ranged)). For the passive feature that grants both weapon actions, see [Distracting Strike](https://bg3.wiki/wiki/Distracting_Strike).
+> This article is about the melee weapon action. For the ranged version, see [Distracting Strike (Ranged)](distracting-strike-ranged.md). For the passive feature that grants both weapon actions, see [Distracting Strike](../passive/distracting-strike.md).
 
-**Distracting Strike (Melee)** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) weapon action. This combat manoeuvre allows the fighter to give allies advantage on their attack rolls against a target.
+**Distracting Strike (Melee)** is a [Battle Master](../../classes/subclasses/battle-master.md) weapon action. This combat manoeuvre allows the fighter to give allies advantage on their attack rolls against a target.
 
 ## Description
 
-Distract the target, giving your allies [Advantage](https://bg3.wiki/wiki/Advantage) on their next attack roll against it.
+Distract the target, giving your allies [Advantage](../../core-rules/advantage.md) on their next attack roll against it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Does not spend [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die).)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md) (On Miss: Does not spend [Superiority Dice](../other/superiority-die.md).)
   - Range: Normal weapon range
   - Duration: 1 turn
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) the damage bonus increases from 1d8 to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md) the damage bonus increases from 1d8 to 1d10.
 
 ## Technical details
 
@@ -56,28 +56,28 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Distracted
 
-**[Distracted](https://bg3.wiki/wiki/Distracted)**
+**[Distracted](../../conditions/distracted.md)**
 
 Duration: 1 turn
 
 Not paying any attention to their surroundings.
 
-The distractor's allies have [Advantage](https://bg3.wiki/wiki/Advantage) on their next Attack Roll against the creature.
+The distractor's allies have [Advantage](../../core-rules/advantage.md) on their next Attack Roll against the creature.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Distracting Strike](https://bg3.wiki/wiki/Distracting_Strike)
+- [Distracting Strike](../passive/distracting-strike.md)
 
 ## Notes
 
-- If the next attack against the target involves multiple attack rolls at the same time (e.g., firing multiple beams from a single casting of [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) at the distracted target) [advantage](https://bg3.wiki/wiki/Advantage#Advantage) is applied against *all* of them.
+- If the next attack against the target involves multiple attack rolls at the same time (e.g., firing multiple beams from a single casting of [Scorching Ray](../../spells/level-2/scorching-ray.md) at the distracted target) [advantage](../../core-rules/advantage.md) is applied against *all* of them.

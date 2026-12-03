@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
@@ -56,8 +56,8 @@ Classes:
 
 Granted by conditions:
 
-- [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher_(condition))
+- [Dread Ambusher](../../conditions/dread-ambusher-condition.md)
 
 ## Notes
 
-- Using this attack removes the [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher_(condition)) condition which also removes the 3 m (10 ft) movement speed.
+- Using this attack removes the [Dread Ambusher](../../conditions/dread-ambusher-condition.md) condition which also removes the 3 m (10 ft) movement speed.

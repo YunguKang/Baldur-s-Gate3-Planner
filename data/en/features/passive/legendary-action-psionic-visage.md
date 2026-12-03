@@ -16,15 +16,15 @@ uids:
 
 # Legendary Action: Psionic Visage
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Psionic Visage** is a legendary [passive feature](https://bg3.wiki/wiki/Passive_feature) available to [Nere](https://bg3.wiki/wiki/Nere) in Honour mode. When attacked, Nere can cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) to protect himself from [Physical](https://bg3.wiki/wiki/Physical) damage with 3 psionic copies of himself.
+**Legendary Action: Psionic Visage** is a legendary [passive feature](../../core-rules/passive-feature.md) available to [Nere](../../creatures/nere.md) in Honour mode. When attacked, Nere can cast [Psionic Visage](../actions/psionic-visage.md) to protect himself from [Physical](../../core-rules/damage.md) damage with 3 psionic copies of himself.
 
 ## Description
 
-Once per round, Nere can use his Legendary Action to cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) on himself when attacked.
+Once per round, Nere can use his Legendary Action to cast [Psionic Visage](../actions/psionic-visage.md) on himself when attacked.
 
-When he is attacked, Nere's summoned visages will [Detonate](https://bg3.wiki/wiki/Shatter_Visage).
+When he is attacked, Nere's summoned visages will [Detonate](../actions/shatter-visage.md).
 
 Legendary Actions restore at the start of each round.
 
@@ -38,19 +38,19 @@ Stats functor context: `OnCombatStarted`, `OnRound`
 
 ## Condition: Legendary Action: Psionic Visage
 
-**[Legendary Action: Psionic Visage](https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage_(condition))**
+**[Legendary Action: Psionic Visage](../../conditions/legendary-action-psionic-visage-condition.md)**
 
-- Nere can immediately cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) on himself when attacked.
+- Nere can immediately cast [Psionic Visage](../actions/psionic-visage.md) on himself when attacked.
 
 ## How to learn
 
 Used by creatures:
 
-- [Nere](https://bg3.wiki/wiki/Nere)
+- [Nere](../../creatures/nere.md)
 
 ## Notes
 
-- Occasionally no copies get summoned when Nere is hit inside of a [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) spell (for example, by an [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast)), it is possible that sight of the damage source is needed for the reaction to be activated.[*verify*]
+- Occasionally no copies get summoned when Nere is hit inside of a [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md) spell (for example, by an [Eldritch Blast](../../spells/level-0/eldritch-blast.md)), it is possible that sight of the damage source is needed for the reaction to be activated.[*verify*]
 
 ## Brief preview
 

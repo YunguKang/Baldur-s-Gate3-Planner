@@ -23,23 +23,23 @@ properties:
 
 # Reapply Hex
 
-> See also: [Hex](https://bg3.wiki/wiki/Hex)
+> See also: [Hex](../../spells/level-1/hex.md)
 
-**Reapply Hex** is a bonus action that allows casters of [Hex](https://bg3.wiki/wiki/Hex) to move the curse to a new target without spending additional spell slots. It is granted after the previous target dies so long as [concentration](https://bg3.wiki/wiki/Concentration) on Hex is maintained.
+**Reapply Hex** is a bonus action that allows casters of [Hex](../../spells/level-1/hex.md) to move the curse to a new target without spending additional spell slots. It is granted after the previous target dies so long as [concentration](../../core-rules/concentration.md) on Hex is maintained.
 
 ## Description
 
-Curse a new creature without expending an extra [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+Curse a new creature without expending an extra [Spell Slot](../../spells/spells.md).
 
-The Cursed creature takes additional damage whenever you hit it with an attack and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks) for one [Ability](https://bg3.wiki/wiki/Character_Creation#Ability_Scores) of your choosing.
+The Cursed creature takes additional damage whenever you hit it with an attack and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) for one [Ability](../../character-creation/character-creation.md) of your choosing.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Per attack from caster)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) (Per attack from caster)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -49,23 +49,23 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Variants
 
-- [Reapply Hex (Strength)](https://bg3.wiki/wiki/Reapply_Hex_(Strength))
-- [Reapply Hex (Dexterity)](https://bg3.wiki/wiki/Reapply_Hex_(Dexterity))
-- [Reapply Hex (Constitution)](https://bg3.wiki/wiki/Reapply_Hex_(Constitution))
-- [Reapply Hex (Intelligence)](https://bg3.wiki/wiki/Reapply_Hex_(Intelligence))
-- [Reapply Hex (Wisdom)](https://bg3.wiki/wiki/Reapply_Hex_(Wisdom))
-- [Reapply Hex (Charisma)](https://bg3.wiki/wiki/Reapply_Hex_(Charisma))
+- [Reapply Hex (Strength)](reapply-hex-strength.md)
+- [Reapply Hex (Dexterity)](reapply-hex-dexterity.md)
+- [Reapply Hex (Constitution)](reapply-hex-constitution.md)
+- [Reapply Hex (Intelligence)](reapply-hex-intelligence.md)
+- [Reapply Hex (Wisdom)](reapply-hex-wisdom.md)
+- [Reapply Hex (Charisma)](reapply-hex-charisma.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Hex](https://bg3.wiki/wiki/Hex)
+- [Hex](../../spells/level-1/hex.md)
 
 ## Notes
 
-- Reapply Hex is not classified as a spell and thus will not interact with any spell-specific effects such as [Counterspell](https://bg3.wiki/wiki/Counterspell).
+- Reapply Hex is not classified as a spell and thus will not interact with any spell-specific effects such as [Counterspell](../../spells/level-3/counterspell.md).

@@ -32,7 +32,7 @@ UID
 
 ## Reaction: Infernal Resistance
 
-[Infernal Resistance](https://bg3.wiki/wiki/Infernal_Resistance) (Reaction)
+[Infernal Resistance](../actions/infernal-resistance.md) (Reaction)
 
 Once per [Long Rest](../../core-rules/resting.md), when you fail a [Saving Throw](../../core-rules/saving-throws.md), you may succeed instead.
 

@@ -19,7 +19,7 @@ properties:
 
 # Dispel Disguise
 
-**Dispel Disguise** is a special class action available only while disguised by [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) or [Seeming](https://bg3.wiki/wiki/Seeming).
+**Dispel Disguise** is a special class action available only while disguised by [Disguise Self](../../spells/level-1/disguise-self.md) or [Seeming](../../spells/level-5/seeming.md).
 
 ## Description
 
@@ -27,7 +27,7 @@ Dispel your disguise and revert to your original form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -38,11 +38,11 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
-- [Seeming](https://bg3.wiki/wiki/Seeming)
+- [Disguise Self](../../spells/level-1/disguise-self.md)
+- [Seeming](../../spells/level-5/seeming.md)

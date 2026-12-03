@@ -26,9 +26,9 @@ properties:
 
 # Frenzied Charge
 
-> This article is about the version of the ability used by NPCs. For the version used in Wild Shape: Deep Rothé form, see [Charge (Deep Rothé)](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9)). For other uses, see [Charge (disambiguation)](https://bg3.wiki/wiki/Charge_(disambiguation)).
+> This article is about the version of the ability used by NPCs. For the version used in Wild Shape: Deep Rothé form, see [Charge (Deep Rothé)](charge-deep-rothe.md). For other uses, see [Charge (disambiguation)](../../disambiguation/charge-disambiguation.md).
 
-**Frenzied Charge** is a [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) class action. Deep Rothé use this ability to ram into enemies in a straight line, dealing piercing damage and possibly knocking them back.
+**Frenzied Charge** is a [Deep Rothé](../../creatures/deep-rothe.md) class action. Deep Rothé use this ability to ram into enemies in a straight line, dealing piercing damage and possibly knocking them back.
 
 ## Description
 
@@ -38,10 +38,10 @@ Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: 1d8 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: 1d8 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - AoE: 9 m (30 ft) Line
   - Recharge: Per turn
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
+Used by creatures: [Deep Rothé](../../creatures/deep-rothe.md)
 
 ## Notes
 

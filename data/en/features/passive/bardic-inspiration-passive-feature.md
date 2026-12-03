@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+Can use [Bardic Inspiration](../actions/bardic-inspiration-class-action.md).
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 ## Grants:
 
-- [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))
+- [Bardic Inspiration](../actions/bardic-inspiration-class-action.md)
 
 ## How to learn
 
 Used by creatures:
 
-- [Amira](https://bg3.wiki/wiki/Amira), [Brinna Brightsong](https://bg3.wiki/wiki/Brinna_Brightsong), [Calliope Blingsdorf](https://bg3.wiki/wiki/Calliope_Blingsdorf), [Chapeau](https://bg3.wiki/wiki/Chapeau), [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster), [Glingo](https://bg3.wiki/wiki/Glingo), [Hiero Lue](https://bg3.wiki/wiki/Hiero_Lue), [Lady Croup](https://bg3.wiki/wiki/Lady_Croup), [Lorlarrio](https://bg3.wiki/wiki/Lorlarrio), [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat), [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), [Medrash](https://bg3.wiki/wiki/Medrash), [Milil](https://bg3.wiki/wiki/Milil), [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [The Snapping of Strings](https://bg3.wiki/wiki/The_Snapping_of_Strings), [Viola Silvertongue](https://bg3.wiki/wiki/Viola_Silvertongue)
+- [Amira](../../creatures/amira.md), [Brinna Brightsong](../../creatures/brinna-brightsong.md), [Calliope Blingsdorf](../../characters/calliope-blingsdorf.md), [Chapeau](../../creatures/chapeau.md), [Dimples Backster](../../creatures/dimples-backster.md), [Glingo](../../creatures/glingo.md), [Hiero Lue](../../creatures/hiero-lue.md), [Lady Croup](../../creatures/lady-croup.md), [Lorlarrio](../../creatures/lorlarrio.md), [Lyrux Goldthroat](../../creatures/lyrux-goldthroat.md), [Mask of Servitude (The Blushing Mermaid)](../../creatures/mask-of-servitude-the-blushing-mermaid.md), [Medrash](../../creatures/medrash.md), [Milil](../../creatures/milil.md), [Roah Moonglow](../../creatures/roah-moonglow.md), [The Snapping of Strings](../../creatures/the-snapping-of-strings.md), [Viola Silvertongue](../../characters/viola-silvertongue.md)
 
 ## Brief preview
 
-Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+Can use [Bardic Inspiration](../actions/bardic-inspiration-class-action.md).

@@ -52,7 +52,7 @@ Granted by the equipment:
 ## Notes
 
 - **Lesser Infernal Retribution** requires a [DC](../../core-rules/dice-rolls.md) 13 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) in order to deal damage.
-- This does not trigger [Heat](../../conditions/heat.md) while wearing [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves) or having [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame).
+- This does not trigger [Heat](../../conditions/heat.md) while wearing [Thermoarcanic Gloves](../../equipment/handwear/thermoarcanic-gloves.md) or having [Gripped by Kereska's Flame](../../conditions/gripped-by-kereskas-flame.md).
 
 ## Bugs
 

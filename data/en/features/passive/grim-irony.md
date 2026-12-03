@@ -55,6 +55,6 @@ Used by creatures:
 ## Notes
 
 - The wielder can get immunity to the [Hideous Laughter](../../conditions/hideous-laughter.md) condition from the critical hit effect via:
-  - [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit)
+  - [Face-Painting Kit](../../items/consumables/face-painting-kit.md)
   - [Sarevok's Horned Helmet](../../equipment/headwear/sarevoks-horned-helmet.md)
   - [Cloth of Authority](../../equipment/armour/cloth-of-authority.md)

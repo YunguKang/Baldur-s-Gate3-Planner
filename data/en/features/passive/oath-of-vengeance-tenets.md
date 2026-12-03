@@ -16,7 +16,7 @@ uids:
 
 # Oath of Vengeance Tenets
 
-**Oath of Vengeance Tenets** is a passive feature that describes the tenets that [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) paladins must adhere to.
+**Oath of Vengeance Tenets** is a passive feature that describes the tenets that [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md) paladins must adhere to.
 
 ## Description
 
@@ -38,4 +38,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+- Class level 1: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)

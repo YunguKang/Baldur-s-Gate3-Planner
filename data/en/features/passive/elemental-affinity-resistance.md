@@ -45,7 +45,7 @@ When you cast a spell that deals damage matching your draconic ancestry, you can
 
 ## Condition: Elemental Affinity: Acid Resistance
 
-**[Elemental Affinity: Acid Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Acid_Resistance)**
+**[Elemental Affinity: Acid Resistance](../../conditions/elemental-affinity-acid-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -53,7 +53,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Elemental Affinity: Cold Resistance
 
-**[Elemental Affinity: Cold Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Cold_Resistance)**
+**[Elemental Affinity: Cold Resistance](../../conditions/elemental-affinity-cold-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -61,7 +61,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Elemental Affinity: Fire Resistance
 
-**[Elemental Affinity: Fire Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)**
+**[Elemental Affinity: Fire Resistance](../../conditions/elemental-affinity-fire-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -69,7 +69,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Elemental Affinity: Lightning Resistance
 
-**[Elemental Affinity: Lightning Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Lightning_Resistance)**
+**[Elemental Affinity: Lightning Resistance](../../conditions/elemental-affinity-lightning-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -77,7 +77,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Elemental Affinity: Poison Resistance
 
-**[Elemental Affinity: Poison Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Poison_Resistance)**
+**[Elemental Affinity: Poison Resistance](../../conditions/elemental-affinity-poison-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

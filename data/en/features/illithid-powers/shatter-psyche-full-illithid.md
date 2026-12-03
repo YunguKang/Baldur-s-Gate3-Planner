@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag)), Wildshape
+[Temporary](../../spells/technical/temporary-spell-flag.md), Wildshape
 
 ## Condition: Shattered Psyche (Full-illithid)
 
-**[Shattered Psyche](https://bg3.wiki/wiki/Shattered_Psyche_(Full-illithid))**
+**[Shattered Psyche](../../conditions/shattered-psyche-full-illithid.md)**
 
 Duration: 5 turns
 

@@ -35,7 +35,7 @@ Granted by the feats: [Tough (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Faril](https://bg3.wiki/wiki/Faril), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Zevlor](../../creatures/zevlor.md)
+- [Faril](../../creatures/faril.md), [Golbraith Stredivas](../../creatures/golbraith-stredivas.md), [Zevlor](../../creatures/zevlor.md)
 
 ## Notes
 

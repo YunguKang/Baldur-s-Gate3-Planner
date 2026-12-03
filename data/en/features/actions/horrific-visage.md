@@ -29,22 +29,22 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Horrific Visage** was a [Sorcerer](https://bg3.wiki/wiki/Sorcerer) action and an [illithid power](https://bg3.wiki/wiki/Illithid_power) available in [Early Access](https://bg3.wiki/wiki/Early_Access). This ability allowed the Sorcerer to regain Sorcery Points while inflicting psychic damage on an enemy.
+**Horrific Visage** was a [Sorcerer](../../classes/sorcerer.md) action and an [illithid power](../illithid-powers/illithid-powers.md) available in [Early Access](../../meta/early-access.md). This ability allowed the Sorcerer to regain Sorcery Points while inflicting psychic damage on an enemy.
 
 ## Description
 
-Release the Eldritch magic within you to terrify a creature with your twisted powers and regain 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point).
+Release the Eldritch magic within you to terrify a creature with your twisted powers and regain 2 [Sorcery Points](../../core-rules/sorcery-point.md).
 
-The creature takes another 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn.
+The creature takes another 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage per turn.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4**: 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Psychic](../../core-rules/damage-types/psychic.md) (Per turn)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,17 +54,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Horrific Visage
 
-**[Horrific Visage](https://bg3.wiki/wiki/Horrific_Visage_(condition))**
+**[Horrific Visage](../../conditions/horrific-visage-condition.md)**
 
 Duration: 3 turns
 
-- Terrified by a sorcerer's twisted presence. Takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) each turn.
-- Removed upon succeeding an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Terrified by a sorcerer's twisted presence. Takes 1d4 [Psychic](../../core-rules/damage-types/psychic.md) each turn.
+- Removed upon succeeding an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Notes
 
-- Horrific Visage is the only non-spell action that can be used with [metamagic](https://bg3.wiki/wiki/Metamagic).
+- Horrific Visage is the only non-spell action that can be used with [metamagic](../other/metamagic.md).

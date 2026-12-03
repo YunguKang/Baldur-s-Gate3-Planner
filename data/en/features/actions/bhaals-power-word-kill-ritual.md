@@ -50,19 +50,19 @@ Version used in Explorer with a 7 turn ritual time
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Ritual Chant: Bhaal's Power Word Kill
 
-**[Ritual Chant: Bhaal's Power Word Kill](https://bg3.wiki/wiki/Ritual_Chant:_Bhaal's_Power_Word_Kill)**
+**[Ritual Chant: Bhaal's Power Word Kill](../../conditions/ritual-chant-bhaals-power-word-kill.md)**
 
 Duration: 5 turns
 
-- As part of the challenge to enter the temple, the [Farslayer](https://bg3.wiki/wiki/Ghislev) has begun chanting. It can cast Bhaal's Power Word Kill once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
+- As part of the challenge to enter the temple, the [Farslayer](../../creatures/ghislev.md) has begun chanting. It can cast Bhaal's Power Word Kill once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
 
 ## How to learn
 
-Used by creatures: [Ghislev](https://bg3.wiki/wiki/Ghislev)
+Used by creatures: [Ghislev](../../creatures/ghislev.md)
 
 ## Notes
 

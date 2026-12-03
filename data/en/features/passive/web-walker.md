@@ -16,11 +16,11 @@ uids:
 
 # Web Walker
 
-**Web Walker** is a passive feature inherent to a number of spider-like creatures in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Web Walker** is a passive feature inherent to a number of spider-like creatures in [Baldur's Gate 3](../../meta/baldurs-gate-3.md).
 
 ## Description
 
-Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed) by them.
+Isn't slowed down by [Web](../../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../../conditions/enwebbed.md) by them.
 
 ## Technical details
 
@@ -34,18 +34,18 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 
-- [Aggressive Crag Spider](https://bg3.wiki/wiki/Aggressive_Crag_Spider), [Aranea](https://bg3.wiki/wiki/Aranea), [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Aranea Major](https://bg3.wiki/wiki/Aranea_Major), [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling), [Conjured Spider (Find Familiar)](https://bg3.wiki/wiki/Conjured_Spider_(Find_Familiar)), [Conjured Spider (Shooting Spider Companion)](https://bg3.wiki/wiki/Conjured_Spider_(Shooting_Spider_Companion)), [Crag Spider](https://bg3.wiki/wiki/Crag_Spider), [Ettercap (creature)](https://bg3.wiki/wiki/Ettercap_(creature)), [Giant Spider](https://bg3.wiki/wiki/Giant_Spider), [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), [Larger Giant Spider](https://bg3.wiki/wiki/Larger_Giant_Spider), [Lur Fu](https://bg3.wiki/wiki/Lur_Fu), [Lur Jox](https://bg3.wiki/wiki/Lur_Jox), [Lur Otan](https://bg3.wiki/wiki/Lur_Otan), [Lur Xanta](https://bg3.wiki/wiki/Lur_Xanta), [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature)), [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch), [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling), [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider), [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider), [Sword Spider](https://bg3.wiki/wiki/Sword_Spider)
+- [Aggressive Crag Spider](../../creatures/aggressive-crag-spider.md), [Aranea](../../creatures/aranea.md), [Aranea Aculeata](../../creatures/aranea-aculeata.md), [Aranea Major](../../creatures/aranea-major.md), [Combustion Belly Spiderling](../../creatures/combustion-belly-spiderling.md), [Conjured Spider (Find Familiar)](../../creatures/conjured-spider-find-familiar.md), [Conjured Spider (Shooting Spider Companion)](../../creatures/conjured-spider-shooting-spider-companion.md), [Crag Spider](../../creatures/crag-spider.md), [Ettercap (creature)](../../creatures/ettercap-creature.md), [Giant Spider](../../creatures/giant-spider.md), [Kar'niss](../../creatures/karniss.md), [Larger Giant Spider](../../creatures/larger-giant-spider.md), [Lur Fu](../../creatures/lur-fu.md), [Lur Jox](../../creatures/lur-jox.md), [Lur Otan](../../creatures/lur-otan.md), [Lur Xanta](../../creatures/lur-xanta.md), [Phase Spider (creature)](../../creatures/phase-spider-creature.md), [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md), [Phase Spiderling](../../creatures/phase-spiderling.md), [Sharran Spider](../../creatures/sharran-spider.md), [Smaller Giant Spider](../../creatures/smaller-giant-spider.md), [Sword Spider](../../creatures/sword-spider.md)
 
 ## Notes
 
 See Also:
 
-- Spider Step: [Spiderstep Boots](https://bg3.wiki/wiki/Spiderstep_Boots)
+- Spider Step: [Spiderstep Boots](../../equipment/footwear/spiderstep-boots.md)
 
 ## Brief preview
 
-Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+Not slowed or [enwebbed](../../conditions/enwebbed.md) by web surfaces.

@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-You can't be unwillingly put to [Sleep](https://bg3.wiki/wiki/Sleeping).
+You can't be unwillingly put to [Sleep](../../conditions/sleeping.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 Granted by the equipment:
 
-- [Wakeful Amulet](https://bg3.wiki/wiki/Wakeful_Amulet) *(unobtainable)*
+- [Wakeful Amulet](../../equipment/amulets/wakeful-amulet.md) *(unobtainable)*

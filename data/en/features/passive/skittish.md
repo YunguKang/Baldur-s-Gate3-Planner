@@ -15,7 +15,7 @@ uids:
 
 # Skittish
 
-**Skittish** is a passive feature of [Owlbear Cubs](https://bg3.wiki/wiki/Owlbear_Cub) that lets them flee for 2 turns when badly injured
+**Skittish** is a passive feature of [Owlbear Cubs](../../creatures/owlbear-cub.md) that lets them flee for 2 turns when badly injured
 
 ## Description
 
@@ -31,17 +31,17 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Armoured Owlbear](https://bg3.wiki/wiki/Armoured_Owlbear), [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub)
+- [Armoured Owlbear](../../creatures/armoured-owlbear.md), [Owlbear Cub](../../creatures/owlbear-cub.md)
 
 ## Notes
 

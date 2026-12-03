@@ -37,12 +37,12 @@ Granted by the equipment:
 ## Notes
 
 - This passive actually grants [Advantage](../../core-rules/advantage.md) on saving throws against the following actions:
-  - [Death Burst (Mud)](https://bg3.wiki/wiki/Death_Burst_(Mud))
+  - [Death Burst (Mud)](../actions/death-burst-mud.md)
   - [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
   - [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md)
-  - [Mud Breath](https://bg3.wiki/wiki/Mud_Breath)
+  - [Mud Breath](../actions/mud-breath.md)
 - It also grants [Advantage](../../core-rules/advantage.md) on saving throws to shake off some conditions in the [Restrained](../../conditions/technical/restrained-status-group.md) condition group:
-  - [Constricted](https://bg3.wiki/wiki/Constricted)
+  - [Constricted](../../conditions/constricted.md)
   - [Ensnared](../../conditions/ensnared-ensnaring-strike.md)
   - [Entangled](../../conditions/entangled.md)
-  - [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))
+  - [Shadow-Cursed Vines](../../conditions/shadow-cursed-vines-condition.md)

@@ -19,17 +19,17 @@ properties:
 
 # Help (bonus action)
 
-**Help** is a special bonus action used by various animal summons from [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion) that have the [Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training) passive. Like the common [Help](https://bg3.wiki/wiki/Help) class action, this ability allows the animal companions to aid an ally in combat and remove negative [Conditions](https://bg3.wiki/wiki/Conditions).
+**Help** is a special bonus action used by various animal summons from [Ranger's Companion](rangers-companion.md) that have the [Exceptional Training](../passive/exceptional-training.md) passive. Like the common [Help](help.md) class action, this ability allows the animal companions to aid an ally in combat and remove negative [Conditions](../../core-rules/conditions.md).
 
 ## Description
 
 Help an ally in need.
 
-Remove [Burning](https://bg3.wiki/wiki/Burning), [Downed](https://bg3.wiki/wiki/Downed), [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)), [Entangled](https://bg3.wiki/wiki/Entangled), [Enwebbed](https://bg3.wiki/wiki/Enwebbed), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Sleeping](https://bg3.wiki/wiki/Sleeping).
+Remove [Burning](../../conditions/burning.md), [Downed](../../conditions/downed.md), [Ensnared](../../conditions/ensnared-ensnaring-strike.md), [Entangled](../../conditions/entangled.md), [Enwebbed](../../conditions/enwebbed.md), [Prone](../../conditions/technical/prone-status-group.md), [Sleeping](../../conditions/sleeping.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 1.5 m (5 ft)
 
 ## Technical details
@@ -40,23 +40,23 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Aranea Major](https://bg3.wiki/wiki/Aranea_Major), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Corvus Major](https://bg3.wiki/wiki/Corvus_Major), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), and [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+Used by creatures: [Aranea Aculeata](../../creatures/aranea-aculeata.md), [Aranea Major](../../creatures/aranea-major.md), [Corvus Celer](../../creatures/corvus-celer.md), [Corvus Major](../../creatures/corvus-major.md), [Lupus Major](../../creatures/lupus-major.md), [Lupus Optumus](../../creatures/lupus-optumus.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Ursa Major](../../creatures/ursa-major.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md), and [Verres Major](../../creatures/verres-major.md)
 
 ## Notes
 
 - Removes the following statuses:
-  - [Burning](https://bg3.wiki/wiki/Burning)
-  - [Dazed](https://bg3.wiki/wiki/Dazed)
-  - [Downed](https://bg3.wiki/wiki/Downed)
-  - [Ensnared](https://bg3.wiki/wiki/Ensnared)
-  - [Entangled](https://bg3.wiki/wiki/Entangled)
-  - [Enwebbed](https://bg3.wiki/wiki/Enwebbed)
-  - [Feigning Death](https://bg3.wiki/wiki/Feigning_Death)
-  - [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-  - [Off Balance](https://bg3.wiki/wiki/Off_Balance)
-  - [Prone](https://bg3.wiki/wiki/Prone_(status_group))
-  - [Sleeping](https://bg3.wiki/wiki/Sleeping)
+  - [Burning](../../conditions/burning.md)
+  - [Dazed](../../conditions/dazed.md)
+  - [Downed](../../conditions/downed.md)
+  - [Ensnared](../../conditions/ensnared.md)
+  - [Entangled](../../conditions/entangled.md)
+  - [Enwebbed](../../conditions/enwebbed.md)
+  - [Feigning Death](../../conditions/feigning-death.md)
+  - [Gaping Wounds](../../conditions/gaping-wounds.md)
+  - [Off Balance](../../conditions/off-balance.md)
+  - [Prone](../../conditions/technical/prone-status-group.md)
+  - [Sleeping](../../conditions/sleeping.md)

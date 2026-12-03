@@ -27,23 +27,23 @@ properties:
 
 # Extract Brain
 
-> This article is about the NPC version of the ability. For the version granted to players after undergoing complete ceremorphosis, see [Extract Brain (Full-illithid)](https://bg3.wiki/wiki/Extract_Brain_(Full-illithid)).
+> This article is about the NPC version of the ability. For the version granted to players after undergoing complete ceremorphosis, see [Extract Brain (Full-illithid)](extract-brain-full-illithid.md).
 
-**Extract Brain** is an action available to [mind flayers](https://bg3.wiki/wiki/Mind_flayer). This ability lets a mind flayer try to extract the brain of an unconscious or stunned creature, dealing massive damage and healing itself.
+**Extract Brain** is an action available to [mind flayers](../../races/mind-flayer.md). This ability lets a mind flayer try to extract the brain of an unconscious or stunned creature, dealing massive damage and healing itself.
 
 ## Description
 
-Try to extract the brain of a [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature.
+Try to extract the brain of a [Stunned](../../conditions/technical/stunned-status-group.md) or [Unconscious](../../conditions/technical/unconscious-status-group.md) creature.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 10~100 + modifiers**: 10d10 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Healing: 6~36**: 6d6 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 10~100 + modifiers**: 10d10 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Healing: 6~36**: 6d6 [Healing](../../core-rules/healing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature that is not [Prone](https://bg3.wiki/wiki/Prone)
+  - Targets: [Stunned](../../conditions/technical/stunned-status-group.md) or [unconscious](../../conditions/technical/unconscious-status-group.md) creature that is not [Prone](../../conditions/prone.md)
   - Recharge: Per turn
 
 ## Technical details
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](https://bg3.wiki/wiki/Omeluum), and [The Emperor](https://bg3.wiki/wiki/The_Emperor)
+Used by creatures: [Illithid Arcanist](../../creatures/illithid-arcanist.md), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](../../creatures/omeluum.md), and [The Emperor](../../creatures/the-emperor.md)

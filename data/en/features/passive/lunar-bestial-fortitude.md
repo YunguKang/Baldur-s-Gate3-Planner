@@ -33,7 +33,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Lunar Protection
 
-**[Lunar Protection](https://bg3.wiki/wiki/Lunar_Protection)**
+**[Lunar Protection](../../conditions/lunar-protection.md)**
 
 - You have a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells - even when Wild-Shaped.
 
@@ -49,6 +49,6 @@ Granted by the equipment:
 
 ## Bugs
 
-- [Lunar Protection](https://bg3.wiki/wiki/Lunar_Protection) granted by **Lunar Bestial Fortitude** incorrectly states it provides a +1d4 bonus to Armour Class; it is a flat +2 bonus.
+- [Lunar Protection](../../conditions/lunar-protection.md) granted by **Lunar Bestial Fortitude** incorrectly states it provides a +1d4 bonus to Armour Class; it is a flat +2 bonus.
 - Lunar Protection persists on the character after unequipping Armour of Moonbasking while affected by Starry Form.
 - When affected by a Starry Form, the bonus AC is applied a second time, resulting in a total AC bonus of 4.

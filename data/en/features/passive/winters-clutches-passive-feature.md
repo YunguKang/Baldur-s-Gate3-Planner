@@ -17,13 +17,13 @@ uids:
 
 # Winter's Clutches (passive feature)
 
-> For the gloves of the same name, see [Winter's Clutches](https://bg3.wiki/wiki/Winter%27s_Clutches).
+> For the gloves of the same name, see [Winter's Clutches](../../equipment/handwear/winters-clutches.md).
 
 **Winter's Clutches** is a passive feature that encrusts targets in frost whenever the user attacks and deals cold damage.
 
 ## Description
 
-When the wearer deals [Cold](https://bg3.wiki/wiki/Cold) damage, inflict 2 turns of [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost) upon the target(s).
+When the wearer deals [Cold](../../core-rules/damage-types/cold.md) damage, inflict 2 turns of [Encrusted with Frost](../../conditions/encrusted-with-frost.md) upon the target(s).
 
 ## Technical details
 
@@ -35,16 +35,16 @@ Stats functor context: `OnDamage`
 
 ## Condition: Encrusted with Frost
 
-**[Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost)**
+**[Encrusted with Frost](../../conditions/encrusted-with-frost.md)**
 
 Duration: 2 turns
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- When there are 7 or more turns remaining, the entity must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d4 [Cold](https://bg3.wiki/wiki/Cold)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) and become [Frozen](https://bg3.wiki/wiki/Frozen). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
-- Removed by [Burning](https://bg3.wiki/wiki/Burning).
+- Affected entity has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- When there are 7 or more turns remaining, the entity must succeed a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d4 [Cold](../../core-rules/damage-types/cold.md)[DRS](../../core-rules/damage-mechanics.md) and become [Frozen](../../conditions/frozen.md). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
+- Removed by [Burning](../../conditions/burning.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter%27s_Clutches)
+- [Winter's Clutches](../../equipment/handwear/winters-clutches.md)

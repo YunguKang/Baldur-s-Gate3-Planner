@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
@@ -79,4 +79,4 @@ Granted by items:
 
 ## Notes
 
-- Perhaps surprisingly, [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) cannot be knocked Prone as they are immune to [Unconscious](../../conditions/technical/unconscious-status-group.md), of which Prone is categorized under.
+- Perhaps surprisingly, [Steel Watchers](../../creatures/steel-watcher-creature.md) cannot be knocked Prone as they are immune to [Unconscious](../../conditions/technical/unconscious-status-group.md), of which Prone is categorized under.

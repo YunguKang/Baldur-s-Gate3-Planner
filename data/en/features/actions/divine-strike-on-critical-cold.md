@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Cold
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Cold (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Cold_(Melee)). For the ranged action, see [Divine Strike: Cold (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Cold_(Ranged)). For the regular version, see [Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Cold (Melee)](divine-strike-cold-melee.md). For the ranged action, see [Divine Strike: Cold (Ranged)](divine-strike-cold-ranged.md). For the regular version, see [Divine Strike: Cold](divine-strike-cold.md).
 
-**Divine Strike on Critical: Cold** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric reaction that deals extra cold damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Cold** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric reaction that deals extra cold damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Cold](https://bg3.wiki/wiki/Cold).
+Deal an additional 2d8 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Properties
 
-Damage: 2~162d8 [Cold](https://bg3.wiki/wiki/Cold)
+Damage: 2~162d8 [Cold](../../core-rules/damage-types/cold.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Gained when learning [Divine Strike: Elemental Fury](https://bg3.wiki/wiki/Divine_Strike:_Elemental_Fury).
+- Gained when learning [Divine Strike: Elemental Fury](divine-strike-elemental-fury.md).

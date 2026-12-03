@@ -29,7 +29,7 @@ properties:
 
 > This article is about the variant of Bite used by Alioramus. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available to [Alioramus](https://bg3.wiki/wiki/Chult_Alioramus) and [Alioramus Colossa](https://bg3.wiki/wiki/Chult_Alioramus_Colossa) which can inflict [Bleeding](https://bg3.wiki/wiki/Bleeding) and [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+**Bite** is the basic attack available to [Alioramus](../../creatures/chult-alioramus.md) and [Alioramus Colossa](../../creatures/chult-alioramus-colossa.md) which can inflict [Bleeding](../../conditions/bleeding.md) and [Gaping Wounds](../../conditions/gaping-wounds.md).
 
 ## Description
 
@@ -37,11 +37,11 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -52,26 +52,26 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## Condition: Gaping Wounds
 
-**[Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)**
+**[Gaping Wounds](../../conditions/gaping-wounds.md)**
 
 Duration: 2 turns
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ## How to learn
 
-Used by creatures: [Chult Alioramus](https://bg3.wiki/wiki/Chult_Alioramus) and [Chult Alioramus Colossa](https://bg3.wiki/wiki/Chult_Alioramus_Colossa)
+Used by creatures: [Chult Alioramus](../../creatures/chult-alioramus.md) and [Chult Alioramus Colossa](../../creatures/chult-alioramus-colossa.md)

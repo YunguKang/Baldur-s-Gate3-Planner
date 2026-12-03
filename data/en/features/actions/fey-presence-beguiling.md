@@ -26,21 +26,21 @@ properties:
 
 # Fey Presence: Beguiling
 
-**Fey Presence: Beguiling** is an [Archfey](https://bg3.wiki/wiki/Archfey) Warlock class action. This ability allows the Warlock to charm enemies at short range.
+**Fey Presence: Beguiling** is an [Archfey](../../classes/subclasses/the-archfey.md) Warlock class action. This ability allows the Warlock to charm enemies at short range.
 
 ## Description
 
-[Charm](https://bg3.wiki/wiki/Charmed) nearby foes with the feywild's beguiling, seductive magics.
+[Charm](../../conditions/charmed.md) nearby foes with the feywild's beguiling, seductive magics.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 3 m (10 ft) Radius
   - Targets: All enemies in range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,26 +50,26 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Archfey](https://bg3.wiki/wiki/The_Archfey)
+- Class level 1: [The Archfey](../../classes/subclasses/the-archfey.md)
 
-This spell is a variation of:<br>[Fey Presence](https://bg3.wiki/wiki/Fey_Presence)
+This spell is a variation of:<br>[Fey Presence](fey-presence.md)
 
 ## Bugs
 
-- This spell is *not* affected by effects which provide [advantage](https://bg3.wiki/wiki/Advantage) or [disadvantage](https://bg3.wiki/wiki/Disadvantage) on saving throws against being [Charmed](https://bg3.wiki/wiki/Charmed). Instead it is affected by those which provide advantage or disadvantage on saving throws against being [Frightened](https://bg3.wiki/wiki/Frightened) (e.g., [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)).
+- This spell is *not* affected by effects which provide [advantage](../../core-rules/advantage.md) or [disadvantage](../../core-rules/advantage.md) on saving throws against being [Charmed](../../conditions/charmed.md). Instead it is affected by those which provide advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md) (e.g., [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md)).

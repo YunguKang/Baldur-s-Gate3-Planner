@@ -49,7 +49,7 @@ If the attack misses, you gain [Advantage](../../core-rules/advantage.md) on you
 
 ## Condition: Entropic Ward
 
-**[Entropic Ward](https://bg3.wiki/wiki/Entropic_Ward_(condition))**
+**[Entropic Ward](../../conditions/entropic-ward-condition.md)**
 
 Duration: 1 turn
 

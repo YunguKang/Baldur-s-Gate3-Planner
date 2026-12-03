@@ -23,7 +23,7 @@ properties:
 
 # Wounding Ray (Spectator)
 
-**Wounding Ray** is a class action used by [Spectators](https://bg3.wiki/wiki/Spectator). It deals significant necrotic damage to its target.
+**Wounding Ray** is a class action used by [Spectators](../../creatures/spectator.md). It deals significant necrotic damage to its target.
 
 ## Description
 
@@ -31,13 +31,13 @@ Shoot an eye ray that deals immense damage.
 
 ## Properties
 
-- **Cost**: [Eyestalk action](https://bg3.wiki/wiki/Eyestalk_Action)
-- **Damage: 7~35**: 4d8 + 3 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Eyestalk action](../../core-rules/eyestalk-action.md)
+- **Damage: 7~35**: 4d8 + 3 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
 ## How to learn
 
-Used by creatures: [Spectator](https://bg3.wiki/wiki/Spectator)
+Used by creatures: [Spectator](../../creatures/spectator.md)

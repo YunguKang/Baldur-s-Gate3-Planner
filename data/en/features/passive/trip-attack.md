@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee))
-- [Trip Attack (Ranged)](https://bg3.wiki/wiki/Trip_Attack_(Ranged))
+- [Trip Attack (Melee)](../actions/trip-attack-melee.md)
+- [Trip Attack (Ranged)](../actions/trip-attack-ranged.md)
 
 ## How to learn
 

@@ -55,7 +55,7 @@ Classes:
 
 Used by creatures:
 
-- [Araj Oblodra](../../creatures/araj-oblodra.md), [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly), [Dolor](../../creatures/dolor.md), [Earspoon](https://bg3.wiki/wiki/Earspoon), [Elliot](https://bg3.wiki/wiki/Elliot), [Farlin](../../creatures/farlin.md), [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno), [Friol](../../creatures/friol.md), [Gergerann](https://bg3.wiki/wiki/Gergerann), [Huido](https://bg3.wiki/wiki/Huido), [Ironhand Grenadier](https://bg3.wiki/wiki/Ironhand_Grenadier), [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Quenora Grisly](https://bg3.wiki/wiki/Quenora_Grisly), [Snapbone](https://bg3.wiki/wiki/Snapbone), [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt), [Zhent Elf](https://bg3.wiki/wiki/Zhent_Elf), [Zhent Half-Elven](https://bg3.wiki/wiki/Zhent_Half-Elven), [Zhentmodeus](https://bg3.wiki/wiki/Zhentmodeus)
+- [Araj Oblodra](../../creatures/araj-oblodra.md), [Assassin's Folly](../../creatures/assassins-folly.md), [Dolor](../../creatures/dolor.md), [Earspoon](../../creatures/earspoon.md), [Elliot](../../creatures/elliot.md), [Farlin](../../creatures/farlin.md), [Fishbait Arno](../../creatures/fishbait-arno.md), [Friol](../../creatures/friol.md), [Gergerann](../../creatures/gergerann.md), [Huido](../../creatures/huido.md), [Ironhand Grenadier](../../creatures/ironhand-grenadier.md), [Lady Lockjaw](../../creatures/lady-lockjaw.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Quenora Grisly](../../creatures/quenora-grisly.md), [Snapbone](../../creatures/snapbone.md), [Terse Torvalt](../../creatures/terse-torvalt.md), [Zhent Elf](../../creatures/zhent-elf.md), [Zhent Half-Elven](../../creatures/zhent-half-elven.md), [Zhentmodeus](../../creatures/zhentmodeus.md)
 
 ## Notes
 
@@ -76,14 +76,14 @@ Uncanny Dodge has several bugs related to reaction mechanics.[1]
   - It can be reactivated into the "toggled on" state from "unavailable (grey)" when both the attacker and defender have a [Reaction](../../core-rules/resources.md) available.
   - Certain status applications can help to prevent the "toggled off" state and cycle Uncanny Dodge back to "toggled on" even when the user/defender does not have a [Reaction](../../core-rules/resources.md) available.
     - [Rippling Force Mail](../../equipment/armour/rippling-force-mail.md) (physical damage)
-    - [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys_(condition)) (melee only)
+    - [Armour of Agathys](../../conditions/armour-of-agathys-condition.md) (melee only)
     - [Bided Time](../../equipment/armour/bided-time.md) (melee only)
     - [Fire Shield](../../spells/level-4/fire-shield.md) (melee only)
-    - [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration_(condition)) (melee only)
+    - [Mantle of Inspiration](../../conditions/mantle-of-inspiration-condition.md) (melee only)
     - [Arcane Ward](../../conditions/arcane-ward-condition.md)
     - [Dark Justiciar Half-Plate (Very Rare)](../../equipment/armour/dark-justiciar-half-plate-very-rare.md)
     - [Rage](../../conditions/rage-condition.md)
-- If it is the user character's turn and Uncanny Dodge is in the "unavailable (grey)" state, but the user has a [Reaction](../../core-rules/resources.md) available, then they can change it back to "toggled on" by applying a status to themself. The easiest way to do this is to toggle [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage).
+- If it is the user character's turn and Uncanny Dodge is in the "unavailable (grey)" state, but the user has a [Reaction](../../core-rules/resources.md) available, then they can change it back to "toggled on" by applying a status to themself. The easiest way to do this is to toggle [Non-Lethal Damage](../../conditions/non-lethal-damage.md).
 
 ## Brief preview
 

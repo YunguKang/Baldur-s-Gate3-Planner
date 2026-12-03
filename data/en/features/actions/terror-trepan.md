@@ -25,18 +25,18 @@ properties:
 
 # Terror Trepan
 
-**Terror Trepan** is one of [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)'s class actions that allows him to attack his target's brain, dealing damage and [Frightening](https://bg3.wiki/wiki/Frightened) them. Malus must have his [assistant](https://bg3.wiki/wiki/Sister_Vanessa) hand him the trepan first.
+**Terror Trepan** is one of [Malus Thorm](../../creatures/malus-thorm.md)'s class actions that allows him to attack his target's brain, dealing damage and [Frightening](../../conditions/frightened.md) them. Malus must have his [assistant](https://bg3.wiki/wiki/Sister_Vanessa) hand him the trepan first.
 
 ## Description
 
-Bore into a foe's brain and [Frighten](https://bg3.wiki/wiki/Frightened) them.
+Bore into a foe's brain and [Frighten](../../conditions/frightened.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~80 + modifiers**: 8d10 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~80 + modifiers**: 8d10 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Target still takes half damage.)
   - Range: 2.5 m (8 ft)
   - Recharge: Per turn
 
@@ -48,22 +48,22 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by spells:
 
-- [Hand Me My Trepan](https://bg3.wiki/wiki/Hand_Me_My_Trepan)
+- [Hand Me My Trepan](hand-me-my-trepan.md)
 
-Used by creatures: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+Used by creatures: [Malus Thorm](../../creatures/malus-thorm.md)

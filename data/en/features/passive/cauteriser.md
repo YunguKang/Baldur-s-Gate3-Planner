@@ -48,4 +48,4 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Bugthimble](https://bg3.wiki/wiki/Bugthimble)
+- [Bugthimble](../../creatures/bugthimble.md)

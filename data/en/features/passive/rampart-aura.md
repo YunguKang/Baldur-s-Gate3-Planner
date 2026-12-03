@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Costs [Force Conduit](https://bg3.wiki/wiki/Force_Conduit) to remain active. All entities with or in this aura have their [movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+Costs [Force Conduit](../../conditions/force-conduit.md) to remain active. All entities with or in this aura have their [movement speed](../../core-rules/resources.md) halved.
 
 You must toggle this on in order to activate this condition.
 
@@ -49,12 +49,12 @@ Enabled context: `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Rampart Aura
 
-**[Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura_(condition))**
+**[Rampart Aura](../../conditions/rampart-aura-condition.md)**
 
-- All entities with or in this aura have their [movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- All entities with or in this aura have their [movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Treacleflow Amulet](https://bg3.wiki/wiki/Treacleflow_Amulet) *(unobtainable)*
+- [Treacleflow Amulet](../../equipment/amulets/treacleflow-amulet.md) *(unobtainable)*

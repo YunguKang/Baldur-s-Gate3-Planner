@@ -50,7 +50,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
+- [That Which Guards](../../creatures/that-which-guards.md)
 
 ## Notes
 
@@ -60,8 +60,8 @@ Used by creatures:
 ## Bugs
 
 - Dazing Smite will not activate when used with the following smites:
-  - [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) when cast at level 6
+  - [Banishing Smite (Melee)](../../spells/level-5/banishing-smite-melee.md) when cast at level 6
   - [Blinding Smite](../../spells/level-3/blinding-smite.md) when cast at level 4, 5, and 6
-  - [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged)) when cast at level 4, 5, and 6
+  - [Branding Smite (Ranged)](../../spells/level-2/branding-smite-ranged.md) when cast at level 4, 5, and 6
   - [Divine Smite (reaction)](../actions/divine-smite-reaction.md) when cast as an interrupt to a non-smite attack (including the smites mentioned in this list)
   - [Staggering Smite](../../spells/level-4/staggering-smite.md) when cast at level 5 and 6

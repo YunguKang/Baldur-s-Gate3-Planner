@@ -29,9 +29,9 @@ properties:
 
 # Repulsor (Dror Ragzlin)
 
-> This article is about the action used by Dror Ragzlin. For the illithid power, see [Repulsor (Illithid Power)](https://bg3.wiki/wiki/Repulsor_(Illithid_Power)).
+> This article is about the action used by Dror Ragzlin. For the illithid power, see [Repulsor (Illithid Power)](../illithid-powers/repulsor-illithid-power.md).
 
-**Repulsor** is a class action used by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) to damage and push back all creatures and objects in range.
+**Repulsor** is a class action used by [Dror Ragzlin](../../creatures/dror-ragzlin.md) to damage and push back all creatures and objects in range.
 
 ## Description
 
@@ -39,10 +39,10 @@ Unleash the Absolute's power to harm and push anything and anyone back 6 m (20 f
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 6 m (20 ft) Radius
   - Pushes: 6 m (20 ft)
@@ -57,8 +57,8 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+Used by creatures: [Dror Ragzlin](../../creatures/dror-ragzlin.md)

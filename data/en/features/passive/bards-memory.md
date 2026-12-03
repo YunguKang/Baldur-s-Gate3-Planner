@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Shar's gift increases your [Charisma](https://bg3.wiki/wiki/Charisma) by 2.
+Shar's gift increases your [Charisma](../../core-rules/abilities/charisma.md) by 2.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 Other ways to learn:
 
-- One of the memories that can be chosen from the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss) after successfully praying to Shar, then sacrificing a memory, and then succeeding on a hidden roll.
+- One of the memories that can be chosen from the [Mirror of Loss](../../meta/mirror-of-loss.md) after successfully praying to Shar, then sacrificing a memory, and then succeeding on a hidden roll.
 
 ## Brief preview
 
-+2 [Charisma](https://bg3.wiki/wiki/Charisma).
++2 [Charisma](../../core-rules/abilities/charisma.md).

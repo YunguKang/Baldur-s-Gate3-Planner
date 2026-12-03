@@ -35,7 +35,7 @@ Your dilophosaurus shape has a starting health of 74 [hit points](../../core-rul
 
 The hit points and damage of the dilophosaurus form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) | [Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) | [Corrosive Spit](corrosive-spit.md) |
+| Druid level | Hit points | [Bite](bite-dilophosaurus.md) | [Pounce](pounce-dilophosaurus.md) | [Corrosive Spit](corrosive-spit.md) |
 |---|---|---|---|---|
 | 10 | 74 | +1d8 | +1d8 | +1d8 |
 | 12 | 96 | +1d10 | +1d10 | +1d10 |
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Dilophosaurus
 
@@ -66,15 +66,15 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 14 |
 | Size | Size | Large |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) (Action)**: Bite a target.
+- **[Bite](bite-dilophosaurus.md) (Action)**: Bite a target.
 
 - **[Corrosive Spit](corrosive-spit.md) (Action)**: Spray a target with corrosive fluids that slowly melt away its [Armour Class](../../core-rules/armour-class.md).
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md).
+- **[Pounce](pounce-dilophosaurus.md) (Bonus Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md).
 
 ## How to learn
 

@@ -15,11 +15,11 @@ uids:
 
 # Dazzling Blows
 
-**Dazzling Blows** is a passive feature that enables attacks to potentially Blind targets. Targets must pass a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Blinded](https://bg3.wiki/wiki/Blinded).
+**Dazzling Blows** is a passive feature that enables attacks to potentially Blind targets. Targets must pass a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Blinded](../../conditions/blinded.md).
 
 ## Description
 
-Attacks from this creature can possibly [Blind](https://bg3.wiki/wiki/Blind) the target.
+Attacks from this creature can possibly [Blind](../../disambiguation/blind.md) the target.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ Stats functor context: `OnDamage`
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Shadow-Cursed Raven](https://bg3.wiki/wiki/Shadow-Cursed_Raven)
+- [Shadow-Cursed Raven](../../creatures/shadow-cursed-raven.md)

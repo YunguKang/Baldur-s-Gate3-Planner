@@ -15,7 +15,7 @@ uids:
 
 # Immune to Control Undead
 
-**Immune To Control Undead** is a passive feature that prevents this Undead creature from being magically controlled by others. Most noticeable example is the [Control Undead](https://bg3.wiki/wiki/Control_Undead) oath [paladins](https://bg3.wiki/wiki/Paladin) might have.
+**Immune To Control Undead** is a passive feature that prevents this Undead creature from being magically controlled by others. Most noticeable example is the [Control Undead](../actions/control-undead.md) oath [paladins](../../classes/paladin.md) might have.
 
 ## Description
 
@@ -33,4 +33,4 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar), [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm), [Withers](https://bg3.wiki/wiki/Withers)
+- [Balthazar](../../creatures/balthazar.md), [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Thisobald Thorm](../../creatures/thisobald-thorm.md), [Withers](../../creatures/withers.md)

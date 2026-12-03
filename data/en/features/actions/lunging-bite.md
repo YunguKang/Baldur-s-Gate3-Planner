@@ -26,19 +26,19 @@ properties:
 
 # Lunging Bite
 
-**Lunging Bite** is a [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) action. Wolves use this ability to rush toward enemies and bite them to deal piercing damage as well as knock them prone.
+**Lunging Bite** is a [Wolf Companion](wolf-companion.md) action. Wolves use this ability to rush toward enemies and bite them to deal piercing damage as well as knock them prone.
 
 ## Description
 
-Lunge at a target to bite it and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Lunge at a target to bite it and possibly knock it [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -49,26 +49,26 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Lupus](https://bg3.wiki/wiki/Lupus), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), and [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
+Used by creatures: [Lupus](../../creatures/lupus.md), [Lupus Major](../../creatures/lupus-major.md), and [Lupus Optumus](../../creatures/lupus-optumus.md)
 
 ## Notes
 
-- The "spell casting" ability used for the [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion)'s spell save DC is [Dexterity](https://bg3.wiki/wiki/Dexterity), so the DC of this attack is 10, 13, or 16 at levels 3, 5, or 11 respectively.
+- The "spell casting" ability used for the [Wolf Companion](wolf-companion.md)'s spell save DC is [Dexterity](../../core-rules/abilities/dexterity.md), so the DC of this attack is 10, 13, or 16 at levels 3, 5, or 11 respectively.

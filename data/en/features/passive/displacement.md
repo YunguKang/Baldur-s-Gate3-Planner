@@ -31,7 +31,7 @@ UID
 
 ## Condition: Displaced
 
-**[Displaced](https://bg3.wiki/wiki/Displaced)**
+**[Displaced](../../conditions/displaced.md)**
 
 Duration: 2 turns
 

@@ -50,7 +50,7 @@ Races:
 
 Used by creatures:
 
-- [Kerz](../../creatures/kerz.md), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Kerz](../../creatures/kerz.md), [Skoona](../../creatures/skoona.md)
 
 ## Brief preview
 

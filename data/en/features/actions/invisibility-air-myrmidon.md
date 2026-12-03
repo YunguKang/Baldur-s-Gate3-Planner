@@ -22,9 +22,9 @@ properties:
 
 # Invisibility (Air Myrmidon)
 
-> This article is about the invisibility action available to Air Myrmidons. For other uses, see [Invisibility (disambiguation)](https://bg3.wiki/wiki/Invisibility_(disambiguation)).
+> This article is about the invisibility action available to Air Myrmidons. For other uses, see [Invisibility (disambiguation)](../../disambiguation/invisibility-disambiguation.md).
 
-**Invisibility** is an [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon) action that allows them to become invisible for as long as they maintain concentration.
+**Invisibility** is an [Air Myrmidon](../../creatures/air-myrmidon.md) action that allows them to become invisible for as long as they maintain concentration.
 
 ## Description
 
@@ -34,11 +34,11 @@ Invisibility ends early if you attack, cast another spell, take an action, or ta
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -48,16 +48,16 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), UnavailableInDialogs
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
 ## How to learn
 
-Used by creatures: [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon) and [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)
+Used by creatures: [Air Myrmidon](../../creatures/air-myrmidon.md) and [Wild Shape: Air Myrmidon](wild-shape-air-myrmidon.md)

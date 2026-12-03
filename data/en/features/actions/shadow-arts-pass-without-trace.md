@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Pass Without Trace Aura
 
-**[Pass Without Trace Aura](https://bg3.wiki/wiki/Pass_Without_Trace_Aura)**
+**[Pass Without Trace Aura](../../conditions/pass-without-trace-aura.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

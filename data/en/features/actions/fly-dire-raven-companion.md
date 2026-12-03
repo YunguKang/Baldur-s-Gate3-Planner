@@ -24,15 +24,15 @@ properties:
 
 > See also: [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation))
 
-**Fly** is a unique movement action available to [Dire Raven Companions](https://bg3.wiki/wiki/Dire_Raven_Companion). It is equivalent to the common [Fly](https://bg3.wiki/wiki/Fly_(class_action)) action except it creates a lingering cloud of inky [darkness](https://bg3.wiki/wiki/Darkness_(cloud)) when landing.
+**Fly** is a unique movement action available to [Dire Raven Companions](dire-raven-companion.md). It is equivalent to the common [Fly](fly-class-action.md) action except it creates a lingering cloud of inky [darkness](../../core-rules/surfaces/darkness-cloud.md) when landing.
 
 ## Description
 
-Fly to a target position and create a small cloud of [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
+Fly to a target position and create a small cloud of [Darkness](../../core-rules/surfaces/darkness-cloud.md).
 
 ## Properties
 
-- **Cost**: [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Movement Speed](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
@@ -46,21 +46,21 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 2 turnsAoE: 3 m (10 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Darkness](../../core-rules/surfaces/darkness-cloud.md)**Duration: 2 turnsAoE: 3 m (10 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer)
+Used by creatures: [Corvus Celer](../../creatures/corvus-celer.md)
 
 ## Notes
 
 - As a free action, this can be repeatedly performed in a single turn as long as the raven still has movement left.
-- Corvus Celer has [Raven Sight](https://bg3.wiki/wiki/Raven_Sight) which renders it immune to the blinding effects of the darkness cloud.
+- Corvus Celer has [Raven Sight](../passive/raven-sight.md) which renders it immune to the blinding effects of the darkness cloud.

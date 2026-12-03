@@ -29,7 +29,7 @@ properties:
 
 Menace an enemy and instil a terrible [Fear](../../conditions/fearful.md) within them.
 
-You can use [Maintain Intimidating Presence](https://bg3.wiki/wiki/Maintain_Intimidating_Presence) to prolong the target's fear.
+You can use [Maintain Intimidating Presence](maintain-intimidating-presence.md) to prolong the target's fear.
 
 If the target resists this effect, it can't be targeted again until it Long Rests.
 
@@ -48,15 +48,15 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Grants:
 
-- [Maintain Intimidating Presence](https://bg3.wiki/wiki/Maintain_Intimidating_Presence)
+- [Maintain Intimidating Presence](maintain-intimidating-presence.md)
 
 ## Condition: Fearful (Intimidating Presence)
 
-**[Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence))**
+**[Fearful](../../conditions/fearful-intimidating-presence.md)**
 
 Duration: 2 turns
 
@@ -74,8 +74,8 @@ Classes:
 
 ## Notes
 
-- Only the initial application of this effect has a saving throw. [Maintain Intimidating Presence](https://bg3.wiki/wiki/Maintain_Intimidating_Presence) extends the duration without involving additional saving throws.
+- Only the initial application of this effect has a saving throw. [Maintain Intimidating Presence](maintain-intimidating-presence.md) extends the duration without involving additional saving throws.
 
 ## Bugs
 
-- This ability is not affected by effects providing Fearful saves advantage (e.g., [Countercharm](countercharm.md)) or disadvantage (e.g., [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)).
+- This ability is not affected by effects providing Fearful saves advantage (e.g., [Countercharm](countercharm.md)) or disadvantage (e.g., [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md)).

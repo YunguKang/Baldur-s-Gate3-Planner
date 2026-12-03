@@ -15,11 +15,11 @@ uids:
 
 # Charger
 
-**Charger** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It lets the user charge forward and either shove or deal extra damage to a target.
+**Charger** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It lets the user charge forward and either shove or deal extra damage to a target.
 
 ## Description
 
-Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
+Let your speed intensify your onslaught. You can [Shove](../actions/charger-shove.md) or deal additional [Weapon Damage](../actions/charger-weapon-attack.md) when you attack.
 
 ## Technical details
 
@@ -31,13 +31,13 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Charger: Shove](https://bg3.wiki/wiki/Charger:_Shove)
-- [Charger: Weapon Attack](https://bg3.wiki/wiki/Charger:_Weapon_Attack)
+- [Charger: Shove](../actions/charger-shove.md)
+- [Charger: Weapon Attack](../actions/charger-weapon-attack.md)
 
 ## How to learn
 
-Granted by the feats: [Charger (feat)](https://bg3.wiki/wiki/Charger_(feat))
+Granted by the feats: [Charger (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Brammels](https://bg3.wiki/wiki/Brammels), [Dugg](https://bg3.wiki/wiki/Dugg), [Edvidge](https://bg3.wiki/wiki/Edvidge), [Faril](https://bg3.wiki/wiki/Faril), [Forstum](https://bg3.wiki/wiki/Forstum), [Humgoole](https://bg3.wiki/wiki/Humgoole), [Karol](https://bg3.wiki/wiki/Karol), [Mofty](https://bg3.wiki/wiki/Mofty), [Nickelow](https://bg3.wiki/wiki/Nickelow), [Taslim](https://bg3.wiki/wiki/Taslim), [Vikki](https://bg3.wiki/wiki/Vikki)
+- [Brammels](../../creatures/brammels.md), [Dugg](../../creatures/dugg.md), [Edvidge](../../creatures/edvidge.md), [Faril](../../creatures/faril.md), [Forstum](../../creatures/forstum.md), [Humgoole](../../creatures/humgoole.md), [Karol](../../creatures/karol.md), [Mofty](../../creatures/mofty.md), [Nickelow](../../creatures/nickelow.md), [Taslim](../../creatures/taslim.md), [Vikki](../../creatures/vikki.md)

@@ -19,11 +19,11 @@ properties:
 
 # Giant's Rage
 
-**Giant's Rage** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian class action that is a variant of [Rage](rage.md). This ability channels the barbarian's rage towards throwing objects and people. Like other rage abilities, wearing [Heavy Armour](../../equipment/armour/armour.md) triggers the [Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded) condition, removing some benefits of Giant's Rage.
+**Giant's Rage** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian class action that is a variant of [Rage](rage.md). This ability channels the barbarian's rage towards throwing objects and people. Like other rage abilities, wearing [Heavy Armour](../../equipment/armour/armour.md) triggers the [Rage Impeded](../../conditions/rage-impeded.md) condition, removing some benefits of Giant's Rage.
 
 ## Description
 
-Enter a [Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) and increase in size. Your Rage damage bonus is doubled on Throw attacks.
+Enter a [Rage](../../conditions/giants-rage-condition.md) and increase in size. Your Rage damage bonus is doubled on Throw attacks.
 
 Gain [Resistance](../../core-rules/resistances.md) to physical damage, and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
@@ -40,11 +40,11 @@ At level 9, the bonus damage to attacks granted by Giant's Rage increases to +3 
 
 ## Condition: Giant's Rage
 
-**[Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition))**
+**[Giant's Rage](../../conditions/giants-rage-condition.md)**
 
 Duration: 10 turns
 
-- [Raging](../../conditions/rage-condition.md) and increased in [size](../../core-rules/creature-size.md). Deals an additional 2 damage (increased to 3 at barbarian level 9) with melee and improvised weapons,*[[See Notes](https://bg3.wiki/wiki/Giant's_Rage_(condition)#Notes)]* and 4 damage (increased to 6 at barbarian level 9) when throwing objects.
+- [Raging](../../conditions/rage-condition.md) and increased in [size](../../core-rules/creature-size.md). Deals an additional 2 damage (increased to 3 at barbarian level 9) with melee and improvised weapons,*[[See Notes](../../conditions/giants-rage-condition.md)]* and 4 damage (increased to 6 at barbarian level 9) when throwing objects.
 
 - Also has [resistance](../../core-rules/resistances.md) to [Physical](../../core-rules/damage.md) damage and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
@@ -52,7 +52,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 

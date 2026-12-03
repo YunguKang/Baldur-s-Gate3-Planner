@@ -64,11 +64,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Reaction: Rakish Sneak Attack (reaction)
 
-[Rakish Sneak Attack](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(reaction))
+[Rakish Sneak Attack](rakish-sneak-attack-reaction.md)
 
 Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
 
@@ -79,7 +79,7 @@ You can't use this attack if you have [Disadvantage](../../core-rules/advantage.
 
 ## Reaction: Rakish Sneak Attack (Critical Hit)
 
-[Rakish Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Critical_Hit))
+[Rakish Sneak Attack (Critical Hit)](rakish-sneak-attack-critical-hit.md)
 
 Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
 

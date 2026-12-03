@@ -21,16 +21,16 @@ properties:
 
 # Terrifying Howl
 
-This action [frightens](https://bg3.wiki/wiki/Frightened) all [humanoids](https://bg3.wiki/wiki/Humanoid) and [beasts](https://bg3.wiki/wiki/Beast) within a very generous range.
+This action [frightens](../../conditions/frightened.md) all [humanoids](../../races/humanoid.md) and [beasts](../../creatures/beast.md) within a very generous range.
 
 ## Description
 
-Let out a blood-curdling howl that [Frightens](https://bg3.wiki/wiki/Frightened) all beasts and humanoids that hear it.
+Let out a blood-curdling howl that [Frightens](../../conditions/frightened.md) all beasts and humanoids that hear it.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Details**: [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Details**: [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
 
 ## Technical details
 
@@ -40,22 +40,22 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) Spellcaster)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) Spellcaster)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Rocky](https://bg3.wiki/wiki/Rocky), [Gordis](https://bg3.wiki/wiki/Gordis), [Zina](https://bg3.wiki/wiki/Zina), and [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha)
+Used by creatures: [Rocky](../../creatures/rocky.md), [Gordis](../../creatures/gordis.md), [Zina](../../creatures/zina.md), and [Shadow Mastiff Alpha](../../creatures/shadow-mastiff-alpha.md)
 
 ## Bugs
 
-- This action applies [Fearful](https://bg3.wiki/wiki/Fearful) instead of [Frightened](https://bg3.wiki/wiki/Frightened) when used by [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha).
+- This action applies [Fearful](../../conditions/fearful.md) instead of [Frightened](../../conditions/frightened.md) when used by [Shadow Mastiff Alpha](../../creatures/shadow-mastiff-alpha.md).

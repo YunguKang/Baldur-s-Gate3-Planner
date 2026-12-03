@@ -51,7 +51,7 @@ This ability otherwise acts as [Wild Shape](wild-shape.md).
 | [Badger](wild-shape-badger.md) | 2 | 10 | +0 | 10 | 13 | 48 | 14 | 10 | 15 |
 | [Bear](wild-shape-bear.md) | 2* | 12 | +0 | 12 | 30 | 111 | 19 | 10 | 16 |
 | [Cat](wild-shape-cat.md) | 2 | 10 | +2 | 12 | 2 | 2 | 6 | 15 | 10 |
-| [Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear) | 2** | 10 | +0 | 10 | 30 | 117 | 20 | 10 | 16 |
+| [Cave Bear](wild-shape-cave-bear.md) | 2** | 10 | +0 | 10 | 30 | 117 | 20 | 10 | 16 |
 | [Spider](wild-shape-spider.md) | 2 | 11 | +3 | 14 | 20 | 74 | 14 | 16 | 12 |
 | [Wolf](wild-shape-wolf.md) | 2 | 12 | +2 | 14 | 18 | 97 | 17 | 15 | 15 |
 | [Deep Rothé](wild-shape-deep-rothe.md) | 4 | 10 | +0 | 10 | 23 | 48 | 18 | 10 | 14 |
@@ -81,7 +81,7 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 

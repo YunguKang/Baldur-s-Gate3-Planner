@@ -40,7 +40,7 @@ UID
 
 ## Condition: Inquisitor's Might
 
-**[Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor's_Might_(condition))**
+**[Inquisitor's Might](../../conditions/inquisitors-might-condition.md)**
 
 Duration: 2 turns
 

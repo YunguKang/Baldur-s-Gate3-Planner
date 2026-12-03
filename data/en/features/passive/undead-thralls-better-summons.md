@@ -43,4 +43,4 @@ Classes:
 
 ## Bugs
 
-- Due to a coding error, zombies summoned via [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion) and ghouls summoned via [Animate Dead: Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul) by a wizard with this feature, while affected by [Rejuvenating Miasma](https://bg3.wiki/wiki/Rejuvenating_Miasma), fail to spawn unless a corpse is targeted, wasting the spell slot used to cast Animate Dead.
+- Due to a coding error, zombies summoned via [Animate Dead: Zombie Battalion](../../spells/level-4/animate-dead-zombie-battalion.md) and ghouls summoned via [Animate Dead: Ghoul](../../spells/level-5/animate-dead-ghoul.md) by a wizard with this feature, while affected by [Rejuvenating Miasma](../../conditions/rejuvenating-miasma.md), fail to spawn unless a corpse is targeted, wasting the spell slot used to cast Animate Dead.

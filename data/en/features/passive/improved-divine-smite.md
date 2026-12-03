@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Aylin](../../creatures/aylin.md), [Devella Fountainhead](../../creatures/devella-fountainhead.md), [Faril](https://bg3.wiki/wiki/Faril), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch)
+- [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md), [Aylin](../../creatures/aylin.md), [Devella Fountainhead](../../creatures/devella-fountainhead.md), [Faril](../../creatures/faril.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), [Oathless Wretch](../../creatures/oathless-wretch.md)
 
 ## Brief preview
 

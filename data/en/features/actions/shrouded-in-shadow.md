@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Invisible
 

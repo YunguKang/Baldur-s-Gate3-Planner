@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When you kill an enemy with a melee attack, regain one of your spent 1st Level [spell slots](https://bg3.wiki/wiki/Spell_Slot).
+When you kill an enemy with a melee attack, regain one of your spent 1st Level [spell slots](../../spells/spells.md).
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Arcane Absorption Dagger](https://bg3.wiki/wiki/Arcane_Absorption_Dagger) *(unobtainable)*
+- [Arcane Absorption Dagger](../../equipment/weapons/arcane-absorption-dagger.md) *(unobtainable)*

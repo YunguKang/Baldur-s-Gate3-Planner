@@ -23,21 +23,21 @@ properties:
 
 # Reapply Hex (Charisma)
 
-> See also: [Hex](https://bg3.wiki/wiki/Hex) and [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex)
+> See also: [Hex](../../spells/level-1/hex.md) and [Reapply Hex](reapply-hex.md)
 
-**Reapply Hex (Charisma)** is a bonus action that allows casters of [Hex](https://bg3.wiki/wiki/Hex) to move the curse to a new target without spending additional spell slots. It is granted after the previous target dies so long as [concentration](https://bg3.wiki/wiki/Concentration) on Hex is maintained. This variant of the curse imposes disadvantage on Charisma [Ability checks](https://bg3.wiki/wiki/Ability_check) (but not [Saving throws](https://bg3.wiki/wiki/Saving_throw)).
+**Reapply Hex (Charisma)** is a bonus action that allows casters of [Hex](../../spells/level-1/hex.md) to move the curse to a new target without spending additional spell slots. It is granted after the previous target dies so long as [concentration](../../core-rules/concentration.md) on Hex is maintained. This variant of the curse imposes disadvantage on Charisma [Ability checks](../../core-rules/abilities.md) (but not [Saving throws](../../core-rules/saving-throws.md)).
 
 ## Description
 
-Deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage when you attack the target and impart [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage when you attack the target and impart [Disadvantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Per attack from caster)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) (Per attack from caster)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex)
+This spell is a variation of:<br>[Reapply Hex](reapply-hex.md)

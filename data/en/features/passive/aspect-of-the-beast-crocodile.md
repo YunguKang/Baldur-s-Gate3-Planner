@@ -42,5 +42,5 @@ Classes:
 
 ## Notes
 
-- For the purpose of this passive, "water-based surfaces" are [Water](../../core-rules/surfaces/water-surface.md), [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)), [Oil](https://bg3.wiki/wiki/Oil), [Grease](../../core-rules/surfaces/grease-surface.md), and [Ice](../../core-rules/surfaces/ice.md). Any other surface, like [Electrified Water](../../core-rules/surfaces/electrified-water.md), will not activate the effects of this passive.
+- For the purpose of this passive, "water-based surfaces" are [Water](../../core-rules/surfaces/water-surface.md), [Alcohol](../../core-rules/surfaces/alcohol-surface.md), [Oil](../../core-rules/surfaces/oil.md), [Grease](../../core-rules/surfaces/grease-surface.md), and [Ice](../../core-rules/surfaces/ice.md). Any other surface, like [Electrified Water](../../core-rules/surfaces/electrified-water.md), will not activate the effects of this passive.
 - The effect gives advantage against slipping on ice rather than advantage against being knocked prone by any source while on ice like the description might imply.

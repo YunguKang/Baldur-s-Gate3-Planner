@@ -29,7 +29,7 @@ properties:
 
 # Water Whip: Pull
 
-**Water Whip: Pull** is a class action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to deal damage and pull a target towards them.
+**Water Whip: Pull** is a class action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to deal damage and pull a target towards them.
 
 ## Description
 
@@ -37,16 +37,16 @@ Use the water whip to pull the target towards you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 3~30**: 3d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
+- **Damage: 3~30**: 3d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
   - Pulls: 9 m (30 ft)
 
 ## At higher levels
 
-At level 9 with [Improved Elemental Casting](https://bg3.wiki/wiki/Improved_Elemental_Casting), the damage increases to 4d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+At level 9 with [Improved Elemental Casting](../passive/improved-elemental-casting.md), the damage increases to 4d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
 
 ## Technical details
 
@@ -56,26 +56,26 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Martial Arts: Unarmed Strike
 
-**[Martial Arts: Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Unarmed_Strike)**
+**[Martial Arts: Unarmed Strike](../../conditions/martial-arts-unarmed-strike.md)**
 
 Duration: 1 turn
 
-- You can make an unarmed attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this turn.
+- You can make an unarmed attack as a [Bonus Action](../../core-rules/resources.md) this turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Water Whip](https://bg3.wiki/wiki/Water_Whip)
+This spell is a variation of:<br>[Water Whip](water-whip.md)
 
 ## Notes
 
-- Along with [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake) (which uses an unarmed attack roll), this is the only other Way of Four Elements abilities that scales with Strength or Dexterity rather than Wisdom.
-- Since this uses weapon action DC, [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre) from the [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster) will apply. Conversely, bonuses to spell save DC such as [Lay Bare Their Weakness](https://bg3.wiki/wiki/Lay_Bare_Their_Weakness) from the [Hat of Uninhibited Kushigo](https://bg3.wiki/wiki/Hat_of_Uninhibited_Kushigo) *will not* apply.
+- Along with [Fangs of the Fire Snake](fangs-of-the-fire-snake.md) (which uses an unarmed attack roll), this is the only other Way of Four Elements abilities that scales with Strength or Dexterity rather than Wisdom.
+- Since this uses weapon action DC, [Heightened Manoeuvre](../passive/heightened-manoeuvre.md) from the [Gauntlets of the Warmaster](../../equipment/handwear/gauntlets-of-the-warmaster.md) will apply. Conversely, bonuses to spell save DC such as [Lay Bare Their Weakness](../passive/lay-bare-their-weakness.md) from the [Hat of Uninhibited Kushigo](../../equipment/headwear/hat-of-uninhibited-kushigo.md) *will not* apply.
 
 ## Bugs
 
-- Pulling a target off of a ledge with this spell cannot cause fall damage since it is missing the [AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)) flag.
+- Pulling a target off of a ledge with this spell cannot cause fall damage since it is missing the [AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md) flag.
 - The combat log will incorrectly show the DC calculation as the base DC + Wisdom modifier + proficiency bonus, but the resulting DC will still be based on the higher of the character's Dexterity or Strength modifier.

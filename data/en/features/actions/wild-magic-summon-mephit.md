@@ -18,7 +18,7 @@ properties:
 
 # Wild Magic: Summon Mephit
 
-**Wild Magic: Summon Mephit** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it summons [Mephit](https://bg3.wiki/wiki/Mephit) that is hostile to every creature in the area, including the caster.
+**Wild Magic: Summon Mephit** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it summons [Mephit](../../races/mephit.md) that is hostile to every creature in the area, including the caster.
 
 ## Description
 
@@ -36,7 +36,7 @@ UID
 
 ## Creature: Mud Mephit
 
-| [STR](https://bg3.wiki/wiki/Strength) **8** (-1) | [DEX](https://bg3.wiki/wiki/Dexterity) **12** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **9** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **11** | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **8** (-1) | [DEX](../../core-rules/abilities/dexterity.md) **12** (+1) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **9** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **11** | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 18 | 18 | 18 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
@@ -44,19 +44,19 @@ UID
 
 (Summoned if the character level is 3 or less)
 
-- **[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Mud)) (Action)**: Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy_(Condition)) and hurting them.
+- **[Death Burst](death-burst-mud.md) (Action)**: Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy_(Condition)) and hurting them.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Mud Breath](https://bg3.wiki/wiki/Mud_Breath) (Action)**: Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy_(Condition)) it. (Recharge: Per turn.)
+- **[Mud Breath](mud-breath.md) (Action)**: Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy_(Condition)) it. (Recharge: Per turn.)
 
-- **[Muddy Claws](https://bg3.wiki/wiki/Muddy_Claws) (Action)**: Lash out with deadly fists.
+- **[Muddy Claws](muddy-claws.md) (Action)**: Lash out with deadly fists.
 
-- **[Mud Fling](https://bg3.wiki/wiki/Mud_Fling) (Action)**: Throw a hunk of mud.
+- **[Mud Fling](mud-fling.md) (Action)**: Throw a hunk of mud.
 
 ## Creature: Magma Mephit
 
-| [STR](https://bg3.wiki/wiki/Strength) **8** (-1) | [DEX](https://bg3.wiki/wiki/Dexterity) **12** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **7** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **8** (-1) | [DEX](../../core-rules/abilities/dexterity.md) **12** (+1) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **7** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 12 | 12 | 12 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
@@ -64,18 +64,18 @@ UID
 
 (Summoned if the character level is higher than 3)
 
-- **[Burning Claws](https://bg3.wiki/wiki/Burning_Claws) (Action)**: Lash out with burning claws, dealing 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Burning Claws](burning-claws.md) (Action)**: Lash out with burning claws, dealing 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Fire))**: Explode in a burst of fire.
+- **[Death Burst](death-burst-fire.md)**: Explode in a burst of fire.
 
-- **[Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Magma_Mephit)) (Action)**: Exhale a cone of fire. (Recharge: Per turn.)
+- **[Fire Breath](fire-breath-magma-mephit.md) (Action)**: Exhale a cone of fire. (Recharge: Per turn.)
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Heat Metal](https://bg3.wiki/wiki/Heat_Metal) (Action + Level 2 Spell Slot)**: Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Heat Metal](../../spells/level-2/heat-metal.md) (Action + Level 2 Spell Slot)**: Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

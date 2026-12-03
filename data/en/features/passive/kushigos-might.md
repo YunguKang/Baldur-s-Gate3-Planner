@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer deals an additional **1d4** damage with [Throw](https://bg3.wiki/wiki/Throw) Attacks and attacks made with [Improvised Weapons](https://bg3.wiki/wiki/Improvised_Melee_Weapon).
+The wearer deals an additional **1d4** damage with [Throw](../actions/throw.md) Attacks and attacks made with [Improvised Weapons](../actions/improvised-melee-weapon.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo)
+- [Gloves of Uninhibited Kushigo](../../equipment/handwear/gloves-of-uninhibited-kushigo.md)

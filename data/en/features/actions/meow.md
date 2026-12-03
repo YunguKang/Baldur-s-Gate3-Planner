@@ -19,7 +19,7 @@ properties:
 
 # Meow
 
-**Meow** is a [Wild Shape: Cat](wild-shape-cat.md) and [Find Familiar: Cat](https://bg3.wiki/wiki/Find_Familiar:_Cat) Action. Cats use this ability to distract enemies.
+**Meow** is a [Wild Shape: Cat](wild-shape-cat.md) and [Find Familiar: Cat](../../spells/level-1/find-familiar-cat.md) Action. Cats use this ability to distract enemies.
 
 ## Description
 
@@ -38,11 +38,11 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Conjured Cat](https://bg3.wiki/wiki/Conjured_Cat) and [Wild Shape: Cat](wild-shape-cat.md)
+Used by creatures: [Conjured Cat](../../creatures/conjured-cat.md) and [Wild Shape: Cat](wild-shape-cat.md)
 
 ## Notes
 

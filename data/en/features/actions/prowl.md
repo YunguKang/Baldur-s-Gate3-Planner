@@ -45,7 +45,7 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), UnavailableInDialogs, Wildshape
+[IsMelee](../../spells/technical/ismelee-spell-flag.md), UnavailableInDialogs, Wildshape
 
 ## Condition: Invisible
 
@@ -59,7 +59,7 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 ## Condition: Prowling
 
-**[Prowling](https://bg3.wiki/wiki/Prowling)**
+**[Prowling](../../conditions/prowling.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -76,4 +76,4 @@ Used by creatures: [Wild Shape: Panther](wild-shape-panther.md)
 
 ## Bugs
 
-- Due to an oversight in the code, when a druid of level 8 or higher uses Prowl, any condition lost or gained, including hidden ones, removes both [Invisible](../../conditions/invisible.md) and [Prowling](https://bg3.wiki/wiki/Prowling).
+- Due to an oversight in the code, when a druid of level 8 or higher uses Prowl, any condition lost or gained, including hidden ones, removes both [Invisible](../../conditions/invisible.md) and [Prowling](../../conditions/prowling.md).

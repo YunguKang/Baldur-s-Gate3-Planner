@@ -25,7 +25,7 @@ properties:
 
 # Hound of Ill Omen
 
-**Hound of Ill Omen** is a [Shadow Magic](../../classes/subclasses/shadow-magic.md) sorcerer class action which allows them to summon [Nimbus](https://bg3.wiki/wiki/Nimbus), a shadow mastiff.
+**Hound of Ill Omen** is a [Shadow Magic](../../classes/subclasses/shadow-magic.md) sorcerer class action which allows them to summon [Nimbus](../../creatures/nimbus.md), a shadow mastiff.
 
 ## Description
 
@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag))
+[IgnorePreviouslyPickedEntities](../../spells/technical/ignorepreviouslypickedentities-spell-flag.md)
 
 ## Creature: Nimbus
 
@@ -57,15 +57,15 @@ Spell flags
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Movement Speed | Movement Speed | Movement Speed | 15 m (50 ft) | 15 m (50 ft) | 15 m (50 ft) |
 
-- **[Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite) (Action)**: Bite a target and possibly place an [Omen](https://bg3.wiki/wiki/Hound's_Omen_(Condition)) on them.
+- **[Ominous Bite](ominous-bite.md) (Action)**: Bite a target and possibly place an [Omen](https://bg3.wiki/wiki/Hound's_Omen_(Condition)) on them.
 
-- **[Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle) (Action)**: Trap your enemies in shadowy vines.
+- **[Umbral Tangle](umbral-tangle.md) (Action)**: Trap your enemies in shadowy vines.
 
-- **[Splinter Shadow](https://bg3.wiki/wiki/Splinter_Shadow) (Reaction)**: When you are attacked by a melee attack that does not deal [Radiant damage](https://bg3.wiki/wiki/Radiant_damage), splinter off a piece of yourself to spawn a new version from the shadows.
+- **[Splinter Shadow](splinter-shadow.md) (Reaction)**: When you are attacked by a melee attack that does not deal [Radiant damage](https://bg3.wiki/wiki/Radiant_damage), splinter off a piece of yourself to spawn a new version from the shadows.
 
 **Under special circumstances only:**
 
-- **[Right Behind You](https://bg3.wiki/wiki/Right_Behind_You) (Reaction)**: Materialise next to your summoner's victim.
+- **[Right Behind You](right-behind-you.md) (Reaction)**: Materialise next to your summoner's victim.
 
 ## How to learn
 

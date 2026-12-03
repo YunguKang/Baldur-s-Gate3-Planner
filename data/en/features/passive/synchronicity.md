@@ -25,7 +25,7 @@ uids:
 
 ## Description
 
-This weapon deals additional damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+This weapon deals additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## Technical details
 
@@ -41,12 +41,12 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Arcanely Honed
 
-**[Arcanely Honed](https://bg3.wiki/wiki/Arcanely_Honed)**
+**[Arcanely Honed](../../conditions/arcanely-honed.md)**
 
-- Deal additional damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- Deal additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Blood-Bound Blade](https://bg3.wiki/wiki/Blood-Bound_Blade) *(unobtainable)*
+- [Blood-Bound Blade](../../equipment/weapons/blood-bound-blade.md) *(unobtainable)*

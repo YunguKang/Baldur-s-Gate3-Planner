@@ -50,7 +50,7 @@ Toggle off context: `OnCastResolved`
 
 ## Condition: Adroit Caster
 
-**[Adroit Caster](https://bg3.wiki/wiki/Adroit_Caster_(condition))**
+**[Adroit Caster](../../conditions/adroit-caster-condition.md)**
 
 - [Cantrips](../../spells/lists/list-of-cantrips.md) targeting foes and allies can target an additional creature. The same target can be chosen twice.
 

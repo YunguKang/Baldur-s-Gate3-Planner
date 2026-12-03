@@ -52,7 +52,7 @@ Granted by the equipment:
 
 - Due to the way the game handles damage calculations, if the attacker lands a critical hit, Caustic Reprisal damage is doubled from 1d4 to 2d4.
 - Caustic Reprisal only activates if the wearer takes damage. For example, when damage is reduced to 0 by [Arcane Ward](arcane-ward.md), Caustic Reprisal does not activate.
-- Acid damage from Caustic Reprisal does not activate the [Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion) passive on the [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves).
+- Acid damage from Caustic Reprisal does not activate the [Ichorous Corrosion](ichorous-corrosion.md) passive on the [Ichorous Gloves](../../equipment/handwear/ichorous-gloves.md).
 
 ## Bugs
 

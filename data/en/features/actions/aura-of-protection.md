@@ -39,7 +39,7 @@ UID
 
 ## Condition: Aura of Protection (aura)
 
-**[Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection_(aura))**
+**[Aura of Protection](../../conditions/aura-of-protection-aura.md)**
 
 Duration: Permanent
 

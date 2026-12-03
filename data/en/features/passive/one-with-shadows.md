@@ -16,9 +16,9 @@ uids:
 
 # One with Shadows
 
-> Not to be confused with [One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows)
+> Not to be confused with [One with the Shadows](../../conditions/one-with-the-shadows.md)
 
-**One with Shadows** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to vanish into the darkness and become [Invisible](https://bg3.wiki/wiki/One_with_the_Shadows).
+**One with Shadows** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to vanish into the darkness and become [Invisible](../../conditions/one-with-the-shadows.md).
 
 ## Description
 

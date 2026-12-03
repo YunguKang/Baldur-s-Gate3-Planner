@@ -30,9 +30,9 @@ properties:
 
 # Pushing Attack (Titanstring Bow)
 
-> See also: [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) and [Pushing Attack (Ranged)](https://bg3.wiki/wiki/Pushing_Attack_(Ranged))
+> See also: [Pushing Attack (Melee)](pushing-attack-melee.md) and [Pushing Attack (Ranged)](pushing-attack-ranged.md)
 
-**Pushing Attack (Ranged)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters wielding the [Titanstring Bow](../../equipment/weapons/titanstring-bow.md). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Pushing_Attack_(Ranged)) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md).
+**Pushing Attack (Ranged)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters wielding the [Titanstring Bow](../../equipment/weapons/titanstring-bow.md). It is a variant of the [Battle Master manoeuvre](pushing-attack-ranged.md) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md).
 
 ## Description
 
@@ -57,7 +57,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 

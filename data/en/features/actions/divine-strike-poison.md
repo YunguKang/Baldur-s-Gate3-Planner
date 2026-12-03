@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
@@ -72,7 +72,7 @@ Deal an additional 1d8 [Poison](../../core-rules/damage-types/poison.md).
 
 ## Reaction: Divine Strike on Critical: Poison
 
-[Divine Strike on Critical: Poison](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Poison)
+[Divine Strike on Critical: Poison](divine-strike-on-critical-poison.md)
 
 Deal an additional 2d8 [Poison](../../core-rules/damage-types/poison.md).
 

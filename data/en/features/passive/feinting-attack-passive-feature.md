@@ -30,7 +30,7 @@ UID
 
 ## Grants:
 
-- [Feinting Attack](https://bg3.wiki/wiki/Feinting_Attack)
+- [Feinting Attack](../actions/feinting-attack.md)
 
 ## How to learn
 

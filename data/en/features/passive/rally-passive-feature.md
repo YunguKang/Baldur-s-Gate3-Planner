@@ -30,7 +30,7 @@ UID
 
 ## Grants:
 
-- [Rally](https://bg3.wiki/wiki/Rally)
+- [Rally](../actions/rally.md)
 
 ## How to learn
 

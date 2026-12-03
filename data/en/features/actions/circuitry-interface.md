@@ -21,18 +21,18 @@ properties:
 
 # Circuitry Interface
 
-**Circuitry Interface** is a unique class action that can be used while wearing [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton).
+**Circuitry Interface** is a unique class action that can be used while wearing [Gloves of the Automaton](../../equipment/handwear/gloves-of-the-automaton.md).
 
 ## Description
 
-You are considered a [construct](https://bg3.wiki/wiki/Construct). Your weapon [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) have [Advantage](https://bg3.wiki/wiki/Advantage), and you have [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+You are considered a [construct](../../creatures/construct.md). Your weapon [Attack Rolls](../../core-rules/attacks.md) have [Advantage](../../core-rules/advantage.md), and you have [resistance](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -42,23 +42,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Form of Artifice
 
-**[Form of Artifice](https://bg3.wiki/wiki/Form_of_Artifice)**
+**[Form of Artifice](../../conditions/form-of-artifice.md)**
 
 Duration: 10 turns
 
-- Your constructed form grants you [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- Your constructed form grants you [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [resistance](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton)
+- [Gloves of the Automaton](../../equipment/handwear/gloves-of-the-automaton.md)
 
 ## Notes
 
-- This ability allows the user to wield the [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation) safely.
-- As a construct, the user cannot benefit from many healing spells such as [Healing Word](https://bg3.wiki/wiki/Healing_Word).
+- This ability allows the user to wield the [Light of Creation](../../equipment/weapons/light-of-creation.md) safely.
+- As a construct, the user cannot benefit from many healing spells such as [Healing Word](../../spells/level-1/healing-word.md).

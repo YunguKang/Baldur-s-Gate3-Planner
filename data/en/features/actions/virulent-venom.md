@@ -45,11 +45,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Virulent Venom
 
-**[Virulent Venom](https://bg3.wiki/wiki/Virulent_Venom_(condition))**
+**[Virulent Venom](../../conditions/virulent-venom-condition.md)**
 
 Duration: 10 turns
 

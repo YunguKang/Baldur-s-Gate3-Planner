@@ -15,7 +15,7 @@ uids:
 
 # Divine Retaliation
 
-**Divine Retaliation** is a reaction used by [Guardians of Faith](https://bg3.wiki/wiki/Guardian_of_Faith_(creature)) when a nearby enemy attacks an ally. Upon activation, the Guardian of Faith will use [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian) on the attacker.
+**Divine Retaliation** is a reaction used by [Guardians of Faith](../../creatures/guardian-of-faith-creature.md) when a nearby enemy attacks an ally. Upon activation, the Guardian of Faith will use [Strike of the Guardian](strike-of-the-guardian.md) on the attacker.
 
 ## Description
 
@@ -23,7 +23,7 @@ Strike back at the enemy that attacked you or your ally.
 
 ## Properties
 
-Damage: 4020 [Radiant](https://bg3.wiki/wiki/Radiant) (To target)+ 20 [Radiant](https://bg3.wiki/wiki/Radiant) (To self)
+Damage: 4020 [Radiant](../../core-rules/damage-types/radiant.md) (To target)+ 20 [Radiant](../../core-rules/damage-types/radiant.md) (To self)
 
 ## Technical details
 
@@ -43,8 +43,8 @@ Enable Contexts
 
 Granted by features:
 
-- [Retaliation](https://bg3.wiki/wiki/Retaliation)
+- [Retaliation](../passive/retaliation.md)
 
 ## Notes
 
-- This reaction does not cost a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource and thus can trigger multiple times per turn.
+- This reaction does not cost a [Reaction](../../core-rules/resources.md) resource and thus can trigger multiple times per turn.

@@ -16,11 +16,11 @@ uids:
 
 # Drow Weapon Training
 
-**Drow Weapon Training** is a passive feature that grants [Drow](https://bg3.wiki/wiki/Drow) Proficiency with the Rapier, Shortsword, and Hand Crossbow.
+**Drow Weapon Training** is a passive feature that grants [Drow](../../races/drow.md) Proficiency with the Rapier, Shortsword, and Hand Crossbow.
 
 ## Description
 
-You have [proficiency](https://bg3.wiki/wiki/Proficiency) with [Rapiers](https://bg3.wiki/wiki/Rapiers), [Shortswords](https://bg3.wiki/wiki/Shortswords), and [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows).
+You have [proficiency](../../core-rules/proficiency.md) with [Rapiers](../../equipment/other/rapiers.md), [Shortswords](../../equipment/other/shortswords.md), and [Hand Crossbows](../../equipment/other/hand-crossbows.md).
 
 ## Technical details
 
@@ -34,14 +34,14 @@ Property flags: ForceShowInCC, Highlighted
 
 Races:
 
-- Character level 1: [Drow](https://bg3.wiki/wiki/Drow)
+- Character level 1: [Drow](../../races/drow.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Minthara](https://bg3.wiki/wiki/Minthara), [Ver'yll Wenkiir](https://bg3.wiki/wiki/Ver%27yll_Wenkiir)
+- [Minthara](../../creatures/minthara.md), [Ver'yll Wenkiir](../../creatures/veryll-wenkiir.md)
 
 ## Brief preview
 
-Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [rapiers](https://bg3.wiki/wiki/Rapiers), [shortswords](https://bg3.wiki/wiki/Shortswords), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
+Has [proficiency](../../core-rules/proficiency.md) with [rapiers](../../equipment/other/rapiers.md), [shortswords](../../equipment/other/shortswords.md), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).

@@ -38,7 +38,7 @@ Target yourself or an ally to additionally grant the target's [proficiency bonus
 
 ## Condition: Righteous Clarity
 
-**[Righteous Clarity](https://bg3.wiki/wiki/Righteous_Clarity_(condition))**
+**[Righteous Clarity](../../conditions/righteous-clarity-condition.md)**
 
 Duration: 10 turns
 

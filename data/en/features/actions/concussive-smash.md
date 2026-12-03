@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Dazed
 
@@ -80,4 +80,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Notes
 
-- Concussive Smash is the *only* action in the game (aside from the [spiritual weapon version](https://bg3.wiki/wiki/Concussive_Smash_(Spiritual_Weapon))) that uses [hybrid DC](https://bg3.wiki/wiki/Hybrid_DC).
+- Concussive Smash is the *only* action in the game (aside from the [spiritual weapon version](concussive-smash-spiritual-weapon.md)) that uses [hybrid DC](https://bg3.wiki/wiki/Hybrid_DC).

@@ -26,13 +26,13 @@ properties:
 
 # Bite (Vampire Spawn)
 
-> This article is about the variant of Bite available to vampire spawn. For the variant used by Astarion, see [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite). For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
+> This article is about the variant of Bite available to vampire spawn. For the variant used by Astarion, see [Vampire Bite](vampire-bite.md). For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
 **Bite** is a class action available to [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn). It deals necrotic damage and blood-saps a target.
 
 ## Description
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
@@ -52,11 +52,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blood-Sapped
 
-**[Blood-Sapped](https://bg3.wiki/wiki/Blood-Sapped)**
+**[Blood-Sapped](../../conditions/blood-sapped.md)**
 
 Duration: 4 turns
 

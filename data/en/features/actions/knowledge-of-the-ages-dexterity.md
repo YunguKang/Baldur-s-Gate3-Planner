@@ -20,15 +20,15 @@ properties:
 
 # Knowledge of the Ages: Dexterity
 
-**Knowledge of the Ages** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics. It allows these clerics to channel divine power, gaining [proficiency](https://bg3.wiki/wiki/Proficiency) in all [skills](https://bg3.wiki/wiki/Skills) based on [Dexterity](https://bg3.wiki/wiki/Dexterity).
+**Knowledge of the Ages** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics. It allows these clerics to channel divine power, gaining [proficiency](../../core-rules/proficiency.md) in all [skills](../../core-rules/abilities.md) based on [Dexterity](../../core-rules/abilities/dexterity.md).
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics), [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand), and [Stealth](https://bg3.wiki/wiki/Stealth).
+Gain [Proficiency](../../core-rules/proficiency.md) in [Acrobatics](../../core-rules/skills/acrobatics.md), [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md), and [Stealth](../../core-rules/skills/stealth.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -39,19 +39,19 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Knowledge of the Ages: Dexterity
 
-**[Knowledge of the Ages: Dexterity](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Dexterity_(condition))**
+**[Knowledge of the Ages: Dexterity](../../conditions/knowledge-of-the-ages-dexterity-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics), [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand), and [Stealth](https://bg3.wiki/wiki/Stealth).
+- Has [Proficiency](../../core-rules/proficiency.md) in [Acrobatics](../../core-rules/skills/acrobatics.md), [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md), and [Stealth](../../core-rules/skills/stealth.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Knowledge of the Ages](https://bg3.wiki/wiki/Knowledge_of_the_Ages)
+This spell is a variation of:<br>[Knowledge of the Ages](knowledge-of-the-ages.md)
 
 ## Notes
 

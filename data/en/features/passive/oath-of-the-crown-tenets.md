@@ -17,7 +17,7 @@ uids:
 
 # Oath of the Crown Tenets
 
-**Oath of the Crown Tenets** is a passive feature that describes the tenets that [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) paladins must adhere to.
+**Oath of the Crown Tenets** is a passive feature that describes the tenets that [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) paladins must adhere to.
 
 ## Description
 
@@ -39,4 +39,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown)
+- Class level 1: [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md)

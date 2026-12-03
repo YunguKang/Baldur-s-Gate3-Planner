@@ -30,28 +30,28 @@ properties:
 
 # Pushing Attack (Melee)
 
-> This article is about the melee weapon action. For the ranged version, see [Pushing Attack (Ranged)](https://bg3.wiki/wiki/Pushing_Attack_(Ranged)). For the passive feature that grants both weapon actions, see [Pushing Attack](https://bg3.wiki/wiki/Pushing_Attack). For the Titanstring Bow ability, see, see [Pushing Attack (Titanstring Bow)](https://bg3.wiki/wiki/Pushing_Attack_(Titanstring_Bow)).
+> This article is about the melee weapon action. For the ranged version, see [Pushing Attack (Ranged)](pushing-attack-ranged.md). For the passive feature that grants both weapon actions, see [Pushing Attack](../passive/pushing-attack.md). For the Titanstring Bow ability, see, see [Pushing Attack (Titanstring Bow)](pushing-attack-titanstring-bow.md).
 
-**Pushing Attack (Melee)** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) [fighter](https://bg3.wiki/wiki/Fighter) class action. This combat manoeuvre allows the Fighter to deal damage to enemies with Melee Weapons and push them away.
+**Pushing Attack (Melee)** is a [Battle Master](../../classes/subclasses/battle-master.md) [fighter](../../classes/fighter.md) class action. This combat manoeuvre allows the Fighter to deal damage to enemies with Melee Weapons and push them away.
 
 ## Description
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Does not spend [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die).)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - [Attack Roll](../../core-rules/attacks.md) (On Miss: Does not spend [Superiority Dice](../other/superiority-die.md).)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
   - Pushes: 5 m (17 ft)
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) the damage bonus increases to `1d10`
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md) the damage bonus increases to `1d10`
 
 ## Technical details
 
@@ -61,14 +61,14 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Pushing Attack](https://bg3.wiki/wiki/Pushing_Attack)
+- [Pushing Attack](../passive/pushing-attack.md)

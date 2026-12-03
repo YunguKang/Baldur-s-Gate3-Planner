@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Hide in Plain Sight
 
-**[Hide in Plain Sight](https://bg3.wiki/wiki/Hide_in_Plain_Sight_(condition))**
+**[Hide in Plain Sight](../../conditions/hide-in-plain-sight-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -66,4 +66,4 @@ Classes:
 
 ## Notes
 
-- Actions like [Jump](jump.md) or [Fly](../../disambiguation/fly.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to all other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well.
+- Actions like [Jump](jump.md) or [Fly](../../disambiguation/fly.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to all other actions with the [Invisible](../../spells/technical/invisible-spell-flag.md) spell flag as well.

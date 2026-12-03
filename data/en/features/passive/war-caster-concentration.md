@@ -35,7 +35,7 @@ Granted by the feats: [War Caster](../../feats/feats.md)
 
 Used by creatures:
 
-- [Bert Adams](https://bg3.wiki/wiki/Bert_Adams), [Blunder Bob](https://bg3.wiki/wiki/Blunder_Bob), [Far'aag](../../creatures/faraag.md), [For'reth](https://bg3.wiki/wiki/For'reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush'ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage), [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](../../creatures/tskaan.md), [Two-Toes Rischer](https://bg3.wiki/wiki/Two-Toes_Rischer), [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy'rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Bert Adams](../../creatures/bert-adams.md), [Blunder Bob](../../creatures/blunder-bob.md), [Far'aag](../../creatures/faraag.md), [For'reth](../../creatures/forreth.md), [Ghush'ins](../../creatures/ghushins.md), [Golbraith Stredivas](../../creatures/golbraith-stredivas.md), [Jeera](../../creatures/jeera.md), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Redcap Blood Sage](../../creatures/redcap-blood-sage.md), [Redcap Mystic Cannoneer](../../creatures/redcap-mystic-cannoneer.md), [Therezzyn](../../creatures/therezzyn.md), [Tska'an](../../creatures/tskaan.md), [Two-Toes Rischer](../../creatures/two-toes-rischer.md), [Umr'a'ac](../../creatures/umraac.md), [Wanda Tullermoor](../../creatures/wanda-tullermoor.md), [Yy'rul](../../creatures/yyrul.md), [Zhendila](../../creatures/zhendila.md)
 
 ## Brief preview
 

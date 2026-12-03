@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-After you cast a Level 1 [Spell](../../spells/spells.md) or higher you can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a [Bonus Action](../../core-rules/resources.md) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](opportunity-attack.md).
+After you cast a Level 1 [Spell](../../spells/spells.md) or higher you can [Fly](../actions/tempestuous-magic-flight.md) as a [Bonus Action](../../core-rules/resources.md) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](opportunity-attack.md).
 
 ## Technical details
 
@@ -34,11 +34,11 @@ Stats functor context: `OnCast`
 
 ## Condition: Tempestuous Magic: Flight
 
-**[Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight_(condition))**
+**[Tempestuous Magic: Flight](../../conditions/tempestuous-magic-flight-condition.md)**
 
 Duration: 1 turn
 
-- Can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a bonus action.
+- Can [Fly](../actions/tempestuous-magic-flight.md) as a bonus action.
 
 ## How to learn
 

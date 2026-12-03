@@ -21,15 +21,15 @@ properties:
 
 # Unsettling Visage
 
-**Unsettling Visage** is an action that inflicts [Frightened](https://bg3.wiki/wiki/Frightened) upon nearby enemies.
+**Unsettling Visage** is an action that inflicts [Frightened](../../conditions/frightened.md) upon nearby enemies.
 
 ## Description
 
-Exude pure terror, instilling [Fear](https://bg3.wiki/wiki/Fear) in your foes.
+Exude pure terror, instilling [Fear](../../spells/level-3/fear.md) in your foes.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Recharge: Per turn
@@ -42,16 +42,16 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Orin](https://bg3.wiki/wiki/Orin)
+Used by creatures: [Orin](../../creatures/orin.md)

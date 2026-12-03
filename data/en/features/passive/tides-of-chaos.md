@@ -66,7 +66,7 @@ Gain [Advantage](../../core-rules/advantage.md) on your next [Attack Roll](../..
 
 ## Condition: Tides of Chaos
 
-**[Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos_(condition))**
+**[Tides of Chaos](../../conditions/tides-of-chaos-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

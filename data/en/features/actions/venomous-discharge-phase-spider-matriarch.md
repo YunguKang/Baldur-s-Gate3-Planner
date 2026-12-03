@@ -27,36 +27,36 @@ properties:
 
 > See also: [Venomous Discharge (disambiguation)](https://bg3.wiki/wiki/Venomous_Discharge_(disambiguation))
 
-**Venomous Discharge** is an action available to the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch) that deals poison damage and possibly poisons the target.
+**Venomous Discharge** is an action available to the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md) that deals poison damage and possibly poisons the target.
 
 ## Description
 
-Spit out a venomous substance and possibly [Poison](https://bg3.wiki/wiki/Poisoned) those it hits.
+Spit out a venomous substance and possibly [Poison](../../conditions/poisoned.md) those it hits.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~24 + modifiers**: 4d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~24 + modifiers**: 4d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 20 m (67 ft)
   - Creates Area: Simple Toxin
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Area: Simple Toxin
 
-**[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))**Duration: 3 turnsAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Simple Toxin **[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+**[Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md)**Duration: 3 turnsAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Simple Toxin **[Simple Toxin](../../conditions/simple-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## How to learn
 
-Used by creatures: [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+Used by creatures: [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md)

@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CombatLogSetSingleLineRoll, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CombatLogSetSingleLineRoll, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Overview
 
@@ -78,9 +78,9 @@ The weight of a target object and a creature's Strength score determine whether 
 
 Strength score×Multiplier≥Target object weight.
 
-Note that this is the full Strength score, *not* the Strength ability modifier that is usually used. The multiplier is 12 unmodified, but is increased to 28.2 for [Enlarged](https://bg3.wiki/wiki/Enlarged) creatures, and decreased to 5.1 for [Reduced](https://bg3.wiki/wiki/Reduced) creatures.[2]
+Note that this is the full Strength score, *not* the Strength ability modifier that is usually used. The multiplier is 12 unmodified, but is increased to 28.2 for [Enlarged](../../conditions/enlarged.md) creatures, and decreased to 5.1 for [Reduced](../../conditions/reduced.md) creatures.[2]
 
-Smaller characters like [gnomes](../../races/gnome.md) *do not* receive penalties to their maximum shove weights. The multiplier is adjusted specifically by the Enlarged/Reduced conditions and has nothing to do with [creature size](../../core-rules/creature-size.md). Even functionally identical effects like [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) or [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)) do not affect the maximum shove weight.
+Smaller characters like [gnomes](../../races/gnome.md) *do not* receive penalties to their maximum shove weights. The multiplier is adjusted specifically by the Enlarged/Reduced conditions and has nothing to do with [creature size](../../core-rules/creature-size.md). Even functionally identical effects like [Elixir of The Colossus](../../conditions/elixir-of-the-colossus-condition.md) or [Giant Form](../../conditions/giant-form-condition.md) do not affect the maximum shove weight.
 
 If the weight condition is not met, attempting to shove an object or creature displays a message "Too heavy to Shove."
 
@@ -97,12 +97,12 @@ Aside from the obvious use of pushing enemies to their deaths, Shove has a wide 
 - Shoving can be used to avoid [Opportunity Attacks](../passive/opportunity-attack.md) by pushing a threatening enemy out of range before retreating, and opponents of the party may use this tactic.
 - It can be used to rouse a creature from [Sleeping](../../conditions/sleeping.md) or help them shake off the effects of certain spells like [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md).
 - Shoving (or even just attempting a shove) counts as an attack for the purposes of maintaining [Rage](../../conditions/rage-condition.md).
-- Allies can be shoved out of range of dangerous effects. For example, a player character can shove an ally [Garrotted](../../conditions/garrotted.md) by a [Meazel](https://bg3.wiki/wiki/Meazel_(creature)) to break the effect.
+- Allies can be shoved out of range of dangerous effects. For example, a player character can shove an ally [Garrotted](../../conditions/garrotted.md) by a [Meazel](../../creatures/meazel-creature.md) to break the effect.
 
 ## Related features
 
 - [Boot of the Giants](boot-of-the-giants.md) - A special shove-like action that additionally deals [Unarmed Strike](unarmed-strike.md) damage to the target.
-- [Charger](https://bg3.wiki/wiki/Charger) - Grants a special shove ability, [Charger: Shove](charger-shove.md). While this ability costs a full [Action](../../core-rules/resources.md) *and* a [Bonus Action](../../core-rules/resources.md), it is not actually any stronger or more effective at shoving than the basic shove.
+- [Charger](../passive/charger.md) - Grants a special shove ability, [Charger: Shove](charger-shove.md). While this ability costs a full [Action](../../core-rules/resources.md) *and* a [Bonus Action](../../core-rules/resources.md), it is not actually any stronger or more effective at shoving than the basic shove.
 - [Displace](../illithid-powers/displace.md) - When inflicting [falling damage](../../core-rules/falling-damage.md) through a shove, this feature adds bonus [Psychic](../../core-rules/damage-types/psychic.md) damage.
 - [Throw](throw.md) and [Improvised Melee Weapon](improvised-melee-weapon.md) - Attempting to throw or use a creature as an improvised weapon involves a contested athletics roll, identical to shove except without advantage for hiding.
 

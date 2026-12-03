@@ -21,7 +21,7 @@ properties:
 
 # Guided Strike
 
-**Guided Strike** is a [Channel Divinity](../other/channel-divinity-charge.md) class action available to [War Domain](../../classes/subclasses/war-domain.md) clerics. This ability allows these clerics to apply a +10 bonus to their missed [Attack Rolls](../../core-rules/attacks.md), potentially turning them into hits. War Domain clerics additionally get [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) at a later level which applies the same effect to attacks by allies.
+**Guided Strike** is a [Channel Divinity](../other/channel-divinity-charge.md) class action available to [War Domain](../../classes/subclasses/war-domain.md) clerics. This ability allows these clerics to apply a +10 bonus to their missed [Attack Rolls](../../core-rules/attacks.md), potentially turning them into hits. War Domain clerics additionally get [War God's Blessing](war-gods-blessing.md) at a later level which applies the same effect to attacks by allies.
 
 ## Description
 
@@ -49,7 +49,7 @@ Gain a +10 bonus to your [Attack Roll](../../core-rules/attacks.md).
 
 ## Condition: Guided Strike: Active
 
-**[Guided Strike: Active](https://bg3.wiki/wiki/Guided_Strike:_Active)**
+**[Guided Strike: Active](../../conditions/guided-strike-active.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

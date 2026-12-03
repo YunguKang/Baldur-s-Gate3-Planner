@@ -21,7 +21,7 @@ wiki_categories:
 |---|---|---|
 | Defensive Flourish | Attack defensively, increasing your [Armour Class](../../core-rules/armour-class.md) by 4 if you hit. | [Defensive Flourish (Melee)](defensive-flourish-melee.md)<br> [Defensive Flourish (Ranged)](defensive-flourish-ranged.md) |
 | Slashing Flourish | Attack up to 2 enemies at once. | [Slashing Flourish (Melee)](slashing-flourish-melee.md)<br> [Slashing Flourish (Ranged)](slashing-flourish-ranged.md) |
-| Mobile Flourish | Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](https://bg3.wiki/wiki/Mobile_Flourish:_Teleport) to the target. | [Mobile Flourish (Melee)](mobile-flourish-melee.md)<br> [Mobile Flourish (Ranged)](mobile-flourish-ranged.md) |
+| Mobile Flourish | Thrust your weapon with enough force to push your target back 6 m (20 ft). Afterwards, you can [Teleport](mobile-flourish-teleport.md) to the target. | [Mobile Flourish (Melee)](mobile-flourish-melee.md)<br> [Mobile Flourish (Ranged)](mobile-flourish-ranged.md) |
 
 ## Notes
 

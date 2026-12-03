@@ -41,13 +41,13 @@ Steadfast prevents the following conditions from applying:
 
 - All conditions in the [Prone](../../conditions/technical/prone-status-group.md) status group
 - [Difficult Terrain](../../conditions/difficult-terrain.md)
-- [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) from [Lava](https://bg3.wiki/wiki/Lava) surfaces
-- [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) from [Mud](https://bg3.wiki/wiki/Mud) surfaces
-- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
-- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) from [Web](../../core-rules/surfaces/web-surface.md) surfaces
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
+- [Difficult Terrain: Lava](../../conditions/difficult-terrain-lava.md) from [Lava](../../core-rules/surfaces/lava.md) surfaces
+- [Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md) from [Mud](../../core-rules/surfaces/mud.md) surfaces
+- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](../../core-rules/surfaces/twisting-vines.md) surfaces
+- [Difficult Terrain: Web](../../conditions/difficult-terrain-web.md) from [Web](../../core-rules/surfaces/web-surface.md) surfaces
+- [Plant Growth](../../conditions/plant-growth-condition.md) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
 
 ## Bugs
 
-- Steadfast doesn't prevent [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) from [Deep Water](https://bg3.wiki/wiki/Deep_Water) surfaces.
+- Steadfast doesn't prevent [Difficult Terrain: Deep Water](../../conditions/difficult-terrain-deep-water.md) from [Deep Water](../../core-rules/surfaces/deep-water.md) surfaces.
 - While the description of Steadfast specifies the wearer cannot be moved by a *foe's* spells or actions, this also includes allies.

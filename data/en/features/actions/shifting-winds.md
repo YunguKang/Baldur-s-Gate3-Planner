@@ -20,7 +20,7 @@ properties:
 
 # Shifting Winds
 
-**Shifting Winds** is a class action available to [Djinn](https://bg3.wiki/wiki/Djinni). It allows them to spend a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to teleport to a place that they can see within range.
+**Shifting Winds** is a class action available to [Djinn](../../creatures/djinni.md). It allows them to spend a [Bonus Action](../../core-rules/resources.md) to teleport to a place that they can see within range.
 
 ## Description
 
@@ -28,7 +28,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -39,8 +39,8 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Djinni](https://bg3.wiki/wiki/Djinni)
+Used by creatures: [Djinni](../../creatures/djinni.md)

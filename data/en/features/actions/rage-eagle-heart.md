@@ -23,15 +23,15 @@ properties:
 
 # Rage: Eagle Heart
 
-> This article is about the Eagle Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the Eagle Heart version of the Rage action. For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
 **Rage: Eagle Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Eagle Heart](../passive/eagle-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their eagle-like anger to become more mobile and gain the ability to attack enemies from the sky.
 
 ## Description
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)) that makes you near untouchable.
+Enter a [Rage](../../conditions/rage-eagle-heart-condition.md) that makes you near untouchable.
 
-You can use [Diving Strike](diving-strike.md).<br><br>Foes also have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against you, and you can use [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)) as a bonus action.
+You can use [Diving Strike](diving-strike.md).<br><br>Foes also have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against you, and you can use [Dash](dash-bonus-action.md) as a bonus action.
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
@@ -55,12 +55,12 @@ UID
 ## Grants:
 
 - [Diving Strike](diving-strike.md)
-- [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
-- [End Rage](https://bg3.wiki/wiki/End_Rage)
+- [Dash (bonus action)](dash-bonus-action.md)
+- [End Rage](end-rage.md)
 
 ## Condition: Rage: Eagle Heart
 
-**[Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition))**
+**[Rage: Eagle Heart](../../conditions/rage-eagle-heart-condition.md)**
 
 Duration: 10 turns
 
@@ -71,7 +71,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 
@@ -83,7 +83,7 @@ Classes:
 
 - Class level 3: [Wildheart](../../classes/subclasses/wildheart.md) (with Eagle Heart)
 
-Used by creatures: [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+Used by creatures: [Shiv Dahlia](../../creatures/shiv-dahlia.md)
 
 ## Bugs
 

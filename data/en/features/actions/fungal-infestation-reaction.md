@@ -17,9 +17,9 @@ properties:
 
 # Fungal Infestation (reaction)
 
-> This article is about the reaction that triggers on a kill. For the class action that lets the player manually raise a Fungal Zombie, see [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation).
+> This article is about the reaction that triggers on a kill. For the class action that lets the player manually raise a Fungal Zombie, see [Fungal Infestation](fungal-infestation.md).
 
-**Fungal Infestation** is a reaction gained by [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druids at level 6 that allows them to raise a [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) from a nearby beast or humanoid that has been killed. It is a reaction version of the class action [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation).
+**Fungal Infestation** is a reaction gained by [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druids at level 6 that allows them to raise a [Fungal Zombie](../../creatures/fungal-zombie.md) from a nearby beast or humanoid that has been killed. It is a reaction version of the class action [Fungal Infestation](fungal-infestation.md).
 
 ## Description
 
@@ -27,7 +27,7 @@ When an enemy dies, turn their corpse into a mildewed, mould-encrusted zombie.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction) + [Fungal Infestation Charge](https://bg3.wiki/wiki/Fungal_Infestation_Charge)
+- **Cost**: [Reaction](../../core-rules/resources.md) + [Fungal Infestation Charge](../other/fungal-infestation-charge.md)
 
 ## Technical details
 
@@ -45,16 +45,16 @@ Enable Contexts
 
 ## Creature: Fungal Zombie
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **6** (-2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **6** (-2) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **6** (-2) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **6** (-2) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 9 | 9 | 9 |
 | Armour Class | Armour Class | Armour Class | 8 | 8 | 8 |
 
-- **[Slam](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie)) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
+- **[Slam](slam-animate-dead-zombie.md) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted when learning [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation).
+- Granted when learning [Fungal Infestation](fungal-infestation.md).

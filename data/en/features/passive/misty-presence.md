@@ -22,11 +22,11 @@ properties:
 
 ## Description
 
-After taking damage this character may turn [Invisible](https://bg3.wiki/wiki/Gloomweave).
+After taking damage this character may turn [Invisible](../../conditions/gloomweave.md).
 
 ## Properties
 
-- **Details**: Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Details**: Cost: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -42,11 +42,11 @@ Stats functor context: `OnDamaged`
 
 Used by creatures:
 
-- [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+- [He Who Was](../../creatures/he-who-was.md)
 
 ## Bugs
 
-- Due to a coding error, this passive does not correctly cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(He_Who_Was)) on He Who Was and interrupts multi-hit attacks. Additionally, this passive is supposed to cost He Who Was a reaction point to trigger, but costs *the attacker* a reaction point instead.
+- Due to a coding error, this passive does not correctly cast [Invisibility](../actions/invisibility-he-who-was.md) on He Who Was and interrupts multi-hit attacks. Additionally, this passive is supposed to cost He Who Was a reaction point to trigger, but costs *the attacker* a reaction point instead.
 
 ## Brief preview
 

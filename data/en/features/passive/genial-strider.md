@@ -37,8 +37,8 @@ Granted by the equipment:
 
 ## Notes
 
-- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](../../core-rules/surfaces/web-surface.md).
+- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](../../core-rules/surfaces/lava.md), [Mud](../../core-rules/surfaces/mud.md), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](../../core-rules/surfaces/twisting-vines.md), and [Web](../../core-rules/surfaces/web-surface.md).
 
 ## Bugs
 
-- **Genial Strider** does not prevent movement speed reduction from [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water).
+- **Genial Strider** does not prevent movement speed reduction from [Difficult Terrain: Deep Water](../../conditions/difficult-terrain-deep-water.md).

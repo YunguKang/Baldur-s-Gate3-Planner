@@ -37,4 +37,4 @@ Granted by the weapons:
 ## Notes
 
 - The damage component of Giantslayer functions on all targets.
-  - It does not, however, apply to [Thrown](../actions/throw.md) attacks, even if given the [appropriate property](../../equipment/weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](../actions/elemental-cleaver.md).
+  - It does not, however, apply to [Thrown](../actions/throw.md) attacks, even if given the [appropriate property](../../equipment/weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](../actions/wild-magic-weapon-infusion.md) or [Elemental Cleaver](../actions/elemental-cleaver.md).

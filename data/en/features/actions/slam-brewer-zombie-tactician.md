@@ -27,21 +27,21 @@ properties:
 
 # Slam (Brewer Zombie, tactician)
 
-> This article is about the version of the attack used by zombies in The Waning Moon in Tactician difficulty. For the weaker version used in Balanced difficulty and below, see [Slam (Brewer Zombie)](https://bg3.wiki/wiki/Slam_(Brewer_Zombie)). For other uses, see [Slam (disambiguation)](https://bg3.wiki/wiki/Slam_(disambiguation)).
+> This article is about the version of the attack used by zombies in The Waning Moon in Tactician difficulty. For the weaker version used in Balanced difficulty and below, see [Slam (Brewer Zombie)](slam-brewer-zombie.md). For other uses, see [Slam (disambiguation)](https://bg3.wiki/wiki/Slam_(disambiguation)).
 
-**Slam** is the basic attack used by [zombies](https://bg3.wiki/wiki/Zombie) in [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon). It is an unarmed melee attack that deals additional necrotic damage and knocks the target prone. This is a Tactician difficulty version of the [basic version](https://bg3.wiki/wiki/Slam_(Brewer_Zombie)).
+**Slam** is the basic attack used by [zombies](../../races/zombie.md) in [The Waning Moon](../../locations/the-waning-moon.md). It is an unarmed melee attack that deals additional necrotic damage and knocks the target prone. This is a Tactician difficulty version of the [basic version](slam-brewer-zombie.md).
 
 ## Description
 
-Hit a target with your bare fists, possibly sending them [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target with your bare fists, possibly sending them [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~24 + modifiers**: 1d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~24 + modifiers**: 1d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -52,22 +52,22 @@ UID
 
 Spell flags
 
-DisableBlood, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor), [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman), [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron), and [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
+Used by creatures: [Blighted Actor](../../creatures/blighted-actor.md), [Blighted Barman](../../creatures/blighted-barman.md), [Blighted Patron](../../creatures/blighted-patron.md), and [Blighted Troubador](../../creatures/blighted-troubador.md)

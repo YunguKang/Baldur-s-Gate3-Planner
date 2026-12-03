@@ -30,20 +30,20 @@ properties:
 
 > This article is about the Multiattack action used by Cloakers. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an attack available to [Cloakers](https://bg3.wiki/wiki/Cloaker) that allows them to perform a quick sequence of attacks against a frightened target.
+**Multiattack** is an attack available to [Cloakers](../../races/cloaker.md) that allows them to perform a quick sequence of attacks against a frightened target.
 
 ## Description
 
-Aim multiple attacks at a target that cause [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) and [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Aim multiple attacks at a target that cause [Gaping Wounds](../../conditions/gaping-wounds.md) and [Bleeding](../../conditions/bleeding.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~42 + modifiers**: 3d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 3d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~42 + modifiers**: 3d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 3d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 2 m (7 ft)
-  - Targets: [Frightened](https://bg3.wiki/wiki/Frightened) target
+  - Targets: [Frightened](../../conditions/frightened.md) target
   - Recharge: Per turn
 
 ## Technical details
@@ -54,30 +54,30 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Gaping Wounds
 
-**[Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)**
+**[Gaping Wounds](../../conditions/gaping-wounds.md)**
 
 Duration: 5 turns
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 5 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
-Used by creatures: [Cloaker](https://bg3.wiki/wiki/Cloaker)
+Used by creatures: [Cloaker](../../races/cloaker.md)
 
 ## Notes
 
-- The first attack in the sequence inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) and the second attack inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds). There are no saving throws for either effect.
+- The first attack in the sequence inflicts [Bleeding](../../conditions/bleeding.md) and the second attack inflicts [Gaping Wounds](../../conditions/gaping-wounds.md). There are no saving throws for either effect.

@@ -20,21 +20,21 @@ properties:
 
 # Martial Exertion
 
-**Martial Exertion** is a free action granted by [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves) that allows the wearer to gain an additional attack and double its [movement speed](https://bg3.wiki/wiki/Movement_Speed) for one turn at the cost of taking some damage.
+**Martial Exertion** is a free action granted by [Martial Exertion Gloves](../../equipment/handwear/martial-exertion-gloves.md) that allows the wearer to gain an additional attack and double its [movement speed](../../core-rules/resources.md) for one turn at the cost of taking some damage.
 
 ## Description
 
-Push past your physical limits, taking 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage to gain an additional attack per turn and to double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Push past your physical limits, taking 6d6 [Piercing](../../core-rules/damage-types/piercing.md) damage to gain an additional attack per turn and to double your [movement speed](../../core-rules/resources.md).
 
 Available only in combat.
 
 ## Properties
 
-Damage: 6~366d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+Damage: 6~366d6 [Piercing](../../core-rules/damage-types/piercing.md)
 
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,19 +44,19 @@ UID
 
 ## Condition: Martial Exertion
 
-**[Martial Exertion](https://bg3.wiki/wiki/Martial_Exertion_(condition))**
+**[Martial Exertion](../../conditions/martial-exertion-condition.md)**
 
 Duration: 1 turn
 
-- Affected entity has pushed past its physical limits, taking 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn to perform an additional attack per turn and to double its [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+- Affected entity has pushed past its physical limits, taking 6d6 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn to perform an additional attack per turn and to double its [movement speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves)
+- [Martial Exertion Gloves](../../equipment/handwear/martial-exertion-gloves.md)
 
 ## Notes
 
-- This action grants a single free attack which stacks additively with any [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) feature. The free attack itself does not trigger Extra Attack.
+- This action grants a single free attack which stacks additively with any [Extra Attack](../passive/extra-attack.md) feature. The free attack itself does not trigger Extra Attack.
 - The additional movement speed is lost after performing the free attack.

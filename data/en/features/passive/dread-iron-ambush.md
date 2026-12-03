@@ -33,7 +33,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Lethal Concealment
 
-**[Lethal Concealment](https://bg3.wiki/wiki/Lethal_Concealment)**
+**[Lethal Concealment](../../conditions/lethal-concealment.md)**
 
 - Deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) while [Hidden](../../conditions/hiding.md).
 

@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Spiteful Suffering
 
-**[Spiteful Suffering](https://bg3.wiki/wiki/Spiteful_Suffering_(condition))**
+**[Spiteful Suffering](../../conditions/spiteful-suffering-condition.md)**
 
 Duration: 3 turns
 

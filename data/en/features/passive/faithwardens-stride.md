@@ -37,5 +37,5 @@ Granted by the weapons:
 ## Notes
 
 - Faithwarden's Stride only blocks the [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) condition instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.
-- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](../../conditions/entangled.md) rather than [Ensnared](https://bg3.wiki/wiki/Ensnared)
+- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](../../conditions/entangled.md) rather than [Ensnared](../../conditions/ensnared.md)
 - Faithwarden's Stride also has no effect on the vines Jaheira casts on the party leader upon first entering Last Light Inn; the character will still be restrained in the cutscene.

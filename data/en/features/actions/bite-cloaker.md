@@ -26,7 +26,7 @@ properties:
 
 > This article is about the variant of Bite used by Cloakers. For other uses, see [Bite (disambiguation)](https://bg3.wiki/wiki/Bite_(disambiguation)).
 
-**Bite** is the basic attack available to [Cloakers](https://bg3.wiki/wiki/Cloaker_(creature)) which deals piercing damage and inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+**Bite** is the basic attack available to [Cloakers](../../creatures/cloaker-creature.md) which deals piercing damage and inflicts [Gaping Wounds](../../conditions/gaping-wounds.md).
 
 ## Description
 
@@ -34,10 +34,10 @@ Bite a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~18 + modifiers**: 3d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~18 + modifiers**: 3d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,17 +48,17 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Gaping Wounds
 
-**[Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)**
+**[Gaping Wounds](../../conditions/gaping-wounds.md)**
 
 Duration: 5 turns
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ## How to learn
 
-Used by creatures: [Cloaker](https://bg3.wiki/wiki/Cloaker)
+Used by creatures: [Cloaker](../../races/cloaker.md)

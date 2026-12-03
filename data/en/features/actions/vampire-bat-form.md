@@ -18,19 +18,19 @@ properties:
 
 # Vampire Bat Form
 
-**Vampire Bat Form** is a special class action only available to [Astarion](https://bg3.wiki/wiki/Astarion) during the [Epilogue](https://bg3.wiki/wiki/Epilogue) if he Ascended.
+**Vampire Bat Form** is a special class action only available to [Astarion](../../creatures/astarion.md) during the [Epilogue](../../quests/acts/epilogue.md) if he Ascended.
 
 ## Description
 
 Channel your power as Vampire Ascendant and turn into a vampiric bat.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -40,33 +40,33 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Vampire Bat Form
 
-**[Vampire Bat Form](https://bg3.wiki/wiki/Vampire_Bat_Form_(condition))**
+**[Vampire Bat Form](../../conditions/vampire-bat-form-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Polymorphed into a vampire bat
 
 ### Creature: Bat (vampire)
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) |
 |---|---|---|
 | Hit Points | Hit Points | 1 |
 | Armour Class | Armour Class | 16 |
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 | Size | Size | Tiny |
 
-- **[Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) (Bonus Action)**: Suck the blood from a living creature to heal yourself. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ascendant Bite](ascendant-bite.md) (Bonus Action)**: Suck the blood from a living creature to heal yourself. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Bat)) (Action)**: Bite a target.
+- **[Bite](bite-bat.md) (Action)**: Bite a target.
 
-- **[Dismiss Vampire Bat Form](https://bg3.wiki/wiki/Dismiss_Vampire_Bat_Form)**: Dismiss your transformation and change back to your original form.
+- **[Dismiss Vampire Bat Form](dismiss-vampire-bat-form.md)**: Dismiss your transformation and change back to your original form.
 
 ## How to learn
 
 Other ways to learn:
 
-- Only available to [Astarion](https://bg3.wiki/wiki/Astarion) during the [Epilogue](https://bg3.wiki/wiki/Epilogue) if he Ascended
+- Only available to [Astarion](../../creatures/astarion.md) during the [Epilogue](../../quests/acts/epilogue.md) if he Ascended

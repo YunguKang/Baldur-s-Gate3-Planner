@@ -23,11 +23,11 @@ properties:
 
 ## Description
 
-Grant your target a +1d4 bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Grant your target a +1d4 bonus to [Ability Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+- **Cost**: 2 [Sorcery Points](../../core-rules/sorcery-point.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -38,16 +38,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Bend Luck: Ability Check Bonus
 
-**[Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus_(condition))**
+**[Bend Luck: Ability Check Bonus](../../conditions/bend-luck-ability-check-bonus-condition.md)**
 
 Duration: 2 turns
 
-- Wild magic has twisted the affected entity's fate. It gained a +1d4 bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Wild magic has twisted the affected entity's fate. It gained a +1d4 bonus to [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Bend Luck](https://bg3.wiki/wiki/Bend_Luck)
+This spell is a variation of:<br>[Bend Luck](bend-luck.md)

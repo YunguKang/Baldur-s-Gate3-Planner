@@ -20,7 +20,7 @@ properties:
 
 # Aura of Murder (passive feature)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../../disambiguation/aura-of-murder-disambiguation.md)
 
 **Aura of Murder** is a toggleable passive feature. It creates an aura which makes enemies Vulnerable to Piercing damage.
 
@@ -44,7 +44,7 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 ## Condition: Aura of Murder (Bhaalist Armour)
 
-**[Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour))**
+**[Aura of Murder](../../conditions/aura-of-murder-bhaalist-armour.md)**
 
 Duration: Permanent
 
@@ -59,9 +59,9 @@ Granted by the equipment:
 ## Notes
 
 - In patch 8, the radius was increased from 2 m (7 ft) to 3 m (10 ft).
-- It appears that partial piercing immunity, such as that possessed by [Cazador](../../creatures/cazador-szarr.md), inhibits the [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour)) granted by this feature.[*verify*]
+- It appears that partial piercing immunity, such as that possessed by [Cazador](../../creatures/cazador-szarr.md), inhibits the [Aura of Murder](../../conditions/aura-of-murder-bhaalist-armour.md) granted by this feature.[*verify*]
 
 ## Bugs
 
 - It is possible for the Aura of Murder effect to disappear when travelling between the [Lower City](../../locations/lower-city.md) and [Rivington](../../locations/rivington.md); this can be remedied by toggling the effect off and on in the passives tab of the hotbar.
-- Due to the way [resistances](../../core-rules/resistances.md) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves).
+- Due to the way [resistances](../../core-rules/resistances.md) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](../../equipment/handwear/bonespike-gloves.md).

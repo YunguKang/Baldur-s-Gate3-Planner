@@ -26,18 +26,18 @@ properties:
 
 # Icy Regurgitation
 
-**Icy Regurgitation** is a action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) while he has the condition [Cold Reflux](https://bg3.wiki/wiki/Cold_Reflux). He vomits up an ice cloud in an area and becomes slightly more inebriated.
+**Icy Regurgitation** is a action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) while he has the condition [Cold Reflux](../../conditions/cold-reflux.md). He vomits up an ice cloud in an area and becomes slightly more inebriated.
 
 ## Description
 
-A sip from the Brewer's special booze causes him to vomit ice that can [Chill](https://bg3.wiki/wiki/Chilled) those it hits.
+A sip from the Brewer's special booze causes him to vomit ice that can [Chill](../../conditions/chilled.md) those it hits.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~60 + modifiers**: 6d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~60 + modifiers**: 6d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16) (On Save: Target still takes half damage.)
   - Range: 4 m (13 ft)
   - Creates Area: Ice
   - Recharge: Per turn
@@ -50,32 +50,32 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Chilled
 
-**[Chilled](https://bg3.wiki/wiki/Chilled)**
+**[Chilled](../../conditions/chilled.md)**
 
 Duration: 2 turns
 
-- Affected entity is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Cold](https://bg3.wiki/wiki/Cold) damage and [resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Applying [Wet](https://bg3.wiki/wiki/Wet) to a chilled entity will make it [Frozen](https://bg3.wiki/wiki/Frozen) for Duration: 1 turn.
+- Affected entity is [vulnerable](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and [resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Applying [Wet](../../conditions/wet.md) to a chilled entity will make it [Frozen](../../conditions/frozen.md) for Duration: 1 turn.
 
 ## Condition: Moderately Inebriated
 
-**[Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated)**
+**[Moderately Inebriated](../../conditions/moderately-inebriated.md)**
 
 - Each sip of his special brew makes Thisobald more intoxicated.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps.
+- He has [Disadvantage](../../core-rules/advantage.md) on Charisma and Dexterity [Checks](../../core-rules/abilities.md), and has started hallucinating imps.
 
 ## Area: Ice
 
-**[Ice](https://bg3.wiki/wiki/Ice)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Ice](../../core-rules/surfaces/ice.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- After using this action, Thisobald can use [Poison Hallucination](https://bg3.wiki/wiki/Poison_Hallucination) a single time.
+- After using this action, Thisobald can use [Poison Hallucination](poison-hallucination.md) a single time.

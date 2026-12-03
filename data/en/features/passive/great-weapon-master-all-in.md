@@ -47,7 +47,7 @@ Granted by the feats: [Great Weapon Master](../../feats/feats.md)
 
 Used by creatures:
 
-- [Baretha](../../creatures/baretha.md), [Dead Whitburn Servant](https://bg3.wiki/wiki/Dead_Whitburn_Servant), [Ebber](https://bg3.wiki/wiki/Ebber), [Fry](https://bg3.wiki/wiki/Fry), [Goodge](https://bg3.wiki/wiki/Goodge), [Gyordi](https://bg3.wiki/wiki/Gyordi), [Lady Flux](../../creatures/lady-flux.md), [Matthew](https://bg3.wiki/wiki/Matthew), [Preyn](https://bg3.wiki/wiki/Preyn), [Watcher Guardian](https://bg3.wiki/wiki/Watcher_Guardian)
+- [Baretha](../../creatures/baretha.md), [Dead Whitburn Servant](../../creatures/dead-whitburn-servant.md), [Ebber](../../creatures/ebber.md), [Fry](../../creatures/fry.md), [Goodge](../../creatures/goodge.md), [Gyordi](../../creatures/gyordi.md), [Lady Flux](../../creatures/lady-flux.md), [Matthew](../../creatures/matthew.md), [Preyn](../../creatures/preyn.md), [Watcher Guardian](../../creatures/watcher-guardian.md)
 
 ## Bugs
 

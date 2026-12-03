@@ -47,7 +47,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Zurk](https://bg3.wiki/wiki/Zurk)
+- [Zurk](../../creatures/zurk.md)
 
 ## Bugs
 

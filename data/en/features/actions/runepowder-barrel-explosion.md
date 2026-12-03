@@ -24,22 +24,22 @@ properties:
 
 # Runepowder Barrel Explosion
 
-> Not to be confused with [Runepowder Vial Explosion](https://bg3.wiki/wiki/Runepowder_Vial_Explosion)
+> Not to be confused with [Runepowder Vial Explosion](runepowder-vial-explosion.md)
 
-**Runepowder Barrel Explosion** is an item action used by [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) or [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) when they explode.
+**Runepowder Barrel Explosion** is an item action used by [Runepowder Barrel](../../items/consumables/runepowder-barrel.md) or [Runepowder Bomb](../../items/consumables/runepowder-bomb.md) when they explode.
 
 ## Description
 
 The runepowder inside explodes when ignited, damaging everything in the vicinity.
 
-Automatically [Critically Hits](https://bg3.wiki/wiki/Critical_hit) objects and environments.
+Automatically [Critically Hits](../../core-rules/critical-hit.md) objects and environments.
 
 ## Properties
 
-Damage: 50~12010d8 + 40 [Force](https://bg3.wiki/wiki/Force) (halved on save)
+Damage: 50~12010d8 + 40 [Force](../../core-rules/damage-types/force.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets take half damage)
   - AoE: 18 m (60 ft) Radius
   - Pushes: 6 m (20 ft)
 
@@ -51,19 +51,19 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) when ignited.
-- Triggered by [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) when ignited.
+- Triggered by [Runepowder Barrel](../../items/consumables/runepowder-barrel.md) when ignited.
+- Triggered by [Runepowder Bomb](../../items/consumables/runepowder-bomb.md) when ignited.
 
 ## Notes
 
-- Damage to a character caught in the blast is 85 [Force](https://bg3.wiki/wiki/Force) on average, or half that on a successful saving throw. [Link to statistical distribution](https://anydice.com/program/3f92f).
+- Damage to a character caught in the blast is 85 [Force](../../core-rules/damage-types/force.md) on average, or half that on a successful saving throw. [Link to statistical distribution](https://anydice.com/program/3f92f).
 
 ## Bugs
 
-- This action deals an additional flat 23 [Force](https://bg3.wiki/wiki/Force) damage instead of doubling, against any object with [Sturdy](https://bg3.wiki/wiki/Sturdy), [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+- This action deals an additional flat 23 [Force](../../core-rules/damage-types/force.md) damage instead of doubling, against any object with [Sturdy](../../conditions/sturdy.md), [Medium Toughness](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).

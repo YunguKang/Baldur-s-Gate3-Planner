@@ -30,7 +30,7 @@ properties:
 
 > This article is about the version of the ability available to Earth Myrmidons. For other uses, see [Burrow (disambiguation)](https://bg3.wiki/wiki/Burrow_(disambiguation)).
 
-**Burrow** is an [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon) action. This ability can be used to burrow to a new location, dealing damage to enemies upon arrival.
+**Burrow** is an [Earth Myrmidon](../../creatures/earth-myrmidon.md) action. This ability can be used to burrow to a new location, dealing damage to enemies upon arrival.
 
 ## Description
 
@@ -38,10 +38,10 @@ Let the ground swallow you up, only for you to re-emerge in a terrific burst of 
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 6 m (20 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
-- **Damage: 2~16**: 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 6 m (20 ft) [Movement Speed](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - Range: 12 m (40 ft)
   - AoE: 3 m (10 ft) Radius
 
@@ -59,4 +59,4 @@ Version used in wild shape form
 
 ## How to learn
 
-Used by creatures: [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon) and [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)
+Used by creatures: [Earth Myrmidon](../../creatures/earth-myrmidon.md) and [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon.md)

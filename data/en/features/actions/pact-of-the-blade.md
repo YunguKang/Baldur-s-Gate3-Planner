@@ -46,19 +46,19 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Pact of the Blade: Battleaxe](https://bg3.wiki/wiki/Pact_of_the_Blade:_Battleaxe)
-- [Pact of the Blade: Glaive](https://bg3.wiki/wiki/Pact_of_the_Blade:_Glaive)
-- [Pact of the Blade: Greatsword](https://bg3.wiki/wiki/Pact_of_the_Blade:_Greatsword)
-- [Pact of the Blade: Rapier](https://bg3.wiki/wiki/Pact_of_the_Blade:_Rapier)
-- [Pact of the Blade: Trident](https://bg3.wiki/wiki/Pact_of_the_Blade:_Trident)
-- [Pact of the Blade: Warhammer](https://bg3.wiki/wiki/Pact_of_the_Blade:_Warhammer)
-- [Pact of the Blade: Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail)
-- [Pact of the Blade: Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul)
-- [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
+- [Pact of the Blade: Battleaxe](pact-of-the-blade-battleaxe.md)
+- [Pact of the Blade: Glaive](pact-of-the-blade-glaive.md)
+- [Pact of the Blade: Greatsword](pact-of-the-blade-greatsword.md)
+- [Pact of the Blade: Rapier](pact-of-the-blade-rapier.md)
+- [Pact of the Blade: Trident](pact-of-the-blade-trident.md)
+- [Pact of the Blade: Warhammer](pact-of-the-blade-warhammer.md)
+- [Pact of the Blade: Flail](pact-of-the-blade-flail.md)
+- [Pact of the Blade: Maul](pact-of-the-blade-maul.md)
+- [Pact of the Blade: Sickle](pact-of-the-blade-sickle.md)
 
 ## How to learn
 
@@ -69,4 +69,4 @@ Classes:
 ## Notes
 
 - The [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) of the summoned Pact Weapon still uses [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md) instead of [Charisma](../../core-rules/abilities/charisma.md).
-- The last three variants, [Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail), [Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul), and [Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle), are exclusive to [Hexblades](../../classes/subclasses/the-hexblade.md) who choose Pact of the Blade. Other warlock subclasses will not have access to them.
+- The last three variants, [Flail](pact-of-the-blade-flail.md), [Maul](pact-of-the-blade-maul.md), and [Sickle](pact-of-the-blade-sickle.md), are exclusive to [Hexblades](../../classes/subclasses/the-hexblade.md) who choose Pact of the Blade. Other warlock subclasses will not have access to them.

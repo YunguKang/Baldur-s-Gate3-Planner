@@ -18,7 +18,7 @@ uids:
 
 # Accursed Spectre (passive feature)
 
-> "Accursed Spectre" redirects here. For the reaction, see [Accursed Spectre (reaction)](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)).
+> "Accursed Spectre" redirects here. For the reaction, see [Accursed Spectre (reaction)](../actions/accursed-spectre-reaction.md).
 
 **Accursed Spectre** is a [The Hexblade](../../classes/subclasses/the-hexblade.md) warlock passive feature that raises a spectre when an enemy is killed.
 
@@ -38,9 +38,9 @@ Property flags: Highlighted
 
 ## Reaction: Accursed Spectre (reaction)
 
-[Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)) (Reaction)
+[Accursed Spectre](../actions/accursed-spectre-reaction.md) (Reaction)
 
-Raise an Accursed Spectre from the soul of a fallen [cursed](../../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](https://bg3.wiki/wiki/Feeble_Spectre), [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre), or [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre).
+Raise an Accursed Spectre from the soul of a fallen [cursed](../../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](../../creatures/feeble-spectre.md), [Mundane Spectre](../../creatures/mundane-spectre.md), or [Primordial Spectre](../../creatures/primordial-spectre.md).
 
 Doesn't work with [constructs](https://bg3.wiki/wiki/Constructs), [elementals](../../races/elemental.md), [oozes](../../creatures/ooze.md), [plants](../../races/plant.md), or [undead](../../races/undead.md).
 

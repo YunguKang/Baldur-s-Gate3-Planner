@@ -65,7 +65,7 @@ DisableBlood
 
 ## Condition: Volatile Shield
 
-**[Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)**
+**[Volatile Shield](../../conditions/volatile-shield.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

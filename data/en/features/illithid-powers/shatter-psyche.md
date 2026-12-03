@@ -48,11 +48,11 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Shattered Psyche
 
-**[Shattered Psyche](https://bg3.wiki/wiki/Shattered_Psyche)**
+**[Shattered Psyche](../../conditions/shattered-psyche.md)**
 
 Duration: 5 turns
 

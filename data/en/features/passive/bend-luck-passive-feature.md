@@ -66,4 +66,4 @@ Classes:
 
 ## Bugs
 
-- Due to a bug in reaction processing, if Bend Luck forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](../actions/piercing-shot.md), [Profane Scourge](../actions/profane-scourge.md), and [Slay](https://bg3.wiki/wiki/Slay).
+- Due to a bug in reaction processing, if Bend Luck forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](../actions/piercing-shot.md), [Profane Scourge](../actions/profane-scourge.md), and [Slay](../actions/slay.md).

@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-Non-[Cantrip](https://bg3.wiki/wiki/Cantrip) spells deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage when the wearer drops to half their hit points or lower.
+Non-[Cantrip](../../spells/lists/list-of-cantrips.md) spells deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage when the wearer drops to half their hit points or lower.
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Ilmater's Aid](https://bg3.wiki/wiki/Ilmater%27s_Aid) *(unobtainable)*
+- [Ilmater's Aid](../../equipment/amulets/ilmaters-aid.md) *(unobtainable)*

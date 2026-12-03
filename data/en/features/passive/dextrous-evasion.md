@@ -50,5 +50,5 @@ Granted by the equipment:
 ## Bugs
 
 - The description for *Dextrous Evasion* in-game is incorrect. It states "When you make" instead of "When you fail" a Dexterity saving throw.
-- This reaction is not triggered by saving throws originating from surfaces such as [Ice](../../core-rules/surfaces/ice.md) or areas like [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area)).
+- This reaction is not triggered by saving throws originating from surfaces such as [Ice](../../core-rules/surfaces/ice.md) or areas like [Wall of Fire](../../spells/areas/wall-of-fire-area.md).
 - As this reaction simply sets the wearer's saving throw roll to 20, if the save DC is higher than 20, they will still fail the save.

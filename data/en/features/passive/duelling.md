@@ -45,7 +45,7 @@ Classes:
 
 Used by creatures:
 
-- [Bareki](https://bg3.wiki/wiki/Bareki), [Esther](../../creatures/esther.md), [Pollo the Muscle](https://bg3.wiki/wiki/Pollo_the_Muscle), [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian)
+- [Bareki](../../creatures/bareki.md), [Esther](../../creatures/esther.md), [Pollo the Muscle](../../creatures/pollo-the-muscle.md), [Robust Guardian](../../creatures/robust-guardian.md)
 
 ## Notes
 

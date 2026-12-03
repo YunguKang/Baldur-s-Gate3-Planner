@@ -53,7 +53,7 @@ Stats functor context: `OnCreate`
 
 ## Reaction: Flurry of Moths: Attack
 
-[Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack)
+[Flurry of Moths: Attack](../actions/flurry-of-moths-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
@@ -63,7 +63,7 @@ Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules
 
 ## Reaction: Flurry of Moths: Blinding Swarm
 
-[Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm)
+[Flurry of Moths: Blinding Swarm](../actions/flurry-of-moths-blinding-swarm.md)
 
 Use your swarm to [Blind](../../conditions/blinded.md) your target.
 
@@ -73,9 +73,9 @@ Use your swarm to [Blind](../../conditions/blinded.md) your target.
 
 ## Reaction: Flurry of Moths: Teleport
 
-[Flurry of Moths: Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport)
+[Flurry of Moths: Teleport](../actions/flurry-of-moths-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport_(class_action)) you to a new location.
+Use your swarm to [Teleport](../actions/flurry-of-moths-teleport-class-action.md) you to a new location.
 
 - Recharge: Per turn
 - Ask

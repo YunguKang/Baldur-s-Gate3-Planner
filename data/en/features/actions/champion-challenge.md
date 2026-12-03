@@ -45,7 +45,7 @@ UID
 
 ## Condition: Champion Challenge
 
-**[Champion Challenge](https://bg3.wiki/wiki/Champion_Challenge_(condition))**
+**[Champion Challenge](../../conditions/champion-challenge-condition.md)**
 
 Duration: 10 turns
 

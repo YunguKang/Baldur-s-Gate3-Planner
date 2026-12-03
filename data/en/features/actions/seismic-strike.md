@@ -30,18 +30,18 @@ properties:
 
 # Seismic Strike
 
-**Seismic Strike** is an action unique to [Earth Elementals](https://bg3.wiki/wiki/Earth_Elemental). It lets them create a quake that damages and slows nearby creatures.
+**Seismic Strike** is an action unique to [Earth Elementals](../../creatures/earth-elemental.md). It lets them create a quake that damages and slows nearby creatures.
 
 ## Description
 
-Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs).
+Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](../../conditions/trembling-legs.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~24**: 4d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~24**: 4d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 4 m (13 ft) Radius
   - Pushes: 3 m (10 ft)
@@ -56,25 +56,25 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Trembling Legs
 
-**[Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs)**
+**[Trembling Legs](../../conditions/trembling-legs.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity is still wobbling on unsteady legs. Its [movement speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 2.5 m (8 ft), and its [Dexterity](https://bg3.wiki/wiki/Dexterity) is reduced by 1.
+- Affected entity is still wobbling on unsteady legs. Its [movement speed](../../core-rules/resources.md) is reduced by 2.5 m (8 ft), and its [Dexterity](../../core-rules/abilities/dexterity.md) is reduced by 1.
 
 ## How to learn
 
-Used by creatures: [Earth Elemental](https://bg3.wiki/wiki/Earth_Elemental)
+Used by creatures: [Earth Elemental](../../creatures/earth-elemental.md)
 
 ## Notes
 
-- Unlike [Quake](https://bg3.wiki/wiki/Quake), this attack affects floating creatures, such as [Mud Mephits](https://bg3.wiki/wiki/Mud_Mephit).
+- Unlike [Quake](quake.md), this attack affects floating creatures, such as [Mud Mephits](../../creatures/mud-mephit.md).
 
 ## Bugs
 

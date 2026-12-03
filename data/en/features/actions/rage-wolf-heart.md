@@ -23,13 +23,13 @@ properties:
 
 # Rage: Wolf Heart
 
-> This article is about the Wolf Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the Wolf Heart version of the Rage action. For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
 **Rage: Wolf Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Wolf Heart](../passive/wolf-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their wolf-like anger to aid their allies in combat.
 
 ## Description
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
+Enter a [Rage](../../conditions/rage-wolf-heart-condition.md) so inciting it spurs on you allies.
 
 You can use [Inciting Howl](inciting-howl.md), and your allies have [Advantage](../../core-rules/advantage.md) on melee [Attack Rolls](../../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
@@ -55,11 +55,11 @@ UID
 ## Grants:
 
 - [Inciting Howl](inciting-howl.md)
-- [End Rage](https://bg3.wiki/wiki/End_Rage)
+- [End Rage](end-rage.md)
 
 ## Condition: Rage: Wolf Heart
 
-**[Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition))**
+**[Rage: Wolf Heart](../../conditions/rage-wolf-heart-condition.md)**
 
 Duration: 10 turns
 
@@ -70,7 +70,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 
@@ -82,7 +82,7 @@ Classes:
 
 - Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)
 
-Used by creatures: [Bedi](../../creatures/bedi.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Tusgront](https://bg3.wiki/wiki/Tusgront), and [Vol](https://bg3.wiki/wiki/Vol)
+Used by creatures: [Bedi](../../creatures/bedi.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](../../creatures/lobo-denysse.md), [Tusgront](../../creatures/tusgront.md), and [Vol](../../creatures/vol.md)
 
 ## Notes
 

@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
@@ -68,11 +68,11 @@ Classes:
   - A list of some useful properties which are applied to every hit enemy:
     - [Amulet of Bhaal](../../equipment/amulets/amulet-of-bhaal.md): Bleed
     - [Bloodthirst](../../equipment/weapons/bloodthirst.md): Piercing vulnerability
-    - [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Mental Fatigue
+    - [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md): Mental Fatigue
     - [Coatings](../../items/consumables/coatings.md) excluding all toxins, Oil of Diminution (only Reduced, -1 Weapon Enchantment still applies to every roll), and Oil of Bane
     - [Encrusted with Frost](../../conditions/encrusted-with-frost.md)
-    - [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking): 1d4 penalty to saving throws
-    - [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power): Bane
+    - [Gloves of Baneful Striking](../../equipment/handwear/gloves-of-baneful-striking.md): 1d4 penalty to saving throws
+    - [Gloves of Power](../../equipment/handwear/gloves-of-power.md): Bane
     - [Hellbeard Halberd](../../equipment/weapons/hellbeard-halberd.md): Poisoning
     - [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md): Arcane Acuity
     - [Jagged Spear](../../equipment/weapons/jagged-spear.md): disadvantage on Constitution saves
@@ -81,7 +81,7 @@ Classes:
     - [Radiating Orb](../../conditions/radiating-orb.md)
     - [Ring of Spiteful Thunder](../../equipment/rings/ring-of-spiteful-thunder.md): Daze
     - [Shattered Flail](../../equipment/weapons/shattered-flail.md): healing
-    - [Sussur](https://bg3.wiki/wiki/Sussur) weapons: Silence
+    - [Sussur](../../disambiguation/sussur.md) weapons: Silence
     - [Sword of Chaos](../../equipment/weapons/sword-of-chaos.md): healing
     - [The Skinburster](../../equipment/weapons/the-skinburster.md): Force Conduit
     - [Vision of the Absolute](../../equipment/weapons/vision-of-the-absolute.md): Blind

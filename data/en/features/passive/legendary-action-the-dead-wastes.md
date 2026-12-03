@@ -15,11 +15,11 @@ uids:
 
 # Legendary Action: The Dead Wastes
 
-**Legendary Action: The Dead Wastes** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) used by [Balthazar](https://bg3.wiki/wiki/Balthazar) that lets him use [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes) to create a rift that heals undead and damages living creatures.
+**Legendary Action: The Dead Wastes** is a [passive feature](../../core-rules/passive-feature.md) used by [Balthazar](../../creatures/balthazar.md) that lets him use [The Dead Wastes](../../spells/level-3/the-dead-wastes.md) to create a rift that heals undead and damages living creatures.
 
 ## Description
 
-Once per round when a creature dies, Balthazar can use his Legendary Action to create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to living creatures at the start of their turns.
+Once per round when a creature dies, Balthazar can use his Legendary Action to create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](../../core-rules/hit-points.md) and deals 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
 
 Legendary Actions restore at the start of each round.
 
@@ -33,12 +33,12 @@ Stats functor context: `OnCombatStarted`, `OnRound`
 
 ## Condition: Legendary Action: The Dead Wastes
 
-**[Legendary Action: The Dead Wastes](https://bg3.wiki/wiki/Legendary_Action:_The_Dead_Wastes_(condition))**
+**[Legendary Action: The Dead Wastes](../../conditions/legendary-action-the-dead-wastes-condition.md)**
 
-- When a creature dies, Balthazar can create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) hit points and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to living creatures at the start of their turns.
+- When a creature dies, Balthazar can create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](../../core-rules/hit-points.md) hit points and deals 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to living creatures at the start of their turns.
 
 ## How to learn
 
 Used by creatures:
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Balthazar](../../creatures/balthazar.md)

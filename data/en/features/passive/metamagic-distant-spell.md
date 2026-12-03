@@ -52,7 +52,7 @@ Classes:
 
 Used by creatures:
 
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), [Klaus](../../creatures/klaus.md), [Mizora](../../creatures/mizora.md)
+- [Echo of Abazigal](../../creatures/echo-of-abazigal.md), [Echo of Amelyssan](../../creatures/echo-of-amelyssan.md), [Echo of Illasera](../../creatures/echo-of-illasera.md), [Echo of Sendai](../../creatures/echo-of-sendai.md), [Klaus](../../creatures/klaus.md), [Mizora](../../creatures/mizora.md)
 
 ## Notes
 

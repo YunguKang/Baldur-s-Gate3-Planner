@@ -16,7 +16,7 @@ uids:
 
 # Immutable Form
 
-> Not to be confused with [Immutable Existence](https://bg3.wiki/wiki/Immutable_Existence)
+> Not to be confused with [Immutable Existence](immutable-existence.md)
 
 **Immutable Form** makes the wearer immune to effects like [Polymorphed](../../conditions/technical/polymorphed-status-group.md). Furthermore, gets a +5 bonus to saving throws against [Banishment](../../spells/level-4/banishment.md).
 
@@ -36,7 +36,7 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Ansur](../../creatures/ansur.md), [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Flesh](https://bg3.wiki/wiki/Flesh), [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Milil](https://bg3.wiki/wiki/Milil), [Orin](../../creatures/orin.md), [Steel Watcher (creature)](https://bg3.wiki/wiki/Steel_Watcher_(creature))
+- [Ansur](../../creatures/ansur.md), [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md), [Flesh](../../creatures/flesh.md), [Hellfire Watcher](../../creatures/hellfire-watcher.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Milil](../../creatures/milil.md), [Orin](../../creatures/orin.md), [Steel Watcher (creature)](../../creatures/steel-watcher-creature.md)
 
 ## Notes
 

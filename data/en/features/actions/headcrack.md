@@ -59,7 +59,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Dazed
 
@@ -80,4 +80,4 @@ Granted by items:
 
 ## Notes
 
-- The damage dealt by this attack is [non-lethal](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks).
+- The damage dealt by this attack is [non-lethal](../passive/toggle-non-lethal-attacks.md).

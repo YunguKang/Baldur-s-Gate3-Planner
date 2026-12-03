@@ -43,7 +43,7 @@ Classes:
 
 Used by creatures:
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Har'rak](../../creatures/harrak.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Losiir](https://bg3.wiki/wiki/Losiir), [Minsc](../../creatures/minsc.md), [Minthara](../../creatures/minthara.md), [Skoona](https://bg3.wiki/wiki/Skoona), [Varanna Sunblossom](../../creatures/varanna-sunblossom.md), [Zevlor](../../creatures/zevlor.md)
+- [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md), [Har'rak](../../creatures/harrak.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Losiir](../../creatures/losiir.md), [Minsc](../../creatures/minsc.md), [Minthara](../../creatures/minthara.md), [Skoona](../../creatures/skoona.md), [Varanna Sunblossom](../../creatures/varanna-sunblossom.md), [Zevlor](../../creatures/zevlor.md)
 
 ## Notes
 

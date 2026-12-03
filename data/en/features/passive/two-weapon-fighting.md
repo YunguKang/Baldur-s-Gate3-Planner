@@ -42,11 +42,11 @@ Classes:
 
 Granted by the equipment:
 
-- [Gloves of the Balanced Hands](https://bg3.wiki/wiki/Gloves_of_the_Balanced_Hands)
+- [Gloves of the Balanced Hands](../../equipment/handwear/gloves-of-the-balanced-hands.md)
 
 Used by creatures:
 
-- [Antinia](https://bg3.wiki/wiki/Antinia), [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield's_Attendant), [Qora](https://bg3.wiki/wiki/Qora), [Rycke](../../creatures/rycke.md), [Skoona](https://bg3.wiki/wiki/Skoona), [Zurk](https://bg3.wiki/wiki/Zurk)
+- [Antinia](../../creatures/antinia.md), [Lord Shattershield's Attendant](../../creatures/lord-shattershields-attendant.md), [Qora](../../creatures/qora.md), [Rycke](../../creatures/rycke.md), [Skoona](../../creatures/skoona.md), [Zurk](../../creatures/zurk.md)
 
 Other ways to learn:
 

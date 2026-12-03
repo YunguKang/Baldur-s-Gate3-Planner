@@ -27,7 +27,7 @@ properties:
 
 # Corrosive Phlegm
 
-**Corrosive Phlegm** is an action available to [bulettes](https://bg3.wiki/wiki/Bulette) which coats a target and the surrounding area in acidic saliva.
+**Corrosive Phlegm** is an action available to [bulettes](../../races/bulette.md) which coats a target and the surrounding area in acidic saliva.
 
 ## Description
 
@@ -35,10 +35,10 @@ Expectorate on a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 5~19**: 2d8 + 3 [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 5~19**: 2d8 + 3 [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Target still takes half damage.)
   - Range: 14 m (47 ft)
   - AoE: 2 m (7 ft) Radius
   - Creates Area: Acid
@@ -52,12 +52,12 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(surface))**Duration: 3 turnsAoE: 2 m (7 ft) Radius Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Acid **[Acid](https://bg3.wiki/wiki/Acid_(condition))**Duration: Whilst on surface • Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**[Acid](../../core-rules/surfaces/acid-surface.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Reduces [Armour Class](../../core-rules/armour-class.md) by 2. Type: [Surface](../../core-rules/areas.md) Condition: Acid **[Acid](../../conditions/acid-condition.md)**Duration: Whilst on surface • Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
-Used by creatures: [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature))
+Used by creatures: [Bulette (creature)](../../creatures/bulette-creature.md)

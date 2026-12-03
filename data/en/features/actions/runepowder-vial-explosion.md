@@ -24,22 +24,22 @@ properties:
 
 # Runepowder Vial Explosion
 
-> Not to be confused with [Runepowder Barrel Explosion](https://bg3.wiki/wiki/Runepowder_Barrel_Explosion)
+> Not to be confused with [Runepowder Barrel Explosion](runepowder-barrel-explosion.md)
 
-**Runepowder Vial Explosion** is an item action used by [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial) when it explodes.
+**Runepowder Vial Explosion** is an item action used by [Runepowder Vial](../../items/consumables/runepowder-vial.md) when it explodes.
 
 ## Description
 
 The runepowder inside explodes when ignited, damaging everything in the vicinity.
 
-Automatically [Critically Hits](https://bg3.wiki/wiki/Critical_hit) objects and environments.
+Automatically [Critically Hits](../../core-rules/critical-hit.md) objects and environments.
 
 ## Properties
 
-Damage: 23~385d4 + 18 [Force](https://bg3.wiki/wiki/Force) (halved on save)
+Damage: 23~385d4 + 18 [Force](../../core-rules/damage-types/force.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets take half damage)
   - AoE: 18 m (60 ft) Radius
   - Pushes: 6 m (20 ft)
 
@@ -51,14 +51,14 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial) when ignited.
+- Triggered by [Runepowder Vial](../../items/consumables/runepowder-vial.md) when ignited.
 
 ## Bugs
 
-- This action deals an additional flat 23 [Force](https://bg3.wiki/wiki/Force) damage instead of doubling, against any object with [Sturdy](https://bg3.wiki/wiki/Sturdy), [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+- This action deals an additional flat 23 [Force](../../core-rules/damage-types/force.md) damage instead of doubling, against any object with [Sturdy](../../conditions/sturdy.md), [Medium Toughness](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).

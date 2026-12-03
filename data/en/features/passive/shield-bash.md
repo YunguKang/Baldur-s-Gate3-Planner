@@ -19,11 +19,11 @@ uids:
 
 # Shield Bash
 
-**Shield Bash** is a passive feature granted by many [Shields](https://bg3.wiki/wiki/Shields) that allows you to strike back at an enemy that hits you, knocking them [Prone](https://bg3.wiki/wiki/Prone).
+**Shield Bash** is a passive feature granted by many [Shields](../../equipment/other/shields-equipment.md) that allows you to strike back at an enemy that hits you, knocking them [Prone](../../conditions/prone.md).
 
 ## Description
 
-When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 Shield Blow (Reaction)
 
-When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone).
+When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md).
 
 - Targets: Attacking enemy
 - Recharge: Per turn
@@ -46,24 +46,24 @@ When struck by a melee attack, your attacker must succeed a Dexterity [Saving Th
 
 Granted by the equipment:
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield)
-- [Absolute's Protector](https://bg3.wiki/wiki/Absolute%27s_Protector)
-- [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)
-- [Justiciar's Greatshield](https://bg3.wiki/wiki/Justiciar%27s_Greatshield)
-- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric%27s_Shield)
-- [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion)
-- [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal)
-- [Shield of Shielding](https://bg3.wiki/wiki/Shield_of_Shielding)
-- [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)
-- [Swires' Sledboard](https://bg3.wiki/wiki/Swires%27_Sledboard)
+- [Abdel's Trusted Shield](../../equipment/shields/abdels-trusted-shield.md)
+- [Absolute's Protector](../../equipment/shields/absolutes-protector.md)
+- [Adamantine Shield](../../equipment/shields/adamantine-shield.md)
+- [Justiciar's Greatshield](../../equipment/shields/justiciars-greatshield.md)
+- [Ketheric's Shield](../../equipment/shields/ketherics-shield.md)
+- [Shield of Devotion](../../equipment/shields/shield-of-devotion.md)
+- [Shield of Scorching Reprisal](../../equipment/shields/shield-of-scorching-reprisal.md)
+- [Shield of Shielding](../../equipment/shields/shield-of-shielding.md)
+- [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md)
+- [Swires' Sledboard](../../equipment/shields/swires-sledboard.md)
 
 Used by creatures:
 
-- [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards), [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Ketheric Thorm](../../creatures/ketheric-thorm.md), [That Which Guards](../../creatures/that-which-guards.md), [Z'rell](../../creatures/zrell.md)
 
 ## Notes
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
@@ -71,4 +71,4 @@ Used by creatures:
 
 ## Brief preview
 
-When hit with a melee attack, can use a [reaction](https://bg3.wiki/wiki/Reaction) to knock the attacker [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they pass a [DEX](https://bg3.wiki/wiki/DEX) [saving throw](https://bg3.wiki/wiki/Saving_throw).
+When hit with a melee attack, can use a [reaction](../../core-rules/resources.md) to knock the attacker [Prone](../../conditions/prone.md) unless they pass a [DEX](../../core-rules/abilities/dexterity.md) [saving throw](../../core-rules/saving-throws.md).

@@ -29,22 +29,22 @@ properties:
 
 # Pushing Attack (Ranged)
 
-> This article is about the ranged weapon action. For the melee version, see [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)). For the passive feature that grants both weapon actions, see [Pushing Attack](https://bg3.wiki/wiki/Pushing_Attack). For the Titanstring Bow ability, see, see [Pushing Attack (Titanstring Bow)](https://bg3.wiki/wiki/Pushing_Attack_(Titanstring_Bow)).
+> This article is about the ranged weapon action. For the melee version, see [Pushing Attack (Melee)](pushing-attack-melee.md). For the passive feature that grants both weapon actions, see [Pushing Attack](../passive/pushing-attack.md). For the Titanstring Bow ability, see, see [Pushing Attack (Titanstring Bow)](pushing-attack-titanstring-bow.md).
 
-**Pushing Attack (Ranged)** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) [Fighter](https://bg3.wiki/wiki/Fighter) class action. This combat manoeuvre allows the Fighter to deal damage to enemies with Ranged Weapons and push them away.
+**Pushing Attack (Ranged)** is a [Battle Master](../../classes/subclasses/battle-master.md) [Fighter](../../classes/fighter.md) class action. This combat manoeuvre allows the Fighter to deal damage to enemies with Ranged Weapons and push them away.
 
 ## Description
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Does not spend [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die).)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [Attack Roll](../../core-rules/attacks.md) (On Miss: Does not spend [Superiority Dice](../other/superiority-die.md).)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md)
   - Range: Normal weapon range
   - Pushes: 5 m (17 ft)
 
@@ -56,18 +56,18 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Pushing Attack](https://bg3.wiki/wiki/Pushing_Attack)
+- [Pushing Attack](../passive/pushing-attack.md)
 
 ## Notes
 
-- The knockback is a separate [Weapon Action DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) that can fail even if the attack roll succeeds.
+- The knockback is a separate [Weapon Action DC](../../core-rules/dice-rolls.md) [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) that can fail even if the attack roll succeeds.

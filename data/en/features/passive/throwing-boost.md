@@ -36,4 +36,4 @@ Granted by the equipment:
 
 ## Notes
 
-- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo's_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).
+- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](kushigos-might.md) from [Gloves of Uninhibited Kushigo](../../equipment/handwear/gloves-of-uninhibited-kushigo.md).

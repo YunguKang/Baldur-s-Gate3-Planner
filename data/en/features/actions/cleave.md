@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
@@ -70,4 +70,4 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

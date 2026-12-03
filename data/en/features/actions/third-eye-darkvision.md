@@ -44,7 +44,7 @@ UID
 
 ## Condition: Darkvision (Third Eye)
 
-**[Darkvision](https://bg3.wiki/wiki/Darkvision_(Third_Eye))**
+**[Darkvision](../../conditions/darkvision-third-eye.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

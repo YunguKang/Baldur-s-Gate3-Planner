@@ -38,4 +38,4 @@ Classes:
 
 Used by creatures:
 
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Sharran Wolf (Viconia)](https://bg3.wiki/wiki/Sharran_Wolf_(Viconia)), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
+- [Aranea Aculeata](../../creatures/aranea-aculeata.md), [Corvus Celer](../../creatures/corvus-celer.md), [Lupus Optumus](../../creatures/lupus-optumus.md), [Sharran Wolf (Viconia)](../../creatures/sharran-wolf-viconia.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md)

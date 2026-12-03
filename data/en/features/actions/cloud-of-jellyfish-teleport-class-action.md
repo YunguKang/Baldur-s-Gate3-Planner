@@ -18,7 +18,7 @@ properties:
 
 # Cloud of Jellyfish: Teleport (class action)
 
-**Cloud of Jellyfish: Teleport** is a free action available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Cloud of Jellyfish](https://bg3.wiki/wiki/Cloud_of_Jellyfish). It can be triggered once per turn when hitting an enemy to teleport a short distance.
+**Cloud of Jellyfish: Teleport** is a free action available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Cloud of Jellyfish](../passive/cloud-of-jellyfish.md). It can be triggered once per turn when hitting an enemy to teleport a short distance.
 
 ## Description
 
@@ -30,7 +30,7 @@ Use your swarm to carry you to a new location.
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades this ability to [Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport) which additionally grants +2 [Armour Class](https://bg3.wiki/wiki/Armour_Class) for 1 turn.
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) upgrades this ability to [Cloud of Jellyfish: Mighty Teleport](cloud-of-jellyfish-mighty-teleport.md) which additionally grants +2 [Armour Class](../../core-rules/armour-class.md) for 1 turn.
 
 ## Technical details
 
@@ -42,4 +42,4 @@ UID
 
 Classes:
 
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)

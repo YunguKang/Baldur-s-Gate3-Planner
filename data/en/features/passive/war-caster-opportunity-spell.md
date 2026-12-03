@@ -46,7 +46,7 @@ Granted by the feats: [War Caster](../../feats/feats.md)
 
 Used by creatures:
 
-- [Far'aag](../../creatures/faraag.md), [For'reth](https://bg3.wiki/wiki/For'reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush'ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](../../creatures/tskaan.md), [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy'rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Far'aag](../../creatures/faraag.md), [For'reth](../../creatures/forreth.md), [Ghush'ins](../../creatures/ghushins.md), [Golbraith Stredivas](../../creatures/golbraith-stredivas.md), [Jeera](../../creatures/jeera.md), [Therezzyn](../../creatures/therezzyn.md), [Tska'an](../../creatures/tskaan.md), [Umr'a'ac](../../creatures/umraac.md), [Wanda Tullermoor](../../creatures/wanda-tullermoor.md), [Yy'rul](../../creatures/yyrul.md), [Zhendila](../../creatures/zhendila.md)
 
 ## Notes
 

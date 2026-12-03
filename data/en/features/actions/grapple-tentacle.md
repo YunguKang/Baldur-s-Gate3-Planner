@@ -27,23 +27,23 @@ properties:
 
 # Grapple (Tentacle)
 
-> This article is about the grapple action used by Tentacles. For other uses, see [Grapple (disambiguation)](https://bg3.wiki/wiki/Grapple_(disambiguation)).
+> This article is about the grapple action used by Tentacles. For other uses, see [Grapple (disambiguation)](../../disambiguation/grapple-disambiguation.md).
 
-**Grapple** is a [class action](https://bg3.wiki/wiki/Class_action) available to [Tentacles](https://bg3.wiki/wiki/Tentacle) that damages and incapacitates creatures within their reach. Tentacles will also use this action as an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack).
+**Grapple** is a [class action](../../core-rules/actions.md) available to [Tentacles](../../creatures/tentacle.md) that damages and incapacitates creatures within their reach. Tentacles will also use this action as an [Opportunity Attack](../passive/opportunity-attack.md).
 
 ## Description
 
-Grapples a creature and deals 2d6 + Strength modifier [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+Grapples a creature and deals 2d6 + Strength modifier [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~24 + modifiers**: 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~24 + modifiers**: 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d6 [Psychic](../../core-rules/damage-types/psychic.md) (Per turn)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 2.5 m (8 ft)
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -53,27 +53,27 @@ UID
 
 Spell flags
 
-CannotRotate, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), IsSwarmAttack
+CannotRotate, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), IsSwarmAttack
 
 ## Condition: Grappled (Tentacle)
 
-**[Grappled](https://bg3.wiki/wiki/Grappled_(Tentacle))**
+**[Grappled](../../conditions/grappled-tentacle.md)**
 
 Duration: 3 turns
 
-- At the start of each turn, the target makes a [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to attempt to free themselves. On a failed save, they take 2d6 [Psychic](https://bg3.wiki/wiki/Psychic).
+- At the start of each turn, the target makes a [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to attempt to free themselves. On a failed save, they take 2d6 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## Condition: Grappling
 
-**[Grappling](https://bg3.wiki/wiki/Grappling)**
+**[Grappling](../../conditions/grappling.md)**
 
-- Affected entity has [Grappled](https://bg3.wiki/wiki/Grappled) another creature. Cannot move while Grappling. Interrupted by receiving damage.
+- Affected entity has [Grappled](../../conditions/grappled.md) another creature. Cannot move while Grappling. Interrupted by receiving damage.
 
 ## How to learn
 
-Used by creatures: [Tentacle](https://bg3.wiki/wiki/Tentacle)
+Used by creatures: [Tentacle](../../creatures/tentacle.md)
 
 ## Notes
 
-- This action inflicts [Grappling](https://bg3.wiki/wiki/Grappling) on the tentacle itself with a successful grapple. The condition expires when its victim ceases being [Grappled](https://bg3.wiki/wiki/Grappled).
-- This action breaks the target's [Concentration](https://bg3.wiki/wiki/Concentration) without a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- This action inflicts [Grappling](../../conditions/grappling.md) on the tentacle itself with a successful grapple. The condition expires when its victim ceases being [Grappled](../../conditions/grappled.md).
+- This action breaks the target's [Concentration](../../core-rules/concentration.md) without a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).

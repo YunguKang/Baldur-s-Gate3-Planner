@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+While in bright light, this creature has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Perception](../../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
 
 ## Technical details
 
@@ -33,4 +33,4 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Cloaker (creature)](https://bg3.wiki/wiki/Cloaker_(creature)), [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature))
+- [Cloaker (creature)](../../creatures/cloaker-creature.md), [Meenlock (creature)](../../creatures/meenlock-creature.md)

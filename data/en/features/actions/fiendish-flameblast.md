@@ -26,18 +26,18 @@ properties:
 
 # Fiendish Flameblast
 
-**Fiendish Flameblast** is a special class action used by a [Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb) and [Sanguine Explosive](https://bg3.wiki/wiki/Sanguine_Explosive) when thrown.
+**Fiendish Flameblast** is a special class action used by a [Orthonic Handbomb](../../items/consumables/orthonic-handbomb.md) and [Sanguine Explosive](../../items/consumables/sanguine-explosive.md) when thrown.
 
 ## Description
 
-Explode in a powerful blast that ignites creatures with [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)).
+Explode in a powerful blast that ignites creatures with [Burning](../../conditions/burning-orthonic.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 8~64**: 4d8 [Force](https://bg3.wiki/wiki/Force) (halved on save)+ 4d8 [Fire](https://bg3.wiki/wiki/Fire) (halved on save)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 8~64**: 4d8 [Force](../../core-rules/damage-types/force.md) (halved on save)+ 4d8 [Fire](../../core-rules/damage-types/fire.md) (halved on save)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
   - AoE: 2 m (7 ft) Radius
 
 ## Technical details
@@ -48,25 +48,25 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Burning (Orthonic)
 
-**[Burning](https://bg3.wiki/wiki/Burning_(Orthonic))**
+**[Burning](../../conditions/burning-orthonic.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Other ways to learn:
 
-- Used by the [Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb) when thrown by [Yurgir](https://bg3.wiki/wiki/Yurgir).
-- Used by the [Sanguine Explosive](https://bg3.wiki/wiki/Sanguine_Explosive) when thrown.
+- Used by the [Orthonic Handbomb](../../items/consumables/orthonic-handbomb.md) when thrown by [Yurgir](../../creatures/yurgir.md).
+- Used by the [Sanguine Explosive](../../items/consumables/sanguine-explosive.md) when thrown.
 
 ## Bugs
 
-- The spell description states it should apply [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning), but it instead applies [Burning (Orthonic)](https://bg3.wiki/wiki/Burning_(Orthonic)).
+- The spell description states it should apply [Infernal Burning](../../conditions/infernal-burning.md), but it instead applies [Burning (Orthonic)](../../conditions/burning-orthonic.md).

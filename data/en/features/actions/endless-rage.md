@@ -26,11 +26,11 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Endless Rage** was a [barbarian](https://bg3.wiki/wiki/Barbarian) bonus action and an [illithid power](https://bg3.wiki/wiki/Illithid_power) available in [Early Access](https://bg3.wiki/wiki/Early_Access). This ability allows a barbarian to enter a more powerful rage once per long rest, at the cost of taking psychic damage each turn.
+**Endless Rage** was a [barbarian](../../classes/barbarian.md) bonus action and an [illithid power](../illithid-powers/illithid-powers.md) available in [Early Access](../../meta/early-access.md). This ability allows a barbarian to enter a more powerful rage once per long rest, at the cost of taking psychic damage each turn.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage), you deal an additional 1d4 [Physical](https://bg3.wiki/wiki/Physical) damage with weapon attacks, but receive 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage each turn.
+While [Raging](rage.md), you deal an additional 1d4 [Physical](../../core-rules/damage.md) damage with weapon attacks, but receive 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage each turn.
 
 Prevents Rage from ending early.
 
@@ -38,10 +38,10 @@ Only available in combat.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,15 +51,15 @@ UID
 
 ## Condition: Endless Rage
 
-**[Endless Rage](https://bg3.wiki/wiki/Endless_Rage_(condition))**
+**[Endless Rage](../../conditions/endless-rage-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Confers all the normal bonuses and resistances of the [Rage](https://bg3.wiki/wiki/Rage) variant of the [Barbarian](https://bg3.wiki/wiki/Barbarian)'s chosen subclass, plus:
-  - Deal an additional 1d4 [Physical](https://bg3.wiki/wiki/Physical) damage with weapon attacks (damage type inherited from equipped weapon)
-  - Suffer 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn
+- Confers all the normal bonuses and resistances of the [Rage](rage.md) variant of the [Barbarian](../../classes/barbarian.md)'s chosen subclass, plus:
+  - Deal an additional 1d4 [Physical](../../core-rules/damage.md) damage with weapon attacks (damage type inherited from equipped weapon)
+  - Suffer 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage per turn
 - Rage does not end until the Barbarian uses the **End Rage** Bonus Action or becomes incapacitated.
 
 ## Notes
 
-- Endless Rage does not consume one of the barbarian's [Rage Charge](https://bg3.wiki/wiki/Rage_Charge), but can itself be used only once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Endless Rage does not consume one of the barbarian's [Rage Charge](../other/rage-charge.md), but can itself be used only once per [Long Rest](../../core-rules/resting.md).

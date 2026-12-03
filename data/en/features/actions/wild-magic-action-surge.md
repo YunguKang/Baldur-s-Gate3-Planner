@@ -15,7 +15,7 @@ uids:
 
 # Wild Magic: Action Surge
 
-**Wild Magic: Action Surge** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it grants an extra action just like the Fighter skill [Action Surge](https://bg3.wiki/wiki/Action_Surge).
+**Wild Magic: Action Surge** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it grants an extra action just like the Fighter skill [Action Surge](action-surge.md).
 
 ## Description
 
@@ -29,14 +29,14 @@ UID
 
 ## Condition: Action Surge
 
-**[Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition))**
+**[Action Surge](../../conditions/action-surge-condition.md)**
 
 Duration: 1 turn
 
-- Can take an extra [Action](https://bg3.wiki/wiki/Gameplay_mechanics#Action_economy) this turn.
+- Can take an extra [Action](../../core-rules/gameplay-mechanics.md) this turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

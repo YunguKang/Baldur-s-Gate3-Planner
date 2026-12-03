@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+Weapon attacks can [Entangle](../../conditions/entangled.md) the target.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ Stats functor context: `OnAttack`
 
 ## Condition: Entangled
 
-**[Entangled](https://bg3.wiki/wiki/Entangled)**
+**[Entangled](../../conditions/entangled.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Dryad](https://bg3.wiki/wiki/Dryad), [Dryad (Conjure Woodland Being)](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)), [Zethino](https://bg3.wiki/wiki/Zethino)
+- [Dryad](../../creatures/dryad.md), [Dryad (Conjure Woodland Being)](../../creatures/dryad-conjure-woodland-being.md), [Zethino](../../creatures/zethino.md)

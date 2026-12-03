@@ -28,21 +28,21 @@ properties:
 
 > This article is about the Multiattack action used by the Steel Watcher Titan. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is a weapon action available to the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) that lets it strike twice with its [Watcher Greatsword](https://bg3.wiki/wiki/Watcher_Greatsword) on targets that are prone, restrained, or maimed.
+**Multiattack** is a weapon action available to the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md) that lets it strike twice with its [Watcher Greatsword](../../equipment/weapons/watcher-greatsword.md) on targets that are prone, restrained, or maimed.
 
 ## Description
 
-Strike twice with a colossal blade to knock targets [Prone](https://bg3.wiki/wiki/Prone) and [Maim](https://bg3.wiki/wiki/Maimed) them.
+Strike twice with a colossal blade to knock targets [Prone](../../conditions/prone.md) and [Maim](../../conditions/maimed.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~72 + modifiers**: 3d12 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 3d12 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~72 + modifiers**: 3d12 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 3d12 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 3 m (10 ft)
-  - Targets: [Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), or [maimed](https://bg3.wiki/wiki/Maimed_(condition)) creature
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Targets: [Prone](../../conditions/technical/prone-status-group.md), [Restrained](../../conditions/technical/restrained-status-group.md), or [maimed](https://bg3.wiki/wiki/Maimed_(condition)) creature
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -52,38 +52,38 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Condition: Maimed
 
-**[Maimed](https://bg3.wiki/wiki/Maimed)**
+**[Maimed](../../conditions/maimed.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced to 0.
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) is reduced to 0.
+- The affected creature has [Disadvantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 - The condition is removed by healing.
 
 ## How to learn
 
-Used by creatures: [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+Used by creatures: [Steel Watcher Titan](../../creatures/steel-watcher-titan.md)
 
 ## Notes
 
-- The Steel Watcher Titan has [Launch Protocol: Bola](https://bg3.wiki/wiki/Launch_Protocol:_Bola) which can inflict the [Restrained](https://bg3.wiki/wiki/Restrained) condition necessary for this multiattack. Its [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher) allies can also knock targets prone with their attacks to set up the Steel Watcher Titan's multiattack.
+- The Steel Watcher Titan has [Launch Protocol: Bola](launch-protocol-bola.md) which can inflict the [Restrained](../../conditions/restrained.md) condition necessary for this multiattack. Its [Hellfire Watcher](../../creatures/hellfire-watcher.md) allies can also knock targets prone with their attacks to set up the Steel Watcher Titan's multiattack.

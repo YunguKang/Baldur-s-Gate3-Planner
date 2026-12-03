@@ -18,15 +18,15 @@ uids:
 
 # Legendary Action: Mind-Claw of Tu'narath
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Mind-Claw of Tu'narath** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) affecting [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz) on [Honour mode](https://bg3.wiki/wiki/Honour_mode). It allows him to use a [Legendary action](https://bg3.wiki/wiki/Legendary_action) to summons a deadly psionic blade in response to the inquisitor or an ally being attacked.
+**Legendary Action: Mind-Claw of Tu'narath** is a [passive feature](../../core-rules/passive-feature.md) affecting [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz) on [Honour mode](../../core-rules/difficulty.md). It allows him to use a [Legendary action](../honour-mode/legendary-actions.md) to summons a deadly psionic blade in response to the inquisitor or an ally being attacked.
 
 ## Description
 
-Twice per round, Inquisitor W'wargaz can spend a Legendary Action to summon a [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) after he or his allies are struck.
+Twice per round, Inquisitor W'wargaz can spend a Legendary Action to summon a [Mind-Claw of Tu'narath](../../creatures/mind-claw-of-tunarath.md) after he or his allies are struck.
 
-When the claw strikes, W'wargaz may [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) with a target not already affected by this condition.
+When the claw strikes, W'wargaz may [Mindsteal Link](../actions/mindsteal-link.md) with a target not already affected by this condition.
 
 Legendary Actions restore at the start of each round.
 
@@ -42,7 +42,7 @@ Stats functor context: `OnCombatStarted`, `OnRound`
 
 Mindsteal Link
 
-Cast [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) on a target of the Mind-Claw of Tu'narath.
+Cast [Mindsteal Link](../actions/mindsteal-link.md) on a target of the Mind-Claw of Tu'narath.
 
 - UID `Interrupt_CRE_GithyankiInquisitor_MindSteal_Link`
 
@@ -50,9 +50,9 @@ Cast [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) on a target of the M
 
 Used by creatures:
 
-- [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [W'wargaz](../../creatures/wwargaz.md)
 
 ## Notes
 
-- Allows use of [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath_(class_action)) twice per turn as a free [reaction](https://bg3.wiki/wiki/Actions#Reactions).
-- Attacking a [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) does not trigger this free reaction.
+- Allows use of [Mind-Claw of Tu'narath](../actions/mind-claw-of-tunarath-class-action.md) twice per turn as a free [reaction](../../core-rules/actions.md).
+- Attacking a [Mind-Claw of Tu'narath](../../creatures/mind-claw-of-tunarath.md) does not trigger this free reaction.

@@ -53,7 +53,7 @@ Stats functor context: `OnCreate`
 
 ## Reaction: Legion of Bees: Attack
 
-[Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack)
+[Legion of Bees: Attack](../actions/legion-of-bees-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
@@ -63,7 +63,7 @@ Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rule
 
 ## Reaction: Legion of Bees: Knockback
 
-[Legion of Bees: Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Knockback)
+[Legion of Bees: Knockback](../actions/legion-of-bees-knockback.md)
 
 Use your swarm to push your target back 5 m (17 ft)
 
@@ -73,9 +73,9 @@ Use your swarm to push your target back 5 m (17 ft)
 
 ## Reaction: Legion of Bees: Teleport
 
-[Legion of Bees: Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport)
+[Legion of Bees: Teleport](../actions/legion-of-bees-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport_(class_action)) you to a new location.
+Use your swarm to [Teleport](../actions/legion-of-bees-teleport-class-action.md) you to a new location.
 
 - Recharge: Per turn
 - Ask

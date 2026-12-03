@@ -23,9 +23,9 @@ properties:
 
 # Horde Breaker (Ranged)
 
-> See also: [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))
+> See also: [Horde Breaker (Melee)](horde-breaker-melee.md)
 
-**Horde Breaker (Ranged)** is a [Hunter](https://bg3.wiki/wiki/Hunter) [Ranger](https://bg3.wiki/wiki/Ranger) class action. This ability allows them to deal damage to an additional nearby target.
+**Horde Breaker (Ranged)** is a [Hunter](../../classes/subclasses/hunter.md) [Ranger](../../classes/ranger.md) class action. This ability allows them to deal damage to an additional nearby target.
 
 ## Description
 
@@ -33,22 +33,22 @@ Target two creatures standing close to each other. Shoot the first creature and 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - AoE: 2 m (7 ft) Radius
   - Recharge: Per turn
 
 ## Grants:
 
-- [Horde Breaker Follow-Up (Melee)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Melee))
-- [Horde Breaker Follow-Up (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Ranged))
+- [Horde Breaker Follow-Up (Melee)](horde-breaker-follow-up-melee.md)
+- [Horde Breaker Follow-Up (Ranged)](horde-breaker-follow-up-ranged.md)
 
 ## Condition: Horde Breaker (source, condition)
 
-**[Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(source,_condition))**
+**[Horde Breaker](../../conditions/horde-breaker-source-condition.md)**
 
 Duration: 1 turn
 
@@ -56,7 +56,7 @@ Duration: 1 turn
 
 ## Condition: Horde Breaker (target, condition)
 
-**[Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition))**
+**[Horde Breaker](../../conditions/horde-breaker-target-condition.md)**
 
 Duration: 1 turn
 
@@ -66,8 +66,8 @@ Duration: 1 turn
 
 Classes:
 
-- Class level 3: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 3: [Hunter](../../classes/subclasses/hunter.md)
 
 ## Notes
 
-- See [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) for additional information.
+- See [Horde Breaker (Melee)](horde-breaker-melee.md) for additional information.

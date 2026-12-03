@@ -22,19 +22,19 @@ properties:
 
 # Cocoon
 
-**Cocoon** is an action gained by the [Beast Master](https://bg3.wiki/wiki/Beast_Master) ranger's [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion) at level 5. This ability allows the wolf spider to wrap enemies up in cocoons, incapacitating them for a while.
+**Cocoon** is an action gained by the [Beast Master](../../classes/subclasses/beast-master.md) ranger's [Wolf Spider Companion](wolf-spider-companion.md) at level 5. This ability allows the wolf spider to wrap enemies up in cocoons, incapacitating them for a while.
 
 ## Description
 
-Trap a creature in your web to [Cocoon](https://bg3.wiki/wiki/Cocooned) it.
+Trap a creature in your web to [Cocoon](../../conditions/cocooned.md) it.
 
 The condition ends upon taking damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -45,28 +45,28 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Cocooned
 
-**[Cocooned](https://bg3.wiki/wiki/Cocooned)**
+**[Cocooned](../../conditions/cocooned.md)**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Trapped in a spider's web. Can't move (nor be moved) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- While cocooned, the affected entity has [resistance](https://bg3.wiki/wiki/Resistance) to all damage and immune to all conditions within [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) group.
-- Additionally, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and automatically fails [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- This condition ends upon taking damage or if the entity makes a successful [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)
+- Trapped in a spider's web. Can't move (nor be moved) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- While cocooned, the affected entity has [resistance](../../core-rules/resistances.md) to all damage and immune to all conditions within [Poisoned](../../conditions/technical/poisoned-status-group.md) group.
+- Additionally, it has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) and automatically fails [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- This condition ends upon taking damage or if the entity makes a successful [DC](../../core-rules/dice-rolls.md) 12 [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata) and [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
+Used by creatures: [Aranea Aculeata](../../creatures/aranea-aculeata.md) and [Aranea Major](../../creatures/aranea-major.md)
 
 ## Notes
 

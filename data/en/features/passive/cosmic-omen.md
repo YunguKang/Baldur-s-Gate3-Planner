@@ -37,11 +37,11 @@ Stats functor context: `OnCreate`
 
 ## Grants:
 
-- [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check)
+- [Cosmic Omen: Ability Check](../../spells/level-0/cosmic-omen-ability-check.md)
 
 ## Condition: Cosmic Omen of Weal
 
-**[Cosmic Omen of Weal](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal)**
+**[Cosmic Omen of Weal](../../conditions/cosmic-omen-of-weal.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -49,7 +49,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Cosmic Omen of Woe
 
-**[Cosmic Omen of Woe](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe)**
+**[Cosmic Omen of Woe](../../conditions/cosmic-omen-of-woe.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

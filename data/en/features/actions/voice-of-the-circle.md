@@ -42,11 +42,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Voice of the Circle
 
-**[Voice of the Circle](https://bg3.wiki/wiki/Voice_of_the_Circle_(condition))**
+**[Voice of the Circle](../../conditions/voice-of-the-circle-condition.md)**
 
 Duration: 10 turns
 

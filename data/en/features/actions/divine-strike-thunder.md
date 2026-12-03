@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
@@ -72,7 +72,7 @@ Deal an additional 1d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 ## Reaction: Divine Strike on Critical: Thunder
 
-[Divine Strike on Critical: Thunder](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Thunder)
+[Divine Strike on Critical: Thunder](divine-strike-on-critical-thunder.md)
 
 Deal an additional 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
 

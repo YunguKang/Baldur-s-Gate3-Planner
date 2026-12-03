@@ -22,9 +22,9 @@ properties:
 
 # Shatter Visage
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Shatter Visage** is a free action which allows [Nere](https://bg3.wiki/wiki/Nere) to detonate a [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) after being struck. The Psionic Visage will shatter, dealing 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) to the attacker and any nearby creatures and push them back 3 m (10 ft).
+**Shatter Visage** is a free action which allows [Nere](../../creatures/nere.md) to detonate a [Psionic Visage](psionic-visage.md) after being struck. The Psionic Visage will shatter, dealing 2d6 [Psychic](../../core-rules/damage-types/psychic.md) to the attacker and any nearby creatures and push them back 3 m (10 ft).
 
 ## Description
 
@@ -32,7 +32,7 @@ Detonate a psionic visage, striking the attacker with a psychic wave that pushes
 
 ## Properties
 
-Damage: 2~122d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+Damage: 2~122d6 [Psychic](../../core-rules/damage-types/psychic.md)
 
 - **Details**
   - AoE: 6 m (20 ft) Radius
@@ -46,7 +46,7 @@ UID
 
 ## How to learn
 
-Used by creatures: [Nere](https://bg3.wiki/wiki/Nere)
+Used by creatures: [Nere](../../creatures/nere.md)
 
 ## Notes
 

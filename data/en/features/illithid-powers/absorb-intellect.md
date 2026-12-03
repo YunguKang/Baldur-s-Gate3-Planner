@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Absorbed Intellect (stage 1)
 

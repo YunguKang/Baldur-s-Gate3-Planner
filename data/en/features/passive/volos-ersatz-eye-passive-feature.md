@@ -15,11 +15,11 @@ uids:
 
 # Volo's Ersatz Eye (passive feature)
 
-**Volo's Ersatz Eye** is a passive feature which gives a character the condition [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)), after they have undergone surgery from [Volo](https://bg3.wiki/wiki/Volo).
+**Volo's Ersatz Eye** is a passive feature which gives a character the condition [See Invisibility](../../conditions/see-invisibility-condition.md), after they have undergone surgery from [Volo](../../creatures/volo.md).
 
 ## Description
 
-The damage wrought upon your ocular nerve during Volo's experiment is undone, allowing you to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures.
+The damage wrought upon your ocular nerve during Volo's experiment is undone, allowing you to see [Invisible](../../conditions/invisible.md) creatures.
 
 ## Technical details
 
@@ -31,16 +31,16 @@ Stats functor context: `OnCreate`, `OnStatusRemoved`
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## How to learn
 
 Other ways to learn:
 
-- Agree to [Volo](https://bg3.wiki/wiki/Volo)'s surgery during Acts One or Two.
+- Agree to [Volo](../../creatures/volo.md)'s surgery during Acts One or Two.
 
 ## Notes
 

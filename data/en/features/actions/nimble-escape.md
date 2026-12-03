@@ -19,17 +19,17 @@ properties:
 
 # Nimble Escape
 
-> See also: [Disengage](https://bg3.wiki/wiki/Disengage)
+> See also: [Disengage](disengage.md)
 
-**Nimble Escape** is a class action available to [Goblins](https://bg3.wiki/wiki/Goblin) that allows them to disengage as a bonus action instead of an action.
+**Nimble Escape** is a class action available to [Goblins](../../races/goblin.md) that allows them to disengage as a bonus action instead of an action.
 
 ## Description
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -45,12 +45,12 @@ NoCameraMove
 
 ## Condition: Disengage
 
-**[Disengage](https://bg3.wiki/wiki/Disengage_(condition))**
+**[Disengage](../../conditions/disengage-condition.md)**
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## How to learn
 
-Used by creatures: [Goblin](https://bg3.wiki/wiki/Goblin)
+Used by creatures: [Goblin](../../races/goblin.md)

@@ -42,7 +42,7 @@ Stats functor context: `OnCastResolved`
 
 ## Reaction: Touch of Death
 
-[Touch of Death](https://bg3.wiki/wiki/Touch_of_Death) (Channel Divinity Charge)
+[Touch of Death](../actions/touch-of-death.md) (Channel Divinity Charge)
 
 When hitting a creature with a melee attack, [Channel Divinity Charges](../other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 

@@ -21,7 +21,7 @@ properties:
 
 # Shaping of the Ice
 
-**Shaping of the Ice** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to create an [ice cube](https://bg3.wiki/wiki/Ice_Cube) that can be climbed.
+**Shaping of the Ice** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to create an [ice cube](../../items/other/ice-cube.md) that can be climbed.
 
 ## Description
 
@@ -40,11 +40,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md)
 
 ## Item: Ice Cube
 
-**[Ice Cube](https://bg3.wiki/wiki/Ice_Cube)** – Duration: 10 turns
+**[Ice Cube](../../items/other/ice-cube.md)** – Duration: 10 turns
 
 **Effect**
 
@@ -64,5 +64,5 @@ Classes:
 
 ## Notes
 
-- The size of the ice cube is the same as a normal [crate](https://bg3.wiki/wiki/Crate) and can be climbed in the same way.
+- The size of the ice cube is the same as a normal [crate](../../disambiguation/crate.md) and can be climbed in the same way.
 - Unlike most other summoning abilities, recasting Shaping of the Ice *does not* remove the previously created ice cube before summoning the new one. Multiple ice cubes can be created and stacked at once.

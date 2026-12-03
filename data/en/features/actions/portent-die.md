@@ -34,15 +34,15 @@ uids:
 
 # Portent Die
 
-> See also: [Portent](https://bg3.wiki/wiki/Portent)
+> See also: [Portent](../passive/portent.md)
 
-**Portent Die** is a reaction available to [Divination School](https://bg3.wiki/wiki/Divination_School) Wizard that lets them modify a die roll.
+**Portent Die** is a reaction available to [Divination School](../../classes/subclasses/divination-school.md) Wizard that lets them modify a die roll.
 
 ## Description
 
-Change the die of a nearby [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to the portent die.
+Change the die of a nearby [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) to the portent die.
 
-Bonuses and penalties will still be added to the number. You regain your [Portent Dice](https://bg3.wiki/wiki/Portent) when you take a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Bonuses and penalties will still be added to the number. You regain your [Portent Dice](../passive/portent.md) when you take a [Long Rest](../../core-rules/resting.md).
 
 ## Technical details
 
@@ -100,7 +100,7 @@ Enable Contexts
 
 Granted by features:
 
-- [Portent](https://bg3.wiki/wiki/Portent)
+- [Portent](../passive/portent.md)
 
 ## Notes
 

@@ -21,7 +21,7 @@ uids:
 
 > Not to be confused with [Heart of the Storm](heart-of-the-storm.md)
 
-**Wrath of the Storm** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) Cleric passive feature. It grants the cleric two [reactions](../../core-rules/reactions.md), [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) and [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder), that can be triggered to retaliate against an attacking creature with [Lightning](../../core-rules/damage-types/lightning.md) or [Thunder](../../core-rules/damage-types/thunder.md) damage.
+**Wrath of the Storm** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) Cleric passive feature. It grants the cleric two [reactions](../../core-rules/reactions.md), [Wrath of the Storm: Lightning](../actions/wrath-of-the-storm-lightning.md) and [Wrath of the Storm: Thunder](../actions/wrath-of-the-storm-thunder.md), that can be triggered to retaliate against an attacking creature with [Lightning](../../core-rules/damage-types/lightning.md) or [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Description
 
@@ -37,7 +37,7 @@ UID
 
 Wrath of the Storm: Lightning (Reaction)
 
-If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
+If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](../actions/wrath-of-the-storm-lightning.md) that deals 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 On Save: Target still takes half damage.
 
@@ -49,7 +49,7 @@ On Save: Target still takes half damage.
 
 Wrath of the Storm: Thunder (Reaction)
 
-If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder) that deals 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
+If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](../actions/wrath-of-the-storm-thunder.md) that deals 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 On Save: Target still takes half damage.
 

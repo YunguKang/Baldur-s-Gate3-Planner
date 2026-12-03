@@ -60,4 +60,4 @@ Granted by the weapons:
 
 ## Notes
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](../../items/consumables/arrow-of-many-targets.md) will generate 2 Lightning Charges per target hit.

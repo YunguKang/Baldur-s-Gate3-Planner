@@ -23,7 +23,7 @@ properties:
 
 # Shadow Teleportation
 
-> This article is about the action granted by the Dark Justiciar Boots. For the action used by Meazels, see [Shadow Teleport (Meazel)](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)). For the action used by Meenlocks, see [Shadow Teleport (Meenlock)](https://bg3.wiki/wiki/Shadow_Teleport_(Meenlock)). For the similar Way of Shadow monk action, see [Shadow Step](shadow-step.md).
+> This article is about the action granted by the Dark Justiciar Boots. For the action used by Meazels, see [Shadow Teleport (Meazel)](shadow-teleport-meazel.md). For the action used by Meenlocks, see [Shadow Teleport (Meenlock)](shadow-teleport-meenlock.md). For the similar Way of Shadow monk action, see [Shadow Step](shadow-step.md).
 
 **Shadow Telportation** is an action granted by the [Dark Justiciar Boots](../../equipment/footwear/dark-justiciar-boots.md) and the [Shadowstep Boots](../../equipment/footwear/shadowstep-boots.md) which allows the wearer to teleport to an unoccupied, obscured space.
 
@@ -47,7 +47,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsSpell](../../spells/technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 

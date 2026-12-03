@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Stealthier
 
-**[Stealthier](https://bg3.wiki/wiki/Stealthier_(condition))**
+**[Stealthier](../../conditions/stealthier-condition.md)**
 
 - As long as affected entity remains obscured, it has a +3 bonus to [Stealth](../../core-rules/skills/stealth.md) Checks.
 

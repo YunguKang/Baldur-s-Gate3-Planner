@@ -28,7 +28,7 @@ properties:
 
 ## Description
 
-Summon a boar that can sweep through the battlefield and knock enemies off their feet with its [Charge](https://bg3.wiki/wiki/Boar_Charge).
+Summon a boar that can sweep through the battlefield and knock enemies off their feet with its [Charge](boar-charge.md).
 
 ## Properties
 
@@ -37,7 +37,7 @@ Summon a boar that can sweep through the battlefield and knock enemies off their
   - Range: 18 m (60 ft)
   - Recharge: [Short rest](../../core-rules/resting.md)
 
-#### [Verres](https://bg3.wiki/wiki/Verres)
+#### [Verres](../../creatures/verres.md)
 
 | [STR](../../core-rules/abilities/strength.md) **13** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **11** | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **9** (-1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
@@ -46,9 +46,9 @@ Summon a boar that can sweep through the battlefield and knock enemies off their
 
 Summon a **Boar** companion that can sweep through the battlefield and knock enemies off their feet.
 
-- **[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)**: Gore a target.
+- **[Tusk Attack](tusk-attack-boar.md) (Action)**: Gore a target.
 
-- **[Boar Charge](https://bg3.wiki/wiki/Boar_Charge) (Action)**: Charge forward, attacking all enemies in the way and possibly knocking them [Prone](../../conditions/prone.md).
+- **[Boar Charge](boar-charge.md) (Action)**: Charge forward, attacking all enemies in the way and possibly knocking them [Prone](../../conditions/prone.md).
 
 - **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
@@ -58,16 +58,16 @@ Your boar companion has 11 Hit Points and 11 [Armour Class](../../core-rules/arm
 
 ### Level 5
 
-#### [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+#### [Verres Major](../../creatures/verres-major.md)
 
 | [STR](../../core-rules/abilities/strength.md) **15** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **11** | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **9** (-1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 27 | 27 | 27 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
-- **[Rage](https://bg3.wiki/wiki/Rage_(Boar)) (Bonus Action)**: Go into a frenzy, increasing your size and becoming stronger through raw anger. (Recharge: Per combat.)
+- **[Rage](rage-boar.md) (Bonus Action)**: Go into a frenzy, increasing your size and becoming stronger through raw anger. (Recharge: Per combat.)
 
-- **[Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)) (Bonus Action)**: Gore an enemy as a bonus action while in a fit of rage.
+- **[Frenzied Strike](frenzied-strike-boar.md) (Bonus Action)**: Gore an enemy as a bonus action while in a fit of rage.
 
 - **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
@@ -75,7 +75,7 @@ Your Boar companion now has 27 Hit Points and 14 [Armour Class](../../core-rules
 
 ### Level 7
 
-- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](dash-bonus-action.md), [Disengage](disengage-bonus-action.md), and [Help](help-bonus-action.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
@@ -83,14 +83,14 @@ Your Boar companion now has 51 Hit Points and 15 [Armour Class](../../core-rules
 
 ### Level 11
 
-#### [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
+#### [Verres Calamitosus](../../creatures/verres-calamitosus.md)
 
 | [STR](../../core-rules/abilities/strength.md) **15** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **11** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **9** (-1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 85 | 85 | 85 |
 | Armour Class | Armour Class | Armour Class | 17 | 17 | 17 |
 
-- **[Kick Up Muck](https://bg3.wiki/wiki/Kick_Up_Muck) (Action)**: Slather a target in mud, [Slowing](https://bg3.wiki/wiki/Mud-Drenched) them.
+- **[Kick Up Muck](kick-up-muck.md) (Action)**: Slather a target in mud, [Slowing](../../conditions/mud-drenched.md) them.
 
 - **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
@@ -104,7 +104,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## How to learn
 

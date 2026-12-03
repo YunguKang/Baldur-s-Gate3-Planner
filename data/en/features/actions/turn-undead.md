@@ -63,7 +63,7 @@ Once-per-rest version granted by Veil of the Morning
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Turned
 
@@ -91,4 +91,4 @@ Granted by items:
 
 ## Notes
 
-- This also affects creatures affected by [Malefic Possession](https://bg3.wiki/wiki/Malefic_Possession).
+- This also affects creatures affected by [Malefic Possession](../../conditions/malefic-possession.md).

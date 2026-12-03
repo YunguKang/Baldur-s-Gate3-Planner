@@ -16,13 +16,13 @@ properties:
 
 # Transmuter's Stone: Constitution
 
-> This article is about the ability. For the item created by it, see [Transmuter's Stone (Constitution)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Constitution)). For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(disambiguation)).
+> This article is about the ability. For the item created by it, see [Transmuter's Stone (Constitution)](../../items/other/transmuters-stone-constitution.md). For other uses, see [Transmuter's Stone (disambiguation)](../../disambiguation/transmuters-stone-disambiguation.md).
 
-**Transmuter's Stone: Constitution** is a variation of [Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone). It allows a [Transmutation](https://bg3.wiki/wiki/Transmutation_School) Wizard to create a stone that provides Proficiency in [Constitution](https://bg3.wiki/wiki/Constitution) Saving Throws.
+**Transmuter's Stone: Constitution** is a variation of [Transmuter's Stone](transmuters-stone.md). It allows a [Transmutation](../../classes/subclasses/transmutation-school.md) Wizard to create a stone that provides Proficiency in [Constitution](../../core-rules/abilities/constitution.md) Saving Throws.
 
 ## Description
 
-Create a [stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Constitution)) that grants the carrier [Proficiency](https://bg3.wiki/wiki/Proficiency) in Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Create a [stone](../../items/other/transmuters-stone-constitution.md) that grants the carrier [Proficiency](../../core-rules/proficiency.md) in Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
@@ -30,15 +30,15 @@ Create a [stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Constitution)) that
 
 ## Item: Transmuter's Stone (Constitution)
 
-**[Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Constitution))** (1x) – Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+**[Transmuter's Stone](../../items/other/transmuters-stone-constitution.md)** (1x) – Duration: Until [long rest](../../core-rules/resting.md)
 
 **Effect**
 
-The holder has [proficiency](https://bg3.wiki/wiki/Proficiency) in [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The holder has [proficiency](../../core-rules/proficiency.md) in [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 1 gp
 - Weight: 0.2 kg (0.4 lb)
 
@@ -46,6 +46,6 @@ The holder has [proficiency](https://bg3.wiki/wiki/Proficiency) in [Constitution
 
 Classes:
 
-- Class level 6: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 6: [Transmutation School](../../classes/subclasses/transmutation-school.md)
 
-This spell is a variation of:<br>[Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone)
+This spell is a variation of:<br>[Transmuter's Stone](transmuters-stone.md)

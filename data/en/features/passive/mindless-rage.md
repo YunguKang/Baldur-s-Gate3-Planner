@@ -22,7 +22,7 @@ uids:
 
 Your rage becomes all-consuming, repelling outside influence.
 
-While [Frenzied](https://bg3.wiki/wiki/Frenzied), you can't be [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md), and [Calm Emotions](../../spells/level-2/calm-emotions.md) no longer ends your rage.
+While [Frenzied](../../conditions/frenzied.md), you can't be [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md), and [Calm Emotions](../../spells/level-2/calm-emotions.md) no longer ends your rage.
 
 ## Technical details
 

@@ -15,11 +15,11 @@ uids:
 
 # Terminate Bulwark Protocol
 
-**Terminate Bulwark Protocol** is a free action automatically used by the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). After [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)) expires, or he loses the temporary HP gained by it, he automatically uses this ability.
+**Terminate Bulwark Protocol** is a free action automatically used by the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md). After [Defensive Protocol: Bulwark](../../conditions/defensive-protocol-bulwark-condition.md) expires, or he loses the temporary HP gained by it, he automatically uses this ability.
 
 ## Description
 
-End your [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)) and return to your normal combat calibration.
+End your [Defensive Protocol: Bulwark](../../conditions/defensive-protocol-bulwark-condition.md) and return to your normal combat calibration.
 
 ## Technical details
 
@@ -29,8 +29,8 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+Used by creatures: [Steel Watcher Titan](../../creatures/steel-watcher-titan.md)

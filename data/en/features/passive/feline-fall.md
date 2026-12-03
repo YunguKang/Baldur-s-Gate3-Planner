@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
+Due to their natural feline grace, cats are [Resistant](../../core-rules/resistances.md) to Falling damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Used by creatures:
 
-- [Barsik](https://bg3.wiki/wiki/Barsik), [Cat (wild shape)](https://bg3.wiki/wiki/Cat_(wild_shape)), [Conjured Cat](https://bg3.wiki/wiki/Conjured_Cat), [Grub](https://bg3.wiki/wiki/Grub), [His Majesty](https://bg3.wiki/wiki/His_Majesty), [Kira](https://bg3.wiki/wiki/Kira), [Malta](https://bg3.wiki/wiki/Malta), [Myshka](https://bg3.wiki/wiki/Myshka), [Panther](https://bg3.wiki/wiki/Panther), [Sabre-Tooth Tiger](https://bg3.wiki/wiki/Sabre-Tooth_Tiger), [Steelclaw](https://bg3.wiki/wiki/Steelclaw), [Tambourine](https://bg3.wiki/wiki/Tambourine), [Tara](https://bg3.wiki/wiki/Tara), [Zambomba](https://bg3.wiki/wiki/Zambomba)
+- [Barsik](../../creatures/barsik.md), [Cat (wild shape)](../../creatures/cat-wild-shape.md), [Conjured Cat](../../creatures/conjured-cat.md), [Grub](../../creatures/grub.md), [His Majesty](../../creatures/his-majesty.md), [Kira](../../creatures/kira.md), [Malta](../../creatures/malta.md), [Myshka](../../creatures/myshka.md), [Panther](../../creatures/panther.md), [Sabre-Tooth Tiger](../../creatures/sabre-tooth-tiger.md), [Steelclaw](../../creatures/steelclaw.md), [Tambourine](../../creatures/tambourine.md), [Tara](../../creatures/tara.md), [Zambomba](../../creatures/zambomba.md)

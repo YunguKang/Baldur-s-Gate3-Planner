@@ -26,9 +26,9 @@ properties:
 
 # Tentacle Whip (Full-illithid)
 
-> This article is about the attack available in full-illithid form. For the version used by normal mind flayers, see [Tentacle Whip (Mind Flayer)](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)). For other uses, see [Tentacle Whip (disambiguation)](https://bg3.wiki/wiki/Tentacle_Whip_(disambiguation)).
+> This article is about the attack available in full-illithid form. For the version used by normal mind flayers, see [Tentacle Whip (Mind Flayer)](tentacle-whip-mind-flayer.md). For other uses, see [Tentacle Whip (disambiguation)](https://bg3.wiki/wiki/Tentacle_Whip_(disambiguation)).
 
-**Tentacle Whip** is a melee attack available to [full-illithids](../../races/full-illithid.md) which inflicts [Psychic](../../core-rules/damage-types/psychic.md) damage and possibly stuns the target. It is stronger than the [version used by normal mind flayers](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)).
+**Tentacle Whip** is a melee attack available to [full-illithids](../../races/full-illithid.md) which inflicts [Psychic](../../core-rules/damage-types/psychic.md) damage and possibly stuns the target. It is stronger than the [version used by normal mind flayers](tentacle-whip-mind-flayer.md).
 
 ## Description
 
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Stunned
 

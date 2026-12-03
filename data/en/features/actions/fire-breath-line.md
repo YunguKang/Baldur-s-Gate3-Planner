@@ -27,7 +27,7 @@ properties:
 
 # Fire Breath (Line)
 
-> This article is about the fire breath weapon used by Brass Dragonborn. For the version used by Red and Gold Dragonborn, see [Fire Breath (Cone)](fire-breath-cone.md). For other uses, see [Fire Breath (disambiguation)](https://bg3.wiki/wiki/Fire_Breath_(disambiguation)).
+> This article is about the fire breath weapon used by Brass Dragonborn. For the version used by Red and Gold Dragonborn, see [Fire Breath (Cone)](fire-breath-cone.md). For other uses, see [Fire Breath (disambiguation)](../../disambiguation/fire-breath-disambiguation.md).
 
 **Fire Breath** is a [brass dragonborn](https://bg3.wiki/wiki/Brass_dragonborn) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a line of damaging flame in a target direction.
 
@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md)
 
 ## How to learn
 

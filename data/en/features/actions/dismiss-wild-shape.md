@@ -17,7 +17,7 @@ properties:
 
 # Dismiss Wild Shape
 
-**Dismiss Wild Shape** is a free action granted to polymorphed [druids](https://bg3.wiki/wiki/Druid) to revert back to their original form.
+**Dismiss Wild Shape** is a free action granted to polymorphed [druids](../../classes/druid.md) to revert back to their original form.
 
 ## Description
 
@@ -35,11 +35,11 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
-- [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape)
+- [Wild Shape](wild-shape.md)
+- [Combat Wild Shape](combat-wild-shape.md)

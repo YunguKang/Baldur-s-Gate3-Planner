@@ -42,7 +42,7 @@ wiki_categories:
 | [Gong of the Summit](../actions/gong-of-the-summit.md) | 6 | Action | 3 Ki Point | 3d8 [Thunder](../../core-rules/damage-types/thunder.md) | - |
 | [Flames of the Phoenix](../actions/flames-of-the-phoenix.md) | 11 | Action | 4 Ki Point | 8d6 [Fire](../../core-rules/damage-types/fire.md) | - |
 | [Mist Stance](../actions/mist-stance.md) | 11 | Action | 4 Ki Point | - | Transform into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage. The cloud has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md). |
-| [Ride the Wind](../actions/ride-the-wind.md) | 11 | Action | 4 Ki Point | - | Gain the ability to [Fly](https://bg3.wiki/wiki/Flight). |
+| [Ride the Wind](../actions/ride-the-wind.md) | 11 | Action | 4 Ki Point | - | Gain the ability to [Fly](../../conditions/flight.md). |
 
 ## Notes
 

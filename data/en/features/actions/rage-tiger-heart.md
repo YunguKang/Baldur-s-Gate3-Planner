@@ -23,13 +23,13 @@ properties:
 
 # Rage: Tiger Heart
 
-> This article is about the Tiger Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the Tiger Heart version of the Rage action. For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
 **Rage: Tiger Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Tiger Heart](../passive/tiger-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their tiger-like anger to increase their jump distance and strike at multiple enemies at once.
 
 ## Description
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Tiger_Heart_(condition)) that empowers your leaps.
+Enter a [Rage](../../conditions/rage-tiger-heart-condition.md) that empowers your leaps.
 
 You can use [Tiger's Bloodlust](tigers-bloodlust.md), and your jump distance is increased by 4.5 m (15 ft).
 
@@ -55,11 +55,11 @@ UID
 ## Grants:
 
 - [Tiger's Bloodlust](tigers-bloodlust.md)
-- [End Rage](https://bg3.wiki/wiki/End_Rage)
+- [End Rage](end-rage.md)
 
 ## Condition: Rage: Tiger Heart
 
-**[Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart_(condition))**
+**[Rage: Tiger Heart](../../conditions/rage-tiger-heart-condition.md)**
 
 Duration: 10 turns
 
@@ -70,7 +70,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 

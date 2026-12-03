@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Vanish into the darkness and become [Invisible](https://bg3.wiki/wiki/One_with_the_Shadows), as long as you stand still.
+Vanish into the darkness and become [Invisible](../../conditions/one-with-the-shadows.md), as long as you stand still.
 
 Area must be Lightly or Heavily Obscured<br>Invisibility ends early if you move, cast another spell, take an action, or take damage.
 
@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: One with the Shadows
 
-**[One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows)**
+**[One with the Shadows](../../conditions/one-with-the-shadows.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -66,4 +66,4 @@ Other ways to learn:
 
 ## Notes
 
-- Some movement actions like [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md) or [Brutal Leap](brutal-leap.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to most other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well. The two exceptions are the basic [Jump](jump.md) and [Fly (class action)](fly-class-action.md) actions which are specifically coded to remove [One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows).
+- Some movement actions like [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md) or [Brutal Leap](brutal-leap.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to most other actions with the [Invisible](../../spells/technical/invisible-spell-flag.md) spell flag as well. The two exceptions are the basic [Jump](jump.md) and [Fly (class action)](fly-class-action.md) actions which are specifically coded to remove [One with the Shadows](../../conditions/one-with-the-shadows.md).

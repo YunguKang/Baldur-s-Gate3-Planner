@@ -27,20 +27,20 @@ properties:
 
 # Shredding Scales
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Shredding Scales** is a legendary reaction available to the [Bulette](https://bg3.wiki/wiki/Bulette) in the [Underdark](https://bg3.wiki/wiki/Underdark) in Honour mode. Once per turn, the bulette can retaliate against attackers by launching lacerating scales all around it. It loses this ability once its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales) are destroyed by depleting the bulette's starting 100 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+**Shredding Scales** is a legendary reaction available to the [Bulette](../../races/bulette.md) in the [Underdark](../../locations/underdark.md) in Honour mode. Once per turn, the bulette can retaliate against attackers by launching lacerating scales all around it. It loses this ability once its [Diamond Scales](../../conditions/diamond-scales.md) are destroyed by depleting the bulette's starting 100 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Description
 
-Expel crystalline scales outward, possibly causing targets to [Bleed](https://bg3.wiki/wiki/Bleeding).
+Expel crystalline scales outward, possibly causing targets to [Bleed](../../conditions/bleeding.md).
 
 ## Properties
 
-Damage: 3~183d6 [Slashing](https://bg3.wiki/wiki/Slashing)
+Damage: 3~183d6 [Slashing](../../core-rules/damage-types/slashing.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) (On Save: Targets still take half damage.)
   - AoE: 3 m (10 ft) Radius
   - Recharge: Per turn
 
@@ -58,20 +58,20 @@ Reaction which triggers the action
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## Condition: Diamond Scales
 
-**[Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales)**
+**[Diamond Scales](../../conditions/diamond-scales.md)**
 
-- This creature has 100 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- This creature has 100 [temporary hit points](../../core-rules/hit-points.md).
 - While it has these temporary hit points:
   - It is grounded.
   - Any damage lower than 15 will not affect it.
@@ -79,8 +79,8 @@ Duration: 2 turns
 
 ## How to learn
 
-Used by creatures: [Bulette](https://bg3.wiki/wiki/Bulette)
+Used by creatures: [Bulette](../../races/bulette.md)
 
 ## Notes
 
-- The Bulette starts with [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales) active in Honour mode.
+- The Bulette starts with [Diamond Scales](../../conditions/diamond-scales.md) active in Honour mode.

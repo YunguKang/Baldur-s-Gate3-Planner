@@ -25,21 +25,21 @@ properties:
 
 # Fey Presence: Disturbing
 
-**Fey Presence: Disturbing** is an [Archfey](https://bg3.wiki/wiki/Archfey) Warlock class action. This ability allows the [Warlock](https://bg3.wiki/wiki/Warlock) to frighten enemies at short range.
+**Fey Presence: Disturbing** is an [Archfey](../../classes/subclasses/the-archfey.md) Warlock class action. This ability allows the [Warlock](../../classes/warlock.md) to frighten enemies at short range.
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Frightened) nearby foes with the feywild's distressing, flustering magics.
+[Frighten](../../conditions/frightened.md) nearby foes with the feywild's distressing, flustering magics.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 3 m (10 ft) Radius
   - Targets: All enemies in range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -49,22 +49,22 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Archfey](https://bg3.wiki/wiki/The_Archfey)
+- Class level 1: [The Archfey](../../classes/subclasses/the-archfey.md)
 
-This spell is a variation of:<br>[Fey Presence](https://bg3.wiki/wiki/Fey_Presence)
+This spell is a variation of:<br>[Fey Presence](fey-presence.md)

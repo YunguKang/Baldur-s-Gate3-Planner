@@ -33,16 +33,16 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 
 While this is active, the following conditions will be applied depending on the myrmidon:
 
-- [Tempestuous Siphon](https://bg3.wiki/wiki/Tempestuous_Siphon)
-- [Aquatic Siphon](https://bg3.wiki/wiki/Aquatic_Siphon)
-- [Scorching Siphon](https://bg3.wiki/wiki/Scorching_Siphon)
-- [Earthen Siphon](https://bg3.wiki/wiki/Earthen_Siphon)
+- [Tempestuous Siphon](../../conditions/tempestuous-siphon.md)
+- [Aquatic Siphon](../../conditions/aquatic-siphon.md)
+- [Scorching Siphon](../../conditions/scorching-siphon.md)
+- [Earthen Siphon](../../conditions/earthen-siphon.md)
 
 ## Brief preview
 

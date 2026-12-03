@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-Your [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) deals an additional 1d4 [Force](https://bg3.wiki/wiki/Force)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+Your [Sneak Attack (Melee)](../actions/sneak-attack-melee.md) deals an additional 1d4 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Technical details
 
@@ -36,9 +36,9 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Stalker Gloves](https://bg3.wiki/wiki/Stalker_Gloves)
+- [Stalker Gloves](../../equipment/handwear/stalker-gloves.md)
 
 ## Bugs
 
-- Skullduggery Attack does not work with [Rakish Sneak Attack](https://bg3.wiki/wiki/Rakish_Sneak_Attack) unless the Sneak Attack is used as a reaction.
+- Skullduggery Attack does not work with [Rakish Sneak Attack](../../disambiguation/rakish-sneak-attack.md) unless the Sneak Attack is used as a reaction.
 - The description incorrectly links to `Target_Sneak_Attack`, which does not exist.

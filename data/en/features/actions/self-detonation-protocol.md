@@ -22,13 +22,13 @@ properties:
 
 # Self-Detonation Protocol
 
-**Self-Detonation Protocol** is a class action used by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)), including the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). This ability starts a self destruction sequence when their hit points get too low which culminates in a [Self-Detonation](https://bg3.wiki/wiki/Self-Detonate).
+**Self-Detonation Protocol** is a class action used by [Steel Watchers](../../creatures/steel-watcher-creature.md), including the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md). This ability starts a self destruction sequence when their hit points get too low which culminates in a [Self-Detonation](self-detonate.md).
 
 For normal Steel Watchers, this is triggered automatically as a reaction when they are reduced to 30% hit points. For the Steel Watcher Titan, this action is used on its turn if it has less than 25% hit points.
 
 ## Description
 
-As a last resort, initiate a countdown sequence that ends with [Self-Detonation](https://bg3.wiki/wiki/Self-Detonate).
+As a last resort, initiate a countdown sequence that ends with [Self-Detonation](self-detonate.md).
 
 ## Properties
 
@@ -50,23 +50,23 @@ Titan version
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Detonation Impending!
 
-**[Detonation Impending!](https://bg3.wiki/wiki/Detonation_Impending!)**
+**[Detonation Impending!](../../conditions/detonation-impending.md)**
 
 Duration: 1 turn
 
-- This Steel Watcher is preparing to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate).
+- This Steel Watcher is preparing to [Self-Detonate](self-detonate.md).
 
 ## How to learn
 
-Used by creatures: [Steel Watcher (creature)](https://bg3.wiki/wiki/Steel_Watcher_(creature)) and [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher)
+Used by creatures: [Steel Watcher (creature)](../../creatures/steel-watcher-creature.md) and [Hellfire Watcher](../../creatures/hellfire-watcher.md)
 
 ## Notes
 
-- A Steel Watcher can still trigger the Self Detonation Protocol even if it has performed an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) or had its reactions impared (e.g. via [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition))).
+- A Steel Watcher can still trigger the Self Detonation Protocol even if it has performed an [Opportunity Attack](../passive/opportunity-attack.md) or had its reactions impared (e.g. via [Shocking Grasp](../../conditions/shocking-grasp-condition.md)).
 
 ## Bugs
 

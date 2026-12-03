@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## How to learn
 
@@ -60,4 +60,4 @@ Classes:
 - These charges replenish after a long rest.
 - Recovering a spell slot costs a number of charges equal to the spell level. For example, recovering a [Level 3 Spell Slot](../../spells/spells.md) costs 3 [Arcane Recovery Charges](../other/arcane-recovery-charge.md).
 - The maximum spell level that can be replenished is capped at level 5 even though a level 11 or 12 wizard will have 6 total charges.
-- Unlike [Create Spell Slot](create-spell-slot.md) and elixirs of [Arcane Cultivation](https://bg3.wiki/wiki/Arcane_Cultivation), this action cannot add new spell slots, only replenish expended slots and is depicted in the hotbar by a grey pip changing into blue.
+- Unlike [Create Spell Slot](create-spell-slot.md) and elixirs of [Arcane Cultivation](../../disambiguation/arcane-cultivation.md), this action cannot add new spell slots, only replenish expended slots and is depicted in the hotbar by a grey pip changing into blue.

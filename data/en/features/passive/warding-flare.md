@@ -58,7 +58,7 @@ Classes:
 
 Used by creatures:
 
-- [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz), [Zenith Feur'sel](../../creatures/zenith-feursel.md)
+- [Lora Bergauz](../../creatures/lora-bergauz.md), [Zenith Feur'sel](../../creatures/zenith-feursel.md)
 
 ## Bugs
 

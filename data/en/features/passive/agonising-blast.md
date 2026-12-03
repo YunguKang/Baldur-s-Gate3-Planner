@@ -45,7 +45,7 @@ Classes:
 
 Used by creatures:
 
-- [Delverdenn](../../creatures/delverdenn.md), [Helsik](../../creatures/helsik.md), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Z'rell](../../creatures/zrell.md)
+- [Delverdenn](../../creatures/delverdenn.md), [Helsik](../../creatures/helsik.md), [Pactsplitter](../../creatures/pactsplitter.md), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Z'rell](../../creatures/zrell.md)
 
 ## Brief preview
 

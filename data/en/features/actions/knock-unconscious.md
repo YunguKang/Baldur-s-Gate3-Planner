@@ -25,24 +25,24 @@ properties:
 
 # Knock Unconscious
 
-**Knock Unconscious** is a [class action](https://bg3.wiki/wiki/Class_action) that deals minor, non-lethal damage. [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) will use it when trying to capture [Isobel](https://bg3.wiki/wiki/Isobel_Thorm).
+**Knock Unconscious** is a [class action](../../core-rules/actions.md) that deals minor, non-lethal damage. [Marcus](../../creatures/marcus-falgor.md) will use it when trying to capture [Isobel](../../creatures/isobel.md).
 
 ## Description
 
 Make a non-lethal attack against a creature.
 
-If the attack would kill the creature, you [Knock it Out](https://bg3.wiki/wiki/Knocked_Out_(condition)) instead.
+If the attack would kill the creature, you [Knock it Out](../../conditions/knocked-out.md) instead.
 
-Knocking companions unconscious will [Down](https://bg3.wiki/wiki/Downed_(condition)) them.
+Knocking companions unconscious will [Down](../../conditions/downed.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: [Isobel](https://bg3.wiki/wiki/Isobel) only
+  - Targets: [Isobel](../../creatures/isobel.md) only
 
 ## Technical details
 
@@ -52,14 +52,14 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Knocked Out
 
-**[Knocked Out](https://bg3.wiki/wiki/Knocked_Out)**
+**[Knocked Out](../../conditions/knocked-out.md)**
 
-- The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](https://bg3.wiki/wiki/Action), [bonus actions](https://bg3.wiki/wiki/Bonus_Action) or [reactions](https://bg3.wiki/wiki/Reaction).
+- The affected entity which was permanently [hostile](../../core-rules/hostile.md) before cannot [move](../../core-rules/resources.md) or take [actions](../../core-rules/resources.md), [bonus actions](../../core-rules/resources.md) or [reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-Used by creatures: [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor)
+Used by creatures: [Marcus Falgor](../../creatures/marcus-falgor.md)

@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Grants:
 

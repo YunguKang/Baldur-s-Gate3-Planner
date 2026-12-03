@@ -22,9 +22,9 @@ properties:
 
 # Rush (Hellsboar)
 
-> This article is about the version available to [Gilded Hellsboars](https://bg3.wiki/wiki/Gilded_Hellsboar) and [Vengeful Boars](https://bg3.wiki/wiki/Vengeful_Boar_(creature)). For the version available to regular [Boars](https://bg3.wiki/wiki/Boar) and [Hellsboars](https://bg3.wiki/wiki/Hellsboar), see [Rush (Boar)](https://bg3.wiki/wiki/Rush_(Boar)).
+> This article is about the version available to [Gilded Hellsboars](../../creatures/gilded-hellsboar.md) and [Vengeful Boars](../../creatures/vengeful-boar-creature.md). For the version available to regular [Boars](../../races/boar.md) and [Hellsboars](../../races/hellsboar.md), see [Rush (Boar)](rush-boar.md).
 
-**Rush** is a class action available to the [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar) and [Vengeful Boar](https://bg3.wiki/wiki/Vengeful_Boar_(creature)). It allows the boar to rush forward and damage all enemies and objects in a line, inflicting [Hamstrung](https://bg3.wiki/wiki/Hamstrung) on targets.
+**Rush** is a class action available to the [Gilded Hellsboar](../../creatures/gilded-hellsboar.md) and [Vengeful Boar](../../creatures/vengeful-boar-creature.md). It allows the boar to rush forward and damage all enemies and objects in a line, inflicting [Hamstrung](../../conditions/hamstrung.md) on targets.
 
 ## Description
 
@@ -34,23 +34,23 @@ Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
 
 ## Condition: Hamstrung
 
-**[Hamstrung](https://bg3.wiki/wiki/Hamstrung)**
+**[Hamstrung](../../conditions/hamstrung.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) reduced by 50%.
+- [Movement Speed](../../core-rules/resources.md) reduced by 50%.
 - Removed by healing.
 
 ## How to learn
 
-Used by creatures: [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar) and [Vengeful Boar (creature)](https://bg3.wiki/wiki/Vengeful_Boar_(creature))
+Used by creatures: [Gilded Hellsboar](../../creatures/gilded-hellsboar.md) and [Vengeful Boar (creature)](../../creatures/vengeful-boar-creature.md)

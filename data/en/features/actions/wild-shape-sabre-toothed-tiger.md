@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Take the shape of a **Sabre-Toothed Tiger** that can [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) and [regenerate](https://bg3.wiki/wiki/Animalistic_Vitality) hit points.
+Take the shape of a **Sabre-Toothed Tiger** that can [Shred Armour](shred-armour.md) and [regenerate](../../conditions/animalistic-vitality.md) hit points.
 
 Your sabre-toothed tiger shape has a starting health of 62 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
@@ -35,7 +35,7 @@ Your sabre-toothed tiger shape has a starting health of 62 [hit points](../../co
 
 The hit points and damage of the sabre-toothed tiger form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Sabre-Toothed_Tiger)) | [Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) | [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) |
+| Druid level | Hit points | [Bite](bite-sabre-toothed-tiger.md) | [Jugular Strike](jugular-strike.md) | [Shred Armour](shred-armour.md) |
 |---|---|---|---|---|
 | 8 | 62 | 1d8 | 1d8 | 1d8 |
 | 10 | 74 | 1d8 | 1d8 | 1d8 |
@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Sabre-Toothed Tiger
 
@@ -67,17 +67,17 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 13 |
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Sabre-Toothed_Tiger)) (Action)**: Bite a target.
+- **[Bite](bite-sabre-toothed-tiger.md) (Action)**: Bite a target.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
+- **[Enhanced Jump](enhanced-jump.md) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
-- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- **[Jugular Strike](jugular-strike.md) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Shred Armour](https://bg3.wiki/wiki/Shred_Armour) (Action)**: Rip into a target's weaknesses, reducing their [Armour Class](../../core-rules/armour-class.md) by 2.
+- **[Shred Armour](shred-armour.md) (Action)**: Rip into a target's weaknesses, reducing their [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
@@ -89,4 +89,4 @@ This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 
-- Contrary to the in-game description, the [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) attack actually reduces the target's AC by 2, not 1.
+- Contrary to the in-game description, the [Shred Armour](shred-armour.md) attack actually reduces the target's AC by 2, not 1.

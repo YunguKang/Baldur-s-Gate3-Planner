@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Lightning
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Lightning (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Melee)). For the ranged action, see [Divine Strike: Lightning (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Ranged)). For the regular version, see [Divine Strike: Lightning](https://bg3.wiki/wiki/Divine_Strike:_Lightning).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Lightning (Melee)](divine-strike-lightning-melee.md). For the ranged action, see [Divine Strike: Lightning (Ranged)](divine-strike-lightning-ranged.md). For the regular version, see [Divine Strike: Lightning](divine-strike-lightning.md).
 
-**Divine Strike on Critical: Lightning** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric reaction that deals extra lightning damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Lightning** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric reaction that deals extra lightning damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Lightning](https://bg3.wiki/wiki/Lightning).
+Deal an additional 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Properties
 
-Damage: 2~162d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+Damage: 2~162d8 [Lightning](../../core-rules/damage-types/lightning.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Gained when learning [Divine Strike: Elemental Fury](https://bg3.wiki/wiki/Divine_Strike:_Elemental_Fury).
+- Gained when learning [Divine Strike: Elemental Fury](divine-strike-elemental-fury.md).

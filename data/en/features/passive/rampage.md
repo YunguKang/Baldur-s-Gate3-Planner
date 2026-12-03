@@ -16,11 +16,11 @@ uids:
 
 # Rampage
 
-**Rampage** is a passive feature available to some [Gnolls](https://bg3.wiki/wiki/Gnoll) that gives them the ability to quickly move and bite a foe after downing a creature.
+**Rampage** is a passive feature available to some [Gnolls](../../races/gnoll.md) that gives them the ability to quickly move and bite a foe after downing a creature.
 
 ## Description
 
-When a [Gnoll](https://bg3.wiki/wiki/Gnoll) [Downs](https://bg3.wiki/wiki/Downed) a creature with a melee attack, the gnoll can use a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) to move up to half its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) and make a bite attack.
+When a [Gnoll](../../races/gnoll.md) [Downs](../../conditions/downed.md) a creature with a melee attack, the gnoll can use a [Bonus Action](../../core-rules/resources.md) to move up to half its [Movement Speed](../../core-rules/resources.md) and make a bite attack.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ Stats functor context: `OnDamage`
 
 ## Condition: Rampage
 
-**[Rampage](https://bg3.wiki/wiki/Rampage_(condition))**
+**[Rampage](../../conditions/rampage-condition.md)**
 
 Duration: 1 turn
 
-- When a gnoll Downs a creature with a melee attack on its turn, it regains 1 bonus action and half of its [movement speed](https://bg3.wiki/wiki/Movement_speed).
+- When a gnoll Downs a creature with a melee attack on its turn, it regains 1 bonus action and half of its [movement speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Used by creatures:
 
-- ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27), ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27), ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27), [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu), [Gnoll Hunter](https://bg3.wiki/wiki/Gnoll_Hunter), [Newborn Gnoll](https://bg3.wiki/wiki/Newborn_Gnoll)
+- ['Barnabus'](../../creatures/barnabus.md), ['Timothy'](../../creatures/timothy.md), ['Tomelia'](../../creatures/tomelia.md), [Gnoll Fang of Yeenoghu](../../creatures/gnoll-fang-of-yeenoghu.md), [Gnoll Hunter](../../creatures/gnoll-hunter.md), [Newborn Gnoll](../../creatures/newborn-gnoll.md)
 
 ## Bugs
 
@@ -52,4 +52,4 @@ Used by creatures:
 
 ## Brief preview
 
-When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+When [downing](../../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../../core-rules/resources.md) to move up to half its [movement speed](../../core-rules/resources.md) and [bite](../actions/bite-gnoll.md).

@@ -53,4 +53,4 @@ Classes:
 
 - Class level 2: [Light Domain](../../classes/subclasses/light-domain.md)
 
-Used by creatures: [Dain](https://bg3.wiki/wiki/Dain), [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric), and [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz)
+Used by creatures: [Dain](../../creatures/dain.md), [Hellrider Cleric](../../creatures/hellrider-cleric.md), and [Lora Bergauz](../../creatures/lora-bergauz.md)

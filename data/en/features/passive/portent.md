@@ -47,7 +47,7 @@ Property flags: Highlighted
 
 ## Reaction: Portent Die
 
-[Portent Die](https://bg3.wiki/wiki/Portent_Die)
+[Portent Die](../actions/portent-die.md)
 
 Change the die of a nearby [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) to the portent die.
 
@@ -71,7 +71,7 @@ Classes:
 - Portent only needs either the target or source of the roll to be within range (18 m / 60 ft) - it does not require line-of-sight.
 - Portent Die can cause an attack to become a [critical hit](../../core-rules/critical-hit.md) if its value is in the user's critical hit range.
 - The user can [long rest](../../core-rules/resting.md) or [partial rest](https://bg3.wiki/wiki/Partial_rest) to replace their portent dice with a new full set.
-- [Expert Divination](expert-divination.md) provides one extra portent die each long rest. It also generates [Prophecies](https://bg3.wiki/wiki/Prophecy) capable to refresh each spent dice. This means the Divination Wizard can use up to 3 dice per short rest now.
+- [Expert Divination](expert-divination.md) provides one extra portent die each long rest. It also generates [Prophecies](../other/prophecy.md) capable to refresh each spent dice. This means the Divination Wizard can use up to 3 dice per short rest now.
 - A wizard cannot normally have repeated value Portent dice; the game engine grants unique dice values after every long rest, though a bug in Prophecy fulfillment contains a known exception (see bug below).
 - Enemies with [Legendary Resistance](../../conditions/legendary-resistance.md) that do not need it to initially pass a save will not use it to overpower a Portent reaction to the same save.
 
@@ -86,5 +86,5 @@ Classes:
 - Divination Wizards can only have one die per value, yet the game only ensures unique values for Portent dice granted after long rests. This means a fulfilled **Prophecy** (achieved outside of resting) might result in no extra die if the Wizard already has a die with the same value. For example, a Wizard with 2 Portent dice has a 10% chance of not getting a new die, while a Wizard with a single die has a 5% chance.
 - Casting area spells while not in turn-based mode breaks the regular limits of Divination Wizard abilities:
   - The same Portent die can be used against all enemies. Casting crowd-control spells like [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md) before joining combat can easily result in all enemies disabled by forcing a fail on their saving throw by spending a single Portent die.
-  - Prophecies activated by dealing some typed damage can be triggered multiple times, resulting in multiple new Portent dice, often overcoming the limit of 3. Example: Casting a [Fireball](../../spells/level-3/fireball.md) with [Lightning Charges](../../conditions/lightning-charges.md) against a group of 5 enemies before joining combat under both [Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading) and [Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation) results in up to 10 new Portent dice for the Divination Wizard, as both prophecies will be triggered once per enemy.
-- Due to a bug in reaction processing, if Portent forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](../actions/piercing-shot.md), [Profane Scourge](../actions/profane-scourge.md), and [Slay](https://bg3.wiki/wiki/Slay).
+  - Prophecies activated by dealing some typed damage can be triggered multiple times, resulting in multiple new Portent dice, often overcoming the limit of 3. Example: Casting a [Fireball](../../spells/level-3/fireball.md) with [Lightning Charges](../../conditions/lightning-charges.md) against a group of 5 enemies before joining combat under both [Prophecy: Burn After Reading](../../conditions/prophecy-burn-after-reading.md) and [Prophecy: Shocking Revelation](../../conditions/prophecy-shocking-revelation.md) results in up to 10 new Portent dice for the Divination Wizard, as both prophecies will be triggered once per enemy.
+- Due to a bug in reaction processing, if Portent forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](../actions/piercing-shot.md), [Profane Scourge](../actions/profane-scourge.md), and [Slay](../actions/slay.md).

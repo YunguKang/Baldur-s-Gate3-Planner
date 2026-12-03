@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Clinging Shadows
 
-**[Clinging Shadows](https://bg3.wiki/wiki/Clinging_Shadows)**
+**[Clinging Shadows](../../conditions/clinging-shadows.md)**
 
 - While remaining obscured, affected entity has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 

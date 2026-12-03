@@ -17,7 +17,7 @@ uids:
 
 # Dwarven Resilience
 
-> This article is about the passive feature that all dwarves have. For the condition granted by the Elixir of Dwarven Resilience, see [Dwarven Resilience (condition)](https://bg3.wiki/wiki/Dwarven_Resilience_(condition)).
+> This article is about the passive feature that all dwarves have. For the condition granted by the Elixir of Dwarven Resilience, see [Dwarven Resilience (condition)](../../conditions/dwarven-resilience-condition.md).
 
 **Dwarven Resilience** is a [dwarf](../../races/dwarf.md) passive feature that grants advantage on saving throws against being poisoned, and resistance to poison damage.
 

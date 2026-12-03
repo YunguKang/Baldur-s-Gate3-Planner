@@ -17,11 +17,11 @@ properties:
 
 # Luring Song
 
-**Luring Song** is a special class action available to the [Harpy (creature)](https://bg3.wiki/wiki/Harpy_(creature)). Harpies use this ability to sing an enchanting song that attempts to lure enemies towards them every round that they are singing.
+**Luring Song** is a special class action available to the [Harpy (creature)](../../creatures/harpy-creature.md). Harpies use this ability to sing an enchanting song that attempts to lure enemies towards them every round that they are singing.
 
 ## Description
 
-Charm nearby creatures with a magical melody to [Lure](https://bg3.wiki/wiki/Lured) them to you.
+Charm nearby creatures with a magical melody to [Lure](../../conditions/lured.md) them to you.
 
 ## Properties
 
@@ -35,23 +35,23 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Singing
 
-**[Singing](https://bg3.wiki/wiki/Singing)**
+**[Singing](../../conditions/singing.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.
+- The harpy [Lures](../../conditions/luring-song-condition.md) nearby creatures with a magical melody.
 - The song ends if she is incapacitated or loses concentration.
 
 ## How to learn
 
-Used by creatures: [Harpy](https://bg3.wiki/wiki/Harpy)
+Used by creatures: [Harpy](../../races/harpy.md)
 
 ## Notes
 
-- Creatures with the [Calmed](https://bg3.wiki/wiki/Calmed_(condition)) condition (e.g. from [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions)) are immune to this effect, though the game log will still show them rolling a saving throw against it, and the "Immune" text will only appear if the roll fails.
+- Creatures with the [Calmed](https://bg3.wiki/wiki/Calmed_(condition)) condition (e.g. from [Calm Emotions](../../spells/level-2/calm-emotions.md)) are immune to this effect, though the game log will still show them rolling a saving throw against it, and the "Immune" text will only appear if the roll fails.

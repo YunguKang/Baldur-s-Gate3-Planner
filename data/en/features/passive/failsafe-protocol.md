@@ -23,7 +23,7 @@ uids:
 
 ## Description
 
-After losing a significant amount of [Hit Points](https://bg3.wiki/wiki/Hit_Points), this creature will begin a [Self-Detonation Protocol](https://bg3.wiki/wiki/Self-Detonation_Protocol) to eliminate all nearby threats. If it dies, it instantly [Detonates](https://bg3.wiki/wiki/Self-Detonate).
+After losing a significant amount of [Hit Points](../../core-rules/hit-points.md), this creature will begin a [Self-Detonation Protocol](../actions/self-detonation-protocol.md) to eliminate all nearby threats. If it dies, it instantly [Detonates](../actions/self-detonate.md).
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Self-Detonation Protocol
 
-Initiate a countdown sequence that ends with [Self-Detonation](https://bg3.wiki/wiki/Self-Detonation_Protocol).
+Initiate a countdown sequence that ends with [Self-Detonation](../actions/self-detonation-protocol.md).
 
 - UID `Interrupt_SteelWatcher_Biped_SelfDestruct_Begin`
 
@@ -45,31 +45,31 @@ Initiate a countdown sequence that ends with [Self-Detonation](https://bg3.wiki/
 
 Self-Detonation Protocol
 
-Initiate a countdown sequence that ends with [Self-Detonation](https://bg3.wiki/wiki/Self-Detonation_Protocol).
+Initiate a countdown sequence that ends with [Self-Detonation](../actions/self-detonation-protocol.md).
 
 - UID `Interrupt_SteelWatcher_Biped_SelfDestruct_Begin_BanishingSmite`
 
 ## Condition: Detonation Impending!
 
-**[Detonation Impending!](https://bg3.wiki/wiki/Detonation_Impending!)**
+**[Detonation Impending!](../../conditions/detonation-impending.md)**
 
 Duration: 1 turn
 
-- This Steel Watcher is preparing to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate).
+- This Steel Watcher is preparing to [Self-Detonate](../actions/self-detonate.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher), [Steel Watcher (creature)](https://bg3.wiki/wiki/Steel_Watcher_(creature))
+- [Hellfire Watcher](../../creatures/hellfire-watcher.md), [Steel Watcher (creature)](../../creatures/steel-watcher-creature.md)
 
 ## Notes
 
-- The reaction is programmed to not apply [Detonation Impending!](https://bg3.wiki/wiki/Detonation_Impending!) if the Steel Watcher is [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+- The reaction is programmed to not apply [Detonation Impending!](../../conditions/detonation-impending.md) if the Steel Watcher is [Blinded](../../conditions/technical/blinded-status-group.md).
 
 ## Bugs
 
 - A separate reaction that is specifically triggered when the Steel Watcher is struck with Banishing Smite, `Interrupt_SteelWatcher_Biped_SelfDestruct_Begin_BanishingSmite`, *does* trigger even if the Steel Watcher is Blinded.
-  - Only the [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) version of Banishing Smite is checked for.
+  - Only the [Level 5 Spell Slot](../../spells/spells.md) version of Banishing Smite is checked for.
 - Only damage that originates from "hits" will trigger this reaction, meaning that spells which deal damage but are successfully saved against by the Steel Watcher will not. This can lead to situations where the Steel Watcher should seemingly react to incoming damage but does not.
-- The description incorrectly links to the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) versions of Self-Detonation Protocol and [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate_(Steel_Watcher_Titan)).
+- The description incorrectly links to the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md) versions of Self-Detonation Protocol and [Self-Detonate](../actions/self-detonate-steel-watcher-titan.md).

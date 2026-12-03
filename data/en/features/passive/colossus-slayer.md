@@ -49,4 +49,4 @@ Classes:
 
 Used by creatures:
 
-- [Agile Guardian](../../creatures/agile-guardian.md), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](../../creatures/the-warden.md), [Vharranne](https://bg3.wiki/wiki/Vharranne)
+- [Agile Guardian](../../creatures/agile-guardian.md), [Old Flake-Eyes](../../creatures/old-flake-eyes.md), [The Warden](../../creatures/the-warden.md), [Vharranne](../../creatures/vharranne.md)

@@ -15,15 +15,15 @@ uids:
 
 # The Blade of Frontiers (passive feature)
 
-> This article is about Wyll's starting passive. For Wyll's companion quest, see [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers). For Wyll's origin quest, see [The Blade of Frontiers (Origin)](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(Origin)).
+> This article is about Wyll's starting passive. For Wyll's companion quest, see [The Blade of Frontiers](../../quests/the-blade-of-frontiers.md). For Wyll's origin quest, see [The Blade of Frontiers (Origin)](../../quests/the-blade-of-frontiers-origin.md).
 
-**The Blade of Frontiers** is a passive feature that grants [proficiency](https://bg3.wiki/wiki/Proficiency) with [Rapiers](https://bg3.wiki/wiki/Rapiers) to [Wyll](https://bg3.wiki/wiki/Wyll).
+**The Blade of Frontiers** is a passive feature that grants [proficiency](../../core-rules/proficiency.md) with [Rapiers](../../equipment/other/rapiers.md) to [Wyll](../../creatures/wyll.md).
 
 ## Description
 
 The Champion of the Sword Coast, renowned for his heroic deeds and unusual stone eye.
 
-- Grants [Wyll](https://bg3.wiki/wiki/Wyll) [proficiency](https://bg3.wiki/wiki/Proficiency) with [Rapiers](https://bg3.wiki/wiki/Rapiers).
+- Grants [Wyll](../../creatures/wyll.md) [proficiency](../../core-rules/proficiency.md) with [Rapiers](../../equipment/other/rapiers.md).
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 
 Used by creatures:
 
-- [Wyll](https://bg3.wiki/wiki/Wyll)
+- [Wyll](../../creatures/wyll.md)
 
 ## Brief preview
 
-Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [rapiers](https://bg3.wiki/wiki/Rapiers).
+Has [proficiency](../../core-rules/proficiency.md) with [rapiers](../../equipment/other/rapiers.md).

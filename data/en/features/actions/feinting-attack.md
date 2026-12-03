@@ -26,24 +26,24 @@ properties:
 
 # Feinting Attack
 
-**Feinting Attack** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter weapon action. This combat manoeuvre allows the Battle Master to make an attack with [Advantage](https://bg3.wiki/wiki/Advantage) with a bit of additional damage by expending a Superiority Die and both an action and bonus action.
+**Feinting Attack** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter weapon action. This combat manoeuvre allows the Battle Master to make an attack with [Advantage](../../core-rules/advantage.md) with a bit of additional damage by expending a Superiority Die and both an action and bonus action.
 
 ## Description
 
-Use both your action and bonus action on a turn to attack a target with [Advantage](https://bg3.wiki/wiki/Advantage) and bonus damage.
+Use both your action and bonus action on a turn to attack a target with [Advantage](../../core-rules/advantage.md) and bonus damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) the damage bonus increases from 1d8 to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md) the damage bonus increases from 1d8 to 1d10.
 
 ## Technical details
 
@@ -53,17 +53,17 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Feinting Attack](https://bg3.wiki/wiki/Feinting_Attack_(passive_feature))
+- [Feinting Attack](../passive/feinting-attack-passive-feature.md)
 
 ## Notes
 

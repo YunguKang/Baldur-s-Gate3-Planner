@@ -33,7 +33,7 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Tippler's Rage
 
-**[Tippler's Rage](https://bg3.wiki/wiki/Tippler's_Rage_(condition))**
+**[Tippler's Rage](../../conditions/tipplers-rage-condition.md)**
 
 - While the affected entity is [Drunk](../../conditions/alcohol-condition.md), it has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It also creates a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding the wielder.
 
@@ -45,7 +45,7 @@ Granted by the weapons:
 
 ## Notes
 
-- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](../../conditions/drunk.md), [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)), and [Alcohol](../../conditions/alcohol-condition.md) conditions.
+- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](../../conditions/drunk.md), [Drunk (Drunken Master)](../../conditions/drunk-drunken-master.md), and [Alcohol](../../conditions/alcohol-condition.md) conditions.
 - Although not specified with the in-game description, the [Thunder](../../core-rules/damage-types/thunder.md) damage from Tippler's Rage only triggers on melee weapon attacks.
 
 ## Bugs

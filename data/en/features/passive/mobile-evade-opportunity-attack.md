@@ -38,7 +38,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Sluggardly
 
-**[Sluggardly](https://bg3.wiki/wiki/Sluggardly)**
+**[Sluggardly](../../conditions/sluggardly.md)**
 
 Duration: 1 turn
 
@@ -50,7 +50,7 @@ Granted by the feats: [Mobile (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Dadger](https://bg3.wiki/wiki/Dadger), [Erus](https://bg3.wiki/wiki/Erus), [Faona](https://bg3.wiki/wiki/Faona), [Galleass](https://bg3.wiki/wiki/Galleass), [Gurira](https://bg3.wiki/wiki/Gurira), [Heen](https://bg3.wiki/wiki/Heen), [Helenia](https://bg3.wiki/wiki/Helenia), [Jacko](https://bg3.wiki/wiki/Jacko), [Loretta](https://bg3.wiki/wiki/Loretta), [Morra](https://bg3.wiki/wiki/Morra), [Smathers](https://bg3.wiki/wiki/Smathers), [Thamberg](https://bg3.wiki/wiki/Thamberg), [The Warden](../../creatures/the-warden.md), [Theoda](https://bg3.wiki/wiki/Theoda), [Triava](https://bg3.wiki/wiki/Triava), [Yonni](https://bg3.wiki/wiki/Yonni)
+- [Dadger](../../creatures/dadger.md), [Erus](../../creatures/erus.md), [Faona](../../creatures/faona.md), [Galleass](../../creatures/galleass.md), [Gurira](../../creatures/gurira.md), [Heen](../../creatures/heen.md), [Helenia](../../creatures/helenia.md), [Jacko](../../creatures/jacko.md), [Loretta](../../creatures/loretta.md), [Morra](../../creatures/morra.md), [Smathers](../../creatures/smathers.md), [Thamberg](../../creatures/thamberg.md), [The Warden](../../creatures/the-warden.md), [Theoda](../../creatures/theoda.md), [Triava](../../creatures/triava.md), [Yonni](../../creatures/yonni.md)
 
 ## Notes
 
@@ -58,4 +58,4 @@ Used by creatures:
 
 ## Bugs
 
-- Due to a coding error, a creature affected by [Sluggardly](https://bg3.wiki/wiki/Sluggardly) cannot make an Opportunity Attack against a target with this passive who inflicted Sluggardly to a different creature during the turn.
+- Due to a coding error, a creature affected by [Sluggardly](../../conditions/sluggardly.md) cannot make an Opportunity Attack against a target with this passive who inflicted Sluggardly to a different creature during the turn.

@@ -25,7 +25,7 @@ properties:
 
 # Throw Stone
 
-> This article is about the generic version of the action used by many Act One enemies. For other uses, see [Throw Stone (disambiguation)](https://bg3.wiki/wiki/Throw_Stone_(disambiguation)).
+> This article is about the generic version of the action used by many Act One enemies. For other uses, see [Throw Stone (disambiguation)](../../disambiguation/throw-stone-disambiguation.md).
 
 **Throw Stone** is a ranged ability used by many enemies when they have been disarmed or deprived of their other abilities.
 
@@ -35,10 +35,10 @@ Throws a sharp stone at a foe.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Ranged Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -49,12 +49,12 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Crusher](https://bg3.wiki/wiki/Crusher), [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin), [Entombed Warrior](https://bg3.wiki/wiki/Entombed_Warrior), [Fezzerk](https://bg3.wiki/wiki/Fezzerk), [Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss), [Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler), and [Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+Used by creatures: [Crusher](../../creatures/crusher.md), [Bugbear Assassin](../../creatures/bugbear-assassin.md), [Entombed Warrior](../../creatures/entombed-warrior.md), [Fezzerk](../../creatures/fezzerk.md), [Goblin Boss](../../creatures/goblin-boss.md), [Goblin Brawler](../../creatures/goblin-brawler.md), and [Goblin Warrior](../../creatures/goblin-warrior.md)
 
 ## Bugs
 
-- This attack lacks the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) spell flag and can therefore target creatures otherwise protected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary).
+- This attack lacks the [IsHarmful](../../spells/technical/isharmful-spell-flag.md) spell flag and can therefore target creatures otherwise protected by [Sanctuary](../../spells/level-1/sanctuary.md).

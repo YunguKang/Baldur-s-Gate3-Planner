@@ -26,9 +26,9 @@ properties:
 
 # Fire Breath (Magma Mephit)
 
-> This article is about the fire breath attack used by Magma Mephits. For other uses, see [Fire Breath (disambiguation)](https://bg3.wiki/wiki/Fire_Breath_(disambiguation)).
+> This article is about the fire breath attack used by Magma Mephits. For other uses, see [Fire Breath (disambiguation)](../../disambiguation/fire-breath-disambiguation.md).
 
-**Fire Breath** is a class action available to [Magma Mephits](https://bg3.wiki/wiki/Magma_Mephit). They use this action to deal [Fire](https://bg3.wiki/wiki/Fire) damage to targets in a cone.
+**Fire Breath** is a class action available to [Magma Mephits](../../creatures/magma-mephit.md). They use this action to deal [Fire](../../core-rules/damage-types/fire.md) damage to targets in a cone.
 
 ## Description
 
@@ -36,10 +36,10 @@ Exhale a cone of fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets still take half damage.)
   - AoE: 5 m (17 ft) Cone
   - Targets: All enemies in the cone
   - Recharge: Per turn
@@ -52,8 +52,8 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit)
+Used by creatures: [Magma Mephit](../../creatures/magma-mephit.md)

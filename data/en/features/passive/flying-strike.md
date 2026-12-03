@@ -33,7 +33,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Flying Strike
 
-**[Flying Strike](https://bg3.wiki/wiki/Flying_Strike_(condition))**
+**[Flying Strike](../../conditions/flying-strike-condition.md)**
 
 Duration: 1 turn
 
@@ -56,7 +56,7 @@ Used by creatures:
 
 ## Bugs
 
-- Flying Strike does not activate on [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](tempestuous-magic.md), or [Writhing Tide](../actions/writhing-tide.md).
+- Flying Strike does not activate on [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](../actions/fly-starry-form.md), [Tempestuous Magic](tempestuous-magic.md), or [Writhing Tide](../actions/writhing-tide.md).
 
 ## Brief preview
 

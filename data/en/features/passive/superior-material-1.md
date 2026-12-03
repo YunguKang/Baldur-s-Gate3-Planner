@@ -41,9 +41,9 @@ Granted by the equipment:
 - [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
 - [Scale Mail +1](../../equipment/armour/scale-mail-plus-1.md)
 - [Scale Mail +2](../../equipment/armour/scale-mail-plus-2.md)
-- [Scale Mail Armour +1](https://bg3.wiki/wiki/Scale_Mail_Armour_%2B1) *(legacy)*
+- [Scale Mail Armour +1](../../equipment/armour/scale-mail-armour-plus-1.md) *(legacy)*
 - [The Jolty Vest](../../equipment/armour/the-jolty-vest.md)
 
 Used by creatures:
 
-- [Gur Hunter Warrior (Scimitar)](https://bg3.wiki/wiki/Gur_Hunter_Warrior_(Scimitar)), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Rosanna](https://bg3.wiki/wiki/Rosanna), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Gur Hunter Warrior (Scimitar)](../../creatures/gur-hunter-warrior-scimitar.md), [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md), [Rosanna](../../creatures/rosanna.md), [Skoona](../../creatures/skoona.md)

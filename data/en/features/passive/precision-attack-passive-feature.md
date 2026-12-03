@@ -30,7 +30,7 @@ UID
 
 ## Grants:
 
-- [Precision Attack](https://bg3.wiki/wiki/Precision_Attack)
+- [Precision Attack](../actions/precision-attack.md)
 
 ## How to learn
 

@@ -48,7 +48,7 @@ IsDefaultWeaponAction
 
 ## Condition: Arcane Ammunition
 
-**[Arcane Ammunition](https://bg3.wiki/wiki/Arcane_Ammunition_(condition))**
+**[Arcane Ammunition](../../conditions/arcane-ammunition-condition.md)**
 
 - Ranged weapon attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md).
 

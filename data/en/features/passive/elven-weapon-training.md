@@ -16,11 +16,11 @@ uids:
 
 # Elven Weapon Training
 
-**Elven Weapon Training** is a passive feature that grants [Elves](https://bg3.wiki/wiki/Elf) proficiency with the Longsword, Shortsword, Shortbow, and Longbow.
+**Elven Weapon Training** is a passive feature that grants [Elves](../../races/elf.md) proficiency with the Longsword, Shortsword, Shortbow, and Longbow.
 
 ## Description
 
-You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), and [Shortbows](https://bg3.wiki/wiki/Shortbows).
+You have [Proficiency](../../core-rules/proficiency.md) with [Longswords](../../equipment/other/longswords.md), [Shortswords](../../equipment/other/shortswords.md), [Longbows](../../equipment/other/longbows.md), and [Shortbows](../../equipment/other/shortbows.md).
 
 ## Technical details
 
@@ -34,14 +34,14 @@ Property flags: ForceShowInCC, Highlighted
 
 Races:
 
-- Character level 1: [Elf](https://bg3.wiki/wiki/Elf)
+- Character level 1: [Elf](../../races/elf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Halsin](https://bg3.wiki/wiki/Halsin), [Zenith Feur'sel](https://bg3.wiki/wiki/Zenith_Feur%27sel)
+- [Halsin](../../creatures/halsin.md), [Zenith Feur'sel](../../creatures/zenith-feursel.md)
 
 ## Brief preview
 
-You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), and [Shortbows](https://bg3.wiki/wiki/Shortbows).
+You have [Proficiency](../../core-rules/proficiency.md) with [Longswords](../../equipment/other/longswords.md), [Shortswords](../../equipment/other/shortswords.md), [Longbows](../../equipment/other/longbows.md), and [Shortbows](../../equipment/other/shortbows.md).

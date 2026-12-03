@@ -41,7 +41,7 @@ Classes:
 
 Used by creatures:
 
-- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Balthazar](../../creatures/balthazar.md), [Gekh Coal](../../creatures/gekh-coal.md), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Lucretious](https://bg3.wiki/wiki/Lucretious), [Moorcombe](https://bg3.wiki/wiki/Moorcombe)
+- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Balthazar](../../creatures/balthazar.md), [Gekh Coal](../../creatures/gekh-coal.md), [Intelligent Sentinel](../../creatures/intelligent-sentinel.md), [Lucretious](../../creatures/lucretious.md), [Moorcombe](../../creatures/moorcombe.md)
 
 ## Notes
 

@@ -47,11 +47,11 @@ Version used by mind flayer NPCs with a once-per-turn restriction
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](../../creatures/omeluum.md), [The Emperor](../../creatures/the-emperor.md), and [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](../../creatures/omeluum.md), [The Emperor](../../creatures/the-emperor.md), and [Illithid Arcanist](../../creatures/illithid-arcanist.md)
 
 ## Notes
 

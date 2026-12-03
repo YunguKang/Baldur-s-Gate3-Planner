@@ -19,15 +19,15 @@ properties:
 
 # Astral Knowledge: Charisma
 
-**Astral Knowledge: Charisma** is a class action for [Githyanki](https://bg3.wiki/wiki/Githyanki). It grants them the ability to gain proficiency in all skills using Charisma.
+**Astral Knowledge: Charisma** is a class action for [Githyanki](../../races/githyanki.md). It grants them the ability to gain proficiency in all skills using Charisma.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Deception](https://bg3.wiki/wiki/Deception), [Intimidation](https://bg3.wiki/wiki/Intimidation), [Performance](https://bg3.wiki/wiki/Performance), and [Persuasion](https://bg3.wiki/wiki/Persuasion).
+Gain [Proficiency](../../core-rules/proficiency.md) in [Deception](../../core-rules/skills/deception.md), [Intimidation](../../core-rules/skills/intimidation.md), [Performance](../../core-rules/skills/performance.md), and [Persuasion](../../core-rules/skills/persuasion.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -38,18 +38,18 @@ UID
 
 ## Condition: Astral Knowledge: Charisma
 
-**[Astral Knowledge: Charisma](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma_(condition))**
+**[Astral Knowledge: Charisma](../../conditions/astral-knowledge-charisma-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Deception, Intimidation, Performance, and Persuasion.
+- Has [Proficiency](../../core-rules/proficiency.md) in Deception, Intimidation, Performance, and Persuasion.
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Githyanki](https://bg3.wiki/wiki/Githyanki)
+- Character level 1: [Githyanki](../../races/githyanki.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-This spell is a variation of:<br>[Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge)
+This spell is a variation of:<br>[Astral Knowledge](astral-knowledge.md)

@@ -24,7 +24,7 @@ properties:
 
 # Gushing Air
 
-**Gushing Air** is an action unique to the [Air Elemental](https://bg3.wiki/wiki/Air_Elemental).
+**Gushing Air** is an action unique to the [Air Elemental](../../creatures/air-elemental.md).
 
 ## Description
 
@@ -32,10 +32,10 @@ Launch 2 jets of thunderous, billowing air.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~26**: 2d6 + 1 [Thunder](https://bg3.wiki/wiki/Thunder)+ 2d6 + 1 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~26**: 2d6 + 1 [Thunder](../../core-rules/damage-types/thunder.md)+ 2d6 + 1 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -46,8 +46,8 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Air Elemental](https://bg3.wiki/wiki/Air_Elemental)
+Used by creatures: [Air Elemental](../../creatures/air-elemental.md)

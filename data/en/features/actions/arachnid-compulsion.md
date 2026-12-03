@@ -23,9 +23,9 @@ properties:
 
 # Arachnid Compulsion
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Arachnid Compulsion** is an action available to [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) in Honour mode.
+**Arachnid Compulsion** is an action available to [Dror Ragzlin](../../creatures/dror-ragzlin.md) in Honour mode.
 
 ## Description
 
@@ -33,11 +33,11 @@ Take control of nearby spiders with a borrowed piece of drow magic.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 10 m (33 ft)
   - Targets: 1 spider
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag))
+[IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+Used by creatures: [Dror Ragzlin](../../creatures/dror-ragzlin.md)

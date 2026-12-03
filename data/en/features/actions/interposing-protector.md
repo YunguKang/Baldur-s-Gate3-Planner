@@ -17,15 +17,15 @@ properties:
 
 # Interposing Protector
 
-**Interposing Protector** is a reaction granted to [Moonlight Slivers](https://bg3.wiki/wiki/Moonlight_Sliver) that allows them to strike back at an attacker with a powerful strike dealing [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+**Interposing Protector** is a reaction granted to [Moonlight Slivers](../../creatures/moonlight-sliver.md) that allows them to strike back at an attacker with a powerful strike dealing [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Description
 
-Strike back with [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire_(spell)) at an attacker with holy righteousness.
+Strike back with [Selûne's Ire](../../spells/level-5/selunes-ire-spell.md) at an attacker with holy righteousness.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -41,4 +41,4 @@ Interrupt Contexts
 
 Granted by conditions:
 
-- [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire_(condition))
+- [Selûne's Ire](../../conditions/selunes-ire-condition.md)

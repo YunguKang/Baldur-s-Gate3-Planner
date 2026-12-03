@@ -24,20 +24,20 @@ properties:
 
 # Strength Drain
 
-**Strength Drain** is a class action used by various [Shadows](https://bg3.wiki/wiki/Shadow) to sap the [Strength](https://bg3.wiki/wiki/Strength) of targets.
+**Strength Drain** is a class action used by various [Shadows](../../races/shadow.md) to sap the [Strength](../../core-rules/abilities/strength.md) of targets.
 
 ## Description
 
-Claw a foe's heart and possibly leech its [Strength](https://bg3.wiki/wiki/Strength) by 3. The target dies if its Strength is reduced to 0.
+Claw a foe's heart and possibly leech its [Strength](../../core-rules/abilities/strength.md) by 3. The target dies if its Strength is reduced to 0.
 
-If the target is in bright light or daylight, it makes its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+If the target is in bright light or daylight, it makes its [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~24**: 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~24**: 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) (On Save: Target takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage instead.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) (On Save: Target takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage instead.)
   - Range: 4 m (13 ft)
 
 ## Technical details
@@ -48,18 +48,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Strength Drain
 
-**[Strength Drain](https://bg3.wiki/wiki/Strength_Drain_(condition))**
+**[Strength Drain](../../conditions/strength-drain-condition.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- A shadow has drained the affected entity's [Strength](https://bg3.wiki/wiki/Strength) by 3.
+- A shadow has drained the affected entity's [Strength](../../core-rules/abilities/strength.md) by 3.
 
 ## How to learn
 
-Used by creatures: [Shadow](https://bg3.wiki/wiki/Shadow)
+Used by creatures: [Shadow](../../races/shadow.md)

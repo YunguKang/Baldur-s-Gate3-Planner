@@ -32,7 +32,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Wound Closure
 
-**[Wound Closure](https://bg3.wiki/wiki/Wound_Closure_(condition))**
+**[Wound Closure](../../conditions/wound-closure-condition.md)**
 
 Duration: 1 turn
 

@@ -24,7 +24,7 @@ properties:
 
 # See Invisibility (class action)
 
-> This article is about the Illusion wizard class action. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
+> This article is about the Illusion wizard class action. For other uses, see [See Invisibility (disambiguation)](../../disambiguation/see-invisibility-disambiguation.md).
 
 **See Invisibility** is an [Illusion School](../../classes/subclasses/illusion-school.md) wizard class action granted at level 6. It lets these wizards see nearby invisible creatures and objects until [Long Rest](../../core-rules/resting.md). The effect is equivalent to the spell [See Invisibility](../../spells/level-2/see-invisibility.md).
 
@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: See Invisibility
 
@@ -62,7 +62,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Revealed
 
-**[Revealed](https://bg3.wiki/wiki/Revealed)**
+**[Revealed](../../conditions/revealed.md)**
 
 [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
@@ -76,4 +76,4 @@ Classes:
 
 ## Notes
 
-- Invisible enemies within the radius make a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Revealed](https://bg3.wiki/wiki/Revealed). Invisible objects are revealed without a roll.
+- Invisible enemies within the radius make a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Revealed](../../conditions/revealed.md). Invisible objects are revealed without a roll.

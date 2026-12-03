@@ -27,20 +27,20 @@ properties:
 
 # Death Burst (Mud)
 
-> This article is about the action to manually trigger the Mud Mephit's Death Burst. For the corresponding passive feature, see [Death Burst: Force](https://bg3.wiki/wiki/Death_Burst:_Force). For other variants of Death Burst, see [Death Burst](https://bg3.wiki/wiki/Death_Burst).
+> This article is about the action to manually trigger the Mud Mephit's Death Burst. For the corresponding passive feature, see [Death Burst: Force](../passive/death-burst-force.md). For other variants of Death Burst, see [Death Burst](../passive/death-burst.md).
 
-**Death Burst** is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit) action. The Mud Mephit explodes, dealing 4d6 [Force](https://bg3.wiki/wiki/Force)*[See Notes]* damage to nearby creatures and covering the surrounding area in mud. This explosion is also triggered if the mephit dies any other way but deals half damage.
+**Death Burst** is a [Mud Mephit](../../creatures/mud-mephit.md) action. The Mud Mephit explodes, dealing 4d6 [Force](../../core-rules/damage-types/force.md)*[See Notes]* damage to nearby creatures and covering the surrounding area in mud. This explosion is also triggered if the mephit dies any other way but deals half damage.
 
 ## Description
 
-Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
+Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](../../conditions/muddy.md) and hurting them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~36**: 4d6 [Force](https://bg3.wiki/wiki/Force) (If manually triggered)+ 2d6 [Force](https://bg3.wiki/wiki/Force) (If triggered on death)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~36**: 4d6 [Force](../../core-rules/damage-types/force.md) (If manually triggered)+ 2d6 [Force](../../core-rules/damage-types/force.md) (If triggered on death)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - Range: Self
   - AoE: 3 m (10 ft) Radius
   - Creates Area: Mud
@@ -59,29 +59,29 @@ Explosion triggered by the action
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## Condition: Muddy
 
-**[Muddy](https://bg3.wiki/wiki/Muddy)**
+**[Muddy](../../conditions/muddy.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affect entity is covered in hardened mud and its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Affect entity is covered in hardened mud and its [Movement Speed](../../core-rules/resources.md) is halved.
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Area: Mud
 
-**[Mud](https://bg3.wiki/wiki/Mud)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Mud](../../core-rules/surfaces/mud.md)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved. Type: [Surface](../../core-rules/areas.md) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
-Used by creatures: [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit)
+Used by creatures: [Mud Mephit](../../creatures/mud-mephit.md)
 
 ## Notes
 
-- Manually triggering Death Burst with this action deals twice as much damage as being triggered on death with [Death Burst: Force](https://bg3.wiki/wiki/Death_Burst:_Force).
+- Manually triggering Death Burst with this action deals twice as much damage as being triggered on death with [Death Burst: Force](../passive/death-burst-force.md).

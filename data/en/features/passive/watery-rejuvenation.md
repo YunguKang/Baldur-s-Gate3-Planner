@@ -38,5 +38,5 @@ Granted by the equipment:
 ## Notes
 
 - Watery Rejuvenation only triggers if the wearer is in combat and standing on an *actual [Water](../../core-rules/surfaces/water-surface.md) surface*.
-  - It does not trigger when standing in a permanent body of water, such as can be found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), nor does it trigger on standing in other types of liquid surfaces such as [Blood](https://bg3.wiki/wiki/Blood_(surface)) or [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)).
+  - It does not trigger when standing in a permanent body of water, such as can be found in the [Lower City Sewers](../../locations/lower-city-sewers.md), nor does it trigger on standing in other types of liquid surfaces such as [Blood](../../core-rules/surfaces/blood-surface.md) or [Alcohol](../../core-rules/surfaces/alcohol-surface.md).
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in a water surface and repeatedly ending the turn until it is the wearer's next turn.

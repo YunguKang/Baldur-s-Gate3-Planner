@@ -17,15 +17,15 @@ properties:
 
 # Lucky: Reroll Attacker's Die
 
-**Lucky: Reroll Attacker's Die** is a reaction granted by the [Lucky](https://bg3.wiki/wiki/Lucky_(reactions)) passive.
+**Lucky: Reroll Attacker's Die** is a reaction granted by the [Lucky](../passive/lucky-reactions.md) passive.
 
 ## Description
 
-Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to force a creature to reroll its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Spend a [Luck Point](../../core-rules/luck-point.md) to force a creature to reroll its [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Luck Point](https://bg3.wiki/wiki/Luck_Point)
+- **Cost**: [Luck Point](../../core-rules/luck-point.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Granted by features:
 
-- [Lucky (reactions)](https://bg3.wiki/wiki/Lucky_(reactions))
+- [Lucky (reactions)](../passive/lucky-reactions.md)

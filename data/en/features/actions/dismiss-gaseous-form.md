@@ -15,7 +15,7 @@ properties:
 
 # Dismiss Gaseous Form
 
-**Dismiss Gaseous Form** is a free action granted to characters polymorphed into a [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(creature)).
+**Dismiss Gaseous Form** is a free action granted to characters polymorphed into a [Gaseous Form](../../creatures/gaseous-form-creature.md).
 
 ## Description
 
@@ -27,4 +27,4 @@ Dismiss your gaseous shape and turn back into your original form.
 
 ## How to learn
 
-Used by creatures: [Gaseous Form (creature)](https://bg3.wiki/wiki/Gaseous_Form_(creature))
+Used by creatures: [Gaseous Form (creature)](../../creatures/gaseous-form-creature.md)

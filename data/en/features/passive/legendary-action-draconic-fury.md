@@ -17,7 +17,7 @@ properties:
 
 # Legendary Action: Draconic Fury
 
-This [legendary action](https://bg3.wiki/wiki/Legendary_action) allows use of a dragon's breath weapon once per round as a free [reaction](https://bg3.wiki/wiki/Actions#Reactions).
+This [legendary action](../honour-mode/legendary-actions.md) allows use of a dragon's breath weapon once per round as a free [reaction](../../core-rules/actions.md).
 
 ## Description
 
@@ -41,22 +41,22 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Condition: Legendary Action: Draconic Fury
 
-**[Legendary Action: Draconic Fury](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury_(condition))**
+**[Legendary Action: Draconic Fury](../../conditions/legendary-action-draconic-fury-condition.md)**
 
-- This great drake will use its [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next creature that attacks it.
+- This great drake will use its [Fire Breath](../actions/fire-breath-dragons.md) on the next creature that attacks it.
 
 ## How to learn
 
 Used by creatures:
 
-- [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon), [Qudenos](https://bg3.wiki/wiki/Qudenos)
+- [Dominated Red Dragon](../../creatures/dominated-red-dragon.md), [Qudenos](../../creatures/qudenos.md)

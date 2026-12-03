@@ -17,11 +17,11 @@ properties:
 
 # Extraplanar Summons
 
-**Extraplanar Summons** is a class action available to githyanki Gate Masters while [concentrating](https://bg3.wiki/wiki/Concentration) on [Astral Rift](https://bg3.wiki/wiki/Astral_Rift). It summons a githyanki combatant through the astral rift.
+**Extraplanar Summons** is a class action available to githyanki Gate Masters while [concentrating](../../core-rules/concentration.md) on [Astral Rift](../../spells/level-3/astral-rift.md). It summons a githyanki combatant through the astral rift.
 
 ## Description
 
-Pull an ally into battle through the open [Astral Rift](https://bg3.wiki/wiki/Astral_Rift).
+Pull an ally into battle through the open [Astral Rift](../../spells/level-3/astral-rift.md).
 
 ## Properties
 
@@ -37,20 +37,20 @@ UID
 
 Granted by spells:
 
-- [Astral Rift](https://bg3.wiki/wiki/Astral_Rift)
+- [Astral Rift](../../spells/level-3/astral-rift.md)
 
-Used by creatures: [Gate Master Ri'zel](https://bg3.wiki/wiki/Gate_Master_Ri%27zel) and [Gate Master Zyrlak](https://bg3.wiki/wiki/Gate_Master_Zyrlak)
+Used by creatures: [Gate Master Ri'zel](https://bg3.wiki/wiki/Gate_Master_Ri'zel) and [Gate Master Zyrlak](https://bg3.wiki/wiki/Gate_Master_Zyrlak)
 
 ## Notes
 
-- The following githyanki are available to be summoned from [Gate Master Ri'zel's](https://bg3.wiki/wiki/Ri%27zel) astral rift:[1]
-  - [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-  - [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-  - [Warrior Dor'il](https://bg3.wiki/wiki/Dor%27il)
-- The following githyanki are available to be summoned from [Gate Master Zyrlak's](https://bg3.wiki/wiki/Zyrlak) astral rift:[1]
-  - [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-  - [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-  - [Warrior Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
+- The following githyanki are available to be summoned from [Gate Master Ri'zel's](../../creatures/rizel.md) astral rift:[1]
+  - [Raider Zeddi'in](../../creatures/zeddiin.md)
+  - [Raider Zerentha](../../creatures/zerentha.md)
+  - [Warrior Dor'il](../../creatures/doril.md)
+- The following githyanki are available to be summoned from [Gate Master Zyrlak's](../../creatures/zyrlak.md) astral rift:[1]
+  - [Raider Kharyk](../../creatures/kharyk.md)
+  - [Warrior Ma'aryk](../../creatures/maaryk.md)
+  - [Warrior Ni'ima](../../creatures/niima.md)
 - The order of summons is randomly determined.
 - Can be cast while silenced
 

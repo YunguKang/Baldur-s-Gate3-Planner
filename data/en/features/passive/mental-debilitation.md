@@ -25,7 +25,7 @@ uids:
 
 ## Description
 
-When the wearer succeeds a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against any foe's spells or actions, that foe gains [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue).
+When the wearer succeeds a [Saving Throw](../../core-rules/saving-throws.md) against any foe's spells or actions, that foe gains [Mental Fatigue](../../conditions/mental-fatigue.md).
 
 ## Technical details
 
@@ -37,16 +37,16 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Mental Fatigue
 
-**[Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue)**
+**[Mental Fatigue](../../conditions/mental-fatigue.md)**
 
 Duration: 2 turns
 
-- Affected entity has a -1 penalty to [Wisdom](https://bg3.wiki/wiki/Wisdom), [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Charisma](https://bg3.wiki/wiki/Charisma) [saving throws](https://bg3.wiki/wiki/Saving_throws) for every turn remaining.
-- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and is no longer mentally fatigued.
+- Affected entity has a -1 penalty to [Wisdom](../../core-rules/abilities/wisdom.md), [Intelligence](../../core-rules/abilities/intelligence.md) and [Charisma](../../core-rules/abilities/charisma.md) [saving throws](../../core-rules/saving-throws.md) for every turn remaining.
+- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](../../core-rules/damage-types/psychic.md)[DRS](../../core-rules/damage-mechanics.md) damage and is no longer mentally fatigued.
 - Mental Fatigue has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Braindrain Cape](https://bg3.wiki/wiki/Braindrain_Cape) *(unobtainable)*
+- [Braindrain Cape](../../equipment/cloaks/braindrain-cape.md) *(unobtainable)*

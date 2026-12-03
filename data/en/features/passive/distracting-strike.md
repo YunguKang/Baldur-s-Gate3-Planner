@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Distract](https://bg3.wiki/wiki/Distracted) your target, giving your allies [Advantage](../../core-rules/advantage.md) on their next [Attack Roll](../../core-rules/attacks.md) against the target.
+[Distract](../../conditions/distracted.md) your target, giving your allies [Advantage](../../core-rules/advantage.md) on their next [Attack Roll](../../core-rules/attacks.md) against the target.
 
 ## Technical details
 
@@ -30,8 +30,8 @@ UID
 
 ## Grants:
 
-- [Distracting Strike (Melee)](https://bg3.wiki/wiki/Distracting_Strike_(Melee))
-- [Distracting Strike (Ranged)](https://bg3.wiki/wiki/Distracting_Strike_(Ranged))
+- [Distracting Strike (Melee)](../actions/distracting-strike-melee.md)
+- [Distracting Strike (Ranged)](../actions/distracting-strike-ranged.md)
 
 ## How to learn
 

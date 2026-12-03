@@ -37,4 +37,4 @@ Granted by the equipment:
 ## Notes
 
 - Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) cast up to level two and not from levels three or higher.
-  - It also does not provide immunity to [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) or [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)).
+  - It also does not provide immunity to [Grasping Arrow: Entangled](../../conditions/grasping-arrow-entangled.md) or [Black Tentacles](../../conditions/black-tentacles-condition.md).

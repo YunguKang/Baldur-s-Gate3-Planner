@@ -32,7 +32,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Formless Slaughter
 
-**[Formless Slaughter](https://bg3.wiki/wiki/Formless_Slaughter_(condition))**
+**[Formless Slaughter](../../conditions/formless-slaughter-condition.md)**
 
 - This creature has a +1 bonus to Attack and Damage rolls while disguised or shapeshifted.
 

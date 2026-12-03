@@ -43,7 +43,7 @@ UID
 
 Spell flags
 
-DontAbortPerforming, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+DontAbortPerforming, [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Creature: Countercharm (creature)
 
@@ -57,7 +57,7 @@ DontAbortPerforming, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompo
 
 ## Condition: Countercharm Aura
 
-**[Countercharm Aura](https://bg3.wiki/wiki/Countercharm_Aura)**
+**[Countercharm Aura](../../conditions/countercharm-aura.md)**
 
 Duration: 3 turns
 
@@ -71,5 +71,5 @@ Classes:
 
 ## Notes
 
-- Counter charm creates a [separate entity](https://bg3.wiki/wiki/Countercharm_(creature)) that is immune of all damage and conditions. The player can use this to their advantage as enemy AI will sometimes target the Countercharm and waste their actions.
+- Counter charm creates a [separate entity](../../creatures/countercharm-creature.md) that is immune of all damage and conditions. The player can use this to their advantage as enemy AI will sometimes target the Countercharm and waste their actions.
 - The created entity takes the form of whatever instrument is equipped by the bard. If no instruments are equipped, the Countercharm will appear as a music box.

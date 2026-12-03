@@ -26,7 +26,7 @@ properties:
 
 > For other versions of Beak Attack, see [Beak Attack (disambiguation)](https://bg3.wiki/wiki/Beak_Attack_(disambiguation)).
 
-**Beak Attack** is a [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven) action. Ravens use this ability to make a melee attack that deals piercing damage to enemies.
+**Beak Attack** is a [Find Familiar: Raven](../../spells/level-1/find-familiar-raven.md) action. Ravens use this ability to make a melee attack that deals piercing damage to enemies.
 
 ## Description
 
@@ -34,10 +34,10 @@ Peck at a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1 + modifiers**: 1 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1 + modifiers**: 1 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Quothe](https://bg3.wiki/wiki/Quothe)
+Used by creatures: [Quothe](../../creatures/quothe.md)

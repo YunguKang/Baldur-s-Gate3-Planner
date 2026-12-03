@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), TargetClosestEqualGroundSurface
+[Invisible](../../spells/technical/invisible-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), TargetClosestEqualGroundSurface
 
 ## Condition: Dipped in Fire
 
-**[Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire)**
+**[Dipped in Fire](../../conditions/dipped-in-fire.md)**
 
 Duration: 3 turns
 
@@ -56,7 +56,7 @@ Duration: 3 turns
 
 ## Condition: Coated in Toxin
 
-**[Coated in Toxin](https://bg3.wiki/wiki/Coated_in_Toxin)**
+**[Coated in Toxin](../../conditions/coated-in-toxin.md)**
 
 Duration: 10 turns
 
@@ -64,7 +64,7 @@ Duration: 10 turns
 
 ## Condition: Coated in Serpent Venom Toxin
 
-**[Coated in Serpent Venom Toxin](https://bg3.wiki/wiki/Coated_in_Serpent_Venom_Toxin)**
+**[Coated in Serpent Venom Toxin](../../conditions/coated-in-serpent-venom-toxin.md)**
 
 Duration: 10 turns
 
@@ -72,7 +72,7 @@ Duration: 10 turns
 
 ## Condition: Coated in Wyvern Toxin
 
-**[Coated in Wyvern Toxin](https://bg3.wiki/wiki/Coated_in_Wyvern_Toxin)**
+**[Coated in Wyvern Toxin](../../conditions/coated-in-wyvern-toxin.md)**
 
 Duration: 10 turns
 
@@ -80,7 +80,7 @@ Duration: 10 turns
 
 ## Condition: Coated in Purple Worm Toxin
 
-**[Coated in Purple Worm Toxin](https://bg3.wiki/wiki/Coated_in_Purple_Worm_Toxin)**
+**[Coated in Purple Worm Toxin](../../conditions/coated-in-purple-worm-toxin.md)**
 
 Duration: 10 turns
 
@@ -89,13 +89,13 @@ Duration: 10 turns
 ## Notes
 
 - The following surfaces allow dipping:
-  - [Fire](../../core-rules/surfaces/fire-surface.md), [Hellfire](../../core-rules/surfaces/hellfire.md), or a [Burning](../../conditions/burning.md) object or creature - [Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire) for 3 turns
-  - [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)) - [Coated in Toxin](https://bg3.wiki/wiki/Coated_in_Toxin) for 10 turns
-  - [Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom) - [Coated in Serpent Venom Toxin](https://bg3.wiki/wiki/Coated_in_Serpent_Venom_Toxin) for 10 turns
-  - [Wyvern Poison](https://bg3.wiki/wiki/Wyvern_Poison_(surface)) - [Coated in Wyvern Toxin](https://bg3.wiki/wiki/Coated_in_Wyvern_Toxin) for 10 turns
-  - [Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison) - [Coated in Purple Worm Toxin](https://bg3.wiki/wiki/Coated_in_Purple_Worm_Toxin) for 10 turns
+  - [Fire](../../core-rules/surfaces/fire-surface.md), [Hellfire](../../core-rules/surfaces/hellfire.md), or a [Burning](../../conditions/burning.md) object or creature - [Dipped in Fire](../../conditions/dipped-in-fire.md) for 3 turns
+  - [Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md) - [Coated in Toxin](../../conditions/coated-in-toxin.md) for 10 turns
+  - [Serpent Venom](../../core-rules/surfaces/serpent-venom.md) - [Coated in Serpent Venom Toxin](../../conditions/coated-in-serpent-venom-toxin.md) for 10 turns
+  - [Wyvern Poison](../../core-rules/surfaces/wyvern-poison-surface.md) - [Coated in Wyvern Toxin](../../conditions/coated-in-wyvern-toxin.md) for 10 turns
+  - [Purple Worm Poison](../../core-rules/surfaces/purple-worm-poison.md) - [Coated in Purple Worm Toxin](../../conditions/coated-in-purple-worm-toxin.md) for 10 turns
   - [Water](../../core-rules/surfaces/water-surface.md) - Washes off existing coating
-- Any other surface such as [Electrified Water](../../core-rules/surfaces/electrified-water.md) or [Holy Fire](https://bg3.wiki/wiki/Holy_Fire) are not dippable.
+- Any other surface such as [Electrified Water](../../core-rules/surfaces/electrified-water.md) or [Holy Fire](../../core-rules/surfaces/holy-fire.md) are not dippable.
 - Despite the tooltip description stating you can use the Dip ability to "alter the surface", this does not appear to be possible with any surfaces currently implemented.
 - The effect of dipping is similar to [Coatings](../../items/consumables/coatings.md) and mutually exclusive with them.
 - Some [Coatings](../../items/consumables/coatings.md) can be thrown on the ground to make a [surface](../../core-rules/surfaces/surfaces.md). This surface will persist between [Long Rests](../../core-rules/resting.md)

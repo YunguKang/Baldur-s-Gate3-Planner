@@ -42,12 +42,12 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Variants
 
-- [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus)
-- [Bend Luck: Ability Check Penalty](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty)
+- [Bend Luck: Ability Check Bonus](bend-luck-ability-check-bonus.md)
+- [Bend Luck: Ability Check Penalty](bend-luck-ability-check-penalty.md)
 
 ## How to learn
 
@@ -57,6 +57,6 @@ Classes:
 
 ## Notes
 
-- If performed manually, this ability is a free action and applies [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus_(condition)) or [Bend Luck: Ability Check Penalty](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty_(condition)). It can only affect ability checks when manually activated like this.
+- If performed manually, this ability is a free action and applies [Bend Luck: Ability Check Bonus](../../conditions/bend-luck-ability-check-bonus-condition.md) or [Bend Luck: Ability Check Penalty](../../conditions/bend-luck-ability-check-penalty-condition.md). It can only affect ability checks when manually activated like this.
 - If triggered as a [reaction](../../core-rules/resources.md), this ability consumes a [Reaction](../../core-rules/resources.md) resource and does not apply a condition. It only affects the triggering action that was reacted to.
 - As a reaction, this ability cannot affect the sorcerer's own rolls. When manually cast, it can target the sorcerer.

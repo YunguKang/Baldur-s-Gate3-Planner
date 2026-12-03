@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Jord](https://bg3.wiki/wiki/Jord), [Leafsong](https://bg3.wiki/wiki/Leafsong), [Rion](https://bg3.wiki/wiki/Rion), [Unnatural Blot](https://bg3.wiki/wiki/Unnatural_Blot)
+- [Jord](../../creatures/jord.md), [Leafsong](../../creatures/leafsong.md), [Rion](../../creatures/rion.md), [Unnatural Blot](../../creatures/unnatural-blot.md)
 
 ## Notes
 

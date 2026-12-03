@@ -20,15 +20,15 @@ properties:
 
 # Muck to Metal
 
-**Muck to Metal** is an action available to [Earth Myrmidons](https://bg3.wiki/wiki/Earth_Myrmidon) which lets them physically harden their bodies, increasing [Armour Class](https://bg3.wiki/wiki/Armour_Class) at the cost of [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+**Muck to Metal** is an action available to [Earth Myrmidons](../../creatures/earth-myrmidon.md) which lets them physically harden their bodies, increasing [Armour Class](../../core-rules/armour-class.md) at the cost of [Movement Speed](../../core-rules/resources.md).
 
 ## Description
 
-Harden your slippery body into a substance like steel, increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Harden your slippery body into a substance like steel, increasing your [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Properties
 
-- **Cost**: 5 m (17 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: 5 m (17 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -39,16 +39,16 @@ UID
 
 ## Condition: Transmuted to Steel
 
-**[Transmuted To Steel](https://bg3.wiki/wiki/Transmuted_To_Steel)**
+**[Transmuted To Steel](../../conditions/transmuted-to-steel.md)**
 
 Duration: 4 turns
 
-- The myrmidon's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 2, but its [movement speed](https://bg3.wiki/wiki/Movement_Speed) has been reduced by 6 m (20 ft).*[[See: Bugs](https://bg3.wiki/wiki/Transmuted_To_Steel#Bugs)]*
+- The myrmidon's [Armour Class](../../core-rules/armour-class.md) is increased by 2, but its [movement speed](../../core-rules/resources.md) has been reduced by 6 m (20 ft).*[[See: Bugs](../../conditions/transmuted-to-steel.md)]*
 
 ## How to learn
 
-Used by creatures: [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon) and [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)
+Used by creatures: [Earth Myrmidon](../../creatures/earth-myrmidon.md) and [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon.md)
 
 ## Bugs
 
-- Despite what the in-game tooltip states, [Transmuted To Steel](https://bg3.wiki/wiki/Transmuted_To_Steel) does not reduce movement speed. The action still costs the movement speed to activate, but on subsequent turns, the Earth Myrmidon will not suffer a movement speed penalty.
+- Despite what the in-game tooltip states, [Transmuted To Steel](../../conditions/transmuted-to-steel.md) does not reduce movement speed. The action still costs the movement speed to activate, but on subsequent turns, the Earth Myrmidon will not suffer a movement speed penalty.

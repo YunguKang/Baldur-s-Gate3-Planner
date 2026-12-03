@@ -15,13 +15,13 @@ uids:
 
 # Brave (Liara Portyr)
 
-> Not to be confused with [Brave](https://bg3.wiki/wiki/Brave) and [Brave (Note)](https://bg3.wiki/wiki/Brave_(Note))
+> Not to be confused with [Brave](brave.md) and [Brave (Note)](../../items/books/brave-note.md)
 
-**Brave** is a passive feature available to [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr).
+**Brave** is a passive feature available to [Liara Portyr](../../creatures/liara-portyr.md).
 
 ## Description
 
-A stalwart heart grants the affected entity [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Frightened](https://bg3.wiki/wiki/Frightened).
+A stalwart heart grants the affected entity [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 Used by creatures:
 
-- [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr)
+- [Liara Portyr](../../creatures/liara-portyr.md)
 
 ## Brief preview
 
-Grants Liara [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+Grants Liara [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md).

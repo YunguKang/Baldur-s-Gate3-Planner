@@ -30,7 +30,7 @@ UID
 
 ## Grants:
 
-- [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack)
+- [Sweeping Attack](../actions/sweeping-attack.md)
 
 ## How to learn
 

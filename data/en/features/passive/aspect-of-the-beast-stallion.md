@@ -39,7 +39,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Aspect of the Stallion
 
-**[Aspect of the Stallion](https://bg3.wiki/wiki/Aspect_of_the_Stallion)**
+**[Aspect of the Stallion](../../conditions/aspect-of-the-stallion.md)**
 
 - Gained `Barbarian Level` * 2 [temporary hit points](../../core-rules/hit-points.md).
 

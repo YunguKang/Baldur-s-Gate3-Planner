@@ -24,7 +24,7 @@ properties:
 
 ## Description
 
-When casting a spell that requires an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), you can take a -5 penalty to the roll to deal an additional 1d8 damage.
+When casting a spell that requires an [Attack Roll](../../core-rules/attacks.md), you can take a -5 penalty to the roll to deal an additional 1d8 damage.
 
 ## Properties
 
@@ -44,12 +44,12 @@ Property flags: Highlighted, IsToggled, Temporary, ToggledDefaultAddToHotbar, To
 
 Granted by the equipment:
 
-- [Spellmight Gloves](https://bg3.wiki/wiki/Spellmight_Gloves)
+- [Spellmight Gloves](../../equipment/handwear/spellmight-gloves.md)
 
 ## Notes
 
-- This features applies to spells and cantrips with multiple rays, such as [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) and [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast).
+- This features applies to spells and cantrips with multiple rays, such as [Scorching Ray](../../spells/level-2/scorching-ray.md) and [Eldritch Blast](../../spells/level-0/eldritch-blast.md).
 
 ## Bugs
 
-- The **Spellmight** passive will add its damage bonus to any melee weapon attack that counts as a spell (all [smite](https://bg3.wiki/wiki/Smite) spells except [Divine Smite](https://bg3.wiki/wiki/Divine_Smite)) yet not apply the -5 to hit penalty.
+- The **Spellmight** passive will add its damage bonus to any melee weapon attack that counts as a spell (all [smite](../../spells/other/smite.md) spells except [Divine Smite](../actions/divine-smite.md)) yet not apply the -5 to hit penalty.

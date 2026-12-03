@@ -43,15 +43,15 @@ Targets that are [Charmed](../../conditions/charmed.md) automatically fail their
 
 ## Variants
 
-- [Mantle of Majesty: Halt](https://bg3.wiki/wiki/Mantle_of_Majesty:_Halt)
-- [Mantle of Majesty: Approach](https://bg3.wiki/wiki/Mantle_of_Majesty:_Approach)
-- [Mantle of Majesty: Drop](https://bg3.wiki/wiki/Mantle_of_Majesty:_Drop)
-- [Mantle of Majesty: Flee](https://bg3.wiki/wiki/Mantle_of_Majesty:_Flee)
-- [Mantle of Majesty: Grovel](https://bg3.wiki/wiki/Mantle_of_Majesty:_Grovel)
+- [Mantle of Majesty: Halt](mantle-of-majesty-halt.md)
+- [Mantle of Majesty: Approach](mantle-of-majesty-approach.md)
+- [Mantle of Majesty: Drop](mantle-of-majesty-drop.md)
+- [Mantle of Majesty: Flee](mantle-of-majesty-flee.md)
+- [Mantle of Majesty: Grovel](mantle-of-majesty-grovel.md)
 
 ## Condition: Mantle of Majesty
 
-**[Mantle of Majesty](https://bg3.wiki/wiki/Mantle_of_Majesty)**
+**[Mantle of Majesty](../../conditions/mantle-of-majesty.md)**
 
 Duration: 10 turns
 

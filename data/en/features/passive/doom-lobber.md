@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer gains a +1 bonus to [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll).
+The wearer gains a +1 bonus to [Spell Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves)
+- [Daredevil Gloves](../../equipment/handwear/daredevil-gloves.md)

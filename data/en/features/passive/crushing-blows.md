@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer gains a +1 bonus to unarmed [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and their unarmed attacks deal an additional 2 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+The wearer gains a +1 bonus to unarmed [Attack Rolls](../../core-rules/attacks.md) and their unarmed attacks deal an additional 2 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing)
+- [Gloves of Crushing](../../equipment/handwear/gloves-of-crushing.md)
 
 ## Notes
 
-- Crushing Blows affects both melee unarmed strikes and [Throw](https://bg3.wiki/wiki/Throw) attacks, but provides no extra damage on Throws.
+- Crushing Blows affects both melee unarmed strikes and [Throw](../actions/throw.md) attacks, but provides no extra damage on Throws.
 
 ## Bugs
 
-- Crushing Blows applies its [attack roll](https://bg3.wiki/wiki/Attack_roll) bonus twice.
+- Crushing Blows applies its [attack roll](../../core-rules/attacks.md) bonus twice.

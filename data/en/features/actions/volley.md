@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
@@ -66,12 +66,12 @@ Classes:
   - A list of some useful properties which are applied to every hit enemy:
     - [Amulet of Bhaal](../../equipment/amulets/amulet-of-bhaal.md): Bleed
     - [Bow of the Banshee](../../equipment/weapons/bow-of-the-banshee.md): Frightened
-    - [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Mental Fatigue
+    - [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md): Mental Fatigue
     - All [Coatings](../../items/consumables/coatings.md), excluding: [Oil of Diminution](../../items/consumables/oil-of-diminution.md) (only one creature Reduced, -1 Weapon Enchantment still applies to every roll), [Oil of Bane](../../items/consumables/oil-of-bane.md), and all toxins
     - [Encrusted with Frost](../../conditions/encrusted-with-frost.md)
     - [Giantbreaker](../../equipment/weapons/giantbreaker.md): Reeling
-    - [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking): 1d4 penalty to saving throws
-    - [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power): Bane
+    - [Gloves of Baneful Striking](../../equipment/handwear/gloves-of-baneful-striking.md): 1d4 penalty to saving throws
+    - [Gloves of Power](../../equipment/handwear/gloves-of-power.md): Bane
     - [Harold](../../equipment/weapons/harold.md): Bane
     - [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md): Arcane Acuity
     - [Radiating Orb](../../conditions/radiating-orb.md)

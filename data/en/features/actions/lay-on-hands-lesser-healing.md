@@ -20,18 +20,18 @@ properties:
 
 # Lay on Hands: Lesser Healing
 
-**Lay on Hands: Lesser Healing** is a variant of the [Paladin](https://bg3.wiki/wiki/Paladin) class action [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands). This ability allows the paladin to heal a creature with a touch.
+**Lay on Hands: Lesser Healing** is a variant of the [Paladin](../../classes/paladin.md) class action [Lay on Hands](lay-on-hands.md). This ability allows the paladin to heal a creature with a touch.
 
 ## Description
 
 Imbue your hands with divine power to heal an ally.
 
-No effect on [undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs).
+No effect on [undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Lay on Hands Charge](https://bg3.wiki/wiki/Lay_on_Hands_Charge)
-- **Healing**: 2 × (Paladin level) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md) + [Lay on Hands Charge](../other/lay-on-hands-charge.md)
+- **Healing**: 2 × (Paladin level) [Healing](../../core-rules/healing.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -42,12 +42,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Paladin](../../classes/paladin.md)
 
-This spell is a variation of:<br>[Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands)
+This spell is a variation of:<br>[Lay on Hands](lay-on-hands.md)

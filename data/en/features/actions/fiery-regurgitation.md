@@ -27,7 +27,7 @@ properties:
 
 # Fiery Regurgitation
 
-**Fiery Regurgitation** is a action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) while he has the condition [Burning Reflux](https://bg3.wiki/wiki/Burning_Reflux). He vomits up fire in an area and becomes slightly more inebriated.
+**Fiery Regurgitation** is a action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) while he has the condition [Burning Reflux](../../conditions/burning-reflux.md). He vomits up fire in an area and becomes slightly more inebriated.
 
 ## Description
 
@@ -35,10 +35,10 @@ A sip from the Brewer's special booze causes him to vomit fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~60 + modifiers**: 6d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~60 + modifiers**: 6d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 4 m (13 ft)
   - AoE: 2 m (7 ft) Radius
   - Creates Area: Fire
@@ -52,23 +52,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Moderately Inebriated
 
-**[Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated)**
+**[Moderately Inebriated](../../conditions/moderately-inebriated.md)**
 
 - Each sip of his special brew makes Thisobald more intoxicated.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps.
+- He has [Disadvantage](../../core-rules/advantage.md) on Charisma and Dexterity [Checks](../../core-rules/abilities.md), and has started hallucinating imps.
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- After using this action, Thisobald can use [Cold Hallucination](https://bg3.wiki/wiki/Cold_Hallucination) a single time.
+- After using this action, Thisobald can use [Cold Hallucination](cold-hallucination.md) a single time.

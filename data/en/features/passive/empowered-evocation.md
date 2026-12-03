@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Elminster](../../creatures/elminster.md), [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist), [Lorroakan](../../creatures/lorroakan.md)
+- [Elminster](../../creatures/elminster.md), [Illithid Arcanist](../../creatures/illithid-arcanist.md), [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 

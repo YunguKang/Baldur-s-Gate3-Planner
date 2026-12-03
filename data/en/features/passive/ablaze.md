@@ -19,11 +19,11 @@ properties:
 
 # Ablaze
 
-**Ablaze** is a toggleable passive feature available to conjured Flaming Spheres. It allows the Flaming Sphere to deal AoE [Fire](https://bg3.wiki/wiki/Fire) damage and leave a trail of fire.
+**Ablaze** is a toggleable passive feature available to conjured Flaming Spheres. It allows the Flaming Sphere to deal AoE [Fire](../../core-rules/damage-types/fire.md) damage and leave a trail of fire.
 
 ## Description
 
-When the sphere is ablaze, it leaves behind a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface and deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) to nearby creatures and objects.
+When the sphere is ablaze, it leaves behind a [Fire](../../core-rules/surfaces/fire-surface.md) surface and deals 2d6 [Fire](../../core-rules/damage-types/fire.md) to nearby creatures and objects.
 
 ## Properties
 
@@ -41,23 +41,23 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar, ToggledDefaul
 
 ## Condition: Flaming Sphere
 
-**[Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(condition))**
+**[Flaming Sphere](../../conditions/flaming-sphere-condition.md)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage. On a successful save, it still takes half damage.
+- Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](../../core-rules/damage-types/fire.md) damage. On a successful save, it still takes half damage.
 
 ## How to learn
 
 Used by creatures:
 
-- [Flaming Sphere (creature)](https://bg3.wiki/wiki/Flaming_Sphere_(creature))
+- [Flaming Sphere (creature)](../../creatures/flaming-sphere-creature.md)
 
 ## Bugs
 
 - This ability always uses the caster's Wisdom to determine the spellcasting DC, regardless of the summoner's actual spellcasting ability.
-- Flaming Spheres with this feature toggled on, only when cast at [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots), do not trigger [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- Flaming Spheres with this feature toggled on, only when cast at [Level 2 Spell Slot](../../spells/spells.md), do not trigger [Opportunity Attacks](opportunity-attack.md).
 
 ## Brief preview
 
-Leaves behind a [fire surface](https://bg3.wiki/wiki/Fire_(surface)) and deals 2d6 [fire](https://bg3.wiki/wiki/Fire) to nearby creatures. Can be toggled.
+Leaves behind a [fire surface](../../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.

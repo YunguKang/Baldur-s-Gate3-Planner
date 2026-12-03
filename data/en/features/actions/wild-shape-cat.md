@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The damage of the Cat form increases with druid level, as shown in the table below:
 
-| Druid level | Hit points | [Claws](https://bg3.wiki/wiki/Claws_(Cat)) |  |
+| Druid level | Hit points | [Claws](claws-cat.md) |  |
 |---|---|---|---|
 | 4 | 2 | +1d4 |  |
 | 8 | 2 | +1d6 |  |
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Cat
 
@@ -69,9 +69,9 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)**: Lash out with deadly claws.
+- **[Claws](claws-cat.md) (Action)**: Lash out with deadly claws.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 

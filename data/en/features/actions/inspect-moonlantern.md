@@ -16,7 +16,7 @@ uids:
 
 # Inspect Moonlantern
 
-**Inspect Moonlantern** is a class action granted by equipping the [Moonlantern](https://bg3.wiki/wiki/Moonlantern). Using this action starts a conversation with [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly) imprisoned within the lantern. During the conversation, the party has the option of releasing her. This destroys the lantern, but Dolly Thrice rewards the party with the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell). If she is released by smashing the lantern, she will additionally curse the party member who did so with [A Clown in Town](https://bg3.wiki/wiki/A_Clown_in_Town).
+**Inspect Moonlantern** is a class action granted by equipping the [Moonlantern](../../equipment/weapons/moonlantern.md). Using this action starts a conversation with [Dolly Dolly Dolly](../../creatures/dolly-dolly-dolly.md) imprisoned within the lantern. During the conversation, the party has the option of releasing her. This destroys the lantern, but Dolly Thrice rewards the party with the [Filigreed Feywild Bell](../../items/other/filigreed-feywild-bell.md). If she is released by smashing the lantern, she will additionally curse the party member who did so with [A Clown in Town](../../conditions/a-clown-in-town.md).
 
 ## Description
 
@@ -34,33 +34,33 @@ ImmediateCast
 
 ## Item: Filigreed Feywild Bell
 
-**[Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell)**
+**[Filigreed Feywild Bell](../../items/other/filigreed-feywild-bell.md)**
 
 **Effect**
 
-Interact with the bell to speak with [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Dolly_Dolly). Ask nicely and she will grant your party a permanent *[[See Notes](https://bg3.wiki/wiki/Filigreed_Feywild_Bell#Notes)]* [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing_(condition)), which protects against the deepest pockets of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)).
+Interact with the bell to speak with [Dolly Thrice](../../creatures/dolly-dolly-dolly.md). Ask nicely and she will grant your party a permanent *[[See Notes](../../items/other/filigreed-feywild-bell.md)]* [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing_(condition)), which protects against the deepest pockets of the [Shadow Curse](../../conditions/shadow-curse-condition.md).
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies)
+- [Miscellaneous](../../items/other/miscellaneous.md)
+- [Camp Supplies](../../items/consumables/camp-supplies.md)
 - Price: 1 gp
 - Weight: 0.2 kg (0.4 lb)
 
 ## Condition: A Clown in Town
 
-**[A Clown in Town](https://bg3.wiki/wiki/A_Clown_in_Town)**
+**[A Clown in Town](../../conditions/a-clown-in-town.md)**
 
 - Rue the day you crossed a fey. You were cruel to [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Thrice); now you'll have to pay the price.
-- This condition can only be obtained by smashing the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) held by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss).
+- This condition can only be obtained by smashing the [Moonlantern](../../equipment/weapons/moonlantern.md) held by [Kar'niss](../../creatures/karniss.md).
 - Applies clown makeup to the victim.
 
 ## How to learn
 
 Granted by items:
 
-- [Moonlantern](https://bg3.wiki/wiki/Moonlantern)
+- [Moonlantern](../../equipment/weapons/moonlantern.md)
 
 ## Notes
 
-- Inspecting the moon lantern and witnessing Dolly Dolly Dolly grants the [Trust and a Little Pixie Dust](https://bg3.wiki/wiki/Guild_Artisan#Trust_and_a_Little_Pixie_Dust) inspiration to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Inspecting the moon lantern and witnessing Dolly Dolly Dolly grants the [Trust and a Little Pixie Dust](../../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

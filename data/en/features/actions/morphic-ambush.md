@@ -22,15 +22,15 @@ properties:
 
 # Morphic Ambush
 
-**Morphic Ambush** is a class action used by [Doppelgangers](https://bg3.wiki/wiki/Doppelganger). This action causes them to drop their disguise and startle their foes.
+**Morphic Ambush** is a class action used by [Doppelgangers](../../races/doppelganger.md). This action causes them to drop their disguise and startle their foes.
 
 ## Description
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 4 m (13 ft) Radius
@@ -44,20 +44,20 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Ambushed
 
-**[Ambushed](https://bg3.wiki/wiki/Ambushed)**
+**[Ambushed](../../conditions/ambushed.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage) and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Checks).
+- [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md) and it has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Checks](../../core-rules/abilities.md).
 
-- Taking damage or being [Helped](https://bg3.wiki/wiki/Help) ends this condition.
+- Taking damage or being [Helped](help.md) ends this condition.
 
 ## How to learn
 
-Used by creatures: [Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+Used by creatures: [Doppelganger](../../races/doppelganger.md)

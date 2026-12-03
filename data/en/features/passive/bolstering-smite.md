@@ -35,7 +35,7 @@ Stats functor context: `OnStatusApply`
 
 ## Condition: Temporary Hit Points (Bolstering Smite)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Bolstering_Smite))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-bolstering-smite.md)**
 
 - Gained Charisma modifier [temporary hit points](../../core-rules/hit-points.md) from Bolstering Smite.
 

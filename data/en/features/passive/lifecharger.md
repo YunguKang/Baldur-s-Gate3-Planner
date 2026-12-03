@@ -35,7 +35,7 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Temporary Hit Points (3)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(3))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-3.md)**
 
 - Kept from death's door by a brief magical boost. Gained 3 [temporary hit points](../../core-rules/hit-points.md).
 

@@ -24,18 +24,18 @@ properties:
 
 # Shadow Spear
 
-**Shadow Spear** is a weapon action exclusive to [He Who Was](https://bg3.wiki/wiki/He_Who_Was) that lets him deal powerful necrotic damage to his enemies with each strike.
+**Shadow Spear** is a weapon action exclusive to [He Who Was](../../creatures/he-who-was.md) that lets him deal powerful necrotic damage to his enemies with each strike.
 
 ## Description
 
-Deal an additional 4d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) with your equipped melee weapon.
+Deal an additional 4d12 [Necrotic](../../core-rules/damage-types/necrotic.md) with your equipped melee weapon.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~48**: Normal weapon damage+ 4d12 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~48**: Normal weapon damage+ 4d12 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## Technical details
@@ -46,8 +46,8 @@ UID
 
 Spell flags
 
-CanDualWield, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+CanDualWield, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+Used by creatures: [He Who Was](../../creatures/he-who-was.md)

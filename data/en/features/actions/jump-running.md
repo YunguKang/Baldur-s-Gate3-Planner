@@ -20,18 +20,18 @@ properties:
 
 # Jump (Running)
 
-> This article is about the special jump action granted by Fleetfingers. For the normal jump action, see [Jump](https://bg3.wiki/wiki/Jump).
+> This article is about the special jump action granted by Fleetfingers. For the normal jump action, see [Jump](jump.md).
 
-**Jump** is a unique variant of [Jump](https://bg3.wiki/wiki/Jump) granted by the [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers) after [Dashing](https://bg3.wiki/wiki/Dash) that allows the wearer to jump for free without spending [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+**Jump** is a unique variant of [Jump](jump.md) granted by the [Fleetfingers](../../equipment/handwear/fleetfingers.md) after [Dashing](dash.md) that allows the wearer to jump for free without spending [Movement Speed](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
 
 ## Description
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## Properties
 
 - **Details**
-  - Range: [Jump](https://bg3.wiki/wiki/Jump) range
+  - Range: [Jump](jump.md) range
   - Recharge: Per turn
 
 ## Technical details
@@ -42,13 +42,13 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers)
+- [Fleetfingers](../../equipment/handwear/fleetfingers.md)
 
 ## Bugs
 

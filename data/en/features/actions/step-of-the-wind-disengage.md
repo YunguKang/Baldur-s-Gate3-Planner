@@ -47,7 +47,7 @@ NoCameraMove
 
 ## Condition: Disengage
 
-**[Disengage](https://bg3.wiki/wiki/Disengage_(condition))**
+**[Disengage](../../conditions/disengage-condition.md)**
 
 Duration: 1 turn
 

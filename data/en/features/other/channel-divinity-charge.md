@@ -35,7 +35,7 @@ wiki_categories:
 
 | Name | Cost | Effect | Learned by |
 |---|---|---|---|
-| [Cloak of Shadows](../actions/channel-divinity-cloak-of-shadows.md) | Action + Channel Divinity Charge | Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md). | Class Level 6 [Trickery Domain](../../classes/subclasses/trickery-domain.md) |
+| [Cloak of Shadows](../actions/channel-divinity-cloak-of-shadows.md) | Action + Channel Divinity Charge | Wrap yourself in shadows to become [Invisible](../../conditions/cloak-of-shadows-condition.md) if you are [obscured](../../core-rules/obscurity.md). | Class Level 6 [Trickery Domain](../../classes/subclasses/trickery-domain.md) |
 | [Charm Animals and Plants](../actions/charm-animals-and-plants.md) | Action + Channel Divinity Charge | Channel fey magic to [Charm](../../conditions/charmed.md) nearby beasts and plants. | Class Level 2 [Nature Domain](../../classes/subclasses/nature-domain.md) |
 | [Destructive Wrath](../passive/destructive-wrath.md) | Channel Divinity Charge | When you roll [Thunder](../../core-rules/damage-types/thunder.md) or [Lightning](../../core-rules/damage-types/lightning.md) damage, you can use your [Channel Divinity](../../classes/cleric.md) to deal maximum damage instead. | Class Level 2 [Tempest Domain](../../classes/subclasses/tempest-domain.md) |
 | [Guided Strike](../actions/guided-strike.md) | Channel Divinity Charge | Gain a +10 bonus to your [Attack Roll](../../core-rules/attacks.md). | Class Level 2 [War Domain](../../classes/subclasses/war-domain.md) |
@@ -45,9 +45,9 @@ wiki_categories:
 | [Radiance of the Dawn](../actions/radiance-of-the-dawn.md) | Action + Channel Divinity Charge | The sun's divine power dispels any magical darkness. | Class Level 2 [Light Domain](../../classes/subclasses/light-domain.md) |
 | [Read Thoughts](../actions/read-thoughts.md) | Action + Channel Divinity Charge | Read the thoughts of certain creatures while talking to them. | Class Level 6 [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) |
 | [Speak with Animals](../actions/speak-with-animals-cleric.md) | Action + Channel Divinity Charge | Gain the ability to comprehend and communicate with beasts. | Class Level 6 [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) |
-| [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death) | Channel Divinity Charge | When hitting a creature with a melee attack, Channel Divinity Charges can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage. | Class Level 2 [Death Domain](../../classes/subclasses/death-domain.md) |
+| [Touch of Death](../actions/touch-of-death.md) | Channel Divinity Charge | When hitting a creature with a melee attack, Channel Divinity Charges can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage. | Class Level 2 [Death Domain](../../classes/subclasses/death-domain.md) |
 | [Turn Undead](../actions/turn-undead.md) | Action + Channel Divinity Charge | Pray to Turn all undead that can see you. | Class Level 2 [Cleric](../../classes/cleric.md) |
-| [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) | Channel Divinity Charge | Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../../core-rules/attacks.md). | Class Level 6 [War Domain](../../classes/subclasses/war-domain.md) |
+| [War God's Blessing](../actions/war-gods-blessing.md) | Channel Divinity Charge | Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../../core-rules/attacks.md). | Class Level 6 [War Domain](../../classes/subclasses/war-domain.md) |
 
 ## Related Items
 

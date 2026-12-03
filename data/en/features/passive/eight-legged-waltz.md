@@ -17,11 +17,11 @@ uids:
 
 # Eight Legged Waltz
 
-**Eight Legged Waltz** is a [Beast Master](https://bg3.wiki/wiki/Beast_Master) Hunter's [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion) passive feature that increases the speed of your Wolf Spider while on webs.
+**Eight Legged Waltz** is a [Beast Master](../../classes/subclasses/beast-master.md) Hunter's [Wolf Spider Companion](../actions/wolf-spider-companion.md) passive feature that increases the speed of your Wolf Spider while on webs.
 
 ## Description
 
-Whenever you start your turn on a web surface, you now gain extra [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) and become [Resistant](https://bg3.wiki/wiki/Resistant) to [Poison](https://bg3.wiki/wiki/Poison).
+Whenever you start your turn on a web surface, you now gain extra [Movement Speed](../../core-rules/resources.md) and become [Resistant](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md).
 
 ## Technical details
 
@@ -35,11 +35,11 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
+- [Aranea Aculeata](../../creatures/aranea-aculeata.md)
 
 ## Bugs
 

@@ -20,7 +20,7 @@ properties:
 
 # Flurry of Moths: Teleport (class action)
 
-**Flurry of Moths: Teleport** is a free action available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Flurry of Moths](https://bg3.wiki/wiki/Flurry_of_Moths). It can be triggered once per turn when hitting an enemy to teleport a short distance.
+**Flurry of Moths: Teleport** is a free action available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Flurry of Moths](../passive/flurry-of-moths.md). It can be triggered once per turn when hitting an enemy to teleport a short distance.
 
 ## Description
 
@@ -34,7 +34,7 @@ Use your swarm to carry you to a new location.
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades this ability to [Flurry of Moths: Mighty Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport) which additionally grants +2 [Armour Class](https://bg3.wiki/wiki/Armour_Class) for 1 turn.
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) upgrades this ability to [Flurry of Moths: Mighty Teleport](flurry-of-moths-mighty-teleport.md) which additionally grants +2 [Armour Class](../../core-rules/armour-class.md) for 1 turn.
 
 ## Technical details
 
@@ -46,4 +46,4 @@ UID
 
 Classes:
 
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)

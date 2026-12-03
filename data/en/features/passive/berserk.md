@@ -17,11 +17,11 @@ uids:
 
 # Berserk
 
-**Berserk** is a [Flesh](https://bg3.wiki/wiki/Flesh) passive feature. This passive feature allows the entity to go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)) if its health diminishes.
+**Berserk** is a [Flesh](../../creatures/flesh.md) passive feature. This passive feature allows the entity to go [Berserk](../../conditions/berserk-condition.md) if its health diminishes.
 
 ## Description
 
-This entity will go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)) if its health diminishes.
+This entity will go [Berserk](../../conditions/berserk-condition.md) if its health diminishes.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Stats functor context: `OnHealed`
 
 Corpulent Rage
 
-As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)).
+As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](../../conditions/berserk-condition.md).
 
 - Targets: Self
 - UID `Interrupt_Berserk_FleshGolem`
@@ -46,9 +46,9 @@ As your health diminishes, let out a bone-quaking roar that pushes back anyone n
 
 Used by creatures:
 
-- [Flesh](https://bg3.wiki/wiki/Flesh)
+- [Flesh](../../creatures/flesh.md)
 
 ## Notes
 
-- This reaction uses the class action [Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage) when triggered.
-- The reaction will not trigger if the user is [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+- This reaction uses the class action [Corpulent Rage](../actions/corpulent-rage.md) when triggered.
+- The reaction will not trigger if the user is [Blinded](../../conditions/technical/blinded-status-group.md).

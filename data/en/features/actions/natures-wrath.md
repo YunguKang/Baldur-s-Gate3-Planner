@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-[Restrain](https://bg3.wiki/wiki/Nature's_Wrath_(condition)) an enemy. They cannot move. [Attack Rolls](../../core-rules/attacks.md) against them have [Advantage](../../core-rules/advantage.md). Their Attack Rolls and Dexterity [saves](https://bg3.wiki/wiki/Saves) have [Disadvantage](../../core-rules/advantage.md).
+[Restrain](../../conditions/natures-wrath-condition.md) an enemy. They cannot move. [Attack Rolls](../../core-rules/attacks.md) against them have [Advantage](../../core-rules/advantage.md). Their Attack Rolls and Dexterity [saves](https://bg3.wiki/wiki/Saves) have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
@@ -48,7 +48,7 @@ UnavailableInDialogs
 
 ## Condition: Nature's Wrath
 
-**[Nature's Wrath](https://bg3.wiki/wiki/Nature's_Wrath_(condition))**
+**[Nature's Wrath](../../conditions/natures-wrath-condition.md)**
 
 Duration: 10 turns
 

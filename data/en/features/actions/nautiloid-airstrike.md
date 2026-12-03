@@ -30,10 +30,10 @@ A devastating airstrike from the illithid nautiloid in a 5m radius.
 
 ## Properties
 
-Damage: 10~605d6 [Force](https://bg3.wiki/wiki/Force)+ 5d6 [Fire](https://bg3.wiki/wiki/Fire)
+Damage: 10~605d6 [Force](../../core-rules/damage-types/force.md)+ 5d6 [Fire](../../core-rules/damage-types/fire.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16) (On Save: Damage is halved.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16) (On Save: Damage is halved.)
   - Targets: All creatures in the circle
 
 ## Technical details
@@ -44,8 +44,8 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Nautiloid (Creature)](https://bg3.wiki/wiki/Nautiloid_(Creature))
+Used by creatures: [Nautiloid (Creature)](../../creatures/nautiloid-creature.md)

@@ -18,13 +18,13 @@ properties:
 
 # Wild Magic: Teleport (sorcerer)
 
-> This article is about the version used by the wild magic sorcerer. For the wild magic barbarian version, see [Wild Magic: Teleport (barbarian)](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(barbarian)).
+> This article is about the version used by the wild magic sorcerer. For the wild magic barbarian version, see [Wild Magic: Teleport (barbarian)](wild-magic-teleport-barbarian.md).
 
-**Wild Magic: Teleport** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it allows them to [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(barbarian,_bonus_action)) to a nearby location with a bonus action.
+**Wild Magic: Teleport** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it allows them to [Teleport](wild-magic-teleport-barbarian-bonus-action.md) to a nearby location with a bonus action.
 
 ## Description
 
-Until the end of your next turn, you can use a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to teleport up to 9 m (30 ft).
+Until the end of your next turn, you can use a [Bonus Action](../../core-rules/resources.md) to teleport up to 9 m (30 ft).
 
 ## Properties
 
@@ -38,14 +38,14 @@ UID
 
 ## Condition: Wild Magic: Teleport (sorcerer, condition)
 
-**[Wild Magic: Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(sorcerer,_condition))**
+**[Wild Magic: Teleport](../../conditions/wild-magic-teleport-sorcerer-condition.md)**
 
 Duration: 2 turns
 
-- Can use a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to teleport up to 9 m (30 ft).
+- Can use a [Bonus Action](../../core-rules/resources.md) to teleport up to 9 m (30 ft).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

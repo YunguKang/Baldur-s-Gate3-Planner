@@ -57,7 +57,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath)
+- [Jhe'rezath](../../creatures/jherezath.md)
 
 ## Bugs
 

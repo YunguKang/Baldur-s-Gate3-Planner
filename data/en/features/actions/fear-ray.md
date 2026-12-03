@@ -24,19 +24,19 @@ properties:
 
 # Fear Ray
 
-> This article is about the ability used by spectator NPCs. For the version granted by The Spectator's Eye, see [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear).
+> This article is about the ability used by spectator NPCs. For the version granted by The Spectator's Eye, see [Ray of Fear](../../spells/level-3/ray-of-fear.md).
 
-**Fear Ray** is a class action available to [Spectators](https://bg3.wiki/wiki/Spectator), that allows them to frighten a target.
+**Fear Ray** is a class action available to [Spectators](../../creatures/spectator.md), that allows them to frighten a target.
 
 ## Description
 
-Shoot an eye ray that [Frightens](https://bg3.wiki/wiki/Frightened) its target.
+Shoot an eye ray that [Frightens](../../conditions/frightened.md) its target.
 
 ## Properties
 
-- **Cost**: [Eyestalk action](https://bg3.wiki/wiki/Eyestalk_Action)
+- **Cost**: [Eyestalk action](../../core-rules/eyestalk-action.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -50,27 +50,27 @@ UIDs
 
 Spell flags
 
-CannotRotate, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+CannotRotate, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Spectator](https://bg3.wiki/wiki/Spectator)
+Used by creatures: [Spectator](../../creatures/spectator.md)
 
 ## Notes
 
-- Spectators have two [Eyestalk actions](https://bg3.wiki/wiki/Eyestalk_Action) per turn to use their ray attacks, though each individual ray can only be used once per turn.
-- Being [Slowed](https://bg3.wiki/wiki/Slowed) prevents using this action. While slowed, the only ray attack a spectator can use is [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray).
+- Spectators have two [Eyestalk actions](../../core-rules/eyestalk-action.md) per turn to use their ray attacks, though each individual ray can only be used once per turn.
+- Being [Slowed](../../conditions/slowed.md) prevents using this action. While slowed, the only ray attack a spectator can use is [Wounding Ray](../../spells/level-3/wounding-ray.md).
 
 ## Bugs
 
-- The tooltip for this ability states it applies [Frightened](https://bg3.wiki/wiki/Frightened) for 3 turns.
+- The tooltip for this ability states it applies [Frightened](../../conditions/frightened.md) for 3 turns.

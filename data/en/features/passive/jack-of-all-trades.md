@@ -40,7 +40,7 @@ Classes:
 
 Used by creatures:
 
-- [Lorlarrio](https://bg3.wiki/wiki/Lorlarrio)
+- [Lorlarrio](../../creatures/lorlarrio.md)
 
 ## Notes
 

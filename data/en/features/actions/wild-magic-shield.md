@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Shield
 
-**Wild Magic: Shield** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it grants extra Armour Class and protection from Magic Missiles just like the [Shield](https://bg3.wiki/wiki/Shield_(spell)) spell.
+**Wild Magic: Shield** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it grants extra Armour Class and protection from Magic Missiles just like the [Shield](../../spells/level-1/shield-spell.md) spell.
 
 ## Description
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 5 and you are immune to the effects of [Magic Missile](https://bg3.wiki/wiki/Magic_Missile)
+[Armour Class](../../core-rules/armour-class.md) is increased by 5 and you are immune to the effects of [Magic Missile](../../spells/level-1/magic-missile.md)
 
 ## Technical details
 
@@ -29,15 +29,15 @@ UID
 
 ## Condition: Shield
 
-**[Shield](https://bg3.wiki/wiki/Shield_(condition))**
+**[Shield](../../conditions/shield-condition.md)**
 
 Duration: 1 turn
 
 - Immune to Magic Missile.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 5.
+- [Armour Class](../../core-rules/armour-class.md) is increased by 5.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

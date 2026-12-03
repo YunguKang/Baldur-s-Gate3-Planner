@@ -25,18 +25,18 @@ properties:
 
 # Sphere of Elemental Balance: Thunder
 
-**Sphere of Elemental Balance: Thunder** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to launch a sphere of [Thunder](https://bg3.wiki/wiki/Thunder) elemental energy which damages the target. This action is the monk's equivalent of [Chromatic Orb: Thunder](https://bg3.wiki/wiki/Chromatic_Orb:_Thunder).
+**Sphere of Elemental Balance: Thunder** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to launch a sphere of [Thunder](../../core-rules/damage-types/thunder.md) elemental energy which damages the target. This action is the monk's equivalent of [Chromatic Orb: Thunder](../../spells/level-1/chromatic-orb-thunder.md).
 
 ## Description
 
-Hurl a sphere of energy that deals 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Hurl a sphere of energy that deals 3d8 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 3~24**: 3d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
+- **Damage: 3~24**: 3d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -47,19 +47,19 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Martial Arts: Unarmed Strike
 
-**[Martial Arts: Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Unarmed_Strike)**
+**[Martial Arts: Unarmed Strike](../../conditions/martial-arts-unarmed-strike.md)**
 
 Duration: 1 turn
 
-- You can make an unarmed attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this turn.
+- You can make an unarmed attack as a [Bonus Action](../../core-rules/resources.md) this turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance)
+This spell is a variation of:<br>[Sphere of Elemental Balance](sphere-of-elemental-balance.md)
 
 ## Notes
 

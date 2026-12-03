@@ -54,7 +54,7 @@ Classes:
 
 Used by creatures:
 
-- [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor)
+- [Metamage Persecutor](../../creatures/metamage-persecutor.md)
 
 ## Notes
 

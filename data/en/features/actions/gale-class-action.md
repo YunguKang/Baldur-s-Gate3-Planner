@@ -26,21 +26,21 @@ properties:
 
 # Gale (class action)
 
-> This article is about the action used by Giant Eagles. For the origin character, see [Gale](https://bg3.wiki/wiki/Gale).
+> This article is about the action used by Giant Eagles. For the origin character, see [Gale](../../creatures/gale.md).
 
-**Gale** is a [class action](https://bg3.wiki/wiki/Class_action) available to [giant eagles](https://bg3.wiki/wiki/Giant_Eagle_(creature)).
+**Gale** is a [class action](../../core-rules/actions.md) available to [giant eagles](../../creatures/giant-eagle-creature.md).
 
 ## Description
 
-Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](https://bg3.wiki/wiki/Prone).
+Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](../../conditions/prone.md).
 
 The target can't be pushed if it is [Large](https://bg3.wiki/wiki/Large) or [Huge](https://bg3.wiki/wiki/Huge) in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets aren't pushed back or knocked prone.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets aren't pushed back or knocked prone.)
   - AoE: 6 m (20 ft) Cone
   - Pushes: 5 m (17 ft)
   - Targets: All enemies in the cone
@@ -53,25 +53,25 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Giant Eagle](https://bg3.wiki/wiki/Giant_Eagle) and [Ancient Giant Eagle](https://bg3.wiki/wiki/Ancient_Giant_Eagle)
+Used by creatures: [Giant Eagle](https://bg3.wiki/wiki/Giant_Eagle) and [Ancient Giant Eagle](../../creatures/ancient-giant-eagle.md)
 
 ## Bugs
 

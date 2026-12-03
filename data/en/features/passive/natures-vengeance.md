@@ -22,7 +22,7 @@ uids:
 
 When the wearer stands on certain surfaces and casts a spell that deals damage, the target also suffers the surface's effects.
 
-Qualifying surfaces are [Fire](../../core-rules/surfaces/fire-surface.md), [Acid](../../core-rules/surfaces/acid-surface.md), [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine), and [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)).
+Qualifying surfaces are [Fire](../../core-rules/surfaces/fire-surface.md), [Acid](../../core-rules/surfaces/acid-surface.md), [Caustic Brine](../../core-rules/surfaces/caustic-brine.md), and [Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md).
 
 ## Technical details
 
@@ -42,7 +42,7 @@ Duration: 2 turns
 
 ## Condition: Caustic Brine
 
-**[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition))**
+**[Caustic Brine](../../conditions/caustic-brine-condition.md)**
 
 Duration: 2 turns
 
@@ -74,8 +74,8 @@ Granted by the equipment:
 
 - The surface effects applied by Nature's Vengeance are:
   - [Fire](../../core-rules/surfaces/fire-surface.md): Apply [Burning](../../conditions/burning.md) for 2 turns. Deals the first tick of 1d4 [Fire](../../core-rules/damage-types/fire.md) damage immediately.
-  - [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine): Apply [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) for 2 turns. Deals the first tick of 1d4 [Acid](../../core-rules/damage-types/acid.md) damage immediately.
-  - [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)): Apply [Poisoned](../../conditions/poisoned.md) for 2 turns.
+  - [Caustic Brine](../../core-rules/surfaces/caustic-brine.md): Apply [Caustic Brine](../../conditions/caustic-brine-condition.md) for 2 turns. Deals the first tick of 1d4 [Acid](../../core-rules/damage-types/acid.md) damage immediately.
+  - [Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md): Apply [Poisoned](../../conditions/poisoned.md) for 2 turns.
   - [Acid](../../core-rules/surfaces/acid-surface.md): Apply [Acid](../../conditions/acid-condition.md) for 2 turns.
 - Nature's Vengeance does not work with any other surfaces. This includes the other basic elemental surfaces like [Ice](../../core-rules/surfaces/ice.md) surfaces or [Electrified Water](../../core-rules/surfaces/electrified-water.md) surfaces.
 - Valid poison surfaces can be created by breaking [Simple Toxin](../../items/consumables/simple-toxin.md) vials or with [Chromatic Orb](../../spells/level-1/chromatic-orb.md). Surfaces created by breaking stronger poisons like [Serpent Fang Toxin](../../items/consumables/serpent-fang-toxin.md) are different and do not work.

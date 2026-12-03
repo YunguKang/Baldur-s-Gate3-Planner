@@ -25,18 +25,18 @@ properties:
 
 # Moral Confinement
 
-**Moral Confinement** is a class action used by the [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness) to damage enemies in an area.
+**Moral Confinement** is a class action used by the [Visage of Heartlessness](../../creatures/visage-of-heartlessness.md) to damage enemies in an area.
 
 ## Description
 
-Unleash a roar that wounds and [Silences](https://bg3.wiki/wiki/Silenced) nearby foes.
+Unleash a roar that wounds and [Silences](../../conditions/silenced.md) nearby foes.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~18**: 2d8 + 2 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~18**: 2d8 + 2 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - AoE: 4 m (13 ft) Radius
   - Recharge: Per turn
 
@@ -48,18 +48,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
-Used by creatures: [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
+Used by creatures: [Visage of Heartlessness](../../creatures/visage-of-heartlessness.md)

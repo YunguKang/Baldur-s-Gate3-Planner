@@ -29,7 +29,7 @@ properties:
 
 > This article is about the version of the ability used by owlbears. For other uses, see [Claws (disambiguation)](https://bg3.wiki/wiki/Claws_(disambiguation)).
 
-**Claws** is the basic attack available to [owlbears](https://bg3.wiki/wiki/Owlbear), including in [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) form. It is an unarmed melee attack that deals slashing damage to the target and pushes it back.
+**Claws** is the basic attack available to [owlbears](../../creatures/owlbear.md), including in [Wild Shape: Owlbear](wild-shape-owlbear.md) form. It is an unarmed melee attack that deals slashing damage to the target and pushes it back.
 
 ## Description
 
@@ -37,18 +37,18 @@ Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Pushes: 1.5 m (5 ft)
 
 ## At higher levels
 
-- At Level 4, this attack deals an additional 1d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- At Level 8, this additional damage becomes 1d6 [Slashing](https://bg3.wiki/wiki/Slashing).
-- At Level 12, this additional damage becomes 1d8 [Slashing](https://bg3.wiki/wiki/Slashing).
+- At Level 4, this attack deals an additional 1d4 [Slashing](../../core-rules/damage-types/slashing.md) damage.
+- At Level 8, this additional damage becomes 1d6 [Slashing](../../core-rules/damage-types/slashing.md).
+- At Level 12, this additional damage becomes 1d8 [Slashing](../../core-rules/damage-types/slashing.md).
 
 ## Technical details
 
@@ -60,8 +60,8 @@ UIDs
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Owlbear](https://bg3.wiki/wiki/Owlbear) and [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear)
+Used by creatures: [Owlbear](../../creatures/owlbear.md) and [Wild Shape: Owlbear](wild-shape-owlbear.md)

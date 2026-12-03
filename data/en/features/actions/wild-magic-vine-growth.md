@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Vine Growth
 
-**Wild Magic: Vine Growth** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it causes plants and vines extend from the user, creating [difficult terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) to creatures near them. This area of effect is centered on the user and *moves with them* for up to ten turns.
+**Wild Magic: Vine Growth** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it causes plants and vines extend from the user, creating [difficult terrain](../../conditions/difficult-terrain.md) to creatures near them. This area of effect is centered on the user and *moves with them* for up to ten turns.
 
 ## Description
 
-Flowers and vines spread outward from you in a radius of 5 m (17 ft) creating [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) for everyone other than you.
+Flowers and vines spread outward from you in a radius of 5 m (17 ft) creating [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than you.
 
 ## Technical details
 
@@ -29,15 +29,15 @@ UID
 
 ## Condition: Wild Magic: Vine Growth
 
-**[Wild Magic: Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth_(condition))**
+**[Wild Magic: Vine Growth](../../conditions/wild-magic-vine-growth-condition.md)**
 
 Duration: 10 turns
 
 - Surrounded by flowers and vines
-- Until the end of the barbarian's [Rage](https://bg3.wiki/wiki/Rage), the ground within 5 m (17 ft) is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) for everyone other than the barbarian, halving [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)
+- Until the end of the barbarian's [Rage](rage.md), the ground within 5 m (17 ft) is [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than the barbarian, halving [Movement Speed](../../core-rules/resources.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

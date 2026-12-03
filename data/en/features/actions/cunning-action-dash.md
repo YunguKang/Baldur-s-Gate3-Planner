@@ -21,7 +21,7 @@ properties:
 
 # Cunning Action: Dash
 
-> See also: [Step of the Wind: Dash](step-of-the-wind-dash.md) and [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
+> See also: [Step of the Wind: Dash](step-of-the-wind-dash.md) and [Dash (bonus action)](dash-bonus-action.md)
 
 **Cunning Action: Dash** is a [Rogue](../../classes/rogue.md) bonus action. This ability allows rogues to use their bonus action to [Dash](dash.md) which normally takes a full action.
 
@@ -46,11 +46,11 @@ UIDs
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Dash
 
-**[Dash](https://bg3.wiki/wiki/Dash_(condition))**
+**[Dash](../../conditions/dash-condition.md)**
 
 Duration: 1 turn
 

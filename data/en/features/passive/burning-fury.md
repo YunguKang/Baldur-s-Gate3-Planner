@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When dealing [Fire](https://bg3.wiki/wiki/Fire) damage, the wearer deals an additional 1 [Fire](https://bg3.wiki/wiki/Fire).
+When dealing [Fire](../../core-rules/damage-types/fire.md) damage, the wearer deals an additional 1 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Fire](https://bg3.wiki/wiki/Ring_of_Fire) *(unobtainable)*
+- [Ring of Fire](../../equipment/rings/ring-of-fire.md) *(unobtainable)*

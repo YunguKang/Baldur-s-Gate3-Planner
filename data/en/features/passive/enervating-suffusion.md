@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your unarmed attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage.
+Your unarmed attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 Granted by the equipment:
 
-- [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant)
-- [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) *(inaccessible)*
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves)
+- [Gauntlet of the Tyrant](../../equipment/handwear/gauntlet-of-the-tyrant.md)
+- [Netherstone-Studded Gauntlet](../../equipment/handwear/netherstone-studded-gauntlet.md) *(inaccessible)*
+- [Servitor of the Black Hand Gloves](../../equipment/handwear/servitor-of-the-black-hand-gloves.md)
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Brief preview
 
-Unarmed attacks deal +1d4 [Force](https://bg3.wiki/wiki/Force).
+Unarmed attacks deal +1d4 [Force](../../core-rules/damage-types/force.md).

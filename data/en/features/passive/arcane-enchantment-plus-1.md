@@ -45,7 +45,7 @@ Granted by the weapons:
 Granted by the equipment:
 
 - [Cloak of the Weave](../../equipment/cloaks/cloak-of-the-weave.md)
-- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
+- [Ketheric's Shield](../../equipment/shields/ketherics-shield.md)
 - [Robe of the Weave](../../equipment/armour/robe-of-the-weave.md)
 
 Used by creatures:

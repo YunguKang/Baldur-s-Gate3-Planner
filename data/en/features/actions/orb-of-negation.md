@@ -19,7 +19,7 @@ properties:
 
 # Orb of Negation
 
-**Orb of Negation** is an action available to [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain). It creates several floating orbs which will deal 20~200 [Force](https://bg3.wiki/wiki/Force) damage to everything within range at the end of the next round.
+**Orb of Negation** is an action available to [The Netherbrain](../../creatures/the-netherbrain.md). It creates several floating orbs which will deal 20~200 [Force](../../core-rules/damage-types/force.md) damage to everything within range at the end of the next round.
 
 ## Description
 
@@ -27,7 +27,7 @@ The Grand Design cannot be disrupted - manifest an orb of Netherese arcana that 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 30 m (100 ft)
 
 ## Technical details
@@ -38,17 +38,17 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetTerrain, [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+CannotTargetCharacter, CannotTargetTerrain, [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Marked for Negation
 
-**[Marked for Negation](https://bg3.wiki/wiki/Marked_for_Negation)**
+**[Marked for Negation](../../conditions/marked-for-negation.md)**
 
 Duration: 1 turn
 
 - The affected entity is within range of the Netherbrain's Orb of Negation.
-- The orb will explode on its turn, dealing 20~200 [Force](https://bg3.wiki/wiki/Force) damage.
+- The orb will explode on its turn, dealing 20~200 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## How to learn
 
-Used by creatures: [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+Used by creatures: [The Netherbrain](../../creatures/the-netherbrain.md)

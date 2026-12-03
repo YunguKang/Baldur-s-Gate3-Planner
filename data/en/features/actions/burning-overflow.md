@@ -21,17 +21,17 @@ properties:
 
 # Burning Overflow
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Burning Overflow** is a legendary action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) in Honour mode when his brew type is [Fire](https://bg3.wiki/wiki/Fire).
+**Burning Overflow** is a legendary action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) in Honour mode when his brew type is [Fire](../../core-rules/damage-types/fire.md).
 
 ## Description
 
-Thisobald's unstable brew overflows, dealing 6d6 [Fire](https://bg3.wiki/wiki/Fire) to surrounding enemies and empowering his allies with a [Fiery Brew](https://bg3.wiki/wiki/Fiery_Brew).
+Thisobald's unstable brew overflows, dealing 6d6 [Fire](../../core-rules/damage-types/fire.md) to surrounding enemies and empowering his allies with a [Fiery Brew](../../conditions/fiery-brew.md).
 
 ## Properties
 
-Damage: 6~366d6 [Fire](https://bg3.wiki/wiki/Fire)
+Damage: 6~366d6 [Fire](../../core-rules/damage-types/fire.md)
 
 - **Details**
   - Range: Self
@@ -45,24 +45,24 @@ UID
 
 ## Condition: Fiery Brew
 
-**[Fiery Brew](https://bg3.wiki/wiki/Fiery_Brew)**
+**[Fiery Brew](../../conditions/fiery-brew.md)**
 
 Duration: 1 turn
 
-- Affected entity deals an additional 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage while infused with Thisobald's current brew.
+- Affected entity deals an additional 2d6 [Fire](../../core-rules/damage-types/fire.md) damage while infused with Thisobald's current brew.
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- In [Patch #7](https://bg3.wiki/wiki/Patch_Notes) the damage was increased from 3d6 and the Burning condition was added.
+- In [Patch #7](../../meta/patch-notes.md) the damage was increased from 3d6 and the Burning condition was added.

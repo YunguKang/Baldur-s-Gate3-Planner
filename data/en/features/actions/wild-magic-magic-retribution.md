@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Magic Retribution
 
-**Wild Magic: Magic Retribution** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it causes enemies who hit the barbarian to take Force damage in return.
+**Wild Magic: Magic Retribution** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it causes enemies who hit the barbarian to take Force damage in return.
 
 ## Description
 
-You are protected by wild, vengeful magic. Enemies that hit you take 1d6 [Force](https://bg3.wiki/wiki/Force) damage in retaliation.
+You are protected by wild, vengeful magic. Enemies that hit you take 1d6 [Force](../../core-rules/damage-types/force.md) damage in retaliation.
 
 ## Technical details
 
@@ -29,14 +29,14 @@ UID
 
 ## Condition: Wild Magic: Magic Retribution
 
-**[Wild Magic: Magic Retribution](https://bg3.wiki/wiki/Wild_Magic:_Magic_Retribution_(condition))**
+**[Wild Magic: Magic Retribution](../../conditions/wild-magic-magic-retribution-condition.md)**
 
 Duration: 10 turns
 
-- Until the end of the barbarian's [Rage](https://bg3.wiki/wiki/Rage), enemies that hit them take 1d6 [Force](https://bg3.wiki/wiki/Force) damage in retaliation.
+- Until the end of the barbarian's [Rage](rage.md), enemies that hit them take 1d6 [Force](../../core-rules/damage-types/force.md) damage in retaliation.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

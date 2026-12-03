@@ -42,7 +42,7 @@ UID
 
 ## Condition: Ancient Grudges
 
-**[Ancient Grudges](https://bg3.wiki/wiki/Ancient_Grudges_(condition))**
+**[Ancient Grudges](../../conditions/ancient-grudges-condition.md)**
 
 Duration: 3 turns
 

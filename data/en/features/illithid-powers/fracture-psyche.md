@@ -58,7 +58,7 @@ CannotTargetItems, CannotTargetTerrain
 
 ## Condition: Fractured Psyche
 
-**[Fractured Psyche](https://bg3.wiki/wiki/Fractured_Psyche_(condition))**
+**[Fractured Psyche](../../conditions/fractured-psyche-condition.md)**
 
 Duration: 5 turns
 

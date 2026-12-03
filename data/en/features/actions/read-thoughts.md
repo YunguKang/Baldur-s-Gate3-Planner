@@ -43,11 +43,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Detect Thoughts
 
-**[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))**
+**[Detect Thoughts](../../conditions/detect-thoughts-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

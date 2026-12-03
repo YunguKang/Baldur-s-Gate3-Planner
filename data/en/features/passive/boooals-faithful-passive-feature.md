@@ -16,9 +16,9 @@ uids:
 
 # BOOOAL's Faithful (passive feature)
 
-> This article is about the passive feature. For the condition that grants this feature, see [BOOOAL's Faithful (condition)](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition)).
+> This article is about the passive feature. For the condition that grants this feature, see [BOOOAL's Faithful (condition)](../../conditions/boooals-faithful-condition.md).
 
-**BOOOAL's Faithful** is a passive feature of the Kuo-Tua who worship [BOOOAL](https://bg3.wiki/wiki/BOOOAL) and allows them to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to their targets.
+**BOOOAL's Faithful** is a passive feature of the Kuo-Tua who worship [BOOOAL](../../creatures/boooal.md) and allows them to apply [Bleeding](../../conditions/bleeding.md) to their targets.
 
 ## Description
 
@@ -36,17 +36,17 @@ Stats functor context: `OnAttack`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Used by creatures:
 
-- [Kuo-Toa (creature)](https://bg3.wiki/wiki/Kuo-Toa_(creature)), [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter), [Pooldripp](https://bg3.wiki/wiki/Pooldripp)
+- [Kuo-Toa (creature)](../../creatures/kuo-toa-creature.md), [Kuo-Toa Hunter](../../creatures/kuo-toa-hunter.md), [Pooldripp](../../creatures/pooldripp.md)

@@ -54,7 +54,7 @@ Granted by the equipment:
 
 ## Notes
 
-- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](../../conditions/blinded.md) aura from [Lathander's Light](https://bg3.wiki/wiki/Lathander's_Light_(condition))), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
+- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](../../conditions/blinded.md) aura from [Lathander's Light](../../conditions/lathanders-light-condition.md)), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
 - Applying [Reverberation](../../conditions/reverberation.md) does not trigger this passive.
 
 ## Bugs

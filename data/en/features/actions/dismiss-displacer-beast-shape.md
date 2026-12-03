@@ -17,7 +17,7 @@ properties:
 
 # Dismiss Displacer Beast Shape
 
-**Dismiss Displacer Beast Shape** is a free action granted while in [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape).
+**Dismiss Displacer Beast Shape** is a free action granted while in [Displacer Beast Shape](../illithid-powers/displacer-beast-shape.md).
 
 ## Description
 
@@ -37,4 +37,4 @@ UID
 
 Granted by spells:
 
-- [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape)
+- [Displacer Beast Shape](../illithid-powers/displacer-beast-shape.md)

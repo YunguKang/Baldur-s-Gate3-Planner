@@ -33,7 +33,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: The Pain Maiden's Blessing
 
-**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition))**
+**[The Pain Maiden's Blessing](../../conditions/the-pain-maidens-blessing-condition.md)**
 
 Duration: 1 turn
 

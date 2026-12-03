@@ -52,5 +52,5 @@ Granted by the equipment:
 
 ## Notes
 
-- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md) and the retaliation damage from [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill).
+- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md) and the retaliation damage from [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) and [Fire Shield: Chill](../../spells/level-4/fire-shield-chill.md).
 - Snowburst does not work with [thrown](../../equipment/weapon-properties/thrown.md) weapons.

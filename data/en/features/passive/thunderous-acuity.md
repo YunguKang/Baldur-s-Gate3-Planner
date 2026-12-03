@@ -58,7 +58,7 @@ Granted by the equipment:
 
 ## Notes
 
-- The [Thunder](../../core-rules/damage-types/thunder.md) damage must directly originate from the wearer, so conditions like [Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking) (outside of Honour mode) and [Thunder](../../core-rules/damage-types/thunder.md) damage caused by [Reverberation](../../conditions/reverberation.md) does not trigger the passive.
+- The [Thunder](../../core-rules/damage-types/thunder.md) damage must directly originate from the wearer, so conditions like [Singing Sword: Shrieking](../../conditions/singing-sword-shrieking.md) (outside of Honour mode) and [Thunder](../../core-rules/damage-types/thunder.md) damage caused by [Reverberation](../../conditions/reverberation.md) does not trigger the passive.
 
 ## Bugs
 

@@ -17,15 +17,15 @@ properties:
 
 # Lucky: Reroll with Advantage
 
-**Lucky: Reroll with Advantage** is a reaction granted by the [Lucky (reactions)](https://bg3.wiki/wiki/Lucky_(reactions)) passive.
+**Lucky: Reroll with Advantage** is a reaction granted by the [Lucky (reactions)](../passive/lucky-reactions.md) passive.
 
 ## Description
 
-Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage) on your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Spend a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on your [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Luck Point](https://bg3.wiki/wiki/Luck_Point)
+- **Cost**: [Luck Point](../../core-rules/luck-point.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Granted by features:
 
-- [Lucky (reactions)](https://bg3.wiki/wiki/Lucky_(reactions))
+- [Lucky (reactions)](../passive/lucky-reactions.md)

@@ -16,13 +16,13 @@ uids:
 
 # Absolute's Aegis
 
-> Not to be confused with [Aegis of the Absolute](https://bg3.wiki/wiki/Aegis_of_the_Absolute)
+> Not to be confused with [Aegis of the Absolute](../../spells/level-9/aegis-of-the-absolute.md)
 
 **Absolute's Aegis** is a passive feature that reduces damage if you are branded.
 
 ## Description
 
-If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute%27s_Brand), all damage received from spells is reduced by 1.
+If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 Granted by the equipment:
 
-- [Absolute's Protector](https://bg3.wiki/wiki/Absolute%27s_Protector)
+- [Absolute's Protector](../../equipment/shields/absolutes-protector.md)
 
 Used by creatures:
 
-- [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Z'rell](../../creatures/zrell.md)

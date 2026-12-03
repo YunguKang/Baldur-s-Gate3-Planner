@@ -30,7 +30,7 @@ UID
 
 ## Condition: Green Bed Regeneration
 
-**[Green Bed Regeneration](https://bg3.wiki/wiki/Green_Bed_Regeneration_(condition))**
+**[Green Bed Regeneration](../../conditions/green-bed-regeneration-condition.md)**
 
 - When starting your turn on [Plant Growth Surface](../../conditions/overgrown-foliage.md) or [Vine Surface](../../conditions/difficult-terrain-vines.md) regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
@@ -43,4 +43,4 @@ Granted by the equipment:
 ## Notes
 
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in overgrowth or vine surfaces and repeatedly ending the turn until it is the wearer's next turn.
-- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.
+- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](../../core-rules/surfaces/twisting-vines.md) or [Plant Growth](../../core-rules/surfaces/plant-growth-surface.md) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.

@@ -26,7 +26,7 @@ properties:
 
 # Lupine Slash
 
-**Lupine Slash** is an action available to the [Beast Master](https://bg3.wiki/wiki/Beast_Master) ranger's [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) after level 11 which allows the wolf to make a sweeping melee attack with a spectral sword that hits all enemies in a cone.
+**Lupine Slash** is an action available to the [Beast Master](../../classes/subclasses/beast-master.md) ranger's [Wolf Companion](wolf-companion.md) after level 11 which allows the wolf to make a sweeping melee attack with a spectral sword that hits all enemies in a cone.
 
 ## Description
 
@@ -34,10 +34,10 @@ Strike nearby targets within 3 m (10 ft) using a spectral sword that appears bet
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~14 + modifiers**: 2d6 + 2 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~14 + modifiers**: 2d6 + 2 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: Self
   - AoE: 3 m (10 ft) Cone
   - Targets: All enemies in the cone
@@ -50,12 +50,12 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
+Used by creatures: [Lupus Optumus](../../creatures/lupus-optumus.md)

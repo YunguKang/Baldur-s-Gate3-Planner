@@ -15,11 +15,11 @@ uids:
 
 # Fear of Wolves
 
-**Fear of Wolves** is one of [Shadowheart](https://bg3.wiki/wiki/Shadowheart)'s passive features. When approaching a lupine creature, she may become Frightened.
+**Fear of Wolves** is one of [Shadowheart](../../creatures/shadowheart.md)'s passive features. When approaching a lupine creature, she may become Frightened.
 
 ## Description
 
-Shadowheart's scalp prickles with fear when she encounters wolves. If she steps within 9 m (30 ft) of a lupine creature, she must make a DC 15 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened).
+Shadowheart's scalp prickles with fear when she encounters wolves. If she steps within 9 m (30 ft) of a lupine creature, she must make a DC 15 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Frightened](../../conditions/frightened.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- [Shadowheart](../../creatures/shadowheart.md)
 
 ## Notes
 
-- Does not trigger when approaching a friendly [Druid](https://bg3.wiki/wiki/Druid) using [Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf), or a friendly [Beast Master](https://bg3.wiki/wiki/Beast_Master) [Ranger](https://bg3.wiki/wiki/Ranger)'s [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion).
-- This feature is removed after Shadowheart spares [Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin) and is shown the truth about her family.
+- Does not trigger when approaching a friendly [Druid](../../classes/druid.md) using [Wild Shape: Wolf](../actions/wild-shape-wolf.md), or a friendly [Beast Master](../../classes/subclasses/beast-master.md) [Ranger](../../classes/ranger.md)'s [Wolf Companion](../actions/wolf-companion.md).
+- This feature is removed after Shadowheart spares [Dame Aylin](../../creatures/aylin.md) and is shown the truth about her family.
 
 ## Brief preview
 
-When within 9 m (30 ft) of a wolf, must roll a [DC](https://bg3.wiki/wiki/DC) 15 [WIS](https://bg3.wiki/wiki/WIS) [save](https://bg3.wiki/wiki/Saving_throw) or become [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+When within 9 m (30 ft) of a wolf, must roll a [DC](../../core-rules/dice-rolls.md) 15 [WIS](../../core-rules/abilities/wisdom.md) [save](../../core-rules/saving-throws.md) or become [Frightened](../../conditions/frightened.md).

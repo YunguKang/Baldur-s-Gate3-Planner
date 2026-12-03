@@ -40,12 +40,12 @@ Classes:
 
 Used by creatures:
 
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [G'nuril](https://bg3.wiki/wiki/G'nuril), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath), [Kur'ashk](https://bg3.wiki/wiki/Kur'ashk), [Lin'a'an](https://bg3.wiki/wiki/Lin'a'an), [Lorroakan](../../creatures/lorroakan.md), [Qu'th](https://bg3.wiki/wiki/Qu'th), [Vraalsith](https://bg3.wiki/wiki/Vraalsith)
+- [Blunt Skuncher](../../creatures/blunt-skuncher.md), [G'nuril](../../creatures/gnuril.md), [Intelligent Sentinel](../../creatures/intelligent-sentinel.md), [Jhe'rezath](../../creatures/jherezath.md), [Kur'ashk](../../creatures/kurashk.md), [Lin'a'an](../../creatures/linaan.md), [Lorroakan](../../creatures/lorroakan.md), [Qu'th](../../creatures/quth.md), [Vraalsith](../../creatures/vraalsith.md)
 
 ## Notes
 
 - This feature only affects cantrips that have a [Saving Throw](../../core-rules/saving-throws.md) to avoid damage, such as [Acid Splash](../../spells/level-0/acid-splash.md) or [Poison Spray](../../spells/level-0/poison-spray.md). It does not have any effect on cantrips that use an [Attack Roll](../../core-rules/attacks.md), such as [Fire Bolt](../../spells/level-0/fire-bolt.md) or [Ray of Frost](../../spells/level-0/ray-of-frost.md).
-- The exhaustive list of cantrips affected by this passive is as follows: [Acid Splash](../../spells/level-0/acid-splash.md), [Bursting Sinew](../../spells/level-0/bursting-sinew.md), [Poison Spray](../../spells/level-0/poison-spray.md), [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend), [Sacred Flame](../../spells/level-0/sacred-flame.md), [Toll the Dead](../../spells/level-0/toll-the-dead.md), and [Vicious Mockery](../../spells/level-0/vicious-mockery.md).
+- The exhaustive list of cantrips affected by this passive is as follows: [Acid Splash](../../spells/level-0/acid-splash.md), [Bursting Sinew](../../spells/level-0/bursting-sinew.md), [Poison Spray](../../spells/level-0/poison-spray.md), [Psychic Rend](../../spells/level-0/psychic-rend.md), [Sacred Flame](../../spells/level-0/sacred-flame.md), [Toll the Dead](../../spells/level-0/toll-the-dead.md), and [Vicious Mockery](../../spells/level-0/vicious-mockery.md).
 
 ## Brief preview
 

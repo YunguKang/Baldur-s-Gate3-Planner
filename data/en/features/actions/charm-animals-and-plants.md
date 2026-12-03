@@ -30,7 +30,7 @@ properties:
 
 ## Description
 
-Channel fey magic to [Charm](https://bg3.wiki/wiki/Charmed_(Charm_Animals_and_Plants)) nearby beasts and plants.
+Channel fey magic to [Charm](../../conditions/charmed-charm-animals-and-plants.md) nearby beasts and plants.
 
 ## Properties
 
@@ -49,7 +49,7 @@ UID
 
 ## Condition: Charmed (Charm Animals and Plants)
 
-**[Charmed](https://bg3.wiki/wiki/Charmed_(Charm_Animals_and_Plants))**
+**[Charmed](../../conditions/charmed-charm-animals-and-plants.md)**
 
 Duration: 10 turns
 

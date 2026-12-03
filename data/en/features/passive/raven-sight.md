@@ -17,11 +17,11 @@ uids:
 
 # Raven Sight
 
-**Raven Sight** is a passive feature gained by the [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Companion) at level 11 that makes them immune to being blinded.
+**Raven Sight** is a passive feature gained by the [Dire Raven Companion](../actions/dire-raven-companion.md) at level 11 that makes them immune to being blinded.
 
 ## Description
 
-The raven cannot be [Blinded](https://bg3.wiki/wiki/Blinded).
+The raven cannot be [Blinded](../../conditions/blinded.md).
 
 ## Technical details
 
@@ -35,12 +35,12 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 
-- [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer)
+- [Corvus Celer](../../creatures/corvus-celer.md)
 
 ## Bugs
 
-- This effect does not provide immunity to all forms of Blindness, but rather only to [Blinded](https://bg3.wiki/wiki/Blinded) and Blinded from [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
+- This effect does not provide immunity to all forms of Blindness, but rather only to [Blinded](../../conditions/blinded.md) and Blinded from [Darkness](../../core-rules/surfaces/darkness-cloud.md).

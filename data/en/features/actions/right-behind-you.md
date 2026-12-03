@@ -30,7 +30,7 @@ properties:
 
 # Right Behind You
 
-**Right Behind You** is a special class action/reaction available to the [Feeble Spectre](https://bg3.wiki/wiki/Feeble_Spectre), the [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre), and the [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre). It can additionally be acquired by [Nimbus](https://bg3.wiki/wiki/Nimbus) by moving adjacent to an accursed spectre.
+**Right Behind You** is a special class action/reaction available to the [Feeble Spectre](../../creatures/feeble-spectre.md), the [Mundane Spectre](../../creatures/mundane-spectre.md), and the [Primordial Spectre](../../creatures/primordial-spectre.md). It can additionally be acquired by [Nimbus](../../creatures/nimbus.md) by moving adjacent to an accursed spectre.
 
 ## Description
 
@@ -38,10 +38,10 @@ Materialise next to your summoner's victim.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
-- **Damage: 1~12 + modifiers**: 1d12 + Summoner's Charisma modifier [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Reaction](../../core-rules/resources.md)
+- **Damage: 1~12 + modifiers**: 1d12 + Summoner's Charisma modifier [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -62,7 +62,7 @@ Version of the reaction granted to Nimbus
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Reaction: Right Behind You
 
@@ -75,12 +75,12 @@ When your warlock attacks a target, materialise next to that target.
 
 ## How to learn
 
-Used by creatures: [Feeble Spectre](https://bg3.wiki/wiki/Feeble_Spectre), [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre), [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre), and [Nimbus](https://bg3.wiki/wiki/Nimbus)
+Used by creatures: [Feeble Spectre](../../creatures/feeble-spectre.md), [Mundane Spectre](../../creatures/mundane-spectre.md), [Primordial Spectre](../../creatures/primordial-spectre.md), and [Nimbus](../../creatures/nimbus.md)
 
 ## Notes
 
-- This reaction is triggered when the [Hexblade](https://bg3.wiki/wiki/Hexblade) hits a target with a [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon).
-- When Nimbus moves within 3 m (10 ft) of an [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(passive_feature)), he gains the [Shadow Infusion](https://bg3.wiki/wiki/Shadow_Infusion_(Hound_of_Ill_Omen)) condition that grants this reaction until a long rest. This version of the reaction is triggered when the sorcerer hits a target with any melee weapon attack and does not require a [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon). Additionally, the damage is just 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) without the bonus from the summoner's Charisma modifier.
+- This reaction is triggered when the [Hexblade](../../classes/subclasses/the-hexblade.md) hits a target with a [Hexed Weapon](../../conditions/hexed-weapon.md).
+- When Nimbus moves within 3 m (10 ft) of an [Accursed Spectre](../passive/accursed-spectre-passive-feature.md), he gains the [Shadow Infusion](../../conditions/shadow-infusion-hound-of-ill-omen.md) condition that grants this reaction until a long rest. This version of the reaction is triggered when the sorcerer hits a target with any melee weapon attack and does not require a [Hexed Weapon](../../conditions/hexed-weapon.md). Additionally, the damage is just 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) without the bonus from the summoner's Charisma modifier.
 
 ## Bugs
 

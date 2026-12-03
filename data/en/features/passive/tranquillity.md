@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Long Rests](../../core-rules/resting.md) surround you with an aura of peace, granting you [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) permanently until you attack.
+[Long Rests](../../core-rules/resting.md) surround you with an aura of peace, granting you [Sanctuary](../../conditions/sanctuary-condition.md) permanently until you attack.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ Stats functor context: `OnLongRest`
 
 ## Condition: Sanctuary
 
-**[Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition))**
+**[Sanctuary](../../conditions/sanctuary-condition.md)**
 
-- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](https://bg3.wiki/wiki/Sanctuary_Blocked) for 1 turn.
+- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](../../conditions/sanctuary-blocked.md) for 1 turn.
 
 ## How to learn
 

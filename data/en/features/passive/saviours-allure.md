@@ -34,5 +34,5 @@ Stats functor context: `OnHeal`
 
 Granted by the equipment:
 
-- [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity) *(legacy)*
+- [Ring of Restorative Gravity](../../equipment/rings/ring-of-restorative-gravity.md) *(legacy)*
 - [Ring of Salving](../../equipment/rings/ring-of-salving.md)

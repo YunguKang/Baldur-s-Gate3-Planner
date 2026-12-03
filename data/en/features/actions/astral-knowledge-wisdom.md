@@ -19,15 +19,15 @@ properties:
 
 # Astral Knowledge: Wisdom
 
-**Astral Knowledge: Wisdom** is a class action for [Githyanki](https://bg3.wiki/wiki/Githyanki). It grants them the ability to gain proficiency in all skills using Wisdom.
+**Astral Knowledge: Wisdom** is a class action for [Githyanki](../../races/githyanki.md). It grants them the ability to gain proficiency in all skills using Wisdom.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Animal Handling](https://bg3.wiki/wiki/Animal_Handling), [Insight](https://bg3.wiki/wiki/Insight), [Medicine](https://bg3.wiki/wiki/Medicine), [Perception](https://bg3.wiki/wiki/Perception), and [Survival](https://bg3.wiki/wiki/Survival)
+Gain [Proficiency](../../core-rules/proficiency.md) in [Animal Handling](../../core-rules/skills/animal-handling.md), [Insight](../../core-rules/skills/insight.md), [Medicine](../../core-rules/skills/medicine.md), [Perception](../../core-rules/skills/perception.md), and [Survival](../../core-rules/skills/survival.md)
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -38,18 +38,18 @@ UID
 
 ## Condition: Astral Knowledge: Wisdom
 
-**[Astral Knowledge: Wisdom](https://bg3.wiki/wiki/Astral_Knowledge:_Wisdom_(condition))**
+**[Astral Knowledge: Wisdom](../../conditions/astral-knowledge-wisdom-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Animal Handling, Insight, Medicine, Perception, and Survival.
+- Has [Proficiency](../../core-rules/proficiency.md) in Animal Handling, Insight, Medicine, Perception, and Survival.
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Githyanki](https://bg3.wiki/wiki/Githyanki)
+- Character level 1: [Githyanki](../../races/githyanki.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-This spell is a variation of:<br>[Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge)
+This spell is a variation of:<br>[Astral Knowledge](astral-knowledge.md)

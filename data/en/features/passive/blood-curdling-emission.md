@@ -46,4 +46,4 @@ Granted by the weapons:
 ## Bugs
 
 - The combat log erroneously references the [spell save DC](../../core-rules/dice-rolls.md) of the wielder; it still uses the fixed DC of 12.
-- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../actions/countercharm.md) or [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md).

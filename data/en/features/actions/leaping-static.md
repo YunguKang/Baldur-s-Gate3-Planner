@@ -28,20 +28,20 @@ properties:
 
 # Leaping Static
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Leaping Static** is a legendary reaction available to the [Bernard](https://bg3.wiki/wiki/Bernard) in Honour mode, which retaliates against attackers with a bolt of lightning that can chain between targets.
+**Leaping Static** is a legendary reaction available to the [Bernard](../../creatures/bernard.md) in Honour mode, which retaliates against attackers with a bolt of lightning that can chain between targets.
 
 ## Description
 
-Strike an attacker with lightning, dealing 3d8 [Lightning](https://bg3.wiki/wiki/Lightning). Three more bolts will leap from the target, electrifying as many as three other characters within 6 m (20 ft).
+Strike an attacker with lightning, dealing 3d8 [Lightning](../../core-rules/damage-types/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 6 m (20 ft).
 
 ## Properties
 
-Damage: 3~243d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+Damage: 3~243d8 [Lightning](../../core-rules/damage-types/lightning.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Targets: Attacker and up to 3 other enemies within 6 m (20 ft) of it
   - Recharge: Per turn
@@ -64,8 +64,8 @@ Reaction which triggers the action
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Bernard](https://bg3.wiki/wiki/Bernard)
+Used by creatures: [Bernard](../../creatures/bernard.md)

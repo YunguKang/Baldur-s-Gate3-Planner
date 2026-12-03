@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Sorcery Points
 
-**Wild Magic: Sorcery Points** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it allows the user to regain [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) when casting spells, depending on the level.
+**Wild Magic: Sorcery Points** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it allows the user to regain [Sorcery Points](../../core-rules/sorcery-point.md) when casting spells, depending on the level.
 
 ## Description
 
-Until the end of your next turn, each spell you cast restores Sorcery Points equal to its [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) level.
+Until the end of your next turn, each spell you cast restores Sorcery Points equal to its [Spell Slot](../../spells/spells.md) level.
 
 ## Properties
 
@@ -35,14 +35,14 @@ UID
 
 ## Condition: Wild Magic: Sorcery Points
 
-**[Wild Magic: Sorcery Points](https://bg3.wiki/wiki/Wild_Magic:_Sorcery_Points_(condition))**
+**[Wild Magic: Sorcery Points](../../conditions/wild-magic-sorcery-points-condition.md)**
 
 Duration: 2 turns
 
-- Each spell you cast restores Sorcery Points equal to its [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) level.
+- Each spell you cast restores Sorcery Points equal to its [Spell Slot](../../spells/spells.md) level.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

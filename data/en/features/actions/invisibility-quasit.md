@@ -19,9 +19,9 @@ properties:
 
 # Invisibility (Quasit)
 
-> This article is about the invisibility action available to quasits. For other uses, see [Invisibility (disambiguation)](https://bg3.wiki/wiki/Invisibility_(disambiguation)).
+> This article is about the invisibility action available to quasits. For other uses, see [Invisibility (disambiguation)](../../disambiguation/invisibility-disambiguation.md).
 
-**Invisibility** is a [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) action. Quasits use this ability to become invisible to the naked eyes.
+**Invisibility** is a [Find Familiar: Quasit](../../spells/level-1/find-familiar-quasit.md) action. Quasits use this ability to become invisible to the naked eyes.
 
 ## Description
 
@@ -29,8 +29,8 @@ Become Invisible.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Details**: [Concentration](https://bg3.wiki/wiki/Concentration)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Details**: [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -40,18 +40,18 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
 ## How to learn
 
-Used by creatures: [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit) and [Shovel (familiar)](https://bg3.wiki/wiki/Shovel_(familiar))
+Used by creatures: [Conjured Quasit](../../creatures/conjured-quasit.md) and [Shovel (familiar)](../../creatures/shovel-familiar.md)

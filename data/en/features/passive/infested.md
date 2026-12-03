@@ -16,19 +16,19 @@ uids:
 
 # Infested
 
-> For the condition see: [Infested (Ettercap)](https://bg3.wiki/wiki/Infested_(Ettercap))
+> For the condition see: [Infested (Ettercap)](../../conditions/infested-ettercap.md)
 
-**Infested** is a passive feature available to [ettercaps](https://bg3.wiki/wiki/Ettercap) which lets them [Infest](https://bg3.wiki/wiki/Infested_(Ettercap)) nearby creatures.
+**Infested** is a passive feature available to [ettercaps](../../races/ettercap.md) which lets them [Infest](../../conditions/infested-ettercap.md) nearby creatures.
 
 ## Description
 
-Crawling with tiny spiders that deal 1~4 [Piercing](https://bg3.wiki/wiki/Piercing) and 1~4 [Poison](https://bg3.wiki/wiki/Poison) each turn.
+Crawling with tiny spiders that deal 1~4 [Piercing](../../core-rules/damage-types/piercing.md) and 1~4 [Poison](../../core-rules/damage-types/poison.md) each turn.
 
 When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.
 
 Removed by fire or acid.
 
-Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap) or spiders.
+Doesn't harm [ettercaps](../../races/ettercap.md) or spiders.
 
 ## Technical details
 
@@ -42,22 +42,22 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Infested (Ettercap)
 
-**[Infested](https://bg3.wiki/wiki/Infested_(Ettercap))**
+**[Infested](../../conditions/infested-ettercap.md)**
 
 Duration: 4 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
 - Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.
 - When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.
-- Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.
-- Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap_(creature)) or spiders.
+- Removed by [Fire](../../core-rules/damage-types/fire.md) or [Acid](../../core-rules/damage-types/acid.md) damage.
+- Doesn't harm [ettercaps](../../creatures/ettercap-creature.md) or spiders.
 
 ## How to learn
 
 Used by creatures:
 
-- [Ettercap (creature)](https://bg3.wiki/wiki/Ettercap_(creature))
+- [Ettercap (creature)](../../creatures/ettercap-creature.md)
 
 ## Bugs
 

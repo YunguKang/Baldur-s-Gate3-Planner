@@ -17,11 +17,11 @@ uids:
 
 # Absolute's Bane
 
-**Absolute's Bane** is a passive feature that penalises the user's targets with [Bane](https://bg3.wiki/wiki/Bane_(condition)) for 2 turns when you hit them with a weapon attack (melee or ranged).
+**Absolute's Bane** is a passive feature that penalises the user's targets with [Bane](../../conditions/bane-condition.md) for 2 turns when you hit them with a weapon attack (melee or ranged).
 
 ## Description
 
-On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,31 +33,31 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power)
+- [Gloves of Power](../../equipment/handwear/gloves-of-power.md)
 
 Used by creatures:
 
-- [Za'krug](https://bg3.wiki/wiki/Za%27krug)
+- [Za'krug](../../creatures/zakrug.md)
 
 ## Notes
 
-- If the wearer does not have the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute), Absolute's Bane does not activate, even if it shows under *Notable Features* on a character sheet.
+- If the wearer does not have the [Brand of the Absolute](brand-of-the-absolute.md), Absolute's Bane does not activate, even if it shows under *Notable Features* on a character sheet.
 - The Bane effect applies on a hit from a melee or ranged weapon.
-- Though not stated as such, the passive applies the [Bane](https://bg3.wiki/wiki/Bane_(condition)) condition and thus does not stack with itself or other sources of Bane, such as the [Bane](https://bg3.wiki/wiki/Bane_(spell)) spell.
+- Though not stated as such, the passive applies the [Bane](../../conditions/bane-condition.md) condition and thus does not stack with itself or other sources of Bane, such as the [Bane](../../spells/level-1/bane-spell.md) spell.
 
 ## Bugs
 
-- The Bane effect does not activate when the wearer is [disguised](https://bg3.wiki/wiki/Disguise_Self), even if it shows under *Notable Features* on a character sheet.
-- The Bane effect's saving throw does not appear in the combat log, nor do reactions like [Portent Die](https://bg3.wiki/wiki/Portent_Die) trigger.
+- The Bane effect does not activate when the wearer is [disguised](../../spells/level-1/disguise-self.md), even if it shows under *Notable Features* on a character sheet.
+- The Bane effect's saving throw does not appear in the combat log, nor do reactions like [Portent Die](../actions/portent-die.md) trigger.

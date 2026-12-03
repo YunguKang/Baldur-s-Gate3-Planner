@@ -35,7 +35,7 @@ Granted by the feats: [Spell Sniper (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Ellice](https://bg3.wiki/wiki/Ellice), [Elminster](../../creatures/elminster.md), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Grice](https://bg3.wiki/wiki/Grice), [Grimlark](https://bg3.wiki/wiki/Grimlark), [Hivune](https://bg3.wiki/wiki/Hivune), [Horriss](https://bg3.wiki/wiki/Horriss), [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
+- [Ellice](../../creatures/ellice.md), [Elminster](../../creatures/elminster.md), [Ghislev](../../creatures/ghislev.md), [Grice](../../creatures/grice.md), [Grimlark](../../creatures/grimlark.md), [Hivune](../../creatures/hivune.md), [Horriss](../../creatures/horriss.md), [Notar Esojac](../../creatures/notar-esojac.md)
 
 ## Notes
 

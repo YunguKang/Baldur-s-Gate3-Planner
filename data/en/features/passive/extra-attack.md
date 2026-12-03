@@ -45,11 +45,11 @@ Classes:
 ## Notes
 
 - The initial attack needs to cost an [Action](../../core-rules/resources.md) for Extra Attack to trigger;
-  - Therefore [Bonus Actions](../../core-rules/resources.md) (like [Off-hand Attack](../actions/off-hand-attack-melee.md), [Flurry of Blows](../actions/flurry-of-blows.md), [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(attack)), [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)'s [War Magic](war-magic.md)) or [Reactions](../../core-rules/resources.md) (like [Opportunity Attack](opportunity-attack.md) or [Riposte](https://bg3.wiki/wiki/Riposte)) do not qualify, but [Greater Kushigo Counter](greater-kushigo-counter.md) can trigger extra attack if it is triggered on players turn via an opportunity attack.
+  - Therefore [Bonus Actions](../../core-rules/resources.md) (like [Off-hand Attack](../actions/off-hand-attack-melee.md), [Flurry of Blows](../actions/flurry-of-blows.md), [Great Weapon Master: Bonus Attack](../actions/great-weapon-master-bonus-attack-attack.md), [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)'s [War Magic](war-magic.md)) or [Reactions](../../core-rules/resources.md) (like [Opportunity Attack](opportunity-attack.md) or [Riposte](../actions/riposte.md)) do not qualify, but [Greater Kushigo Counter](greater-kushigo-counter.md) can trigger extra attack if it is triggered on players turn via an opportunity attack.
   - Any attack that uses a weapon, unarmed, or throwing attack roll can trigger, and be affected by Extra Attack. There are also some other abilities that are explicitly coded to work:[1]
     - [Commander's Strike](../actions/commanders-strike.md)[1]
-    - [Bufotoxin](https://bg3.wiki/wiki/Bufotoxin)[1]
-    - [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)[1]
+    - [Bufotoxin](../actions/bufotoxin.md)[1]
+    - [Smokepowder Arrow](../../items/consumables/smokepowder-arrow.md)[1]
     - [Arcane Shot: Seeking Arrow](../actions/arcane-shot-seeking-arrow.md)[1]
     - [Arcane Shot: Piercing Arrow](../actions/arcane-shot-piercing-arrow.md)[1]
   - Once Extra Attack is triggered all affected attacks will glow white and the action point will be removed from their cost. Other resources like bonus actions or class resources will stay.
@@ -69,7 +69,7 @@ Classes:
 The notes below are changed to specifically *not* work in the [Honour mode](../../core-rules/difficulty.md) difficulty. They still work in [Explorer](../../core-rules/difficulty.md), [Balanced](https://bg3.wiki/wiki/Balanced) and [Tactician](../../core-rules/difficulty.md):
 
 - Warlock's Pact of the Blade Deepened Pact *does* stack with other sources.
-- Sources of additional actions like [Hastened](../../conditions/hastened-condition.md) and [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust_(condition)) can *also* have Extra Attack apply. Only Action Surge works in honour mode.
+- Sources of additional actions like [Hastened](../../conditions/hastened-condition.md) and [Elixir of Bloodlust](../../conditions/elixir-of-bloodlust-condition.md) can *also* have Extra Attack apply. Only Action Surge works in honour mode.
   - For example, a Hastened Level 11 Fighter with Elixir of Bloodlust on [Tactician difficulty](../../core-rules/difficulty.md) or below could attack 6 times, then an additional 3 times if they got a kill that round.
 
 ## Bugs

@@ -15,7 +15,7 @@ uids:
 
 # The Tharchiate Codex: Blessing
 
-**The Tharciate Codex: Blessing** is a passive feature granted after lifting the [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) curse.
+**The Tharciate Codex: Blessing** is a passive feature granted after lifting the [Tharchiate Withering](../../conditions/tharchiate-withering.md) curse.
 
 ## Description
 
@@ -41,4 +41,4 @@ Stats functor context: `OnLongRest`
 
 Other ways to learn:
 
-- Granted by removing the [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) condition using a spell like [Remove Curse](../../spells/level-3/remove-curse.md) or [Greater Restoration](../../spells/level-5/greater-restoration.md).
+- Granted by removing the [Tharchiate Withering](../../conditions/tharchiate-withering.md) condition using a spell like [Remove Curse](../../spells/level-3/remove-curse.md) or [Greater Restoration](../../spells/level-5/greater-restoration.md).

@@ -26,7 +26,7 @@ properties:
 
 > This article is about the version of the attack used by Doppelgangers. For other uses, see [Slam (disambiguation)](https://bg3.wiki/wiki/Slam_(disambiguation)).
 
-**Slam** is a class action available to [Doppelgangers](https://bg3.wiki/wiki/Doppelganger) that deals melee bludgeoning damage.
+**Slam** is a class action available to [Doppelgangers](../../races/doppelganger.md) that deals melee bludgeoning damage.
 
 ## Description
 
@@ -34,10 +34,10 @@ Hit a target with your bare fists.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16 + modifiers**: 2d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-DisableBlood, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Dolor](https://bg3.wiki/wiki/Dolor) and [Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+Used by creatures: [Dolor](../../creatures/dolor.md) and [Doppelganger](../../races/doppelganger.md)

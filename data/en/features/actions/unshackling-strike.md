@@ -43,7 +43,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## How to learn
 
@@ -56,5 +56,5 @@ Granted by items:
 - This is the only action in the game able to destroy the Infernal Crystals keeping [Hope](../../creatures/hope.md) imprisoned.
 - Unshackling Strike does not free [Orpheus](../../creatures/orpheus.md), instead, the Infernal Crystals (*not* the Minor Orb of Domination) need to be struck with a regular attack while wielding the [Orphic Hammer](../../equipment/weapons/orphic-hammer.md).
 - Unshackling Strike uses a melee weapon attack roll, meaning that using it against a friendly creature with high [Armor Class](https://bg3.wiki/wiki/Armor_Class) is likely to result in a miss.
-- Despite its name, this action does not remove the [Shackled](https://bg3.wiki/wiki/Shackled) condition, meaning it cannot be used to free [Valeria](https://bg3.wiki/wiki/Valeria) from the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
-- The icon for this action is reminiscent of the [Dispel Magic](https://baldursgate.fandom.com/wiki/Dispel_Magic_(priest)) icons in *Baldur's Gate 1* and *Baldur's Gate 2*, and it is in fact labelled `Spell_Abjuration_DispelMagic` within the game files. For more details about this [cut content](https://bg3.wiki/wiki/Cut_content), see [Dispel Magic](https://bg3.wiki/wiki/Dispel_Magic).
+- Despite its name, this action does not remove the [Shackled](../../conditions/shackled.md) condition, meaning it cannot be used to free [Valeria](../../creatures/valeria.md) from the [Murder Tribunal](../../locations/murder-tribunal.md).
+- The icon for this action is reminiscent of the [Dispel Magic](https://baldursgate.fandom.com/wiki/Dispel_Magic_(priest)) icons in *Baldur's Gate 1* and *Baldur's Gate 2*, and it is in fact labelled `Spell_Abjuration_DispelMagic` within the game files. For more details about this [cut content](https://bg3.wiki/wiki/Cut_content), see [Dispel Magic](../../spells/level-3/dispel-magic.md).

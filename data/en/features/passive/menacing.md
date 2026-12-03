@@ -14,20 +14,20 @@ wiki_categories:
 
 # Menacing
 
-**Menacing** is a passive feature that grants [Half-Orc](https://bg3.wiki/wiki/Half-Orc) [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Intimidation](https://bg3.wiki/wiki/Intimidation).
+**Menacing** is a passive feature that grants [Half-Orc](../../races/half-orc.md) [Proficiency](../../core-rules/proficiency.md) in [Intimidation](../../core-rules/skills/intimidation.md).
 
 ## Description
 
-You are [Proficient](https://bg3.wiki/wiki/Proficient) in [Intimidation](https://bg3.wiki/wiki/Intimidation).
+You are [Proficient](../../core-rules/proficiency.md) in [Intimidation](../../core-rules/skills/intimidation.md).
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Half-orc](https://bg3.wiki/wiki/Half-orc)
+- Character level 1: [Half-orc](../../races/half-orc.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- While this feature is never referenced in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) by name, it is named *Menacing* in the *5th edition of Dungeons & Dragons*. However half-orcs in Baldur's Gate 3 still get the [Intimidation](https://bg3.wiki/wiki/Intimidation) skill, though the game never elaborates on where they get it from.
+- While this feature is never referenced in [Baldur's Gate 3](../../meta/baldurs-gate-3.md) by name, it is named *Menacing* in the *5th edition of Dungeons & Dragons*. However half-orcs in Baldur's Gate 3 still get the [Intimidation](../../core-rules/skills/intimidation.md) skill, though the game never elaborates on where they get it from.

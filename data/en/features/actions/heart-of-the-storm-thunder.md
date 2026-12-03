@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
@@ -55,14 +55,14 @@ Granted by features:
 ## Notes
 
 - The following spells can trigger this reaction:
-  - [Chromatic Orb: Thunder](https://bg3.wiki/wiki/Chromatic_Orb:_Thunder)
-  - [Glyph of Warding: Thunder](https://bg3.wiki/wiki/Glyph_of_Warding:_Thunder)
+  - [Chromatic Orb: Thunder](../../spells/level-1/chromatic-orb-thunder.md)
+  - [Glyph of Warding: Thunder](../../spells/level-3/glyph-of-warding-thunder.md)
   - [Shatter](../../spells/level-2/shatter.md)
   - [Thunderous Smite](../../spells/level-1/thunderous-smite.md)
   - [Thunderwave](../../spells/level-1/thunderwave.md)
 - The following non-damaging spells can also trigger this reaction:
-  - [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
-  - [Conjure Elemental: Earth Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental)
-  - [Conjure Elemental: Earth Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon)
-  - [Conjure Minor Elemental: Mud Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Mud_Mephits)
+  - [Bone-shaking Thunder](../../spells/level-4/bone-shaking-thunder.md)
+  - [Conjure Elemental: Earth Elemental](../../spells/level-5/conjure-elemental-earth-elemental.md)
+  - [Conjure Elemental: Earth Myrmidon](../../spells/level-6/conjure-elemental-earth-myrmidon.md)
+  - [Conjure Minor Elemental: Mud Mephits](../../spells/level-4/conjure-minor-elemental-mud-mephits.md)
 - No other spell triggers this reaction. This includes spells that normally deal Thunder damage, like [Destructive Wave](../../spells/level-5/destructive-wave.md), as well as any other spell which deals [Thunder](../../core-rules/damage-types/thunder.md) damage through effects like [Phalar Aluve: Shriek](phalar-aluve-shriek.md).

@@ -29,7 +29,7 @@ properties:
 
 # Charge (Deep Rothé)
 
-> This article is about the version of the ability available in wild shape form. For the version used by Deep Rothé creatures, see [Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge). For other uses, see [Charge (disambiguation)](https://bg3.wiki/wiki/Charge_(disambiguation)).
+> This article is about the version of the ability available in wild shape form. For the version used by Deep Rothé creatures, see [Frenzied Charge](frenzied-charge.md). For other uses, see [Charge (disambiguation)](../../disambiguation/charge-disambiguation.md).
 
 **Charge** is a [Wild Shape: Deep Rothé](wild-shape-deep-rothe.md) action. Deep Rothé use this ability to ram into enemies in a straight line, dealing piercing damage and possibly knocking them prone.
 
@@ -62,7 +62,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Prone
 

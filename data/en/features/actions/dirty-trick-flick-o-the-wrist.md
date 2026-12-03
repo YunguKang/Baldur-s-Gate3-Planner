@@ -58,11 +58,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
 Duration: 1 turn
 
@@ -72,7 +72,7 @@ Duration: 1 turn
 
 ## Condition: Dirty Advantage
 
-**[Dirty Advantage](https://bg3.wiki/wiki/Dirty_Advantage)**
+**[Dirty Advantage](../../conditions/dirty-advantage.md)**
 
 Duration: 2 turns
 
@@ -92,4 +92,4 @@ Classes:
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

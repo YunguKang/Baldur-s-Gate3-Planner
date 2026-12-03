@@ -16,7 +16,7 @@ uids:
 
 # Rage Becomes Frenzy
 
-**Rage Becomes Frenzy** is a passive feature that changes [Rage](https://bg3.wiki/wiki/Rage) into [Frenzy](https://bg3.wiki/wiki/Frenzy).
+**Rage Becomes Frenzy** is a passive feature that changes [Rage](../actions/rage.md) into [Frenzy](../actions/frenzy.md).
 
 ## Description
 
@@ -32,14 +32,14 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Frenzy](https://bg3.wiki/wiki/Frenzy)
+- [Frenzy](../actions/frenzy.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
 Used by creatures:
 
-- [Abby](https://bg3.wiki/wiki/Abby)
+- [Abby](../../creatures/abby.md)

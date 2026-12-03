@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Fangs of the Fire Snake
 
-**[Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake_(condition))**
+**[Fangs of the Fire Snake](../../conditions/fangs-of-the-fire-snake-condition.md)**
 
 Duration: 1 turn
 

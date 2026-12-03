@@ -15,11 +15,11 @@ uids:
 
 # Mindreader
 
-**Mindreader** is a passive feature that gives [Ranged Attacks](https://bg3.wiki/wiki/Ranged_Attack) against the creature [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+**Mindreader** is a passive feature that gives [Ranged Attacks](../actions/ranged-attack.md) against the creature [Disadvantage](../../core-rules/advantage.md).
 
 ## Description
 
-Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
+Ranged attacks have [Disadvantage](../../core-rules/advantage.md) against this creature.
 
 ## Technical details
 
@@ -31,15 +31,15 @@ Property flags: Highlighted
 
 ## Condition: Mindreader
 
-**[Mindreader](https://bg3.wiki/wiki/Mindreader_(condition))**
+**[Mindreader](../../conditions/mindreader-condition.md)**
 
-- Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
+- Ranged attacks have [Disadvantage](../../core-rules/advantage.md) against this creature.
 
 ## How to learn
 
 Used by creatures:
 
-- [Aicir Tapol](https://bg3.wiki/wiki/Aicir_Tapol), [Chelvin](https://bg3.wiki/wiki/Chelvin), [Doppelganger (creature)](https://bg3.wiki/wiki/Doppelganger_(creature)), [Dribbles](https://bg3.wiki/wiki/Dribbles), [Edward Tremby](https://bg3.wiki/wiki/Edward_Tremby), [Gujj](https://bg3.wiki/wiki/Gujj), [Jaheira (doppelganger)](https://bg3.wiki/wiki/Jaheira_(doppelganger)), [Keren](https://bg3.wiki/wiki/Keren), [Koll (doppelganger)](https://bg3.wiki/wiki/Koll_(doppelganger)), [Leistine](https://bg3.wiki/wiki/Leistine), [Leysin](https://bg3.wiki/wiki/Leysin), [Ludd](https://bg3.wiki/wiki/Ludd), [Muzz](https://bg3.wiki/wiki/Muzz), [Olfaith Olumssdottir](https://bg3.wiki/wiki/Olfaith_Olumssdottir), [Podd](https://bg3.wiki/wiki/Podd), [Rigg](https://bg3.wiki/wiki/Rigg), [Rudd](https://bg3.wiki/wiki/Rudd), [Rull](https://bg3.wiki/wiki/Rull), [Ryland](https://bg3.wiki/wiki/Ryland), [Soxx](https://bg3.wiki/wiki/Soxx), [Thonos](https://bg3.wiki/wiki/Thonos), [Wobb](https://bg3.wiki/wiki/Wobb), [Woyy](https://bg3.wiki/wiki/Woyy), [Zomm](https://bg3.wiki/wiki/Zomm)
+- [Aicir Tapol](../../creatures/aicir-tapol.md), [Chelvin](../../creatures/chelvin.md), [Doppelganger (creature)](../../creatures/doppelganger-creature.md), [Dribbles](../../creatures/dribbles.md), [Edward Tremby](../../creatures/edward-tremby.md), [Gujj](../../creatures/gujj.md), [Jaheira (doppelganger)](../../creatures/jaheira-doppelganger.md), [Keren](../../creatures/keren.md), [Koll (doppelganger)](../../creatures/koll-doppelganger.md), [Leistine](../../creatures/leistine.md), [Leysin](../../creatures/leysin.md), [Ludd](../../creatures/ludd.md), [Muzz](../../creatures/muzz.md), [Olfaith Olumssdottir](../../creatures/olfaith-olumssdottir.md), [Podd](../../creatures/podd.md), [Rigg](../../creatures/rigg.md), [Rudd](../../creatures/rudd.md), [Rull](../../creatures/rull.md), [Ryland](../../creatures/ryland.md), [Soxx](../../creatures/soxx.md), [Thonos](../../creatures/thonos.md), [Wobb](../../creatures/wobb.md), [Woyy](../../creatures/woyy.md), [Zomm](../../creatures/zomm.md)
 
 ## Notes
 

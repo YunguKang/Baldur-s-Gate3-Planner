@@ -27,20 +27,20 @@ properties:
 
 # Volatile Cluster
 
-**Volatile Cluster** is a class action available to [Yurgir](https://bg3.wiki/wiki/Yurgir) that allows him to toss [Orthonic Handbombs](https://bg3.wiki/wiki/Orthonic_Handbomb) at enemies and knock them Prone.
+**Volatile Cluster** is a class action available to [Yurgir](../../creatures/yurgir.md) that allows him to toss [Orthonic Handbombs](../../items/consumables/orthonic-handbomb.md) at enemies and knock them Prone.
 
 ## Description
 
-Toss a cluster of 3 bombs that can possibly knock nearby creatures [Prone](https://bg3.wiki/wiki/Prone).
+Toss a cluster of 3 bombs that can possibly knock nearby creatures [Prone](../../conditions/prone.md).
 
-Each bomb will explode in a [Fiendish Flameblast](https://bg3.wiki/wiki/Fiendish_Flameblast)
+Each bomb will explode in a [Fiendish Flameblast](fiendish-flameblast.md)
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~10**: 2d4 + 2 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~10**: 2d4 + 2 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 14 m (47 ft)
   - Recharge: Per turn
 
@@ -58,35 +58,35 @@ Tactician and above version
 
 ## Item: Orthonic Handbomb
 
-**[Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb)** (3x)
+**[Orthonic Handbomb](../../items/consumables/orthonic-handbomb.md)** (3x)
 
-**Effect** ([Action](https://bg3.wiki/wiki/Resources#Action))
+**Effect** ([Action](../../core-rules/resources.md))
 
-- [Throw](https://bg3.wiki/wiki/Throw) a bomb that explodes on impact
+- [Throw](throw.md) a bomb that explodes on impact
 
 **Properties**
 
-- [Grenade](https://bg3.wiki/wiki/Grenades)
+- [Grenade](../../items/consumables/grenades.md)
 - Price: 16 gp
 - Weight: 0.3 kg (0.6 lb)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Yurgir](https://bg3.wiki/wiki/Yurgir)
+Used by creatures: [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

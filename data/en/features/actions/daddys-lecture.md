@@ -25,7 +25,7 @@ properties:
 
 # Daddy's Lecture
 
-**Daddy's Lecture** is a unique action available to [Daddy](https://bg3.wiki/wiki/Daddy). It deals 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+**Daddy's Lecture** is a unique action available to [Daddy](../../creatures/daddy.md). It deals 3d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Description
 
@@ -33,10 +33,10 @@ Daddy infuses his hand with putrefying energy to discipline the naughty children
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30**: 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30**: 3d10 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 12 m (40 ft)
   - AoE: 3 m (10 ft) Radius
 
@@ -48,12 +48,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Daddy](https://bg3.wiki/wiki/Daddy)
+Used by creatures: [Daddy](../../creatures/daddy.md)
 
 ## Notes
 
-- This ability cannot be used against [Undead](https://bg3.wiki/wiki/Undead) or [Construct](https://bg3.wiki/wiki/Construct) type creatures, including a character with [Circuitry Interface](https://bg3.wiki/wiki/Circuitry_Interface) active.
+- This ability cannot be used against [Undead](../../races/undead.md) or [Construct](../../creatures/construct.md) type creatures, including a character with [Circuitry Interface](circuitry-interface.md) active.

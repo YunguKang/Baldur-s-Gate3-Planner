@@ -16,7 +16,7 @@ uids:
 
 # War Magic
 
-> For the passive feature only available to [githyanki](../../races/githyanki.md) NPCs, see [Githyanki War Magic](https://bg3.wiki/wiki/Githyanki_War_Magic).
+> For the passive feature only available to [githyanki](../../races/githyanki.md) NPCs, see [Githyanki War Magic](githyanki-war-magic.md).
 
 **War Magic** is an [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) Fighter passive feature. This allows the Fighter to make an attack after using a [Cantrip](../../spells/lists/list-of-cantrips.md) by using a [Bonus Action](../../core-rules/resources.md).
 

@@ -40,18 +40,18 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac)
+- [Umr'a'ac](../../creatures/umraac.md)
 
 ## Notes
 
 - Elemental Infusion can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 - The individual elemental damage boost conditions all share the same `StackID` with each other, meaning only one may be active on a character at a time. However, the conditions also use a `StackType` of `Overwrite`, meaning the last condition applied from the passive is the condition that will actually affect the wearer's next weapon attack. Due to the way the passive is written, this causes a priority effect where the conditions follow this order of priority (with the later conditions overwriting the earlier conditions):
-  - [Acid Infusion](https://bg3.wiki/wiki/Acid_Infusion) < [Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion) < [Fire Infusion](https://bg3.wiki/wiki/Fire_Infusion) < [Lightning Infusion](https://bg3.wiki/wiki/Lightning_Infusion) < [Thunder Infusion](https://bg3.wiki/wiki/Thunder_Infusion)
+  - [Acid Infusion](../../conditions/acid-infusion.md) < [Cold Infusion](../../conditions/cold-infusion.md) < [Fire Infusion](../../conditions/fire-infusion.md) < [Lightning Infusion](../../conditions/lightning-infusion.md) < [Thunder Infusion](../../conditions/thunder-infusion.md)
     - This means that if a character attacks an enemy with a spell that deals primarily Fire damage, but is also dealing bonus Thunder damage, the character will be left with Thunder Infusion.
 
 ## Condition: Acid Infusion
 
-**[Acid Infusion](https://bg3.wiki/wiki/Acid_Infusion)**
+**[Acid Infusion](../../conditions/acid-infusion.md)**
 
 Duration: 2 turns
 
@@ -59,7 +59,7 @@ Duration: 2 turns
 
 ## Condition: Cold Infusion
 
-**[Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion)**
+**[Cold Infusion](../../conditions/cold-infusion.md)**
 
 Duration: 2 turns
 
@@ -67,7 +67,7 @@ Duration: 2 turns
 
 ## Condition: Fire Infusion
 
-**[Fire Infusion](https://bg3.wiki/wiki/Fire_Infusion)**
+**[Fire Infusion](../../conditions/fire-infusion.md)**
 
 Duration: 2 turns
 
@@ -75,7 +75,7 @@ Duration: 2 turns
 
 ## Condition: Lightning Infusion
 
-**[Lightning Infusion](https://bg3.wiki/wiki/Lightning_Infusion)**
+**[Lightning Infusion](../../conditions/lightning-infusion.md)**
 
 Duration: 2 turns
 
@@ -83,7 +83,7 @@ Duration: 2 turns
 
 ## Condition: Thunder Infusion
 
-**[Thunder Infusion](https://bg3.wiki/wiki/Thunder_Infusion)**
+**[Thunder Infusion](../../conditions/thunder-infusion.md)**
 
 Duration: 2 turns
 

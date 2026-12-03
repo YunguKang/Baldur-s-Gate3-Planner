@@ -24,7 +24,7 @@ properties:
 
 # Mud Fling
 
-**Mud Fling** is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit) action. Mud Mephits use this ability to throw mud at an enemy from afar.
+**Mud Fling** is a [Mud Mephit](../../creatures/mud-mephit.md) action. Mud Mephits use this ability to throw mud at an enemy from afar.
 
 ## Description
 
@@ -32,10 +32,10 @@ Throw a hunk of mud.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Ranged Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 14 m (47 ft)
 
 ## Technical details
@@ -46,8 +46,8 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit)
+Used by creatures: [Mud Mephit](../../creatures/mud-mephit.md)

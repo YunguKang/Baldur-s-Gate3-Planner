@@ -40,7 +40,7 @@ Classes:
 
 Used by creatures:
 
-- [Jasin](https://bg3.wiki/wiki/Jasin), [Sumera](https://bg3.wiki/wiki/Sumera)
+- [Jasin](../../creatures/jasin.md), [Sumera](../../creatures/sumera.md)
 
 ## Brief preview
 

@@ -22,7 +22,7 @@ properties:
 
 # Punch
 
-**Punch** is a class action that makes a melee attack that deals [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) Damage to enemies.
+**Punch** is a class action that makes a melee attack that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) Damage to enemies.
 
 ## Description
 
@@ -30,12 +30,12 @@ Lash out with deadly fists.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## How to learn
 
-Used by creatures: [Ancient Mud Mephit](https://bg3.wiki/wiki/Ancient_Mud_Mephit), [Boney](https://bg3.wiki/wiki/Boney), and [Young Grease Mephit](https://bg3.wiki/wiki/Young_Grease_Mephit)
+Used by creatures: [Ancient Mud Mephit](../../creatures/ancient-mud-mephit.md), [Boney](../../creatures/boney.md), and [Young Grease Mephit](../../creatures/young-grease-mephit.md)

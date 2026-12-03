@@ -18,13 +18,13 @@ uids:
 
 # Vengeful Father
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Vengeful Father** is a legendary action available to the [Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate) summoned by [Call Consort](https://bg3.wiki/wiki/Call_Consort) in Honour mode. It triggers when the Owlbear Mate falls below 60% [hit points](https://bg3.wiki/wiki/Hit_points) or one of his family members dies.*[See: Bugs]*
+**Vengeful Father** is a legendary action available to the [Owlbear Mate](../../creatures/owlbear-mate.md) summoned by [Call Consort](call-consort.md) in Honour mode. It triggers when the Owlbear Mate falls below 60% [hit points](../../core-rules/hit-points.md) or one of his family members dies.*[See: Bugs]*
 
 ## Description
 
-Increase [Strength](https://bg3.wiki/wiki/Strength) by 2 and gain [Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage.
+Increase [Strength](../../core-rules/abilities/strength.md) by 2 and gain [Resistance](../../core-rules/resistances.md) to all physical damage.
 
 ## Technical details
 
@@ -34,33 +34,33 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Owlbear's Rage (Tactician)
 
-**[Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(Tactician))**
+**[Owlbear's Rage](../../conditions/owlbears-rage-tactician.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The owlbear is enraged! [Strength](https://bg3.wiki/wiki/Strength) increased by 2 and has [Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage.
+- The owlbear is enraged! [Strength](../../core-rules/abilities/strength.md) increased by 2 and has [Resistance](../../core-rules/resistances.md) to all physical damage.
 
 ## Condition: Bless
 
-**[Bless](https://bg3.wiki/wiki/Bless_(condition))**
+**[Bless](../../conditions/bless-condition.md)**
 
 Duration: 5 turns
 
-- Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Used by creatures: [Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate)
+Used by creatures: [Owlbear Mate](../../creatures/owlbear-mate.md)
 
 ## Notes
 
-- Owlbear's Rage can be removed with [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions).
-- Unlike the similar action [A Mother's Desperation](https://bg3.wiki/wiki/A_Mother%27s_Desperation), which can only be used on the owlbear mother's turn, Vengeful Father can trigger as soon as the condition is met due to being implemented similarly to a legendary action.
+- Owlbear's Rage can be removed with [Calm Emotions](../../spells/level-2/calm-emotions.md).
+- Unlike the similar action [A Mother's Desperation](a-mothers-desperation.md), which can only be used on the owlbear mother's turn, Vengeful Father can trigger as soon as the condition is met due to being implemented similarly to a legendary action.
 
 ## Bugs
 
-- Rather than triggering when one of the Owlbear's family members dies, Vengeful Father is triggered whenever any entity dies, including party members and even inanimate objects like a [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing).
+- Rather than triggering when one of the Owlbear's family members dies, Vengeful Father is triggered whenever any entity dies, including party members and even inanimate objects like a [Potion of Healing](../../items/consumables/potion-of-healing.md).

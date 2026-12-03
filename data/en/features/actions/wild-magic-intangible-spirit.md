@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Intangible Spirit
 
-**Wild Magic: Intangible Spirit** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it summons a [spectral flumph](https://bg3.wiki/wiki/Spectral_Flumph) that explodes at the end of the user's turn, dealing damage in an area.
+**Wild Magic: Intangible Spirit** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it summons a [spectral flumph](../../creatures/spectral-flumph.md) that explodes at the end of the user's turn, dealing damage in an area.
 
 ## Description
 
-Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), you can summon an [Intangible Spirit](https://bg3.wiki/wiki/Spectral_Flumph) each turn.
+Until the end of your [Rage](../../conditions/rage-condition.md), you can summon an [Intangible Spirit](../../creatures/spectral-flumph.md) each turn.
 
 ## Technical details
 
@@ -29,14 +29,14 @@ UID
 
 ## Condition: Wild Magic: Intangible Spirit
 
-**[Wild Magic: Intangible Spirit](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit_(condition))**
+**[Wild Magic: Intangible Spirit](../../conditions/wild-magic-intangible-spirit-condition.md)**
 
 Duration: 10 turns
 
-- Can summon an [Intangible Spirit](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit_(Activate)) each turn, until the end of their [Rage](https://bg3.wiki/wiki/Rage_(condition)).
+- Can summon an [Intangible Spirit](wild-magic-intangible-spirit-activate.md) each turn, until the end of their [Rage](../../conditions/rage-condition.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

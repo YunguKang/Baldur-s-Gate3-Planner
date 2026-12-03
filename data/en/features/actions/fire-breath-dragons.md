@@ -27,9 +27,9 @@ properties:
 
 # Fire Breath (Dragons)
 
-> This article is about the fire breath attack used by dragons. For other uses, see [Fire Breath (disambiguation)](https://bg3.wiki/wiki/Fire_Breath_(disambiguation)).
+> This article is about the fire breath attack used by dragons. For other uses, see [Fire Breath (disambiguation)](../../disambiguation/fire-breath-disambiguation.md).
 
-**Fire Breath** is a unique class action available to [Qudenos](https://bg3.wiki/wiki/Qudenos) and the [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon). This can be also used as a reaction to being attacked, while the condition [Legendary Action: Draconic Fury](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury_(condition)) is active.
+**Fire Breath** is a unique class action available to [Qudenos](../../creatures/qudenos.md) and the [Dominated Red Dragon](../../creatures/dominated-red-dragon.md). This can be also used as a reaction to being attacked, while the condition [Legendary Action: Draconic Fury](../../conditions/legendary-action-draconic-fury-condition.md) is active.
 
 ## Description
 
@@ -37,10 +37,10 @@ Shoot a bright flame from your fingers that explodes upon contact, torching ever
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 14~84**: 14d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 14~84**: 14d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 30 m (100 ft)
   - AoE: 6 m (20 ft) Radius
   - Recharge: Per turn
@@ -59,19 +59,19 @@ Version cast as a reaction
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), RangeIgnoreSourceBounds, RangeIgnoreTargetBounds, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), RangeIgnoreSourceBounds, RangeIgnoreTargetBounds, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Qudenos](https://bg3.wiki/wiki/Qudenos) and [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon)
+Used by creatures: [Qudenos](../../creatures/qudenos.md) and [Dominated Red Dragon](../../creatures/dominated-red-dragon.md)
 
 ## Notes
 

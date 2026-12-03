@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildshape
+CannotTargetItems, CannotTargetTerrain, DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), Wildshape
 
 ## Condition: Absolute Consumption (stage 1)
 

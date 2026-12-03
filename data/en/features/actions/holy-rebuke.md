@@ -42,7 +42,7 @@ UID
 
 ## Condition: Holy Rebuke
 
-**[Holy Rebuke](https://bg3.wiki/wiki/Holy_Rebuke_(condition))**
+**[Holy Rebuke](../../conditions/holy-rebuke-condition.md)**
 
 Duration: 2 turns
 

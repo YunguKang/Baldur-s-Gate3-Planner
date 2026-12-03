@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Turned
 
@@ -76,4 +76,4 @@ Classes:
 
 ## Notes
 
-- This also affects creatures affected by [Malefic Possession](https://bg3.wiki/wiki/Malefic_Possession).
+- This also affects creatures affected by [Malefic Possession](../../conditions/malefic-possession.md).

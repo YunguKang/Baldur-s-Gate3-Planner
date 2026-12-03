@@ -20,15 +20,15 @@ properties:
 
 # Knowledge of the Ages: Wisdom
 
-**Knowledge of the Ages** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics. It allows these clerics to channel divine power, gaining [proficiency](https://bg3.wiki/wiki/Proficiency) in all [skills](https://bg3.wiki/wiki/Skills) of a chosen ability score.
+**Knowledge of the Ages** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics. It allows these clerics to channel divine power, gaining [proficiency](../../core-rules/proficiency.md) in all [skills](../../core-rules/abilities.md) of a chosen ability score.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in all [Skills](https://bg3.wiki/wiki/Skills) based on [Wisdom](https://bg3.wiki/wiki/Wisdom).
+Gain [Proficiency](../../core-rules/proficiency.md) in all [Skills](../../core-rules/abilities.md) based on [Wisdom](../../core-rules/abilities/wisdom.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -39,19 +39,19 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Knowledge of the Ages: Wisdom
 
-**[Knowledge of the Ages: Wisdom](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Wisdom_(condition))**
+**[Knowledge of the Ages: Wisdom](../../conditions/knowledge-of-the-ages-wisdom-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Animal Handling](https://bg3.wiki/wiki/Animal_Handling), [Insight](https://bg3.wiki/wiki/Insight), [Medicine](https://bg3.wiki/wiki/Medicine), [Perception](https://bg3.wiki/wiki/Perception), and [Survival](https://bg3.wiki/wiki/Survival).
+- Has [Proficiency](../../core-rules/proficiency.md) in [Animal Handling](../../core-rules/skills/animal-handling.md), [Insight](../../core-rules/skills/insight.md), [Medicine](../../core-rules/skills/medicine.md), [Perception](../../core-rules/skills/perception.md), and [Survival](../../core-rules/skills/survival.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Knowledge of the Ages](https://bg3.wiki/wiki/Knowledge_of_the_Ages)
+This spell is a variation of:<br>[Knowledge of the Ages](knowledge-of-the-ages.md)
 
 ## Notes
 

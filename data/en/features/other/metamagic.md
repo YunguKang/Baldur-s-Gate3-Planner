@@ -39,4 +39,4 @@ Sorcery Points are regained after a [Long Rest](../../core-rules/resting.md).
 
 ## Legacy/Inaccessible content
 
-- [Metamagic: Empowered Spell](https://bg3.wiki/wiki/Metamagic:_Empowered_Spell)
+- [Metamagic: Empowered Spell](../passive/metamagic-empowered-spell.md)

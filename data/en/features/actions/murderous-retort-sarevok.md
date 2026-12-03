@@ -18,15 +18,15 @@ uids:
 
 # Murderous Retort (Sarevok)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-> This article is about the action used by Sarevok Anchev. For the version used by Orin, see [Murderous Retort (Orin)](https://bg3.wiki/wiki/Murderous_Retort_(Orin)).
+> This article is about the action used by Sarevok Anchev. For the version used by Orin, see [Murderous Retort (Orin)](murderous-retort-orin.md).
 
-**Murderous Retort** is a [Legendary Action](https://bg3.wiki/wiki/Legendary_action) available to [Sarevok](https://bg3.wiki/wiki/Sarevok) in Honour mode. It allows them to teleport to an attacker and immediately retaliate with an attack once per round. The attack is guaranteed to hit, regardless of [AC](https://bg3.wiki/wiki/AC).[*verify*]
+**Murderous Retort** is a [Legendary Action](../honour-mode/legendary-actions.md) available to [Sarevok](../../creatures/sarevok-anchev.md) in Honour mode. It allows them to teleport to an attacker and immediately retaliate with an attack once per round. The attack is guaranteed to hit, regardless of [AC](../../core-rules/armour-class.md).[*verify*]
 
 ## Description
 
-Immediately strike back at an attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) is active, use [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok)) instead.
+Immediately strike back at an attacker. If [Deathbringer's Legacy](../../conditions/deathbringers-legacy-condition-sarevok.md) is active, use [Deathbringer's Assault](deathbringer-assault-sarevok.md) instead.
 
 ## Technical details
 
@@ -46,9 +46,9 @@ Interrupt Contexts
 
 Granted by conditions:
 
-- [Legendary Action: Murderous Retort](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(condition,_Sarevok))
+- [Legendary Action: Murderous Retort](../../conditions/legendary-action-murderous-retort-condition-sarevok.md)
 
 ## Notes
 
-- This reaction is triggered when [Sarevok](https://bg3.wiki/wiki/Sarevok) is affected by any hostile action, not merely by attacks.
+- This reaction is triggered when [Sarevok](../../creatures/sarevok-anchev.md) is affected by any hostile action, not merely by attacks.
 - While not directly mentioned in the description, Sarevok will first teleport to distant attackers before making the retaliation strike. Additionally, the attack will always land if Dread Pursuit is used to teleport to the attacker.[*verify*]

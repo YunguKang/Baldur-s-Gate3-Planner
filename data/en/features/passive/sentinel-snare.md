@@ -33,7 +33,7 @@ Property flags: Highlighted
 
 ## Condition: Sentinel Foe
 
-**[Sentinel Foe](https://bg3.wiki/wiki/Sentinel_Foe)**
+**[Sentinel Foe](../../conditions/sentinel-foe.md)**
 
 Duration: 1 turn
 
@@ -45,7 +45,7 @@ Granted by the feats: [Sentinel](../../feats/feats.md)
 
 Used by creatures:
 
-- [Blythe](https://bg3.wiki/wiki/Blythe), [Cirian](https://bg3.wiki/wiki/Cirian), [Derysia](https://bg3.wiki/wiki/Derysia), [Eni](https://bg3.wiki/wiki/Eni), [Feona](https://bg3.wiki/wiki/Feona), [Fustian](https://bg3.wiki/wiki/Fustian), [Glyria](https://bg3.wiki/wiki/Glyria), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge), [Luke](https://bg3.wiki/wiki/Luke), [M'alice](https://bg3.wiki/wiki/M'alice), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Mitchia](../../creatures/mitchia.md), [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz), [Rycke](../../creatures/rycke.md), [Spaulder](https://bg3.wiki/wiki/Spaulder), [Vengeful Merregon](../../creatures/vengeful-merregon.md)
+- [Blythe](../../creatures/blythe.md), [Cirian](../../creatures/cirian.md), [Derysia](../../creatures/derysia.md), [Eni](../../creatures/eni.md), [Feona](../../creatures/feona.md), [Fustian](../../creatures/fustian.md), [Glyria](../../creatures/glyria.md), [Hoarding Merregon](../../creatures/hoarding-merregon.md), [Kevo Phogge](../../creatures/kevo-phogge.md), [Luke](../../creatures/luke.md), [M'alice](../../creatures/malice.md), [Merregon Legionnaire](../../creatures/merregon-legionnaire.md), [Mitchia](../../creatures/mitchia.md), [Nov Shmoz](../../creatures/nov-shmoz.md), [Rycke](../../creatures/rycke.md), [Spaulder](../../creatures/spaulder.md), [Vengeful Merregon](../../creatures/vengeful-merregon.md)
 
 ## Notes
 

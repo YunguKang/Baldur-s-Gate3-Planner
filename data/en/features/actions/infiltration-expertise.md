@@ -38,11 +38,11 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Condition: Infiltration Expertise
 
-**[Infiltration Expertise](https://bg3.wiki/wiki/Infiltration_Expertise_(condition))**
+**[Infiltration Expertise](../../conditions/infiltration-expertise-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

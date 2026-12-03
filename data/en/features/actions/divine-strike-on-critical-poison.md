@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Poison
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Poison (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Poison_(Melee)). For the ranged action, see [Divine Strike: Poison (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Poison_(Ranged)).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Poison (Melee)](divine-strike-poison-melee.md). For the ranged action, see [Divine Strike: Poison (Ranged)](divine-strike-poison-ranged.md).
 
-**Divine Strike on Critical: Poison** is a [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) cleric reaction that deals extra poison damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Poison** is a [Trickery Domain](../../classes/subclasses/trickery-domain.md) cleric reaction that deals extra poison damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Poison](https://bg3.wiki/wiki/Poison).
+Deal an additional 2d8 [Poison](../../core-rules/damage-types/poison.md).
 
 ## Properties
 
-Damage: 2~162d8 [Poison](https://bg3.wiki/wiki/Poison)
+Damage: 2~162d8 [Poison](../../core-rules/damage-types/poison.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Gained when learning [Divine Strike: Poison](https://bg3.wiki/wiki/Divine_Strike:_Poison).
+- Gained when learning [Divine Strike: Poison](divine-strike-poison.md).

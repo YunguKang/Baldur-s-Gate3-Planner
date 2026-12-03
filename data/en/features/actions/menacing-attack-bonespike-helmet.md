@@ -30,7 +30,7 @@ properties:
 
 > This article is about the version of Menacing Attack provided by Bonespike Helmet. For the Battle Master manoeuvre, see [Menacing Attack](../passive/menacing-attack.md).
 
-**Menacing Attack (Melee)** is a weapon action granted by the [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md) and is instead limited to being used once per turn. It also can only be used with melee weapons.
+**Menacing Attack (Melee)** is a weapon action granted by the [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md). It is a variant of the [Battle Master manoeuvre](menacing-attack-melee.md) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md) and is instead limited to being used once per turn. It also can only be used with melee weapons.
 
 ## Description
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Frightened
 

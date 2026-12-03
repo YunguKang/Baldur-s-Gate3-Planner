@@ -28,12 +28,12 @@ properties:
 
 ## Description
 
-Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn and [Silences](https://bg3.wiki/wiki/Silenced) creatures.
+Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../../conditions/silenced.md) creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Raging Vortex
@@ -47,15 +47,15 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), Wildshape
+[IsMelee](../../spells/technical/ismelee-spell-flag.md), Wildshape
 
 ## Area: Raging Vortex
 
-**[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex_(area))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](https://bg3.wiki/wiki/Silenced) and take 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Raging Vortex Aura **[Raging Vortex Aura](https://bg3.wiki/wiki/Raging_Vortex_Aura)** • Affected entity is [Silenced](https://bg3.wiki/wiki/Silenced) and and takes 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn while remaining in the vortex.
+**[Raging Vortex](../../spells/areas/raging-vortex-area.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md) and take 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn. Type: [Summoned](../../core-rules/areas.md) Condition: Raging Vortex Aura **[Raging Vortex Aura](../../conditions/raging-vortex-aura.md)** • Affected entity is [Silenced](../../conditions/silenced.md) and and takes 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn while remaining in the vortex.
 
 ## How to learn
 
-Used by creatures: [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon) and [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)
+Used by creatures: [Air Myrmidon](../../creatures/air-myrmidon.md) and [Wild Shape: Air Myrmidon](wild-shape-air-myrmidon.md)
 
 ## Notes
 

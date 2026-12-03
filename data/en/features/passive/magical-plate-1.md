@@ -39,4 +39,4 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Bernard](../../creatures/bernard.md)

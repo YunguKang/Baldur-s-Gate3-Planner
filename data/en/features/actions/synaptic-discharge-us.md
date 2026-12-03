@@ -26,9 +26,9 @@ properties:
 
 # Synaptic Discharge (Us)
 
-> This article is about the attack used by non-lobotomised Us. For the version used by normal Intellect Devourers and Us when lobotomised, see [Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge).
+> This article is about the attack used by non-lobotomised Us. For the version used by normal Intellect Devourers and Us when lobotomised, see [Synaptic Discharge](synaptic-discharge.md).
 
-**Synaptic Discharge** is an action used by [Us](https://bg3.wiki/wiki/Us) when summoned by [Conjure Us](https://bg3.wiki/wiki/Conjure_Us). It is a ranged attack that deals significant [Psychic](https://bg3.wiki/wiki/Psychic) damage. If Us is [Lobotomised](https://bg3.wiki/wiki/Lobotomised) in the prologue, it will instead have the [weaker version](https://bg3.wiki/wiki/Synaptic_Discharge) used by normal [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer).
+**Synaptic Discharge** is an action used by [Us](../../creatures/us.md) when summoned by [Conjure Us](../../spells/level-0/conjure-us.md). It is a ranged attack that deals significant [Psychic](../../core-rules/damage-types/psychic.md) damage. If Us is [Lobotomised](../../conditions/lobotomised.md) in the prologue, it will instead have the [weaker version](synaptic-discharge.md) used by normal [Intellect Devourers](../../creatures/intellect-devourer.md).
 
 ## Description
 
@@ -36,10 +36,10 @@ Expel a wave of telepathic energy.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 5~26**: 3d8 + 2 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 5~26**: 3d8 + 2 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Ranged Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -51,12 +51,12 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Us](https://bg3.wiki/wiki/Us)
+Used by creatures: [Us](../../creatures/us.md)
 
 ## Bugs
 
-- Despite dealing damage, this spell lacks the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) flag, meaning it can target creatures protected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) and doesn't break [Charmed](https://bg3.wiki/wiki/Charmed).
+- Despite dealing damage, this spell lacks the [IsHarmful](../../spells/technical/isharmful-spell-flag.md) flag, meaning it can target creatures protected by [Sanctuary](../../conditions/sanctuary-condition.md) and doesn't break [Charmed](../../conditions/charmed.md).

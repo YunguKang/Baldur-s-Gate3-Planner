@@ -37,7 +37,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Dark One's Blessing
 
-**[Dark One's Blessing](https://bg3.wiki/wiki/Dark_One's_Blessing_(condition))**
+**[Dark One's Blessing](../../conditions/dark-ones-blessing-condition.md)**
 
 - Gained [temporary hit points](../../core-rules/hit-points.md) equal to its Charisma [modifier](../../core-rules/abilities.md) and Warlock level combined.
 
@@ -54,7 +54,7 @@ Used by creatures:
 ## Notes
 
 - Increasing one's Warlock level or Charisma modifier while one already has temporary hit points granted by this feature does not increase them. The increase takes effect the next time one eliminates a creature.
-- Although stated in the description, it is worth noting that opponents must be killed to obtain the [temporary hit points](../../core-rules/hit-points.md) from this passive; using [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) to knock out foes does not grant this benefit.
+- Although stated in the description, it is worth noting that opponents must be killed to obtain the [temporary hit points](../../core-rules/hit-points.md) from this passive; using [Non-Lethal Damage](../../conditions/non-lethal-damage.md) to knock out foes does not grant this benefit.
 
 ## Bugs
 

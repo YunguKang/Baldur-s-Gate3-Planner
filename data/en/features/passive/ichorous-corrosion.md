@@ -24,7 +24,7 @@ properties:
 
 ## Description
 
-When the wearer deals [Acid](https://bg3.wiki/wiki/Acid) damage, they also inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition)) on the target(s).
+When the wearer deals [Acid](../../core-rules/damage-types/acid.md) damage, they also inflict [Noxious Fumes](../../conditions/noxious-fumes-acid-condition.md) on the target(s).
 
 ## Properties
 
@@ -44,23 +44,23 @@ Stats functor context: `OnDamage`
 
 ## Condition: Noxious Fumes (acid, condition)
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition))**
+**[Noxious Fumes](../../conditions/noxious-fumes-acid-condition.md)**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Hostile creatures in a radius of 3 m (10 ft) take 1d4 [Acid](https://bg3.wiki/wiki/Acid)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Hostile creatures in a radius of 3 m (10 ft) take 1d4 [Acid](../../core-rules/damage-types/acid.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves)
+- [Ichorous Gloves](../../equipment/handwear/ichorous-gloves.md)
 
 ## Notes
 
-- Ichorous Corrosion is not triggered by the [Acid](https://bg3.wiki/wiki/Acid) damage from [Fleshmelter Cloak](https://bg3.wiki/wiki/Fleshmelter_Cloak).
+- Ichorous Corrosion is not triggered by the [Acid](../../core-rules/damage-types/acid.md) damage from [Fleshmelter Cloak](../../equipment/cloaks/fleshmelter-cloak.md).
 
 ## Bugs
 

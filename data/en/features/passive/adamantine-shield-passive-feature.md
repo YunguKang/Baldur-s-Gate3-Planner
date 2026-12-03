@@ -20,9 +20,9 @@ uids:
 
 ## Description
 
-When a melee attack misses you, the attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling) for 2 turns.
+When a melee attack misses you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns.
 
-Reeling creatures have a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) for every turn remaining.
+Reeling creatures have a -1 penalty to [Attack Rolls](../../core-rules/attacks.md) for every turn remaining.
 
 ## Technical details
 
@@ -34,19 +34,19 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Reeling
 
-**[Reeling](https://bg3.wiki/wiki/Reeling)**
+**[Reeling](../../conditions/reeling.md)**
 
 Duration: 2 turns
 
-- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every turn remaining.
+- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](../../core-rules/attacks.md) for every turn remaining.
 - Reeling has a maximum Duration: 10 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)
+- [Adamantine Shield](../../equipment/shields/adamantine-shield.md)
 
 ## Notes
 
-- The [Reeling](https://bg3.wiki/wiki/Reeling) condition clears when the reeling creature makes any attack roll, regardless of target or success.
+- The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.

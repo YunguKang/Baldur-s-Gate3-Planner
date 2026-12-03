@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Off Balance (Gargantuan Cleave)
 
@@ -78,5 +78,5 @@ Granted by items:
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).
 - The tooltip shows this action applying full weapon damage when in fact it deals half the weapon damage.

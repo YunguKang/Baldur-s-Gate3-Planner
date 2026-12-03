@@ -34,7 +34,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Temporary Hit Points (Remedial Rhymes)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Remedial_Rhymes))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-remedial-rhymes.md)**
 
 - Gained 4 [temporary hit points](../../core-rules/hit-points.md).
 

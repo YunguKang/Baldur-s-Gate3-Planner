@@ -59,23 +59,23 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Slowed (Black Hole)
 
-**[Slowed](https://bg3.wiki/wiki/Slowed_(Black_Hole))**
+**[Slowed](../../conditions/slowed-black-hole.md)**
 
 Duration: 1 turn
 
 [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Affected entity's [Movement Speed](../../core-rules/resources.md) is halved, and its [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
-- The entity can't take [Reactions](../../core-rules/resources.md) or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed_(Black_Hole)#Bugs)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
-- Spells cast might be delayed for 1 turn.*[[See: Bugs](https://bg3.wiki/wiki/Slowed_(Black_Hole)#Bugs)]*
+- The entity can't take [Reactions](../../core-rules/resources.md) or make more than 1 attack per turn,*[[See: Bugs](../../conditions/slowed-black-hole.md)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
+- Spells cast might be delayed for 1 turn.*[[See: Bugs](../../conditions/slowed-black-hole.md)]*
 
 ## How to learn
 
-Used by creatures: [Disciple Z'rell](https://bg3.wiki/wiki/Disciple_Z'rell) and [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor)
+Used by creatures: [Disciple Z'rell](https://bg3.wiki/wiki/Disciple_Z'rell) and [Metamage Persecutor](../../creatures/metamage-persecutor.md)
 
 Other ways to learn:
 

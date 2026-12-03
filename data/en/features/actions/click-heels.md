@@ -41,14 +41,14 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Click Heels
 
-**[Click Heels](https://bg3.wiki/wiki/Click_Heels_(condition))**
+**[Click Heels](../../conditions/click-heels-condition.md)**
 
 - [Movement Speed](../../core-rules/resources.md) is doubled.
-- Enemies have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against them.*[[See: Bugs](https://bg3.wiki/wiki/Click_Heels_(condition)#Bugs)]*
+- Enemies have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against them.*[[See: Bugs](../../conditions/click-heels-condition.md)]*
 
 ## How to learn
 

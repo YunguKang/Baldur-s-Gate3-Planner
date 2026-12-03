@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-A constellation of an archer appears on you. As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow).
+A constellation of an archer appears on you. As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, you can cast [Luminous Arrow](../../spells/level-1/luminous-arrow.md).
 
 ## Properties
 
@@ -49,15 +49,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs, Wildshape
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs, Wildshape
 
 ## Condition: Starry Form: Archer
 
-**[Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer_(condition))**
+**[Starry Form: Archer](../../conditions/starry-form-archer-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
-- In Starry Form. As a Bonus Action, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow).
+- In Starry Form. As a Bonus Action, you can cast [Luminous Arrow](../../spells/level-1/luminous-arrow.md).
 
 ## How to learn
 

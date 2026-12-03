@@ -28,7 +28,7 @@ properties:
 
 # Sludgy Sling
 
-**Sludgy Sling** is an [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon) action. It sends out a a wave of mud that deals [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage to nearby creatures and mires the area in mud.
+**Sludgy Sling** is an [Earth Myrmidon](../../creatures/earth-myrmidon.md) action. It sends out a a wave of mud that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to nearby creatures and mires the area in mud.
 
 ## Description
 
@@ -36,10 +36,10 @@ Overwhelm creatures with painfully heavy sludge, miring the area around yourself
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - Range: Self
   - AoE: 3 m (10 ft) Radius
   - Targets: All other creatures in the radius
@@ -59,17 +59,17 @@ Version used in wild shape form which deals magic damage
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md)
 
 ## Area: Mud
 
-**[Mud](https://bg3.wiki/wiki/Mud)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Mud](../../core-rules/surfaces/mud.md)**Duration: 3 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved. Type: [Surface](../../core-rules/areas.md) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
-Used by creatures: [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon) and [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)
+Used by creatures: [Earth Myrmidon](../../creatures/earth-myrmidon.md) and [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon.md)
 
 ## Notes
 
-- The [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of this action is fixed to 13 and does not scale with a [Wild Shaped](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon) druid's Wisdom.
+- The [Difficulty Class](../../core-rules/dice-rolls.md) of this action is fixed to 13 and does not scale with a [Wild Shaped](wild-shape-earth-myrmidon.md) druid's Wisdom.
 - The Earth Myrmidon's movement speed is also affected by the Difficult Terrain created by the Mud surface.

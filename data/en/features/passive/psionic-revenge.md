@@ -40,11 +40,11 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [W'wargaz](https://bg3.wiki/wiki/W'wargaz)
+- [W'wargaz](../../creatures/wwargaz.md)
 
 ## Notes
 
-- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md).
 
 ## Brief preview
 

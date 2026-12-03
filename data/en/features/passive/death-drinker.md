@@ -36,15 +36,15 @@ Stats functor context: `OnDamage`
 
 ## Condition: Temporary Hit Points (Death Drinker)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Death_Drinker))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-death-drinker.md)**
 
-- Kept from death's door by a brief magical boost. Gained 2d10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 2d10 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Impaler](https://bg3.wiki/wiki/The_Impaler) *(unobtainable)*
+- [The Impaler](../../equipment/weapons/the-impaler.md) *(unobtainable)*
 
 ## Notes
 

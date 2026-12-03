@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- If a party member enters the [Zaith'isk](https://bg3.wiki/wiki/Zaith'isk) in [Crèche Y'llek](../../locations/creche-yllek.md) and succeeds all three [saving throws](../../core-rules/saving-throws.md).
+- If a party member enters the [Zaith'isk](../../world/zaithisk.md) in [Crèche Y'llek](../../locations/creche-yllek.md) and succeeds all three [saving throws](../../core-rules/saving-throws.md).
 - If [Lae'zel](../../creatures/laezel.md) enters the Zaith'isk and succeeds the [Arcana](../../core-rules/skills/arcana.md) [check](https://bg3.wiki/wiki/Check) in the third stage.
 
 ## Notes

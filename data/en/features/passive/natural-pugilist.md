@@ -48,5 +48,5 @@ Granted by the weapons:
   - [Intoxicating Strike](../actions/intoxicating-strike.md)
   - [Sobering Realisation](../actions/sobering-realisation.md)
   - [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md)
-  - [Unarmed Strike (Monk)](https://bg3.wiki/wiki/Unarmed_Strike_(Monk))
+  - [Unarmed Strike (Monk)](../actions/unarmed-strike-monk.md)
 - Natural Pugilist grants only the +1 bonus to attack roll for both [Primal Stampede](../actions/primal-stampede.md) and [Improvised Melee Weapon](../actions/improvised-melee-weapon.md).

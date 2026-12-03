@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Browbeaten
 
-**[Browbeaten](https://bg3.wiki/wiki/Browbeaten_(condition))**
+**[Browbeaten](../../conditions/browbeaten-condition.md)**
 
 - Affected entity has a +1 bonus to spell save [DC](../../core-rules/dice-rolls.md) while threatened.
 

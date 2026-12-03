@@ -24,7 +24,7 @@ properties:
 
 # Divine Smite (reaction)
 
-> This article is about the reaction to trigger Divine Smite post-hit. For the action to use Divine Smite directly, see [Divine Smite](divine-smite.md). For the critical-hit only version, see [Divine Smite on Critical Hit](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit).
+> This article is about the reaction to trigger Divine Smite post-hit. For the action to use Divine Smite directly, see [Divine Smite](divine-smite.md). For the critical-hit only version, see [Divine Smite on Critical Hit](divine-smite-on-critical-hit.md).
 
 **Divine Smite** is a [Paladin](../../classes/paladin.md) [Reaction](../../core-rules/resources.md) option for [Divine Smite](divine-smite.md). It prompts the character to expend a spell slot for Divine Smite upon landing a [melee weapon attack](https://bg3.wiki/wiki/Melee_Attack). It can trigger on multiple attacks within a single turn, such as when using [Extra Attack](../passive/extra-attack.md) or dual-wielding.
 

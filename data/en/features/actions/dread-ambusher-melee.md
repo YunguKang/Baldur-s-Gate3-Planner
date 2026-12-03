@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-CanDualWield, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+CanDualWield, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
@@ -56,8 +56,8 @@ Classes:
 
 Granted by conditions:
 
-- [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher_(condition))
+- [Dread Ambusher](../../conditions/dread-ambusher-condition.md)
 
 ## Notes
 
-- Using this attack removes the [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher_(condition)) condition which also removes the 3 m (10 ft) movement speed.
+- Using this attack removes the [Dread Ambusher](../../conditions/dread-ambusher-condition.md) condition which also removes the 3 m (10 ft) movement speed.

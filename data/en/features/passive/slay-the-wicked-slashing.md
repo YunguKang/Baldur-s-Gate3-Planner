@@ -39,7 +39,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Ulma](https://bg3.wiki/wiki/Ulma)
+- [Ulma](../../creatures/ulma.md)
 
 ## Notes
 

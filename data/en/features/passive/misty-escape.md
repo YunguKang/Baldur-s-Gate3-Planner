@@ -20,13 +20,13 @@ properties:
 
 # Misty Escape
 
-> This article is about the Archfey warlock feature. For other uses, see [Misty Escape (disambiguation)](https://bg3.wiki/wiki/Misty_Escape_(disambiguation)).
+> This article is about the Archfey warlock feature. For other uses, see [Misty Escape (disambiguation)](../../disambiguation/misty-escape-disambiguation.md).
 
 **Misty Escape** is an [Archfey](../../classes/subclasses/the-archfey.md) warlock passive feature/reaction. It allows them to become invisible upon taking damage.
 
 ## Description
 
-Upon taking damage, become [Invisible](../../conditions/invisible-misty-escape.md) by using [Cloaking Mist](https://bg3.wiki/wiki/Cloaking_Mist). On your next turn, you can cast [Misty Step](../../spells/level-2/misty-step.md), though this will break your invisibility.
+Upon taking damage, become [Invisible](../../conditions/invisible-misty-escape.md) by using [Cloaking Mist](../actions/cloaking-mist.md). On your next turn, you can cast [Misty Step](../../spells/level-2/misty-step.md), though this will break your invisibility.
 
 ## Properties
 

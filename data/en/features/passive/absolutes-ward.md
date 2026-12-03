@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they gain a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+If the wielder bears the [Absolute's Brand](brand-of-the-absolute.md), they gain a +1 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute%27s_Warboard)
+- [Absolute's Warboard](../../equipment/shields/absolutes-warboard.md)
 
 Used by creatures:
 
-- [Gut](https://bg3.wiki/wiki/Gut)
+- [Gut](../../creatures/gut.md)

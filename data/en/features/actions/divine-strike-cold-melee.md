@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Reaction: Divine Strike: Cold
 
-[Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold)
+[Divine Strike: Cold](divine-strike-cold.md)
 
 Deal an additional 1d8 [Cold](../../core-rules/damage-types/cold.md).
 
@@ -67,7 +67,7 @@ Deal an additional 1d8 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Reaction: Divine Strike on Critical: Cold
 
-[Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold)
+[Divine Strike on Critical: Cold](divine-strike-on-critical-cold.md)
 
 Deal an additional 2d8 [Cold](../../core-rules/damage-types/cold.md).
 

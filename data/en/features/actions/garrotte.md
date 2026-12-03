@@ -26,23 +26,23 @@ properties:
 
 # Garrotte
 
-> This article is about the action granted by the Bhaalist Gloves. For other uses, see [Garrotte (disambiguation)](https://bg3.wiki/wiki/Garrotte_(disambiguation)).
+> This article is about the action granted by the Bhaalist Gloves. For other uses, see [Garrotte (disambiguation)](../../disambiguation/garrotte-disambiguation.md).
 
-**Garrotte** is an action granted by [Bhaalist Gloves](https://bg3.wiki/wiki/Bhaalist_Gloves) that allows the user to wrap a rope around a target humanoid's throat, dealing damage and silencing it.
+**Garrotte** is an action granted by [Bhaalist Gloves](../../equipment/handwear/bhaalist-gloves.md) that allows the user to wrap a rope around a target humanoid's throat, dealing damage and silencing it.
 
 ## Description
 
-Wraps a shadow rope around a [Humanoid](https://bg3.wiki/wiki/Humanoid) creature's throat to start [Garrotting](https://bg3.wiki/wiki/Garrotted) it.
+Wraps a shadow rope around a [Humanoid](../../races/humanoid.md) creature's throat to start [Garrotting](../../conditions/garrotted.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10**: 1d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10**: 1d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -52,17 +52,17 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Garrotted
 
-**[Garrotted](https://bg3.wiki/wiki/Garrotted)**
+**[Garrotted](../../conditions/garrotted.md)**
 
 Duration: 3 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.
+- Affected entity is being strangled by a garrotte. It is [Silenced](../../conditions/silenced.md) and takes 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn.
 - Both the entity and the garrotter can't move until the condition ends.
 - If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends.
 
@@ -70,4 +70,4 @@ Duration: 3 turns
 
 Granted by items:
 
-- [Bhaalist Gloves](https://bg3.wiki/wiki/Bhaalist_Gloves)
+- [Bhaalist Gloves](../../equipment/handwear/bhaalist-gloves.md)

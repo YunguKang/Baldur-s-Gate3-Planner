@@ -32,7 +32,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Shadespell
 
-**[Shadespell](https://bg3.wiki/wiki/Shadespell_(condition))**
+**[Shadespell](../../conditions/shadespell-condition.md)**
 
 - As long as it remains obscured, the affected entity has +1 to spell save [DC](../../core-rules/dice-rolls.md).
 

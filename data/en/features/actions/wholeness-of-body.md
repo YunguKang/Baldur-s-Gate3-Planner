@@ -28,7 +28,7 @@ properties:
 
 ## Description
 
-Regain half your [Ki Points](../other/ki-point.md) and enter a temporary state of [Wholeness](https://bg3.wiki/wiki/Wholeness_of_Body_(condition)) where you regain Ki Points and have an extra [Bonus Action](../../core-rules/resources.md).
+Regain half your [Ki Points](../other/ki-point.md) and enter a temporary state of [Wholeness](../../conditions/wholeness-of-body-condition.md) where you regain Ki Points and have an extra [Bonus Action](../../core-rules/resources.md).
 
 ## Properties
 
@@ -47,7 +47,7 @@ UID
 
 ## Condition: Wholeness of Body
 
-**[Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body_(condition))**
+**[Wholeness of Body](../../conditions/wholeness-of-body-condition.md)**
 
 Duration: 3 turns
 

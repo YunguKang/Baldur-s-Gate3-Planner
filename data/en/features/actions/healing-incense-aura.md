@@ -47,15 +47,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md)
 
 ## Condition: Healing Incense Aura
 
-**[Healing Incense Aura](https://bg3.wiki/wiki/Healing_Incense_Aura_(condition))**
+**[Healing Incense Aura](../../conditions/healing-incense-aura-condition.md)**
 
 Duration: 10 turns
 
-- Applies [Healing Incense](https://bg3.wiki/wiki/Healing_Incense) to affected entity and allies within 9 m (30 ft), regaining 1d4 [Hit Points](../../core-rules/hit-points.md) per turn.
+- Applies [Healing Incense](../../conditions/healing-incense.md) to affected entity and allies within 9 m (30 ft), regaining 1d4 [Hit Points](../../core-rules/hit-points.md) per turn.
 
 ## How to learn
 

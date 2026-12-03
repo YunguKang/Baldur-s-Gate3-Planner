@@ -24,7 +24,7 @@ properties:
 
 # Barbed Vine
 
-**Barbed Vine** is a [class action](https://bg3.wiki/wiki/Class_action) used by [Shadow Creepers](https://bg3.wiki/wiki/Shadow_Creeper).
+**Barbed Vine** is a [class action](../../core-rules/actions.md) used by [Shadow Creepers](../../creatures/shadow-creeper.md).
 
 ## Description
 
@@ -32,10 +32,10 @@ Whip a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 6 m (20 ft)
 
 ## Technical details
@@ -46,8 +46,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper)
+Used by creatures: [Shadow Creeper](../../creatures/shadow-creeper.md)

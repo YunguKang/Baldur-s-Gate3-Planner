@@ -19,7 +19,7 @@ uids:
 
 # Darkvision
 
-> This article is about the passive feature found on many creatures/races. For other uses, see [Darkvision (disambiguation)](https://bg3.wiki/wiki/Darkvision_(disambiguation)).
+> This article is about the passive feature found on many creatures/races. For other uses, see [Darkvision (disambiguation)](../../disambiguation/darkvision-disambiguation.md).
 
 **Darkvision** is a passive feature that prevents [Disadvantage](../../core-rules/advantage.md) when attacking creatures in the dark within 12 m (40 ft), or 24 m (80 ft) for [Superior Darkvision](superior-darkvision.md). Some creatures have darkvision with custom range. Darkvision also affects [obscurity](../../core-rules/obscurity.md) mechanics.
 

@@ -61,4 +61,4 @@ Granted by the equipment:
 
 ## Notes
 
-- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion), and [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md) are examples which count as spell attacks.
+- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Merregon Potion](../../items/consumables/merregon-potion.md), and [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md) are examples which count as spell attacks.

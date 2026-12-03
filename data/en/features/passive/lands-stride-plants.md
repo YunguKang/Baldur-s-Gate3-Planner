@@ -16,9 +16,9 @@ uids:
 
 # Land's Stride: Plants
 
-> See also: [Land's Stride](https://bg3.wiki/wiki/Land's_Stride)
+> See also: [Land's Stride](../other/lands-stride.md)
 
-**Land's Stride: Plants** is a passive feature which confers immunity to many plant-based hazards. It is an unlisted component of the [Land's Stride](https://bg3.wiki/wiki/Land's_Stride) feature.
+**Land's Stride: Plants** is a passive feature which confers immunity to many plant-based hazards. It is an unlisted component of the [Land's Stride](../other/lands-stride.md) feature.
 
 ## Description
 
@@ -43,18 +43,18 @@ Classes:
 
 Used by creatures:
 
-- [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz)
+- [Dominica Arsetz](../../creatures/dominica-arsetz.md)
 
 ## Notes
 
 - This feature is hidden but is granted at the same time as [Land's Stride: Difficult Terrain](lands-stride-difficult-terrain.md).
 - It provides immunity to the following surfaces and conditions which inflict damage:
-  - [Constricted](https://bg3.wiki/wiki/Constricted)
-  - [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines)
-  - [Spike Growth](https://bg3.wiki/wiki/Spikes)
+  - [Constricted](../../conditions/constricted.md)
+  - [Shadow-Cursed Vines](../../core-rules/surfaces/shadow-cursed-vines.md)
+  - [Spike Growth](../../core-rules/surfaces/spikes.md)
 - It also provides immunity to the following surfaces and conditions which do not inflict damage:
   - [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)
   - [Entangled](../../conditions/entangled.md)
   - [Overgrown Foliage](../../conditions/overgrown-foliage.md)
-  - [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface))
-  - [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)
+  - [Plant Growth](../../core-rules/surfaces/plant-growth-surface.md)
+  - [Twisting Vines](../../core-rules/surfaces/twisting-vines.md)

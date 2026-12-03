@@ -33,7 +33,7 @@ properties:
 
 ## Description
 
-Use Necromatic magic to deal an additional 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Target must succeed a [Saving Throw](../../core-rules/saving-throws.md) or become [Feeble](https://bg3.wiki/wiki/Feeble).
+Use Necromatic magic to deal an additional 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Target must succeed a [Saving Throw](../../core-rules/saving-throws.md) or become [Feeble](../../conditions/feeble.md).
 
 ## Properties
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Feeble
 
-**[Feeble](https://bg3.wiki/wiki/Feeble)**
+**[Feeble](../../conditions/feeble.md)**
 
 Duration: 2 turns
 

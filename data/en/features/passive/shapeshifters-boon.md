@@ -32,7 +32,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Mark of the Shifter
 
-**[Mark of the Shifter](https://bg3.wiki/wiki/Mark_of_the_Shifter)**
+**[Mark of the Shifter](../../conditions/mark-of-the-shifter.md)**
 
 - While shapeshifting or disguising itself, the affected entity gains a +1d4 bonus to all [Ability Checks](../../core-rules/abilities.md).
 

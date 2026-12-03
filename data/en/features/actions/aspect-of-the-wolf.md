@@ -20,11 +20,11 @@ properties:
 
 # Aspect of the Wolf
 
-**Aspect of the Wolf** is a free action gained by [Wildheart](https://bg3.wiki/wiki/Wildheart) barbarians. This ability grants the barbarian and nearby allies a bonus to [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+**Aspect of the Wolf** is a free action gained by [Wildheart](../../classes/subclasses/wildheart.md) barbarians. This ability grants the barbarian and nearby allies a bonus to [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Description
 
-You and nearby allies add your Dexterity modifier as a bonus to [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+You and nearby allies add your Dexterity modifier as a bonus to [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Properties
 
@@ -40,14 +40,14 @@ UID
 
 ## Condition: Aspect of the Wolf Aura
 
-**[Aspect of the Wolf Aura](https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura)**
+**[Aspect of the Wolf Aura](../../conditions/aspect-of-the-wolf-aura.md)**
 
 Duration: Permanent
 
-- Affected entity and nearby allies have a +[Dexterity Modifier](https://bg3.wiki/wiki/Dexterity_Modifier) bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+- Affected entity and nearby allies have a +[Dexterity Modifier](../../core-rules/abilities.md) bonus to [Stealth](../../core-rules/skills/stealth.md) Checks.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)

@@ -40,7 +40,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz), [Inquisitor of the Absolute](https://bg3.wiki/wiki/Inquisitor_of_the_Absolute), [Ironhand Grenadier](https://bg3.wiki/wiki/Ironhand_Grenadier), [Lady Durinbold's Attendant](https://bg3.wiki/wiki/Lady_Durinbold's_Attendant), [Lord Portyr's Bodyguard](https://bg3.wiki/wiki/Lord_Portyr's_Bodyguard), [Oliver Quarlic](https://bg3.wiki/wiki/Oliver_Quarlic), [Orin](../../creatures/orin.md), [Quenora Grisly](https://bg3.wiki/wiki/Quenora_Grisly)
+- [Dominica Arsetz](../../creatures/dominica-arsetz.md), [Inquisitor of the Absolute](../../creatures/inquisitor-of-the-absolute.md), [Ironhand Grenadier](../../creatures/ironhand-grenadier.md), [Lady Durinbold's Attendant](../../creatures/lady-durinbolds-attendant.md), [Lord Portyr's Bodyguard](../../creatures/lord-portyrs-bodyguard.md), [Oliver Quarlic](../../creatures/oliver-quarlic.md), [Orin](../../creatures/orin.md), [Quenora Grisly](../../creatures/quenora-grisly.md)
 
 ## Brief preview
 

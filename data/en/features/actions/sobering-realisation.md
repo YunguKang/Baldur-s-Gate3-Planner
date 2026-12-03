@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-Hit a [Drunk](../../conditions/drunk.md) target and sober them up by dealing bonus [Psychic](../../core-rules/damage-types/psychic.md) damage. On a successful hit, the monk also loses [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)).
+Hit a [Drunk](../../conditions/drunk.md) target and sober them up by dealing bonus [Psychic](../../core-rules/damage-types/psychic.md) damage. On a successful hit, the monk also loses [Life of the Party](../../conditions/life-of-the-party-condition.md).
 
 ## Properties
 
@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
@@ -60,5 +60,5 @@ Classes:
 
 ## Bugs
 
-- The [Psychic](../../core-rules/damage-types/psychic.md) damage from this attack does not work with [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves) in Honour mode.
+- The [Psychic](../../core-rules/damage-types/psychic.md) damage from this attack does not work with [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md) in Honour mode.
 - This attack only deals 1d8 [Psychic](../../core-rules/damage-types/psychic.md) in Honour mode.

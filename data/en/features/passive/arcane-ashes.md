@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat).
+Whenever you deal [Fire](../../core-rules/damage-types/fire.md) damage, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Technical details
 
@@ -34,24 +34,24 @@ Stats functor context: `OnDamage`
 
 ## Condition: Heat
 
-**[Heat](https://bg3.wiki/wiki/Heat)**
+**[Heat](../../conditions/heat.md)**
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](heat-convergence.md).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves)
+- [Thermoarcanic Gloves](../../equipment/handwear/thermoarcanic-gloves.md)
 
 Used by creatures:
 
-- [Kansif](https://bg3.wiki/wiki/Kansif)
+- [Kansif](../../creatures/kansif.md)
 
 ## Notes
 
-- Arcane Ashes only triggers once per attack, but may be triggered multiple times by casting [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) which counts each ray as a separate attack.
+- Arcane Ashes only triggers once per attack, but may be triggered multiple times by casting [Scorching Ray](../../spells/level-2/scorching-ray.md) which counts each ray as a separate attack.

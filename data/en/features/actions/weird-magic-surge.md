@@ -19,7 +19,7 @@ properties:
 
 # Weird Magic Surge
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
 **Weird Magic Surge** is a legendary action available to [Ethel](https://bg3.wiki/wiki/Ethel) in Honour mode, which she can use to create illusory duplicates immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
 
@@ -37,4 +37,4 @@ Used by creatures: [Ethel](https://bg3.wiki/wiki/Ethel)
 
 ## Bugs
 
-- [Silence](https://bg3.wiki/wiki/Silenced) does not prevent Ethel from casting this spell despite it requiring a verbal component.
+- [Silence](../../conditions/silenced.md) does not prevent Ethel from casting this spell despite it requiring a verbal component.

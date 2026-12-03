@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The hit points and damage of the Deep Rothé form increase with druid level, as shown in the table below:
 
-| Druid level | Hit points | [Charge](charge-deep-rothe.md) | [Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) |
+| Druid level | Hit points | [Charge](charge-deep-rothe.md) | [Gore](gore-deep-rothe.md) |
 |---|---|---|---|
 | 4 | 23 | +1d6 | +1d6 |
 | 6 | 28 | +1d6 | +1d6 |
@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Deep Rothé
 
@@ -75,9 +75,9 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 - **[Dancing Lights](dancing-lights-deep-rothe.md) (Bonus Action)**: Illuminate a 9 m / 30 ft radius.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) (Action)**: Impale a target
+- **[Gore](gore-deep-rothe.md) (Action)**: Impale a target
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 

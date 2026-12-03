@@ -25,19 +25,19 @@ properties:
 
 # Healing Vapours
 
-**Healing Vapours** is a [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon) action. You can use this ability to heal nearby creatures or hurt them if you are poisoned.
+**Healing Vapours** is a [Water Myrmidon](../../creatures/water-myrmidon.md) action. You can use this ability to heal nearby creatures or hurt them if you are poisoned.
 
 ## Description
 
-Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](../../core-rules/hit-points.md).
 
-If you are [Poisoned](https://bg3.wiki/wiki/Poisoned), the water is tainted, and instead of healing it deals 2d8 [Poison](https://bg3.wiki/wiki/Poison) damage to nearby creatures.
+If you are [Poisoned](../../conditions/poisoned.md), the water is tainted, and instead of healing it deals 2d8 [Poison](../../core-rules/damage-types/poison.md) damage to nearby creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Poison](https://bg3.wiki/wiki/Poison) (If myrmidon is poisoned)
-- **Healing: 2~16**: 2d8 [Healing](https://bg3.wiki/wiki/Healing) (If myrmidon is not poisoned)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Poison](../../core-rules/damage-types/poison.md) (If myrmidon is poisoned)
+- **Healing: 2~16**: 2d8 [Healing](../../core-rules/healing.md) (If myrmidon is not poisoned)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
@@ -45,7 +45,7 @@ If you are [Poisoned](https://bg3.wiki/wiki/Poisoned), the water is tainted, and
 
 ## At higher levels
 
-- At druid level 10 in [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) form, this ability does +1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) healing or +1d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
+- At druid level 10 in [Wild Shape: Water Myrmidon](wild-shape-water-myrmidon.md) form, this ability does +1d6 [Hit Points](../../core-rules/hit-points.md) healing or +1d6 [Poison](../../core-rules/damage-types/poison.md) damage.
 - At druid level 12, this extra damage or healing increases to 1d8.
 
 ## Technical details
@@ -56,13 +56,13 @@ UID
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: 3 turnsAoE: 9 m (30 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: 3 turnsAoE: 9 m (30 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
-Used by creatures: [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon)
+Used by creatures: [Water Myrmidon](../../creatures/water-myrmidon.md)
 
 ## Notes
 
-- Prior to Patch 8, this ability also applied [Wet](https://bg3.wiki/wiki/Wet) to all creatures in the radius.
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)'s Water Myrmidon has a unique variant of this action which cannot be used if the Myrmidon is poisoned, effectively only allowing healing whenever it is used.
+- Prior to Patch 8, this ability also applied [Wet](../../conditions/wet.md) to all creatures in the radius.
+- [Lorroakan](../../creatures/lorroakan.md)'s Water Myrmidon has a unique variant of this action which cannot be used if the Myrmidon is poisoned, effectively only allowing healing whenever it is used.

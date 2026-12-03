@@ -15,7 +15,7 @@ uids:
 
 # Unstable Blood
 
-> See also: [Unstable Blood (surface)](https://bg3.wiki/wiki/Unstable_Blood_(surface))
+> See also: [Unstable Blood (surface)](../../core-rules/surfaces/unstable-blood-surface.md)
 
 **Unstable Blood** is a permanent passive feature which causes a creature's blood to explode when in contact with fire.
 
@@ -39,5 +39,5 @@ Other ways to learn:
 
 ## Notes
 
-- When the player character would normally generate a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface around them, they instead create [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)); it becomes [Fire](../../core-rules/surfaces/fire-surface.md) if it receives fire damage.
+- When the player character would normally generate a [Blood](../../core-rules/surfaces/blood-surface.md) surface around them, they instead create [Unstable Blood](../../core-rules/surfaces/unstable-blood-surface.md); it becomes [Fire](../../core-rules/surfaces/fire-surface.md) if it receives fire damage.
 - Total damage from surface can be increased by [Lightning Charges](../../conditions/lightning-charges.md), and [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md).

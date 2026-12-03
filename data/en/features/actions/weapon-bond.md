@@ -58,7 +58,7 @@ Classes:
 - Only one weapon can be bound at a time. Attempting to bind another weapon causes the previous to be unbound.
 - Works only with melee weapons.
 - This effect is well-suited to thrown weapons given to characters who utilize the [Tavern Brawler](../passive/tavern-brawler.md) feat.
-- Know that binding a weapon does *not* grant it the [Thrown](../../equipment/weapon-properties/thrown.md) property if it does not already have it. Only weapons with the Thrown property do their full weapon damage, including any added elemental effects (such as from the [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)); otherwise they only do basic damage of an Improvised Weapon based purely on their weight.
+- Know that binding a weapon does *not* grant it the [Thrown](../../equipment/weapon-properties/thrown.md) property if it does not already have it. Only weapons with the Thrown property do their full weapon damage, including any added elemental effects (such as from the [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md)); otherwise they only do basic damage of an Improvised Weapon based purely on their weight.
 
 ## Bugs
 

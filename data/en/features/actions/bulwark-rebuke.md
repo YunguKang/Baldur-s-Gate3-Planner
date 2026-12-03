@@ -24,20 +24,20 @@ properties:
 
 # Bulwark Rebuke
 
-**Bulwark Rebuke** is a reaction gained from the [Rebuke of the Mighty](https://bg3.wiki/wiki/Rebuke_of_the_Mighty) passive feature that allows you to strike back at an enemy that hits you, dealing damage and knocking them [Prone](https://bg3.wiki/wiki/Prone).
+**Bulwark Rebuke** is a reaction gained from the [Rebuke of the Mighty](../passive/rebuke-of-the-mighty.md) passive feature that allows you to strike back at an enemy that hits you, dealing damage and knocking them [Prone](../../conditions/prone.md).
 
 ## Description
 
-When a foe hits you with a melee attack, deal it 2d4 [Force](https://bg3.wiki/wiki/Force) and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+When a foe hits you with a melee attack, deal it 2d4 [Force](../../core-rules/damage-types/force.md) and possibly knock it [Prone](../../conditions/prone.md).
 
-The creature takes half damage on a successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+The creature takes half damage on a successful [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
-- **Damage: 2~8**: 2d4 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Reaction](../../core-rules/resources.md)
+- **Damage: 2~8**: 2d4 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes 1d4 [Force](https://bg3.wiki/wiki/Force) damage but is not knocked [Prone](https://bg3.wiki/wiki/Prone).)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes 1d4 [Force](../../core-rules/damage-types/force.md) damage but is not knocked [Prone](../../conditions/prone.md).)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,25 +48,25 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Granted by items:
 
-- [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress)
+- [Viconia's Walking Fortress](../../equipment/shields/viconias-walking-fortress.md)
 
 ## Notes
 

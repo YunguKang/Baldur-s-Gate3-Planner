@@ -15,11 +15,11 @@ uids:
 
 # Steeped in Slaughter
 
-**Steeped in Slaughter** is a passive feature of [Redcap](https://bg3.wiki/wiki/Redcap)'s that lets them attacks at advantage against Bleeding foes.
+**Steeped in Slaughter** is a passive feature of [Redcap](../../races/redcap.md)'s that lets them attacks at advantage against Bleeding foes.
 
 ## Description
 
-Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding) foes.
+Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) made against [Bleeding](../../conditions/bleeding.md) foes.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 Used by creatures:
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL), [Flaming Pete](https://bg3.wiki/wiki/Flaming_Pete), [Fred](https://bg3.wiki/wiki/Fred), [Jatlo](https://bg3.wiki/wiki/Jatlo), [Maggoty Jim](https://bg3.wiki/wiki/Maggoty_Jim), [Paramidious](https://bg3.wiki/wiki/Paramidious), [Redcap (creature)](https://bg3.wiki/wiki/Redcap_(creature)), [Redcap Boatswain](https://bg3.wiki/wiki/Redcap_Boatswain), [Silas Silvertongue](https://bg3.wiki/wiki/Silas_Silvertongue)
+- [BOOOAL](../../creatures/boooal.md), [Flaming Pete](../../creatures/flaming-pete.md), [Fred](../../creatures/fred.md), [Jatlo](../../creatures/jatlo.md), [Maggoty Jim](../../creatures/maggoty-jim.md), [Paramidious](../../creatures/paramidious.md), [Redcap (creature)](../../creatures/redcap-creature.md), [Redcap Boatswain](../../creatures/redcap-boatswain.md), [Silas Silvertongue](../../creatures/silas-silvertongue.md)
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding) foes.
+[Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) made against [Bleeding](../../conditions/bleeding.md) foes.

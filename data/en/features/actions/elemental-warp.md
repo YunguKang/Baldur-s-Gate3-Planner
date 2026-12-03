@@ -27,7 +27,7 @@ properties:
 
 # Elemental Warp
 
-**Elemental Warp** is a bonus action available to [elementals](https://bg3.wiki/wiki/Elemental) and [myrmidons](https://bg3.wiki/wiki/Myrmidon) that lets them teleport to an unoccupied space up to 18 m (60 ft) away. It is mechanically equivalent to an at-will [Misty Step](https://bg3.wiki/wiki/Misty_Step).
+**Elemental Warp** is a bonus action available to [elementals](../../races/elemental.md) and [myrmidons](../../creatures/myrmidon.md) that lets them teleport to an unoccupied space up to 18 m (60 ft) away. It is mechanically equivalent to an at-will [Misty Step](../../spells/level-2/misty-step.md).
 
 ## Description
 
@@ -35,7 +35,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -60,8 +60,8 @@ UIDs
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), Wildshape
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), Wildshape
 
 ## How to learn
 
-Used by creatures: [Air Elemental](https://bg3.wiki/wiki/Air_Elemental), [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon), [Earth Elemental](https://bg3.wiki/wiki/Earth_Elemental), [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon), [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental), [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon), [Water Elemental](https://bg3.wiki/wiki/Water_Elemental), and [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon)
+Used by creatures: [Air Elemental](../../creatures/air-elemental.md), [Air Myrmidon](../../creatures/air-myrmidon.md), [Earth Elemental](../../creatures/earth-elemental.md), [Earth Myrmidon](../../creatures/earth-myrmidon.md), [Fire Elemental](../../creatures/fire-elemental.md), [Fire Myrmidon](../../creatures/fire-myrmidon.md), [Water Elemental](../../creatures/water-elemental.md), and [Water Myrmidon](../../creatures/water-myrmidon.md)

@@ -25,7 +25,7 @@ properties:
 
 Take the shape of an Air Myrmidon.
 
-Your air myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), [Electrified Flail](electrified-flail.md), and [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex).
+Your air myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Invisibility](invisibility-air-myrmidon.md), [Electrified Flail](electrified-flail.md), and [Raging Vortex](raging-vortex.md).
 
 ## Properties
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Air Myrmidon
 
@@ -66,21 +66,21 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 18 |
 | Size | Size | Small |
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Electrified Flail](electrified-flail.md) (Action)**: Clout a foe with your lightning-suffused flail and [Stun](../../conditions/stunned.md) them.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Invisibility](invisibility-air-myrmidon.md) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../../conditions/silenced.md) creatures.
+- **[Raging Vortex](raging-vortex.md) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../../conditions/silenced.md) creatures.
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
+- **[Ethereal](../passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
 
 ## How to learn
 

@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Area: Spreading Spores
 
-**[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(area))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Beautiful as suspended snow, these spores sting your cheeks, set fire to your trachea, and putrefy your lungs. Type: [Summoned](../../core-rules/areas.md) Condition: Spreading Spores **[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(condition))**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn.
+**[Spreading Spores](../../spells/areas/spreading-spores-area.md)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Beautiful as suspended snow, these spores sting your cheeks, set fire to your trachea, and putrefy your lungs. Type: [Summoned](../../core-rules/areas.md) Condition: Spreading Spores **[Spreading Spores](../../conditions/spreading-spores-condition.md)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn.
 
 ## How to learn
 
@@ -70,4 +70,4 @@ Classes:
 
 - Similar to [Cloudkill](../../spells/level-5/cloudkill.md), the initial use applies the condition dealing 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and the enemy takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) at the beginning of their turn.
 - The Spreading Spore area is not treated as as a regular cloud layer, and stacks with other clouds such as [Cloudkill](../../spells/level-5/cloudkill.md) or [Darkness](../../spells/level-2/darkness.md).
-- Spreading Spore works neither with [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), nor with [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md), except on a successful save due to a buggy interaction, and [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power). This is unlike [Cloudkill](../../spells/level-5/cloudkill.md) or [Wall of Fire](../../spells/level-4/wall-of-fire.md), which both have a bug that allows them to proc Arcane Synergy and Arcane Acuity.
+- Spreading Spore works neither with [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), nor with [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md), except on a successful save due to a buggy interaction, and [Gloves of Battlemage's Power](../../equipment/handwear/gloves-of-battlemages-power.md). This is unlike [Cloudkill](../../spells/level-5/cloudkill.md) or [Wall of Fire](../../spells/level-4/wall-of-fire.md), which both have a bug that allows them to proc Arcane Synergy and Arcane Acuity.

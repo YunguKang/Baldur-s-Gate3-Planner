@@ -26,22 +26,22 @@ properties:
 
 # Recast Dazzling Ray
 
-**Recast Dazzling Ray** is a weapon action granted by [Fabricated Arbalest](https://bg3.wiki/wiki/Fabricated_Arbalest) after using the initial [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray) action. It is equivalent to the initial attack, but has a chance to burn the caster on each recast.
+**Recast Dazzling Ray** is a weapon action granted by [Fabricated Arbalest](../../equipment/weapons/fabricated-arbalest.md) after using the initial [Dazzling Ray](dazzling-ray.md) action. It is equivalent to the initial attack, but has a chance to burn the caster on each recast.
 
 ## Description
 
-Unleash a beam of brilliant light that [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path.
+Unleash a beam of brilliant light that [Blinds](../../conditions/blinded.md) all creatures in its path.
 
-Recasting this spell may [Burn](https://bg3.wiki/wiki/Burning) you.
+Recasting this spell may [Burn](../../conditions/burning.md) you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 18 m (60 ft) Line
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -51,40 +51,40 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Blinded (Sunbeam)
 
-**[Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam))**
+**[Blinded](../../conditions/blinded-sunbeam.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by spells:
 
-- [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray)
+- [Dazzling Ray](dazzling-ray.md)
 
 ## Notes
 
-- Dazzling Ray uses the wielder's [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) rather than their [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) and does not involve an attack roll. Consequently, it does not count as an attack for [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
-- When casting Recast Dazzling Ray, the wielder makes a hidden [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid being [Burned](https://bg3.wiki/wiki/Burning) for 2 turns.
-- When the wielder is burned, they immediately take 1d4 [Fire](https://bg3.wiki/wiki/Fire) which may break their concentration on Dazzling Ray.
+- Dazzling Ray uses the wielder's [spell save DC](../../core-rules/dice-rolls.md) rather than their [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) and does not involve an attack roll. Consequently, it does not count as an attack for [Extra Attack](../passive/extra-attack.md).
+- When casting Recast Dazzling Ray, the wielder makes a hidden [DC](../../core-rules/dice-rolls.md) 14 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to avoid being [Burned](../../conditions/burning.md) for 2 turns.
+- When the wielder is burned, they immediately take 1d4 [Fire](../../core-rules/damage-types/fire.md) which may break their concentration on Dazzling Ray.
 
 ## Bugs
 

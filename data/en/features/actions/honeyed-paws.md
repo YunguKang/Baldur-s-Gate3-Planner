@@ -24,18 +24,18 @@ properties:
 
 # Honeyed Paws
 
-**Honeyed Paws** is an action gained by the [Beast Master's](https://bg3.wiki/wiki/Beast_Master) [Bear Companion](https://bg3.wiki/wiki/Bear_Companion) at level 5. It is an upgraded claw attack which can additionally disarm or knock down the target.
+**Honeyed Paws** is an action gained by the [Beast Master's](../../classes/subclasses/beast-master.md) [Bear Companion](bear-companion.md) at level 5. It is an upgraded claw attack which can additionally disarm or knock down the target.
 
 ## Description
 
-Lash out with paws sticky from honey and [Disarm](https://bg3.wiki/wiki/Disarmed) your target. If it isn't holding any weapons, it falls [Prone](https://bg3.wiki/wiki/Prone) instead.
+Lash out with paws sticky from honey and [Disarm](../../conditions/disarmed.md) your target. If it isn't holding any weapons, it falls [Prone](../../conditions/prone.md) instead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8 + modifiers**: 1d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8 + modifiers**: 1d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
 Duration: 1 turn
 
@@ -58,23 +58,23 @@ Duration: 1 turn
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens) and [Ursa Major](https://bg3.wiki/wiki/Ursa_Major)
+Used by creatures: [Ursa Ingens](../../creatures/ursa-ingens.md) and [Ursa Major](../../creatures/ursa-major.md)
 
 ## Notes
 

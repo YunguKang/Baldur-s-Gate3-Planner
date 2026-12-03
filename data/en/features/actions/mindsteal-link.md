@@ -22,25 +22,25 @@ properties:
 
 # Mindsteal Link
 
-> See also: [Mindsteal Tempest](https://bg3.wiki/wiki/Mindsteal_Tempest)
+> See also: [Mindsteal Tempest](mindsteal-tempest.md)
 
-**Mindsteal Link** is a free action used by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz) which leeches his foe's psychic energy to make him stronger, and the foe weaker. In [Honour mode](https://bg3.wiki/wiki/Honour_mode), W'wargaz can additionally use this action as a free reaction whenever his [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) strike an enemy.
+**Mindsteal Link** is a free action used by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz) which leeches his foe's psychic energy to make him stronger, and the foe weaker. In [Honour mode](../../core-rules/difficulty.md), W'wargaz can additionally use this action as a free reaction whenever his [Mind-Claw of Tu'narath](../../creatures/mind-claw-of-tunarath.md) strike an enemy.
 
 ## Description
 
 Leech off a foe's psychic energy to make them more vulnerable and strengthen yourself.
 
-You gain a +1 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deal an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) with weapon attacks.
+You gain a +1 bonus to your [Armour Class](../../core-rules/armour-class.md) and deal an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) with weapon attacks.
 
-The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](../../core-rules/resistances.md) to Psychic damage.
 
 The spell ends if the target damages the spellcaster.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 20 m (67 ft)
 
 ## Technical details
@@ -53,25 +53,25 @@ Normal action
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Mindsteal Link (source, condition)
 
-**[Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link_(source,_condition))**
+**[Mindsteal Link](../../conditions/mindsteal-link-source-condition.md)**
 
 - Leeching the psychic energy of those around him.
-- Receives a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per creature he's connected to.
+- Receives a +1 bonus to [Armour Class](../../core-rules/armour-class.md) and deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) per creature he's connected to.
 
 ## Condition: Mindsteal Link (target, condition)
 
-**[Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link_(target,_condition))**
+**[Mindsteal Link](../../conditions/mindsteal-link-target-condition.md)**
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Being drained by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz).
-- Received a -2 penalty on its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+- Being drained by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz).
+- Received a -2 penalty on its [Armour Class](../../core-rules/armour-class.md) and is [Vulnerable](../../core-rules/resistances.md) to Psychic damage.
 - Condition ends when the affected entity damages Ch'r'ai W'wargaz.
 
 ## How to learn
 
-Used by creatures: [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz)
+Used by creatures: [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz)

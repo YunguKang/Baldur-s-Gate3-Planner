@@ -44,16 +44,16 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Spell Slot Restoration Level 1](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_1)
-- [Spell Slot Restoration Level 2](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_2)
-- [Spell Slot Restoration Level 3](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_3)
-- [Spell Slot Restoration Level 4](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_4)
-- [Spell Slot Restoration Level 5](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_5)
-- [Spell Slot Restoration Level 6](https://bg3.wiki/wiki/Spell_Slot_Restoration_Level_6)
+- [Spell Slot Restoration Level 1](spell-slot-restoration-level-1.md)
+- [Spell Slot Restoration Level 2](spell-slot-restoration-level-2.md)
+- [Spell Slot Restoration Level 3](spell-slot-restoration-level-3.md)
+- [Spell Slot Restoration Level 4](spell-slot-restoration-level-4.md)
+- [Spell Slot Restoration Level 5](spell-slot-restoration-level-5.md)
+- [Spell Slot Restoration Level 6](spell-slot-restoration-level-6.md)
 
 ## How to learn
 

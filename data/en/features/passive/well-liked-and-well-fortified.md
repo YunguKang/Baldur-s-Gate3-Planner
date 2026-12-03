@@ -31,7 +31,7 @@ UID
 
 ## Condition: Temporary Hit Points (Well-Liked and Well-Fortified)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Well-Liked_and_Well-Fortified))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-well-liked-and-well-fortified.md)**
 
 - Well-Liked and Well-Fortified: instead of dying, you have gained [temporary hit points](../../core-rules/hit-points.md) equal to your Charisma modifier.
 

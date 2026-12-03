@@ -50,6 +50,6 @@ Classes:
 ## Related features
 
 - [Shadow Step](shadow-step.md) - Similar action available to [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monks at level 6
-- [Shadow Teleport (Meazel)](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) - Similar action used by [meazels](../../races/meazel.md)
-- [Shadow Teleport (Meenlock)](https://bg3.wiki/wiki/Shadow_Teleport_(Meenlock)) - Similar action used by [meenlocks](../../races/meenlock.md)
+- [Shadow Teleport (Meazel)](shadow-teleport-meazel.md) - Similar action used by [meazels](../../races/meazel.md)
+- [Shadow Teleport (Meenlock)](shadow-teleport-meenlock.md) - Similar action used by [meenlocks](../../races/meenlock.md)
 - [Shadow Teleportation](shadow-teleportation.md) - Similar action granted by the [Dark Justiciar Boots](../../equipment/footwear/dark-justiciar-boots.md)

@@ -41,13 +41,13 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Variants
 
-- [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure)
-- [Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing)
-- [Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing)
+- [Lay on Hands: Cure](lay-on-hands-cure.md)
+- [Lay on Hands: Greater Healing](lay-on-hands-greater-healing.md)
+- [Lay on Hands: Lesser Healing](lay-on-hands-lesser-healing.md)
 
 ## How to learn
 

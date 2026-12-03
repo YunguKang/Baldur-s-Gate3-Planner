@@ -85,7 +85,7 @@ The rule changes described on this page and related pages are written with the a
 
 ### Wild Magic (Path of Wild Magic)
 
-> See also: [Wild Magic](https://bg3.wiki/wiki/Wild_Magic)
+> See also: [Wild Magic](../../disambiguation/wild-magic.md)
 
 - Magic Awareness lets anyone within 3m add their [Proficiency Bonus](../../core-rules/proficiency.md) to [Saving Throws](../../core-rules/saving-throws.md) against spells.
   - As opposed to letting the Barbarian identify the location and school of an upcoming spell within 60 feet that is not behind complete cover.
@@ -180,7 +180,7 @@ The rule changes described on this page and related pages are written with the a
 - This subclass was added in [Patch 8](../../meta/patch-notes-patch-8.md).
 - The level 9 domain spell Antilife Shell is replaced with [Contagion](../../spells/level-5/contagion.md).
 - [Inescapable Destruction](../passive/inescapable-destruction.md) applies to all Necrotic damage dealt by the Cleric, not just that from their spells and Channel Divinity effects.
-  - This is mainly relevant for items that deal Necrotic damage on their own (such as the [Dagger of Shar](../../equipment/weapons/dagger-of-shar.md)) or add Necrotic damage to existing attacks (such as the [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))).
+  - This is mainly relevant for items that deal Necrotic damage on their own (such as the [Dagger of Shar](../../equipment/weapons/dagger-of-shar.md)) or add Necrotic damage to existing attacks (such as the [Dark Justiciar Gauntlets](../../equipment/handwear/dark-justiciar-gauntlets-uncommon.md)).
 
 ### Life Domain
 
@@ -261,7 +261,7 @@ The rule changes described on this page and related pages are written with the a
 - The Druidic language (and languages in general) is not available.
 - [Wild Strike](../passive/wild-strike.md) is a new level 5 feature that grants an extra attack when taking the Attack action while in Wild Shape. [Improved Wild Strike](../passive/improved-wild-strike.md) adds an additional attack at level 10.
 - [Wild Shape](../actions/wild-shape.md) has several changes:
-  - While in Wild Shape, some actions associated with spells a druid casts before entering Wild Shape (e.g. [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)) are not available while in Wild Shape. This appears to be due to these actions being implemented as "spells" in the game engine and thus falling under the general prohibition on casting spells while in Wild Shape. These actions become available again if the druid leaves Wild Shape before the spell ends.
+  - While in Wild Shape, some actions associated with spells a druid casts before entering Wild Shape (e.g. [Activate Call Lightning](../../spells/level-3/activate-call-lightning.md)) are not available while in Wild Shape. This appears to be due to these actions being implemented as "spells" in the game engine and thus falling under the general prohibition on casting spells while in Wild Shape. These actions become available again if the druid leaves Wild Shape before the spell ends.
   - The rules for which class features, racial features, and feats still work while in Wild Shape are not internally consistent and do not always match the 5e rules. See [List of features that work in Wild Shape](../../lists/list-of-features-that-work-in-wild-shape.md) for a detailed analysis of things that do and don't work.
   - There is no time limit on how long the transformation can last, though it ends automatically if the character enters an important dialogue scene (e.g. meeting a companion).
   - While in a Wild Shape form that has its own innately available spells, the Druid can cast those spells (though they still can't cast their normal spells). According to 5e Rules As Written, Druids under level 18 cannot cast *any* spells while in Wild Shape.
@@ -323,9 +323,9 @@ The rule changes described on this page and related pages are written with the a
 > See also: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 - This subclass was added in [Patch 8](../../meta/patch-notes-patch-8.md).
-- The [Starry Form: Archer](../actions/starry-form-archer.md) form's attack, [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow), is implemented as a spell in BG3, unlike in the tabletop version. The practical impact of this is that it can be interrupted with [Counterspell](../../spells/level-3/counterspell.md).
+- The [Starry Form: Archer](../actions/starry-form-archer.md) form's attack, [Luminous Arrow](../../spells/level-1/luminous-arrow.md), is implemented as a spell in BG3, unlike in the tabletop version. The practical impact of this is that it can be interrupted with [Counterspell](../../spells/level-3/counterspell.md).
 - The [Starry Form: Chalice](../actions/starry-form-chalice.md) form is more limited in when it can be triggered than in 5e. See the ability's page for details.
-- The [Starry Form: Dragon](../actions/starry-form-dragon.md) form does not provide any benefit to Intelligence and Wisdom checks, only to Concentration saving throws. However, it also provides a bonus action offensive ability called [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath) that is not in the tabletop version. This is a cone AoE damage effect similar to a [Dragonborn](../../races/dragonborn.md) breath weapon.
+- The [Starry Form: Dragon](../actions/starry-form-dragon.md) form does not provide any benefit to Intelligence and Wisdom checks, only to Concentration saving throws. However, it also provides a bonus action offensive ability called [Dazzling Breath](../actions/dazzling-breath.md) that is not in the tabletop version. This is a cone AoE damage effect similar to a [Dragonborn](../../races/dragonborn.md) breath weapon.
 - The various [Cosmic Omen](../passive/cosmic-omen.md) reactions only trigger if an ally's roll would fail without them, or an enemy's roll would succeed without them (similar to the BG3 version of [Bardic Inspiration](../actions/bardic-inspiration-class-action.md)).
 - The level 10 feature Twinkling Constellations allows switching Starry Forms as a free action at *any* time during the character's turn, not just at the start of their turn. It can still only be done once per turn.
 
@@ -364,12 +364,12 @@ The rule changes described on this page and related pages are written with the a
   - Attack manoeuvres are chosen at the time the attack is attempted, rather than after seeing that the attack hits. The superiority die is still not expended on a miss.
   - None of the manoeuvres can be used in conjunction with any attack made as a bonus action.
   - [Commander's Strike](../actions/commanders-strike.md) causes the targeted ally to make an extra attack using a reaction on *their* next turn, rather than immediately. It does not add the superiority die to the ally's attack roll.
-  - [Distracting Strike](https://bg3.wiki/wiki/Distracting_Strike_(Melee)) can apply advantage multiple times if the next attack against the target involves multiple simultaneous attack rolls (e.g. [Scorching Ray](../../spells/level-2/scorching-ray.md)).
+  - [Distracting Strike](../actions/distracting-strike-melee.md) can apply advantage multiple times if the next attack against the target involves multiple simultaneous attack rolls (e.g. [Scorching Ray](../../spells/level-2/scorching-ray.md)).
   - [Evasive Footwork](../actions/evasive-footwork.md) imposes disadvantage on melee attacks against the Fighter, rather than rolling the superiority die and adding that to the Fighter's AC. It also does not require the Fighter to actually move.
-  - [Feinting Attack](https://bg3.wiki/wiki/Feinting_Attack) requires the use of an entire action (rather than just one attack out of an Attack action) in addition to a bonus action.
+  - [Feinting Attack](../actions/feinting-attack.md) requires the use of an entire action (rather than just one attack out of an Attack action) in addition to a bonus action.
   - Parry and Lunging Attack are not in the game, nor are any of the additional options added in *Tasha's Cauldron of Everything*.
-  - [Rally](https://bg3.wiki/wiki/Rally) gives a flat +8 Temporary HP, instead of rolling the superiority die and adding the Fighter's Charisma modifier.
-  - [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) is now an action that does a whirlwind with superiority die as damage.
+  - [Rally](../actions/rally.md) gives a flat +8 Temporary HP, instead of rolling the superiority die and adding the Fighter's Charisma modifier.
+  - [Sweeping Attack](../actions/sweeping-attack.md) is now an action that does a whirlwind with superiority die as damage.
     - As opposed to a free situational action triggered by a melee hit that applies the attack roll to a selectable second target with superiority die as damage.
 - The level 7 feature Know Your Enemy is not present.
   - All of the information this feature would grant can be freely obtained by selecting "Examine" on an enemy.
@@ -405,7 +405,7 @@ The rule changes described on this page and related pages are written with the a
 - [Flurry of Blows](../actions/flurry-of-blows.md) does not require taking the Attack action first. (The bonus action unarmed strike granted by the Martial Arts feature still does.)
 - Both [Step of the Wind](../../conditions/step-of-the-wind.md) options allow jumping without using a bonus action.
 - Return attacks made using [Deflect Missiles](../passive/deflect-missiles.md) count as unarmed strikes.
-  - This means that they benefit from the effects of a variety of items, such as [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) or [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant), which improve all unarmed attacks.
+  - This means that they benefit from the effects of a variety of items, such as [Thunderpalm Strikers](../../equipment/handwear/thunderpalm-strikers.md) or [Gauntlet of the Tyrant](../../equipment/handwear/gauntlet-of-the-tyrant.md), which improve all unarmed attacks.
 - [Slow Fall](../passive/slow-fall.md) grants resistance to falling damage, rather than reducing fall damage by 5 times the class level.
   - Although multiple sources of resistance to the same type of damage generally do not stack with each other, resistance to falling damage *does* stack with general resistance to bludgeoning damage. As such, a Monk with Slow Fall who has bludgeoning resistance from some other source has falling damage reduced by 75% rather than 50%. However, multiple effects that grant resistance to falling damage specifically still don't stack with each other.
 - [Stillness of Mind](../actions/stillness-of-mind.md) is automatically cast to end the [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md) conditions at the cost of an [Action](../../core-rules/resources.md) at the start of turn. There is no way to disable this feature in game.
@@ -481,9 +481,9 @@ The rule changes described on this page and related pages are written with the a
   - As opposed to sensing the type of nearby creatures or consecrated objects, Charisma modifier + 1 times per Long Rest.
 - Changes to [Lay on Hands](../actions/lay-on-hands.md):
   - Instead of a pool of hit points equal to 5 times the Paladin's class level, the feature has 3 charges (increasing to 4 at level 4, and 5 at level 10). They are still restored on a long rest. The charges can be spent in the following ways, each of which uses an action:
-    - [Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) costs 1 charge and restores hit points equal to twice the Paladin's class level.
-    - [Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) costs 2 charges and restores hit points equal to four times the Paladin's class level.
-    - [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure) costs 2 charges and removes poison and disease effects.
+    - [Lay on Hands: Lesser Healing](../actions/lay-on-hands-lesser-healing.md) costs 1 charge and restores hit points equal to twice the Paladin's class level.
+    - [Lay on Hands: Greater Healing](../actions/lay-on-hands-greater-healing.md) costs 2 charges and restores hit points equal to four times the Paladin's class level.
+    - [Lay on Hands: Cure](../actions/lay-on-hands-cure.md) costs 2 charges and removes poison and disease effects.
   - The "Cure" option removes *all* poisons and diseases with a single use, rather than having to activate it once for each effect.
 - Characters can prepare a number of Paladin spells equal to their Paladin level plus their Charisma modifier.
   - This is a very significant increase compared to 5e rules, in which this scales with *half* the Paladin level (rounded down).
@@ -626,7 +626,7 @@ The rule changes described on this page and related pages are written with the a
 - Thieves' Cant (and languages in general) are not available.
   - However, some of the Rogue class-specific conversation options imply the use of Thieves' Cant.
 - Uncanny Dodge seems to be intended to work the same way it does in tabletop D&D, but has some bugs related to the reaction mechanics (mainly that it only triggers if a Reaction is available, but doesn't actually use the Reaction).
-- Evasion works on a variety of effects that it would not in tabletop D&D because they do not use a Dexterity saving throw; see [here](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)) for details.
+- Evasion works on a variety of effects that it would not in tabletop D&D because they do not use a Dexterity saving throw; see [here](../../spells/technical/canareadamageevade-spell-flag.md) for details.
 - Although Reliable Talent works the same way it does in tabletop D&D, it should be noted that in BG3 it removes the possibility of an automatic failure on a proficient ability check due to rolling a natural 1 (a mechanic that is not in tabletop D&D).
 
 ### Arcane Trickster
@@ -740,7 +740,7 @@ The rule changes described on this page and related pages are written with the a
 - Storm Spells is a new feature granting automatic access to several themed spells. This replaces Storm Guide from 5e, which granted some weather control ability.
   - This is similar to the origin spells granted by newer 5e Sorcerer subclasses such as Aberrant Mind or Clockwork Soul, but all granted at level 6.
 - The area affected by [Heart of the Storm](../passive/heart-of-the-storm.md)'s extra damage is expanded to a 20 foot radius (from 10 feet in 5e).
-- [Storm's Fury](https://bg3.wiki/wiki/Storm's_Fury) is granted at 11th level instead of 14th, and deals thunder damage instead of lightning damage.
+- [Storm's Fury](../actions/storms-fury.md) is granted at 11th level instead of 14th, and deals thunder damage instead of lightning damage.
 
 ### Wild Magic Sorcerer
 
@@ -755,29 +755,29 @@ The rule changes described on this page and related pages are written with the a
 
 | Effect | Min Level | Controlled Chaos | Description |
 |---|---|---|---|
-| [Action Surge](https://bg3.wiki/wiki/Wild_Magic:_Action_Surge) | 1 | ✓ | You gain an additional action this turn. |
-| [Blur](https://bg3.wiki/wiki/Wild_Magic:_Blur) | 1 |  | Each creature within 9 m (30 ft) becomes [Blurred](https://bg3.wiki/wiki/Blurred). |
-| [Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning) | 2 | ✓ | Each creature and item within 6 m (20 ft) starts burning and takes 1d6 [Fire](../../core-rules/damage-types/fire.md) per turn. |
-| [Cambion](https://bg3.wiki/wiki/Wild_Magic:_Cambion) | 10 | ✓ | Summon a cambion from the fiery nexus of the Nine Hells. It is hostile to everyone. |
+| [Action Surge](../actions/wild-magic-action-surge.md) | 1 | ✓ | You gain an additional action this turn. |
+| [Blur](../actions/wild-magic-blur.md) | 1 |  | Each creature within 9 m (30 ft) becomes [Blurred](../../conditions/blurred.md). |
+| [Burning](../actions/wild-magic-burning.md) | 2 | ✓ | Each creature and item within 6 m (20 ft) starts burning and takes 1d6 [Fire](../../core-rules/damage-types/fire.md) per turn. |
+| [Cambion](../actions/wild-magic-cambion.md) | 10 | ✓ | Summon a cambion from the fiery nexus of the Nine Hells. It is hostile to everyone. |
 | [Cats and Dogs](../actions/wild-magic-cats-and-dogs.md) | 2 | ✓ | Each creature within 9 m (30 ft) is randomly transformed into either a cat or a dog. |
 | [Enchant Weapons](../actions/wild-magic-enchant-weapons.md) | 1 |  | Enchant the weapon of each creature within 6 m (20 ft). Their next attack is a [Critical Hit](../../core-rules/critical-hit.md) and deals an additional 1d4 [Force](../../core-rules/damage-types/force.md). |
-| [Enlarge/Reduce](https://bg3.wiki/wiki/Wild_Magic:_Enlarge/Reduce) | 2 |  | Each creature within 9 m (30 ft) is randomly [Enlarged](https://bg3.wiki/wiki/Enlarged) or [Reduced](https://bg3.wiki/wiki/Reduced). |
-| [Entangle](https://bg3.wiki/wiki/Wild_Magic:_Entangle) | 2 | ✓ | Create a vine surface around yourself, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Ensnared) them. |
-| [Explosive Healing](https://bg3.wiki/wiki/Wild_Magic:_Explosive_Healing) | 1 |  | When you hit a target with a spell, heal all creatures within 3 m (10 ft) for 1d4 [Hit Points](../../core-rules/hit-points.md) per [Spell Slot](../../spells/spells.md) level used. |
-| [Flight](https://bg3.wiki/wiki/Wild_Magic:_Flight) | 2 |  | You can [Fly](../actions/fly-class-action.md) until the end of the turn. |
-| [Fog](https://bg3.wiki/wiki/Wild_Magic:_Fog) | 1 | ✓ | Create a cloud of fog around yourself. Creatures within are [Heavily Obscured](../../conditions/heavily-obscured.md) and [Blinded](../../conditions/blinded.md). |
+| [Enlarge/Reduce](../actions/wild-magic-enlarge-reduce.md) | 2 |  | Each creature within 9 m (30 ft) is randomly [Enlarged](../../conditions/enlarged.md) or [Reduced](../../conditions/reduced.md). |
+| [Entangle](../actions/wild-magic-entangle.md) | 2 | ✓ | Create a vine surface around yourself, slowing down creatures, possibly [Entangling](../../conditions/ensnared.md) them. |
+| [Explosive Healing](../actions/wild-magic-explosive-healing.md) | 1 |  | When you hit a target with a spell, heal all creatures within 3 m (10 ft) for 1d4 [Hit Points](../../core-rules/hit-points.md) per [Spell Slot](../../spells/spells.md) level used. |
+| [Flight](../actions/wild-magic-flight.md) | 2 |  | You can [Fly](../actions/fly-class-action.md) until the end of the turn. |
+| [Fog](../actions/wild-magic-fog.md) | 1 | ✓ | Create a cloud of fog around yourself. Creatures within are [Heavily Obscured](../../conditions/heavily-obscured.md) and [Blinded](../../conditions/blinded.md). |
 | [Polymorph](../actions/wild-magic-polymorph.md) | 2 | ✓ | You are transformed into a beast. |
-| [Resilient Sphere](https://bg3.wiki/wiki/Wild_Magic:_Resilient_Sphere) | 2 | ✓ | Enclose yourself in an arcane sphere. You cannot be damaged by attacks or effects from outside the sphere, nor can you damage anything outside the sphere. [Movement Speed](../../core-rules/resources.md) is halved. |
-| [Shield](https://bg3.wiki/wiki/Wild_Magic:_Shield) | 2 |  | [Armour Class](../../core-rules/armour-class.md) is increased by 5 and you are immune to the effects of [Magic Missile](../../spells/level-1/magic-missile.md) |
-| [Slow](https://bg3.wiki/wiki/Wild_Magic:_Slow) | 2 | ✓ | You are [Slowed](../../conditions/slowed.md). |
-| [Sorcery Points](https://bg3.wiki/wiki/Wild_Magic:_Sorcery_Points) | 2 |  | Until the end of your next turn, each spell you cast restores Sorcery Points equal to its [Spell Slot](../../spells/spells.md) level. |
-| [Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals) | 2 |  | Gain the ability to comprehend and communicate with beasts. |
-| [Spike Growth](https://bg3.wiki/wiki/Wild_Magic:_Spike_Growth) | 2 | ✓ | Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) it moves. |
-| [Summon Mephit](https://bg3.wiki/wiki/Wild_Magic:_Summon_Mephit) | 1 | ✓ | Summon a hostile mephit. |
-| [Swap](https://bg3.wiki/wiki/Wild_Magic:_Swap) | 1 |  | Swap positions with a target each time you cast a spell or [cantrip](../../spells/lists/list-of-cantrips.md). |
-| [Telekinesis](https://bg3.wiki/wiki/Wild_Magic:_Telekinesis) | 2 |  | Able to lift and throw objects and creatures with your mind until the end of your turn. |
-| [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(sorcerer)) | 1 |  | Until the end of your next turn, you can use a bonus action to teleport up to 9 m (30 ft) |
-| [Turn Magic](https://bg3.wiki/wiki/Wild_Magic:_Turn_Magic) | 2 |  | At the start of each turn, trigger a new random magical effect. |
+| [Resilient Sphere](../actions/wild-magic-resilient-sphere.md) | 2 | ✓ | Enclose yourself in an arcane sphere. You cannot be damaged by attacks or effects from outside the sphere, nor can you damage anything outside the sphere. [Movement Speed](../../core-rules/resources.md) is halved. |
+| [Shield](../actions/wild-magic-shield.md) | 2 |  | [Armour Class](../../core-rules/armour-class.md) is increased by 5 and you are immune to the effects of [Magic Missile](../../spells/level-1/magic-missile.md) |
+| [Slow](../actions/wild-magic-slow.md) | 2 | ✓ | You are [Slowed](../../conditions/slowed.md). |
+| [Sorcery Points](../actions/wild-magic-sorcery-points.md) | 2 |  | Until the end of your next turn, each spell you cast restores Sorcery Points equal to its [Spell Slot](../../spells/spells.md) level. |
+| [Speak with Animals](../actions/wild-magic-speak-with-animals.md) | 2 |  | Gain the ability to comprehend and communicate with beasts. |
+| [Spike Growth](../actions/wild-magic-spike-growth.md) | 2 | ✓ | Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) it moves. |
+| [Summon Mephit](../actions/wild-magic-summon-mephit.md) | 1 | ✓ | Summon a hostile mephit. |
+| [Swap](../actions/wild-magic-swap.md) | 1 |  | Swap positions with a target each time you cast a spell or [cantrip](../../spells/lists/list-of-cantrips.md). |
+| [Telekinesis](../actions/wild-magic-telekinesis.md) | 2 |  | Able to lift and throw objects and creatures with your mind until the end of your turn. |
+| [Teleport](../actions/wild-magic-teleport-sorcerer.md) | 1 |  | Until the end of your next turn, you can use a bonus action to teleport up to 9 m (30 ft) |
+| [Turn Magic](../actions/wild-magic-turn-magic.md) | 2 |  | At the start of each turn, trigger a new random magical effect. |
 
 ## Warlock
 
@@ -786,8 +786,8 @@ The rule changes described on this page and related pages are written with the a
 - It is not possible to swap out a known [Eldritch Invocation](eldritch-invocation.md) for another one when gaining a Warlock level. The only way to change selected invocations is to have [Withers](../../creatures/withers.md) respec the character.
 - Changes to [Pact Boon](pact-boon.md):
   - [Pact of the Chain](../passive/pact-of-the-chain.md) is limited to the [Imp](../../spells/level-1/find-familiar.md) and [Quasit](../../spells/level-1/find-familiar.md) options along with those offered by the normal [Find Familiar](../../spells/level-1/find-familiar.md) spell. Pseudodragons and sprites are not available.
-    - The Quasit's [scare](https://bg3.wiki/wiki/Scare) ability is recharged on a Short Rest rather than a Long Rest.
-    - The Imp's [Sting](https://bg3.wiki/wiki/Sting_(Imp)) ability deals 1d6 poison damage on a failed save and none on success, rather than 3d6 on failure and half that on success.
+    - The Quasit's [scare](../actions/scare.md) ability is recharged on a Short Rest rather than a Long Rest.
+    - The Imp's [Sting](../actions/sting-imp.md) ability deals 1d6 poison damage on a failed save and none on success, rather than 3d6 on failure and half that on success.
   - [Pact of the Blade](../passive/pact-of-the-blade-passive-feature.md) and [Bind Pact Weapon](../actions/bind-pact-weapon.md) are both immediate rather than taking 1 hour.
     - [Bind Pact Weapon](../actions/bind-pact-weapon.md) can be used on non-magical weapons, which makes them magical for damage resistance purposes, as well as magical ones.
     - Pact weapons use the wielder's Spellcasting [Ability Modifier](../../core-rules/abilities.md) (instead of [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md)) for attack and damage rolls. The save DC for weapon actions is still calculated using Strength or Dexterity.
@@ -877,7 +877,7 @@ The rule changes described on this page and related pages are written with the a
   - Adds proficiency bonus to Armor Class, rather than the Intelligence modifier.
   - Adds proficiency bonus to Constitution saving throws, rather than the Intelligence modifier.
     - This can result in effectively granting expertise on Constitution saves, if already having proficiency in them from some other source.
-  - Enables a new bonus action called [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax), which causes the character to jump to an enemy and deal Force damage to them while healing them and their allies. The amount of damage dealt is based on how many times the character casts a spell during that Bladesong, while the healing amount is based on how many times they attacked with a weapon during it.
+  - Enables a new bonus action called [Bladesong Climax](../actions/bladesong-climax.md), which causes the character to jump to an enemy and deal Force damage to them while healing them and their allies. The amount of damage dealt is based on how many times the character casts a spell during that Bladesong, while the healing amount is based on how many times they attacked with a weapon during it.
 
 ### Conjuration
 
@@ -892,7 +892,7 @@ The rule changes described on this page and related pages are written with the a
 - [Divination Savant](../../classes/subclasses/divination-school.md) is technically unchanged, but it should be noted that there are *very* few Divination spells in *Baldur's Gate 3* to use with it, and none above level 2. This is likely because many of the Divination spells in tabletop D&D require complex open-ended interactions between a player and the dungeon master, making them difficult to implement in a video game without a live DM.
 - Using a [Portent](../passive/portent.md) die requires a reaction, and can only be used on attack rolls and saving throws, not on ability checks.
 - [Expert Divination](../passive/expert-divination.md) grants an extra portent die, rather than regaining an expended spell slot when casting a Divination spell of 2nd level or higher.
-  - As part of this feature, taking a Short Rest applies a randomly selected [Prophecy](https://bg3.wiki/wiki/Prophecy) condition for each expended Portent die. Completing the task associated with the prophecy causes the expended die to be restored. Most involve casting spells of specific schools or dealing damage of specific types.
+  - As part of this feature, taking a Short Rest applies a randomly selected [Prophecy](prophecy.md) condition for each expended Portent die. Completing the task associated with the prophecy causes the expended die to be restored. Most involve casting spells of specific schools or dealing damage of specific types.
   - This change is likely meant to help compensate for the lack of higher-level Divination spells in the game, without which the original 5e feature would've been nearly useless.
 - Changes to Third Eye:
   - [Third Eye: Darkvision](../actions/third-eye-darkvision.md) grants Darkvision with a range of 24 m / 80 ft instead of 60 ft.
@@ -932,7 +932,7 @@ The rule changes described on this page and related pages are written with the a
 > See also: [Transmutation School](../../classes/subclasses/transmutation-school.md)
 
 - The level 2 feature Minor Alchemy, which allowed the Wizard to alter the physical properties of one nonmagical object, is replaced by [Experimental Alchemy](../passive/experimental-alchemy.md). This feature allows the Wizard to roll a Medicine check to craft two potions, elixirs, etc. instead of one when using the [Alchemy](../../core-rules/alchemy.md) interface.
-- The [Transmuter's Stone: Speed](https://bg3.wiki/wiki/Transmuter's_Stone:_Speed) option is not limited by a character being encumbered.
+- The [Transmuter's Stone: Speed](../actions/transmuters-stone-speed.md) option is not limited by a character being encumbered.
 - [Shapechanger](../actions/shapechanger.md) lets the Wizard change into one specific animal form (a Blue Jay) at will, rather than being able to cast [Polymorph](../../spells/level-4/polymorph.md) once per short rest.
 
 ## See also

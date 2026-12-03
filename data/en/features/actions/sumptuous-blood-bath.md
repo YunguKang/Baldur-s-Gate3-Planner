@@ -29,24 +29,24 @@ properties:
 
 # Sumptuous Blood Bath
 
-**Sumptuous Blood Bath** is a special class action available only to the [Slayer](https://bg3.wiki/wiki/Slayer). It allows the Slayer to rip apart its target, causing the target to bleed and covering the Slayer in blood, healing the Slayer.
+**Sumptuous Blood Bath** is a special class action available only to the [Slayer](../../creatures/slayer.md). It allows the Slayer to rip apart its target, causing the target to bleed and covering the Slayer in blood, healing the Slayer.
 
 ## Description
 
-Slash open a foe's vital arteries. They start [Bleeding](https://bg3.wiki/wiki/Bleeding), and the ensuing gush continuously heals your wounds.
+Slash open a foe's vital arteries. They start [Bleeding](../../conditions/bleeding.md), and the ensuing gush continuously heals your wounds.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Healing: 2~12**: 2d6 [Healing](https://bg3.wiki/wiki/Healing) (To self)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Slashing](../../core-rules/damage-types/slashing.md)
+- **Healing: 2~12**: 2d6 [Healing](../../core-rules/healing.md) (To self)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still takes half damage.)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-At Level 10, the damage is increased to 3d10 [Slashing](https://bg3.wiki/wiki/Slashing) and the healing is increased to 4d6 [Healing](https://bg3.wiki/wiki/Healing).
+At Level 10, the damage is increased to 3d10 [Slashing](../../core-rules/damage-types/slashing.md) and the healing is increased to 4d6 [Healing](../../core-rules/healing.md).
 
 ## Technical details
 
@@ -62,34 +62,34 @@ Upgraded level 10 version
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## Condition: Revitalising Gore
 
-**[Revitalising Gore](https://bg3.wiki/wiki/Revitalising_Gore)**
+**[Revitalising Gore](../../conditions/revitalising-gore.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity is drenched in its enemies' blood. It regains 2d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn.
-- At level 10, the healing is increased to 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn.
+- Affected entity is drenched in its enemies' blood. It regains 2d6 [Hit Points](../../core-rules/hit-points.md) per turn.
+- At level 10, the healing is increased to 4d6 [Hit Points](../../core-rules/hit-points.md) per turn.
 
 ## How to learn
 
-Used by creatures: [Slayer](https://bg3.wiki/wiki/Slayer)
+Used by creatures: [Slayer](../../creatures/slayer.md)
 
 ## Bugs
 
-- The [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) of the Slayer's actions uses the [spellcasting ability](https://bg3.wiki/wiki/Spells#Spellcasting_ability) of the last class you took a *first* level in, but with the Slayer's ability scores. This results in a very low DC due to the Slayer's low mental ability scores. In particular, Fighters, Rogues, Wizards, Clerics, Druids, Monks, and Rangers have a +0 spellcasting modifier from Intelligence or Wisdom in Slayer form, while Barbarians, Bards, Paladins, Sorcerers, and Warlocks have a -1 spellcasting modifier from Charisma while in Slayer form.
+- The [spell save DC](../../core-rules/dice-rolls.md) of the Slayer's actions uses the [spellcasting ability](../../spells/spells.md) of the last class you took a *first* level in, but with the Slayer's ability scores. This results in a very low DC due to the Slayer's low mental ability scores. In particular, Fighters, Rogues, Wizards, Clerics, Druids, Monks, and Rangers have a +0 spellcasting modifier from Intelligence or Wisdom in Slayer form, while Barbarians, Bards, Paladins, Sorcerers, and Warlocks have a -1 spellcasting modifier from Charisma while in Slayer form.

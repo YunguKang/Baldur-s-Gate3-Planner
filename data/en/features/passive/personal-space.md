@@ -32,7 +32,7 @@ Stats functor context: `OnPush`
 
 ## Condition: Enhanced Armour Class
 
-**[Enhanced Armour Class](https://bg3.wiki/wiki/Enhanced_Armour_Class)**
+**[Enhanced Armour Class](../../conditions/enhanced-armour-class.md)**
 
 Duration: 1 turn
 
@@ -52,5 +52,5 @@ Granted by the equipment:
   - [Mobile Flourish (Ranged)](../actions/mobile-flourish-ranged.md) and [Mobile Flourish (Melee)](../actions/mobile-flourish-melee.md)
   - [Flurry of Blows: Push](../actions/flurry-of-blows-push.md)
   - [Bull Rush](../actions/bull-rush.md)
-  - [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)
+  - [Arrow of Roaring Thunder](../../items/consumables/arrow-of-roaring-thunder.md)
   - And any other action that pushes or pulls

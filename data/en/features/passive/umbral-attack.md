@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your weapon attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Your weapon attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 Granted by the equipment:
 
-- [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
-- [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
+- [Dark Justiciar Gauntlets](../../equipment/handwear/dark-justiciar-gauntlets-rare.md)
+- [Dark Justiciar Gauntlets](../../equipment/handwear/dark-justiciar-gauntlets-uncommon.md)
 
 ## Notes
 
-- Umbral Attack also works on [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Umbral Attack also works on [Throw](../actions/throw.md) attacks.

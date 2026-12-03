@@ -25,7 +25,7 @@ properties:
 
 # Frenzied Strike
 
-> This article is about the version of the ability available to Berserkers. For the version used by Boar companions, see [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)).
+> This article is about the version of the ability available to Berserkers. For the version used by Boar companions, see [Frenzied Strike (Boar)](frenzied-strike-boar.md).
 
 **Frenzied Strike** is a [Berserker](../../classes/subclasses/berserker.md) [barbarian](../../classes/barbarian.md) bonus action. This ability allows the Berserker to make a melee attack as a bonus action once per turn while frenzied.
 
@@ -33,7 +33,7 @@ properties:
 
 As a bonus action, make a melee attack with your equipped weapon.
 
-Will cause a stack of [Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain) on the barbarian.
+Will cause a stack of [Frenzied Strain](../../conditions/frenzied-strain.md) on the barbarian.
 
 Must be Enraged.
 
@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Frenzied Strain
 
-**[Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain)**
+**[Frenzied Strain](../../conditions/frenzied-strain.md)**
 
 Duration: 1 turn
 
@@ -71,7 +71,7 @@ Classes:
 
 - Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
-Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), and [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard)
+Used by creatures: [Abby](../../creatures/abby.md), [Bombasto](../../creatures/bombasto.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](../../creatures/inku-neza.md), and [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md)
 
 ## Bugs
 

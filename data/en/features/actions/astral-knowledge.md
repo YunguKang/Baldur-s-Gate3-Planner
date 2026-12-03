@@ -36,19 +36,19 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Astral Knowledge: Strength](https://bg3.wiki/wiki/Astral_Knowledge:_Strength)
-- [Astral Knowledge: Dexterity](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity)
-- [Astral Knowledge: Intelligence](https://bg3.wiki/wiki/Astral_Knowledge:_Intelligence)
-- [Astral Knowledge: Wisdom](https://bg3.wiki/wiki/Astral_Knowledge:_Wisdom)
-- [Astral Knowledge: Charisma](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma)
+- [Astral Knowledge: Strength](astral-knowledge-strength.md)
+- [Astral Knowledge: Dexterity](astral-knowledge-dexterity.md)
+- [Astral Knowledge: Intelligence](astral-knowledge-intelligence.md)
+- [Astral Knowledge: Wisdom](astral-knowledge-wisdom.md)
+- [Astral Knowledge: Charisma](astral-knowledge-charisma.md)
 
 ## Condition: Astral Knowledge
 
-**[Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge_(condition))**
+**[Astral Knowledge](../../conditions/astral-knowledge-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

@@ -45,11 +45,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Speak With Animals
 
-**[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
+**[Speak with Animals](../../conditions/speak-with-animals-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

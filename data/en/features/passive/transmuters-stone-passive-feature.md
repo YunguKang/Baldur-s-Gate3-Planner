@@ -16,7 +16,7 @@ uids:
 
 # Transmuter's Stone (passive feature)
 
-> This article is about the passive feature. For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter's_Stone_(disambiguation)).
+> This article is about the passive feature. For other uses, see [Transmuter's Stone (disambiguation)](../../disambiguation/transmuters-stone-disambiguation.md).
 
 **Transmuter's Stone** lets a Transmutation wizard create Transmuter Stones.
 

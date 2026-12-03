@@ -33,7 +33,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Temporary Hit Points (Stirring Execution)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Stirring_Execution))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-stirring-execution.md)**
 
 - Affected entity has gained Charisma modifier [temporary hit points](../../core-rules/hit-points.md).
 

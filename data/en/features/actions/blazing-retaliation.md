@@ -25,22 +25,22 @@ properties:
 
 # Blazing Retaliation
 
-**Blazing Retaliation** is a class action granted by the [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal) that boosts your [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deals [Fire](https://bg3.wiki/wiki/Fire) damage to enemies that miss their attacks on you.
+**Blazing Retaliation** is a class action granted by the [Shield of Scorching Reprisal](../../equipment/shields/shield-of-scorching-reprisal.md) that boosts your [Armour Class](../../core-rules/armour-class.md) and deals [Fire](../../core-rules/damage-types/fire.md) damage to enemies that miss their attacks on you.
 
 ## Description
 
-Huddle behind your shield to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1 and reap scorching retaliation upon attacks who miss you.
+Huddle behind your shield to increase your [Armour Class](../../core-rules/armour-class.md) by 1 and reap scorching retaliation upon attacks who miss you.
 
-When an attacker misses you with a melee attack, they take 1d6 [Fire](https://bg3.wiki/wiki/Fire)
+When an attacker misses you with a melee attack, they take 1d6 [Fire](../../core-rules/damage-types/fire.md)
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Fire](https://bg3.wiki/wiki/Fire) (When a melee attacker misses)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Fire](../../core-rules/damage-types/fire.md) (When a melee attacker misses)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Target still takes half damage.)
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,16 +50,16 @@ UID
 
 ## Condition: Blazing Retaliation
 
-**[Blazing Retaliation](https://bg3.wiki/wiki/Blazing_Retaliation_(condition))**
+**[Blazing Retaliation](../../conditions/blazing-retaliation-condition.md)**
 
 Duration: 4 turns
 
-- Affected entity has a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class)
+- Affected entity has a +1 bonus to [Armour Class](../../core-rules/armour-class.md)
 
-- When a melee attack misses it, deal 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to the attacker.
+- When a melee attack misses it, deal 1d6 [Fire](../../core-rules/damage-types/fire.md) damage to the attacker.
 
 ## How to learn
 
 Granted by items:
 
-- [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal)
+- [Shield of Scorching Reprisal](../../equipment/shields/shield-of-scorching-reprisal.md)

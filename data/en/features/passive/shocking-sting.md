@@ -49,7 +49,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief)
+- [Cursed Kuo-Toa Chief](../../creatures/cursed-kuo-toa-chief.md)
 
 ## Bugs
 

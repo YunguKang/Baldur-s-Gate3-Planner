@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Grants [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+Grants [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash), [Kansif](https://bg3.wiki/wiki/Kansif), [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor)
+- [Enver Gortash](../../creatures/enver-gortash.md), [Kansif](../../creatures/kansif.md), [Kar'niss](../../creatures/karniss.md), [Marcus Falgor](../../creatures/marcus-falgor.md)
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+[Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md).

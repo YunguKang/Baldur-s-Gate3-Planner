@@ -46,16 +46,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Variants
 
-- [Sphere of Elemental Balance: Acid](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Acid)
-- [Sphere of Elemental Balance: Cold](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Cold)
-- [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
-- [Sphere of Elemental Balance: Lightning](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Lightning)
-- [Sphere of Elemental Balance: Poison](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Poison)
-- [Sphere of Elemental Balance: Thunder](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Thunder)
+- [Sphere of Elemental Balance: Acid](sphere-of-elemental-balance-acid.md)
+- [Sphere of Elemental Balance: Cold](sphere-of-elemental-balance-cold.md)
+- [Sphere of Elemental Balance: Fire](sphere-of-elemental-balance-fire.md)
+- [Sphere of Elemental Balance: Lightning](sphere-of-elemental-balance-lightning.md)
+- [Sphere of Elemental Balance: Poison](sphere-of-elemental-balance-poison.md)
+- [Sphere of Elemental Balance: Thunder](sphere-of-elemental-balance-thunder.md)
 
 ## Grants:
 

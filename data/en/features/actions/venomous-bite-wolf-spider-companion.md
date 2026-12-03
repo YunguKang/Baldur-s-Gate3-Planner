@@ -28,19 +28,19 @@ properties:
 
 > See also: [Venomous Bite (disambiguation)](https://bg3.wiki/wiki/Venomous_Bite_(disambiguation))
 
-**Venomous Bite** is a [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion) Action. Spiders use this ability to make a melee attack that deals Piercing Damage to enemies and potentially Poisons them.
+**Venomous Bite** is a [Wolf Spider Companion](wolf-spider-companion.md) Action. Spiders use this ability to make a melee attack that deals Piercing Damage to enemies and potentially Poisons them.
 
 ## Description
 
-Bite a target to deal 1d8 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8 + modifiers**: 1d8 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8 + modifiers**: 1d8 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,18 +51,18 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
-Used by creatures: [Aranea](https://bg3.wiki/wiki/Aranea), [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), and [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
+Used by creatures: [Aranea](../../creatures/aranea.md), [Aranea Aculeata](../../creatures/aranea-aculeata.md), and [Aranea Major](../../creatures/aranea-major.md)

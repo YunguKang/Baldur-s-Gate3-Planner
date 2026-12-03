@@ -39,7 +39,7 @@ Granted by the feats: [Dual Wielder (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Allandra Grey](../../creatures/allandra-grey.md), [Arcagh](https://bg3.wiki/wiki/Arcagh), [Minthara](../../creatures/minthara.md), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Allandra Grey](../../creatures/allandra-grey.md), [Arcagh](../../creatures/arcagh.md), [Minthara](../../creatures/minthara.md), [Skoona](../../creatures/skoona.md)
 
 ## Brief preview
 

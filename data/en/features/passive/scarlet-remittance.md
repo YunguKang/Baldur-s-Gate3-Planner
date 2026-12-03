@@ -32,13 +32,13 @@ Stats functor context: `OnDamage`
 
 ## Condition: Scarlet Remittance (+1)
 
-**[Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B1))**
+**[Scarlet Remittance](../../conditions/scarlet-remittance-plus-1.md)**
 
 - Affected entity has +1 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/saving-throws.md).
 
 ## Condition: Scarlet Remittance (+2)
 
-**[Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B2))**
+**[Scarlet Remittance](../../conditions/scarlet-remittance-plus-2.md)**
 
 - Affected entity has +2 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/saving-throws.md).
 

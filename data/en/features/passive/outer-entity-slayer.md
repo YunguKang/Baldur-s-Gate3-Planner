@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When wielded against fey, fiends, or undead foes, this weapon has a +1d4 bonus to Damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+When wielded against fey, fiends, or undead foes, this weapon has a +1d4 bonus to Damage and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 Granted by the weapons:
 
-- [Planeslayer Flail](https://bg3.wiki/wiki/Planeslayer_Flail) *(unobtainable)*
+- [Planeslayer Flail](../../equipment/weapons/planeslayer-flail.md) *(unobtainable)*

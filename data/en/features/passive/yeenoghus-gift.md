@@ -35,7 +35,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Yeenoghu's Blessing
 
-**[Yeenoghu's Blessing](https://bg3.wiki/wiki/Yeenoghu's_Blessing)**
+**[Yeenoghu's Blessing](../../conditions/yeenoghus-blessing.md)**
 
 Duration: 1 turn
 
@@ -44,7 +44,7 @@ Duration: 1 turn
 
 ## Condition: Yeenoghu's Gift
 
-**[Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu's_Gift_(condition))**
+**[Yeenoghu's Gift](../../conditions/yeenoghus-gift-condition.md)**
 
 Duration: 6 turns
 

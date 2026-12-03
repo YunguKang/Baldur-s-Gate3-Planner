@@ -26,7 +26,7 @@ properties:
 
 ## Description
 
-When the wearer deals [Fire](https://bg3.wiki/wiki/Fire) damage, the target has to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or start [Burning](https://bg3.wiki/wiki/Burning).
+When the wearer deals [Fire](../../core-rules/damage-types/fire.md) damage, the target has to succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or start [Burning](../../conditions/burning.md).
 
 ## Properties
 
@@ -46,16 +46,16 @@ Stats functor context: `OnDamage`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Gloves of Flint and Steel](https://bg3.wiki/wiki/Gloves_of_Flint_and_Steel) *(unobtainable)*
+- [Gloves of Flint and Steel](../../equipment/handwear/gloves-of-flint-and-steel.md) *(unobtainable)*

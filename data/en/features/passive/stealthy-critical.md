@@ -33,7 +33,7 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Skilled Skullduggery
 
-**[Skilled Skullduggery](https://bg3.wiki/wiki/Skilled_Skullduggery)**
+**[Skilled Skullduggery](../../conditions/skilled-skullduggery.md)**
 
 - While hidden, the number the affected entity needs to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
@@ -45,4 +45,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- The [Skilled Skullduggery](https://bg3.wiki/wiki/Skilled_Skullduggery) condition granted by **Stealthy Critical** remains even when the cloak is unequipped.
+- The [Skilled Skullduggery](../../conditions/skilled-skullduggery.md) condition granted by **Stealthy Critical** remains even when the cloak is unequipped.

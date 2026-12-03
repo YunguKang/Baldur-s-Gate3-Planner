@@ -25,18 +25,18 @@ properties:
 
 # Burning Claws
 
-**Burning Claws** is a class action used by [Magma Mephits](https://bg3.wiki/wiki/Magma_Mephit) to deal [Slashing](https://bg3.wiki/wiki/Slashing) damage to their targets.
+**Burning Claws** is a class action used by [Magma Mephits](../../creatures/magma-mephit.md) to deal [Slashing](../../core-rules/damage-types/slashing.md) damage to their targets.
 
 ## Description
 
-Lash out with burning claws, dealing 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Lash out with burning claws, dealing 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 1d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 1d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -47,8 +47,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), IsSwarmAttack
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), IsSwarmAttack
 
 ## How to learn
 
-Used by creatures: [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit)
+Used by creatures: [Magma Mephit](../../creatures/magma-mephit.md)

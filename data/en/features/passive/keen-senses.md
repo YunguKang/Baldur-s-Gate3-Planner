@@ -14,16 +14,16 @@ wiki_categories:
 
 # Keen Senses
 
-**Keen Senses** is a passive feature that grants [Elves](https://bg3.wiki/wiki/Elf) and [Drow](https://bg3.wiki/wiki/Drow) [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Perception](https://bg3.wiki/wiki/Perception).
+**Keen Senses** is a passive feature that grants [Elves](../../races/elf.md) and [Drow](../../races/drow.md) [Proficiency](../../core-rules/proficiency.md) in [Perception](../../core-rules/skills/perception.md).
 
 ## Description
 
-You are [Proficient](https://bg3.wiki/wiki/Proficient) in [Perception](https://bg3.wiki/wiki/Perception).
+You are [Proficient](../../core-rules/proficiency.md) in [Perception](../../core-rules/skills/perception.md).
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Elf](https://bg3.wiki/wiki/Elf) and [Drow](https://bg3.wiki/wiki/Drow)
+- Character level 1: [Elf](../../races/elf.md) and [Drow](../../races/drow.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)

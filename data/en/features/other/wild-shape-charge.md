@@ -53,7 +53,7 @@ Costs in this table are variable in some cases, as they are conditioned on wheth
 | [Wild Shape: Badger](../actions/wild-shape-badger.md) | Action/Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Badger](../../conditions/wild-shape-badger-condition.md) | Class Level 2 [Druid](../../classes/druid.md) |
 | [Wild Shape: Bear](../actions/wild-shape-bear.md) | Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Polar Bear](../../conditions/wild-shape-polar-bear-condition.md) | Class Level 2 [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) |
 | [Wild Shape: Cat](../actions/wild-shape-cat.md) | Action/Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Cat](../../conditions/wild-shape-cat-condition.md) | Class Level 2 [Druid](../../classes/druid.md) |
-| [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear) | Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear_(condition)) | Exclusive to [Halsin](../../creatures/halsin.md) |
+| [Wild Shape: Cave Bear](../actions/wild-shape-cave-bear.md) | Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Cave Bear](../../conditions/wild-shape-cave-bear-condition.md) | Exclusive to [Halsin](../../creatures/halsin.md) |
 | [Wild Shape: Deep Rothé](../actions/wild-shape-deep-rothe.md) | Action/Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Deep Rothé](../../conditions/wild-shape-deep-rothe-condition.md) | Class Level 4 [Druid](../../classes/druid.md) |
 | [Wild Shape: Dilophosaurus](../actions/wild-shape-dilophosaurus.md) | Action/Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Dilophosaurus](../../conditions/wild-shape-dilophosaurus-condition.md) | Class Level 10 [Druid](../../classes/druid.md) |
 | [Wild Shape: Dire Raven](../actions/wild-shape-dire-raven.md) | Bonus Action + Wild Shape Charge | Self | Applies [Wild Shape: Dire Raven](../../conditions/wild-shape-dire-raven-condition.md) | Class Level 4 [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) |
@@ -76,9 +76,9 @@ Costs in this table are variable in some cases, as they are conditioned on wheth
 
 | Name | Cost/Recharge | Range | Effect | Learned by |
 |---|---|---|---|---|
-| [Starry Form: Archer](../actions/starry-form-archer.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer_(condition)) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
-| [Starry Form: Chalice](../actions/starry-form-chalice.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice_(condition)) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
-| [Starry Form: Dragon](../actions/starry-form-dragon.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon_(condition)) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
+| [Starry Form: Archer](../actions/starry-form-archer.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Archer](../../conditions/starry-form-archer-condition.md) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
+| [Starry Form: Chalice](../actions/starry-form-chalice.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Chalice](../../conditions/starry-form-chalice-condition.md) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
+| [Starry Form: Dragon](../actions/starry-form-dragon.md) | Bonus Action + Wild Shape Charge | Self | Applies [Starry Form: Dragon](../../conditions/starry-form-dragon-condition.md) | Class Level 2 [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) |
 | [Symbiotic Entity](../actions/symbiotic-entity.md) | Action + Wild Shape Charge | Self | Applies [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) | Class Level 2 [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) |
 
 ## Related Items

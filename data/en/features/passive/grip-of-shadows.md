@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if the target is not standing in sunlight.
+Deals an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if the target is not standing in sunlight.
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Dagger of Shar](https://bg3.wiki/wiki/Dagger_of_Shar) *(inaccessible)*
+- [Dagger of Shar](../../equipment/weapons/dagger-of-shar.md) *(inaccessible)*

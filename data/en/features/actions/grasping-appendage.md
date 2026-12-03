@@ -21,9 +21,9 @@ properties:
 
 # Grasping Appendage
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Grasping Appendage** is a [legendary action](https://bg3.wiki/wiki/Legendary_action) used by [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode). Unlike most other legendary actions, this is not triggered as a reaction, but rather as a free action on Malus Thorm's turn. This action also does not compete with resources for his other legendary action [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss).
+**Grasping Appendage** is a [legendary action](../honour-mode/legendary-actions.md) used by [Malus Thorm](../../creatures/malus-thorm.md) in [Honour Mode](../../core-rules/difficulty.md). Unlike most other legendary actions, this is not triggered as a reaction, but rather as a free action on Malus Thorm's turn. This action also does not compete with resources for his other legendary action [Wail of Loss](wail-of-loss.md).
 
 ## Description
 
@@ -43,17 +43,17 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Granted by features:
 
-- [Legendary Action: Grasping Appendage](https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage)
+- [Legendary Action: Grasping Appendage](../passive/legendary-action-grasping-appendage.md)
 
-Used by creatures: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+Used by creatures: [Malus Thorm](../../creatures/malus-thorm.md)
 
 ## Notes
 
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes) this action was unfinished/unused and used a generic icon.
+- Prior to [Patch #7](../../meta/patch-notes.md) this action was unfinished/unused and used a generic icon.
 - This legendary action can be used also when blinded.

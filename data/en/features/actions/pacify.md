@@ -16,13 +16,13 @@ uids:
 
 # Pacify
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Pacify** is a legendary reaction [Ptaris](https://bg3.wiki/wiki/Ptaris) can use to pacifies his foes.
+**Pacify** is a legendary reaction [Ptaris](../../creatures/ptaris.md) can use to pacifies his foes.
 
 ## Description
 
-Inflict [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism) on an attacker after being hit.
+Inflict [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) on an attacker after being hit.
 
 ## Technical details
 
@@ -36,15 +36,15 @@ Interrupt Contexts
 
 ## Condition: Ptarian Pacifism
 
-**[Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism)**
+**[Ptarian Pacifism](../../conditions/ptarian-pacifism.md)**
 
 Duration: 2 turns
 
 - Affected entity's Strength, Dexterity and Constitution scores have been reduced by 4.
-- It and nearby allies are [Pacified](https://bg3.wiki/wiki/Pacified_(Ptaris)). Unless the 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
+- It and nearby allies are [Pacified](../../conditions/pacified-ptaris.md). Unless the 50 [temporary hit points](../../core-rules/hit-points.md) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
 
 ## How to learn
 
 Granted by conditions:
 
-- [Legendary Action: Ptarian Dogma](https://bg3.wiki/wiki/Legendary_Action:_Ptarian_Dogma_(condition))
+- [Legendary Action: Ptarian Dogma](../../conditions/legendary-action-ptarian-dogma-condition.md)

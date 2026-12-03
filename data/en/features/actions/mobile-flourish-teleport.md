@@ -20,11 +20,11 @@ properties:
 
 # Mobile Flourish: Teleport
 
-**Mobile Flourish: Teleport** is a [College of Swords](https://bg3.wiki/wiki/College_of_Swords) bard free action granted after using Mobile Flourish. It allows the bard to teleport to the target of the Mobile Flourish.
+**Mobile Flourish: Teleport** is a [College of Swords](../../classes/subclasses/college-of-swords.md) bard free action granted after using Mobile Flourish. It allows the bard to teleport to the target of the Mobile Flourish.
 
 ## Description
 
-Teleport to the target you hit with your Mobile Flourish ([Melee](https://bg3.wiki/wiki/Mobile_Flourish_(Melee)) or [Ranged](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged))).
+Teleport to the target you hit with your Mobile Flourish ([Melee](mobile-flourish-melee.md) or [Ranged](mobile-flourish-ranged.md)).
 
 ## Properties
 
@@ -40,15 +40,15 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [College of Swords](https://bg3.wiki/wiki/College_of_Swords)
+- Class level 3: [College of Swords](../../classes/subclasses/college-of-swords.md)
 
 Granted by spells:
 
-- [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee))
-- [Mobile Flourish (Ranged)](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged))
+- [Mobile Flourish (Melee)](mobile-flourish-melee.md)
+- [Mobile Flourish (Ranged)](mobile-flourish-ranged.md)

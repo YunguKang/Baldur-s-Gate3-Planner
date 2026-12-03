@@ -17,7 +17,7 @@ properties:
 
 # Wild Magic: Turn Magic
 
-**Wild Magic: Turn Magic** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it constantly creates more [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) effects over the next five turns.
+**Wild Magic: Turn Magic** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it constantly creates more [Wild Magic](../passive/wild-magic-passive-feature.md) effects over the next five turns.
 
 ## Description
 
@@ -35,7 +35,7 @@ UID
 
 ## Condition: Wild Magic: Turn Magic
 
-**[Wild Magic: Turn Magic](https://bg3.wiki/wiki/Wild_Magic:_Turn_Magic_(condition))**
+**[Wild Magic: Turn Magic](../../conditions/wild-magic-turn-magic-condition.md)**
 
 Duration: 5 turns
 
@@ -45,4 +45,4 @@ Duration: 5 turns
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

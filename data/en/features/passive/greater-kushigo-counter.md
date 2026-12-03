@@ -58,4 +58,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](../actions/riposte.md) or [Wrath of the Storm](wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

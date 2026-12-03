@@ -26,7 +26,7 @@ properties:
 
 # Sweeping Attack
 
-**Sweeping Attack** is a class action using Superiority Dice available to [Battle Master](https://bg3.wiki/wiki/Battle_Master) Fighters.
+**Sweeping Attack** is a class action using Superiority Dice available to [Battle Master](../../classes/subclasses/battle-master.md) Fighters.
 
 ## Description
 
@@ -34,16 +34,16 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md) + [Superiority Die](../other/superiority-die.md)
 - **Damage**: [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 2 m (7 ft) Cone
   - Targets: All enemies and items in the cone
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority), the damage increases to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md), the damage increases to 1d10.
 
 ## Technical details
 
@@ -53,23 +53,23 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack_(passive_feature))
+- [Sweeping Attack](../passive/sweeping-attack-passive-feature.md)
 
 ## Notes
 
-- Most normal damage bonuses do not apply to this attack, including the [weapon enchantment](https://bg3.wiki/wiki/Enchantment), [Strength](https://bg3.wiki/wiki/Strength) modifier, and [Great Weapon Master](https://bg3.wiki/wiki/Great_Weapon_Master) damage (though the accuracy penalty is still applied). As a result, this action deals significantly less damage than similar attacks like [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust), [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Melee)), or even the basic [Cleave](https://bg3.wiki/wiki/Cleave).
-- Unlike other manoeuvres, this action consumes the [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) even if all attacks miss.
+- Most normal damage bonuses do not apply to this attack, including the [weapon enchantment](../../core-rules/enchantment.md), [Strength](../../core-rules/abilities/strength.md) modifier, and [Great Weapon Master](../../feats/feats.md) damage (though the accuracy penalty is still applied). As a result, this action deals significantly less damage than similar attacks like [Tiger's Bloodlust](tigers-bloodlust.md), [Slashing Flourish](slashing-flourish-melee.md), or even the basic [Cleave](cleave.md).
+- Unlike other manoeuvres, this action consumes the [Superiority Die](../other/superiority-die.md) even if all attacks miss.
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

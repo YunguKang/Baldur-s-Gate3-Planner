@@ -26,16 +26,16 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Metamagic: Empowered Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows sorcerers to reroll damage dice when using a damaging spell.
+**Metamagic: Empowered Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows sorcerers to reroll damage dice when using a damaging spell.
 
 ## Description
 
-Increase the cost of spells that deal direct damage by 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to roll their damage with [Advantage](https://bg3.wiki/wiki/Advantage).<br><br>You can use Empowered Spell in combination with other [Metamagic](https://bg3.wiki/wiki/Metamagic).
+Increase the cost of spells that deal direct damage by 1 [Sorcery Point](../../core-rules/sorcery-point.md) to roll their damage with [Advantage](../../core-rules/advantage.md).<br><br>You can use Empowered Spell in combination with other [Metamagic](../other/metamagic.md).
 
 ## Properties
 
 - **Details**
-  - Cost: [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: [Sorcery Point](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details

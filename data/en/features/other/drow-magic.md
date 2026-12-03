@@ -16,5 +16,5 @@ wiki_categories:
 **Drow Magic** grants [drow](../../races/drow.md) and [drow half-elves](https://bg3.wiki/wiki/Drow_half-elves) access to the following [spells](../../spells/spells.md), which can be cast once each per [long rest](../../core-rules/resting.md):
 
 - Cantrip: [Dancing Lights](../../spells/level-0/dancing-lights.md) (at character level 1)
-- 1st Level Spell: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire) (at character level 3)
+- 1st Level Spell: [Drow Magic: Faerie Fire](../../spells/level-1/drow-magic-faerie-fire.md) (at character level 3)
 - 2nd Level Spell: [Darkness](../../spells/level-2/darkness.md) (at character level 5)

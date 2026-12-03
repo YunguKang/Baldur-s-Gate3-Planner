@@ -23,25 +23,25 @@ properties:
 
 # Shield Shove
 
-> Not to be confused with [Shield Bash](https://bg3.wiki/wiki/Shield_Bash)
+> Not to be confused with [Shield Bash](../passive/shield-bash.md)
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Shield Shove** is a bonus action granted by the unused feature [Shield Master: Shove](https://bg3.wiki/wiki/Shield_Master:_Shove). After making an attack, the user can shove a target with their shield.
+**Shield Shove** is a bonus action granted by the unused feature [Shield Master: Shove](../passive/shield-master-shove.md). After making an attack, the user can shove a target with their shield.
 
 ## Description
 
 Shove a target with your shield to push it back.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../../core-rules/abilities/strength.md) and the target's weight.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
+  - Pushes: [Shove distance](shove.md)
 
 ## Technical details
 
@@ -51,14 +51,14 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by conditions:
 
-- [Shield Master: Shove](https://bg3.wiki/wiki/Shield_Master:_Shove_(condition))
+- [Shield Master: Shove](../../conditions/shield-master-shove-condition.md)
 
 ## Notes
 
-- This feature is part of the Shield Master feat in D&D 5e and it allows for shoving with a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead of an [Action](https://bg3.wiki/wiki/Resources#Action). Baldur's Gate 3 reduced the cost of a normal [Shove](https://bg3.wiki/wiki/Shove) to just a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) making this feature redundant. As a result, this action was cut early on in development.
+- This feature is part of the Shield Master feat in D&D 5e and it allows for shoving with a [Bonus Action](../../core-rules/resources.md) instead of an [Action](../../core-rules/resources.md). Baldur's Gate 3 reduced the cost of a normal [Shove](shove.md) to just a [Bonus Action](../../core-rules/resources.md) making this feature redundant. As a result, this action was cut early on in development.

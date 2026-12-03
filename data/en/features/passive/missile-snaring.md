@@ -22,21 +22,21 @@ properties:
 
 # Missile Snaring
 
-> Not to be confused with [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles)
+> Not to be confused with [Deflect Missiles](deflect-missiles.md)
 
-**Missile Snaring** is a passive feature/reaction granted by [Gloves of Missile Snaring](https://bg3.wiki/wiki/Gloves_of_Missile_Snaring) which allows the wearer to spend a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to intercept a ranged attack and reduce its damage.
+**Missile Snaring** is a passive feature/reaction granted by [Gloves of Missile Snaring](../../equipment/handwear/gloves-of-missile-snaring.md) which allows the wearer to spend a [Reaction](../../core-rules/resources.md) to intercept a ranged attack and reduce its damage.
 
-It is very similar to the monk's [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles) feature except it does not allow throwing the missile back at the attacker.
+It is very similar to the monk's [Deflect Missiles](deflect-missiles.md) feature except it does not allow throwing the missile back at the attacker.
 
 ## Description
 
-You can intercept missiles from ranged weapon attacks with a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), reducing their damage by **1d10** + your [Dexterity modifier](https://bg3.wiki/wiki/Ability_Score_Modifier).
+You can intercept missiles from ranged weapon attacks with a [Reaction](../../core-rules/resources.md), reducing their damage by **1d10** + your [Dexterity modifier](../../core-rules/abilities.md).
 
 You can only reduce damage from the attack - any additional effects can't be negated.
 
 ## Properties
 
-- **Details**: Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Details**: Cost: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -48,7 +48,7 @@ UID
 
 Missile Snaring (Reaction)
 
-Reduce damage from a ranged weapon by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier).
+Reduce damage from a ranged weapon by 1d10 + your Dexterity [Modifier](../../core-rules/abilities.md).
 
 - Targets: Self
 - Ask
@@ -58,14 +58,14 @@ Reduce damage from a ranged weapon by 1d10 + your Dexterity [Modifier](https://b
 
 Granted by the equipment:
 
-- [Gloves of Missile Snaring](https://bg3.wiki/wiki/Gloves_of_Missile_Snaring)
+- [Gloves of Missile Snaring](../../equipment/handwear/gloves-of-missile-snaring.md)
 
 ## Notes
 
 - You can only reduce damage from the attack - any additional effects can't be negated.
-- However, if the attack does multiple types of damage (for example an [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire)), the damage reduction is applied separately to *each* type.
-- Cannot be used while under the effects of any condition in the [Polymorph Beast Shape](https://bg3.wiki/wiki/Polymorph_Beast_Shape_(status_group)) status group.
+- However, if the attack does multiple types of damage (for example an [Arrow of Fire](../../items/consumables/arrow-of-fire.md)), the damage reduction is applied separately to *each* type.
+- Cannot be used while under the effects of any condition in the [Polymorph Beast Shape](../../conditions/technical/polymorph-beast-shape-status-group.md) status group.
 
 ## Bugs
 
-- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](https://bg3.wiki/wiki/Multiattack_(Ranged)) or dual wielded [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows), only the last attack can be intercepted to reduce its damage.
+- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](../actions/multiattack-ranged.md) or dual wielded [Hand Crossbows](../../equipment/other/hand-crossbows.md), only the last attack can be intercepted to reduce its damage.

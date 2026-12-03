@@ -20,23 +20,23 @@ properties:
 
 # Bardic Defence
 
-**Bardic Defence** is a reaction granted by having a [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)).
+**Bardic Defence** is a reaction granted by having a [Bardic Inspiration](../other/bardic-inspiration-resource.md).
 
 ## Description
 
-Add a +1d6 bonus to your [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Add a +1d6 bonus to your [Saving Throw](../../core-rules/saving-throws.md).
 
-You will expend your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition)).
+You will expend your [Bardic Inspiration](../../conditions/bardic-inspiration-condition.md).
 
 ## Properties
 
-- **Cost**: [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
+- **Cost**: [Bardic Inspiration](../other/bardic-inspiration-resource.md)
 
 ## At higher levels
 
-When the [Bard](https://bg3.wiki/wiki/Bard) reaches Level 5, the bonus increases to +1d8
+When the [Bard](../../classes/bard.md) reaches Level 5, the bonus increases to +1d8
 
-When the [Bard](https://bg3.wiki/wiki/Bard) reaches Level 10, the bonus increases to +1d10
+When the [Bard](../../classes/bard.md) reaches Level 10, the bonus increases to +1d10
 
 ## Technical details
 
@@ -64,8 +64,8 @@ Stack
 
 Granted by conditions:
 
-- [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))
+- [Bardic Inspiration](../../conditions/bardic-inspiration-condition.md)
 
 ## Notes
 
-- *Bardic Defence* is only available as long as the [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition)) condition is active.
+- *Bardic Defence* is only available as long as the [Bardic Inspiration](../../conditions/bardic-inspiration-condition.md) condition is active.

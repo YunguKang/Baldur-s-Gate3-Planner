@@ -32,9 +32,9 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Feywild Sparks
 
-**[Feywild Sparks](https://bg3.wiki/wiki/Feywild_Sparks_(condition))**
+**[Feywild Sparks](../../conditions/feywild-sparks-condition.md)**
 
-- While [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos_(condition)) is active, the affected entity will always trigger its [Wild Magic Surge](wild-magic-passive-feature.md) when casting spells.
+- While [Tides of Chaos](../../conditions/tides-of-chaos-condition.md) is active, the affected entity will always trigger its [Wild Magic Surge](wild-magic-passive-feature.md) when casting spells.
 
 ## How to learn
 

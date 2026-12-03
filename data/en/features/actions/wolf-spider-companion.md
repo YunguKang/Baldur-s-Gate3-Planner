@@ -30,7 +30,7 @@ properties:
 
 ## Description
 
-Summon a wolf spider that can shoot [Webs](web-spider.md) and [Poison](../../conditions/poisoned.md) enemies with its [Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)).
+Summon a wolf spider that can shoot [Webs](web-spider.md) and [Poison](../../conditions/poisoned.md) enemies with its [Bite](venomous-bite-wolf-spider-companion.md).
 
 ## Properties
 
@@ -39,7 +39,7 @@ Summon a wolf spider that can shoot [Webs](web-spider.md) and [Poison](../../con
   - Range: 18 m (60 ft)
   - Recharge: [Short rest](../../core-rules/resting.md)
 
-#### [Aranea](https://bg3.wiki/wiki/Aranea)
+#### [Aranea](../../creatures/aranea.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **16** (+3) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
@@ -48,13 +48,13 @@ Summon a wolf spider that can shoot [Webs](web-spider.md) and [Poison](../../con
 
 Summon a **Wolf Spider** companion that can poison enemies and shoot webs from afar.
 
-- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
+- **[Venomous Bite](venomous-bite-wolf-spider-companion.md) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
 
 - **[Web](web-spider.md) (Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../../conditions/enwebbed.md) them.
 
 - **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../../conditions/enwebbed.md) by them.
+- **[Web Walker](../passive/web-walker.md)**: Isn't slowed down by [Web](../../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../../conditions/enwebbed.md) by them.
 
 - **[Darkvision](../passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
@@ -64,7 +64,7 @@ Your wolf spider companion has 10 Hit Points and 14 [Armour Class](../../core-ru
 
 ### Level 5
 
-#### [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
+#### [Aranea Major](../../creatures/aranea-major.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@ Your wolf spider companion has 10 Hit Points and 14 [Armour Class](../../core-ru
 
 New Ability:
 
-- **[Cocoon](https://bg3.wiki/wiki/Cocoon) (Action)**: Trap a creature in your web to [Cocoon](https://bg3.wiki/wiki/Cocooned) it.
+- **[Cocoon](cocoon.md) (Action)**: Trap a creature in your web to [Cocoon](../../conditions/cocooned.md) it.
 
 - **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
@@ -81,7 +81,7 @@ Your Wolf Spider companion now has 24 Hit Points and 18 [Armour Class](../../cor
 
 ### Level 7
 
-- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](dash-bonus-action.md), [Disengage](disengage-bonus-action.md), and [Help](help-bonus-action.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
@@ -89,7 +89,7 @@ Your Wolf Spider companion now has 42 Hit Points and 18 [Armour Class](../../cor
 
 ### Level 11
 
-#### [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
+#### [Aranea Aculeata](../../creatures/aranea-aculeata.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **15** (+2) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
@@ -98,11 +98,11 @@ Your Wolf Spider companion now has 42 Hit Points and 18 [Armour Class](../../cor
 
 New Ability:
 
-- **[Bursting Brood](https://bg3.wiki/wiki/Bursting_Brood) (Action)**: Launch of clutch of brood to [Infest](https://bg3.wiki/wiki/Infested_(Bursting_Brood)_(Condition)) your target.
+- **[Bursting Brood](bursting-brood.md) (Action)**: Launch of clutch of brood to [Infest](https://bg3.wiki/wiki/Infested_(Bursting_Brood)_(Condition)) your target.
 
 - **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
-- **[Eight Legged Waltz](https://bg3.wiki/wiki/Eight_Legged_Waltz)**: Whenever you start your turn on a web surface, you now gain extra [Movement Speed](../../core-rules/resources.md) and become [Resistant](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md).
+- **[Eight Legged Waltz](../passive/eight-legged-waltz.md)**: Whenever you start your turn on a web surface, you now gain extra [Movement Speed](../../core-rules/resources.md) and become [Resistant](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md).
 
 Your Wolf Spider companion now has 60 Hit Points and 21 [Armour Class](../../core-rules/armour-class.md). Its [Wisdom](../../core-rules/abilities/wisdom.md) increases by 3 and its proficiency bonus increases to +4.
 
@@ -114,7 +114,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## How to learn
 

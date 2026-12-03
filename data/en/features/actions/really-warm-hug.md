@@ -23,7 +23,7 @@ properties:
 
 # Really Warm Hug
 
-**Really Warm Hug** is a special class action used by a [Surprise-Based Teddy Bear](https://bg3.wiki/wiki/Surprise-Based_Teddy_Bear) when they detonate.
+**Really Warm Hug** is a special class action used by a [Surprise-Based Teddy Bear](../../items/consumables/surprise-based-teddy-bear.md) when they detonate.
 
 ## Description
 
@@ -31,10 +31,10 @@ Explode.
 
 ## Properties
 
-Damage: 6~366d6 [Fire](https://bg3.wiki/wiki/Fire) (halved on save)
+Damage: 6~366d6 [Fire](../../core-rules/damage-types/fire.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - AoE: 4 m (13 ft) Radius
   - Pushes: 2 m (7 ft)
 
@@ -46,10 +46,10 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), ImmediateCast, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), ImmediateCast, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Used by the [Surprise-Based Teddy Bear](https://bg3.wiki/wiki/Surprise-Based_Teddy_Bear) when thrown.
+- Used by the [Surprise-Based Teddy Bear](../../items/consumables/surprise-based-teddy-bear.md) when thrown.

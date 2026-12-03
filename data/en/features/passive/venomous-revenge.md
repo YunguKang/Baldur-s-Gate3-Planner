@@ -56,7 +56,7 @@ Used by creatures:
 
 - The effect is triggered by:
   - being targeted by any healing spell, like [Healing Word](../../spells/level-1/healing-word.md).
-  - consuming any healing items, like a [Potion of Healing](../../items/consumables/potion-of-healing.md), a [Goodberry](../../items/consumables/goodberry-item.md), or a [Raspberry](https://bg3.wiki/wiki/Raspberry).
+  - consuming any healing items, like a [Potion of Healing](../../items/consumables/potion-of-healing.md), a [Goodberry](../../items/consumables/goodberry-item.md), or a [Raspberry](../../items/consumables/raspberry.md).
   - all equipment with continuous regeneration effects: the [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md) and [Ring of Regeneration](../../equipment/rings/ring-of-regeneration.md).
   - healing effects from the [Derivation Cloak](../../equipment/cloaks/derivation-cloak.md) and [Armour of Landfall](../../equipment/armour/armour-of-landfall.md).
   - healing from the class action [Lay on Hands](../actions/lay-on-hands.md)
@@ -66,10 +66,10 @@ Used by creatures:
   - Healing from [Transfuse Health](../illithid-powers/transfuse-health.md).
 
 - This effect interacts in the following ways with [dipping](../actions/dip.md) and coatings:
-  - The effect overwrites [Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire) and vice versa.
-  - The effect does not trigger for an already coated weapon (e.g. [Coated in Drow Poison](https://bg3.wiki/wiki/Coated_in_Drow_Poison)).
+  - The effect overwrites [Dipped in Fire](../../conditions/dipped-in-fire.md) and vice versa.
+  - The effect does not trigger for an already coated weapon (e.g. [Coated in Drow Poison](../../conditions/coated-in-drow-poison.md)).
   - [Coatings](../../items/consumables/coatings.md) overwrite the effect.
 
 ## Bugs
 
-- When triggered, an otherwise hidden technical condition by the same name ([Venomous Revenge](https://bg3.wiki/wiki/Venomous_Revenge_(condition))) is briefly displayed over the head of the affected character at the same time Dipped in Poison is. The technical condition is used to apply the Dipped in Poison condition to the affected character's weapons, and is otherwise not visible to the character.
+- When triggered, an otherwise hidden technical condition by the same name ([Venomous Revenge](../../conditions/venomous-revenge-condition.md)) is briefly displayed over the head of the affected character at the same time Dipped in Poison is. The technical condition is used to apply the Dipped in Poison condition to the affected character's weapons, and is otherwise not visible to the character.

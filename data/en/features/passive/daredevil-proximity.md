@@ -19,11 +19,11 @@ properties:
 
 # Daredevil Proximity
 
-**Daredevil Proximity** is a toggleable passive feature that allows the user to make ranged spell attack rolls without [disadvantage](https://bg3.wiki/wiki/Disadvantage) even when adjacent to an enemy.
+**Daredevil Proximity** is a toggleable passive feature that allows the user to make ranged spell attack rolls without [disadvantage](../../core-rules/advantage.md) even when adjacent to an enemy.
 
 ## Description
 
-Your [Ranged Spell Attacks](https://bg3.wiki/wiki/Spell_Attack) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off.
+Your [Ranged Spell Attacks](../../core-rules/attacks.md) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off.
 
 ## Properties
 
@@ -45,16 +45,16 @@ Toggle off context: `OnCastResolved`
 
 ## Condition: Daredevil Proximity
 
-**[Daredevil Proximity](https://bg3.wiki/wiki/Daredevil_Proximity_(condition))**
+**[Daredevil Proximity](../../conditions/daredevil-proximity-condition.md)**
 
-- Your [Ranged Spell Attacks](https://bg3.wiki/wiki/Spell_Attack) are made as melee spell attacks when you are adjacent to a hostile creature.
+- Your [Ranged Spell Attacks](../../core-rules/attacks.md) are made as melee spell attacks when you are adjacent to a hostile creature.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves)
+- [Daredevil Gloves](../../equipment/handwear/daredevil-gloves.md)
 
 ## Notes
 
-- Daredevil Proximity is toggleable only while the wearer is [Threatened](https://bg3.wiki/wiki/Threatened).
+- Daredevil Proximity is toggleable only while the wearer is [Threatened](../../conditions/threatened.md).

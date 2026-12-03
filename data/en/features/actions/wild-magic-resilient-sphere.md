@@ -15,11 +15,11 @@ uids:
 
 # Wild Magic: Resilient Sphere
 
-**Wild Magic: Resilient Sphere** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; its effect is the same as casting [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere) on oneself.
+**Wild Magic: Resilient Sphere** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; its effect is the same as casting [Otiluke's Resilient Sphere](../../spells/level-4/otilukes-resilient-sphere.md) on oneself.
 
 ## Description
 
-Enclose yourself in an arcane sphere. You cannot be damaged by attacks or effects from outside the sphere, nor can you damage anything outside the sphere. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+Enclose yourself in an arcane sphere. You cannot be damaged by attacks or effects from outside the sphere, nor can you damage anything outside the sphere. [Movement Speed](../../core-rules/resources.md) is halved.
 
 ## Technical details
 
@@ -29,14 +29,14 @@ UID
 
 ## Condition: Otiluke's Resilient Sphere
 
-**[Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere_(condition))**
+**[Otiluke's Resilient Sphere](../../conditions/otilukes-resilient-sphere-condition.md)**
 
 Duration: 2 turns
 
-- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](../../core-rules/resources.md) is halved.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

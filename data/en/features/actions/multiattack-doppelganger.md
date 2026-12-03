@@ -28,20 +28,20 @@ properties:
 
 > This article is about the Multiattack action used by Doppelgangers. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an action available to [Dopplegangers](https://bg3.wiki/wiki/Doppleganger) that allows them to perform two rapid claw attacks against targets startled by [Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush).
+**Multiattack** is an action available to [Dopplegangers](https://bg3.wiki/wiki/Doppleganger) that allows them to perform two rapid claw attacks against targets startled by [Morphic Ambush](morphic-ambush.md).
 
 ## Description
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~24 + modifiers**: 2d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~24 + modifiers**: 2d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: [Ambushed](https://bg3.wiki/wiki/Ambushed) creature
+  - Targets: [Ambushed](../../conditions/ambushed.md) creature
   - Recharge: Per turn
 
 ## Technical details
@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 

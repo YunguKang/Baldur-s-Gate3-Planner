@@ -29,20 +29,20 @@ properties:
 
 # Roaring Belch
 
-**Roaring Belch** is an action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) while he has the condition [Gaseous Reflux](https://bg3.wiki/wiki/Gaseous_Reflux).
+**Roaring Belch** is an action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) while he has the condition [Gaseous Reflux](../../conditions/gaseous-reflux.md).
 
 ## Description
 
 Let out a colossal burp and possibly push nearby objects and creatures back 5 m (17 ft).
 
-On a successful Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), target still takes half damage.
+On a successful Constitution [Saving Throw](../../core-rules/saving-throws.md), target still takes half damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30 + modifiers**: 3d10 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30 + modifiers**: 3d10 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 4 m (13 ft) Cone
   - Pushes: 5 m (17 ft)
@@ -56,17 +56,17 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- Thisobald appears to be more likely to use this action after a player character casts a spell requiring concentration that affects him or uses a persistent spell like [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade), particularly after his supporting zombies have been killed. Otherwise he will simply use his weapon attack.[*verify*]
-- This action does not apply toward [Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated) or [Profoundly Intoxicated](https://bg3.wiki/wiki/Profoundly_Intoxicated), despite using a similar animation and AOE damage effect as some of the regurgitations.
+- Thisobald appears to be more likely to use this action after a player character casts a spell requiring concentration that affects him or uses a persistent spell like [Shadow Blade](../../spells/level-2/shadow-blade.md), particularly after his supporting zombies have been killed. Otherwise he will simply use his weapon attack.[*verify*]
+- This action does not apply toward [Moderately Inebriated](../../conditions/moderately-inebriated.md) or [Profoundly Intoxicated](../../conditions/profoundly-intoxicated.md), despite using a similar animation and AOE damage effect as some of the regurgitations.
 
 ## Bugs
 
-- The tooltip says that the attack deals [Thunder](https://bg3.wiki/wiki/Thunder) damage, and on a successful save, the damage type is indeed [Thunder](https://bg3.wiki/wiki/Thunder) instead of [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- The tooltip says that the attack deals [Thunder](../../core-rules/damage-types/thunder.md) damage, and on a successful save, the damage type is indeed [Thunder](../../core-rules/damage-types/thunder.md) instead of [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).

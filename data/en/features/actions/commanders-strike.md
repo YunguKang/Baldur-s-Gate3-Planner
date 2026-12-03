@@ -47,7 +47,7 @@ The version granted by equipment
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Grants:
 
@@ -55,7 +55,7 @@ Spell flags
 
 ## Condition: Onus of Battle
 
-**[Onus of Battle](https://bg3.wiki/wiki/Onus_of_Battle)**
+**[Onus of Battle](../../conditions/onus-of-battle.md)**
 
 Duration: 3 turns
 
@@ -78,7 +78,7 @@ Granted by items:
 
 ## Notes
 
-- [Onus of Battle](https://bg3.wiki/wiki/Onus_of_Battle) ends immediately after the granted attack is made, even if it misses.
+- [Onus of Battle](../../conditions/onus-of-battle.md) ends immediately after the granted attack is made, even if it misses.
 - The granted attack must be a melee weapon attack and cannot be ranged or an unarmed strike.
 - Commander's Strike triggers [Extra Attack](../passive/extra-attack.md) for the character using this manoeuvre.
   - The weapon attack given to an ally does *not* trigger extra attack, since it does not cost an [Action](../../core-rules/resources.md).

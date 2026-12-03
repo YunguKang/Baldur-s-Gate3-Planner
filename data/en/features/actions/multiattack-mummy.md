@@ -30,20 +30,20 @@ properties:
 
 > This article is about the Multiattack action used by Mummies. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an action available to [Mummies](https://bg3.wiki/wiki/Mummy_(Race)) that allows them to deal damage twice to a target that is [Frightened](https://bg3.wiki/wiki/Frightened).
+**Multiattack** is an action available to [Mummies](https://bg3.wiki/wiki/Mummy_(Race)) that allows them to deal damage twice to a target that is [Frightened](../../conditions/frightened.md).
 
 ## Description
 
-Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Aim multiple attacks at a target that is [Frightened](../../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 10~60 + modifiers**: 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)+ 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 10~60 + modifiers**: 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md)+ 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: [Frightened](https://bg3.wiki/wiki/Frightened) creature
+  - Targets: [Frightened](../../conditions/frightened.md) creature
   - Recharge: Per turn
 
 ## Technical details
@@ -54,26 +54,26 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Mummy Rot
 
-**[Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot)**
+**[Mummy Rot](../../conditions/mummy-rot.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Your maximum hit points are reduced by 8. You cannot be healed.
 
 ## How to learn
 
-Used by creatures: [Mummy](https://bg3.wiki/wiki/Mummy)
+Used by creatures: [Mummy](../../races/mummy.md)
 
 ## Notes
 
-- Each hit has an independent saving throw to apply [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
-- The target of this attack must be affected by the [Frightened](https://bg3.wiki/wiki/Frightened) condition proper, not a similar effect in the [Frightened status group](https://bg3.wiki/wiki/Frightened_(status_group)).
+- Each hit has an independent saving throw to apply [Mummy Rot](../../conditions/mummy-rot.md).
+- The target of this attack must be affected by the [Frightened](../../conditions/frightened.md) condition proper, not a similar effect in the [Frightened status group](../../conditions/technical/frightened-status-group.md).
 
 ## Bugs
 

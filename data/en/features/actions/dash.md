@@ -49,11 +49,11 @@ UIDs
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), NoCameraMove, [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), NoCameraMove, [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Dash
 
-**[Dash](https://bg3.wiki/wiki/Dash_(condition))**
+**[Dash](../../conditions/dash-condition.md)**
 
 Duration: 1 turn
 
@@ -63,7 +63,7 @@ Duration: 1 turn
 
 ### Stacking dashes
 
-Dashing multiple times in a turn is possible with additional actions from features like [Action Surge](action-surge.md) or [Haste](../../spells/level-3/haste.md) or by using bonus action dashes like [Cunning Action: Dash](cunning-action-dash.md). When dashing multiple times, the movement bonus from [Dash](https://bg3.wiki/wiki/Dash_(condition)) stacks by *addition* rather than multiplication. For example, a character with 9 m (30 ft) movement speed who dashes twice gets 9 m (30 ft) bonus movement speed added twice for a total of 27 m (90 ft) (a 3x multiplier) rather than doubling the movement speed twice (which would be a 4x multiplier). Similarly, dashing three times applies a movement speed multiplier of 4x, not 8x.
+Dashing multiple times in a turn is possible with additional actions from features like [Action Surge](action-surge.md) or [Haste](../../spells/level-3/haste.md) or by using bonus action dashes like [Cunning Action: Dash](cunning-action-dash.md). When dashing multiple times, the movement bonus from [Dash](../../conditions/dash-condition.md) stacks by *addition* rather than multiplication. For example, a character with 9 m (30 ft) movement speed who dashes twice gets 9 m (30 ft) bonus movement speed added twice for a total of 27 m (90 ft) (a 3x multiplier) rather than doubling the movement speed twice (which would be a 4x multiplier). Similarly, dashing three times applies a movement speed multiplier of 4x, not 8x.
 
 Dashing more than three times in a turn has no effect; subsequent dashes simply do not add any additional movement speed.[1]
 
@@ -75,7 +75,7 @@ Aside from the base Dash action available to every creature, there are a number 
 
 - [Click Heels](click-heels.md) – Dash-like bonus action granted by the [Boots of Speed](../../equipment/footwear/boots-of-speed.md).
 - [Cunning Action: Dash](cunning-action-dash.md) – Bonus action dash available to [rogues](../../classes/rogue.md) at level 2.
-- [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) – Bonus action dash from [Expeditious Retreat](../../spells/level-1/expeditious-retreat.md) or [Rage: Eagle Heart](rage-eagle-heart.md). Note that even though the initial cast of Expeditious Retreat grants [Dash](https://bg3.wiki/wiki/Dash_(condition)), it does not count as a dash action for certain interactions.
+- [Dash (bonus action)](dash-bonus-action.md) – Bonus action dash from [Expeditious Retreat](../../spells/level-1/expeditious-retreat.md) or [Rage: Eagle Heart](rage-eagle-heart.md). Note that even though the initial cast of Expeditious Retreat grants [Dash](../../conditions/dash-condition.md), it does not count as a dash action for certain interactions.
 - [Step of the Wind: Dash](step-of-the-wind-dash.md) – Bonus action dash available to [monks](../../classes/monk.md) at level 2. This action also requires a [Ki Point](../other/ki-point.md).
 
 ## Related items
@@ -83,17 +83,17 @@ Aside from the base Dash action available to every creature, there are a number 
 The following items trigger an effect when using Dash:
 
 - [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md) – Grants two turns of [Arcane Charge](../../conditions/arcane-charge.md)
-- [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers) – Grants a free, special [Jump](https://bg3.wiki/wiki/Jump_(Running)) action
+- [Fleetfingers](../../equipment/handwear/fleetfingers.md) – Grants a free, special [Jump](jump-running.md) action
 - [Linebreaker Boots](../../equipment/footwear/linebreaker-boots.md) – Grants three stacks of [Wrath](../../conditions/wrath.md)
 - [Springstep Boots](../../equipment/footwear/springstep-boots.md) – Grants three stacks of [Momentum](../../conditions/momentum.md)
 - [The Speedy Lightfeet](../../equipment/footwear/the-speedy-lightfeet.md) – Grants three [Lightning Charges](../../conditions/lightning-charges.md)
 
-These items also trigger when using any of the dash variants. Other movement actions such as [Charger](https://bg3.wiki/wiki/Charger) or [Primal Stampede](primal-stampede.md) do not count as dashes for these items.
+These items also trigger when using any of the dash variants. Other movement actions such as [Charger](../passive/charger.md) or [Primal Stampede](primal-stampede.md) do not count as dashes for these items.
 
 ## Related features
 
-- [Aspect of the Beast: Stallion](../passive/aspect-of-the-beast-stallion.md) – Receive temporary hit points with the [Dash](https://bg3.wiki/wiki/Dash_(condition)) condition. Note that Aspect of the Beast (Stallion) does not work with Click Heels, which grants a distinct condition ([Click Heels](https://bg3.wiki/wiki/Click_Heels_(condition))), nor does it work with stacked dashes since they are separate, but identically named, conditions.[1]
-- [Mobile Shot](mobile-shot.md) – Requires the Dash condition (or the [Disengage](https://bg3.wiki/wiki/Disengage_(condition)) condition) in order to use the attack. It also only works with a single dash and not stacked dashes.
+- [Aspect of the Beast: Stallion](../passive/aspect-of-the-beast-stallion.md) – Receive temporary hit points with the [Dash](../../conditions/dash-condition.md) condition. Note that Aspect of the Beast (Stallion) does not work with Click Heels, which grants a distinct condition ([Click Heels](../../conditions/click-heels-condition.md)), nor does it work with stacked dashes since they are separate, but identically named, conditions.[1]
+- [Mobile Shot](mobile-shot.md) – Requires the Dash condition (or the [Disengage](../../conditions/disengage-condition.md) condition) in order to use the attack. It also only works with a single dash and not stacked dashes.
 
 ## See also
 

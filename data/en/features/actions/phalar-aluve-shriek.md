@@ -55,15 +55,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Singing Sword: Shrieking
 
-**[Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking)**
+**[Singing Sword: Shrieking](../../conditions/singing-sword-shrieking.md)**
 
 Duration: 5 turns
 
-- Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[[See: Bugs](https://bg3.wiki/wiki/Singing_Sword:_Shrieking#Bugs)]* [Saving Throws](../../core-rules/saving-throws.md) and [Attack Rolls](../../core-rules/attacks.md) and take an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
+- Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[[See: Bugs](../../conditions/singing-sword-shrieking.md)]* [Saving Throws](../../core-rules/saving-throws.md) and [Attack Rolls](../../core-rules/attacks.md) and take an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
@@ -78,7 +78,7 @@ This spell is a variation of:<br>[Phalar Aluve: Melody](phalar-aluve-melody.md)
 - The condition *Singing Sword: Shrieking* is applied to the wielder of Phalar Aluve.
 - The condition *Singing Sword: Shriek* is applied to enemies within the area of effect.
 - Despite what the in-game descriptions implies, the additional thunder damage triggers on *any* damage dealt to targets in aura from any source (not just from weapon attacks from Phalar Aluve, and not just damage from direct party members). Effects that hit multiple times (such as [Magic Missile](../../spells/level-1/magic-missile.md)) trigger the thunder damage multiple times.
-- The 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage does not trigger items or effects which require thunder damage, such as [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md), [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies), or [Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause) regardless of whether the character triggering the damage has the item/effect or is the character activating Phalar Aluve: Shriek. This is because the thunder damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger any such items or effect.
+- The 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage does not trigger items or effects which require thunder damage, such as [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md), [Gloves of Belligerent Skies](../../equipment/handwear/gloves-of-belligerent-skies.md), or [Prophecy: Thunderous Applause](../../conditions/prophecy-thunderous-applause.md) regardless of whether the character triggering the damage has the item/effect or is the character activating Phalar Aluve: Shriek. This is because the thunder damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger any such items or effect.
   - This effect is changed in *Honour* difficulty, and functions as expected.
 
 ## Bugs

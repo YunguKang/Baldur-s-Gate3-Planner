@@ -62,7 +62,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Reaction: Sneak Attack (reaction)
 
@@ -77,7 +77,7 @@ You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_
 
 ## Reaction: Sneak Attack (Critical Hit)
 
-[Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit))
+[Sneak Attack (Critical Hit)](sneak-attack-critical-hit.md)
 
 Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 

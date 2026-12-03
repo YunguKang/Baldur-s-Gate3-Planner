@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes).
+Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](../../core-rules/surfaces/noxious-fumes.md).
 
 ## Properties
 
@@ -59,11 +59,11 @@ NPC-only version used by Noxious Myconid
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Area: Noxious Fumes
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
+**[Noxious Fumes](../../core-rules/surfaces/noxious-fumes.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md)**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
 
 ## How to learn
 
@@ -71,4 +71,4 @@ Granted by items:
 
 - [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md)
 
-Used by creatures: [Noxious Myconid](https://bg3.wiki/wiki/Noxious_Myconid)
+Used by creatures: [Noxious Myconid](../../creatures/noxious-myconid.md)

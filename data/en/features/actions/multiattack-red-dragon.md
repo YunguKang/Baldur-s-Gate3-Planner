@@ -37,10 +37,10 @@ Ravage your foes with claws and rotted draconic fangs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 11~80 + modifiers**: 4d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 3d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 4d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 11~80 + modifiers**: 4d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 3d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 4d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 4 m (13 ft)
   - Recharge: Per turn
 
@@ -52,20 +52,20 @@ UID
 
 Spell flags
 
-CannotTargetTerrain, [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+CannotTargetTerrain, [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon)
+Used by creatures: [Dominated Red Dragon](../../creatures/dominated-red-dragon.md)
 
 ## Notes
 
-- In a minor gaffe, the tooltip text for this attack seems to have been copied from [Ansur](https://bg3.wiki/wiki/Ansur)'s similar [Multiattack](https://bg3.wiki/wiki/Multiattack_(Ansur)), referring to the dragon's "rotted" fangs even though the dragons that use this particular attack are very much alive.
+- In a minor gaffe, the tooltip text for this attack seems to have been copied from [Ansur](../../creatures/ansur.md)'s similar [Multiattack](multiattack-ansur.md), referring to the dragon's "rotted" fangs even though the dragons that use this particular attack are very much alive.

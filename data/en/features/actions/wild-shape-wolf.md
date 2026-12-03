@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The hit points and damage of the Wolf form increase with druid level, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) | [Exposing Bite](exposing-bite.md) |
+| Druid level | Hit points | [Bite](bite-dire-wolf.md) | [Exposing Bite](exposing-bite.md) |
 |---|---|---|---|
 | 4 | 25 | +1d6 | +1d6 |
 | 6 | 35 | +1d6 | +1d6 |
@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Dire Wolf
 
@@ -70,9 +70,9 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Hit Points | Hit Points | 18 |
 | Armour Class | Armour Class | 14 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) (Action)**: Bite a target.
+- **[Bite](bite-dire-wolf.md) (Action)**: Bite a target.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
@@ -80,7 +80,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 - **[Exposing Bite](exposing-bite.md) (Action)**: Nip at a target and distract it. If your attack hits, the next attack against the target from within 2 m (7 ft) will be a [Critical Hit](../../core-rules/critical-hit.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../../conditions/incapacitated-condition.md), your [Attack Rolls](../../core-rules/attacks.md) against the target have [Advantage](../../core-rules/advantage.md).
+- **[Pack Tactics](../passive/pack-tactics.md)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../../conditions/incapacitated-condition.md), your [Attack Rolls](../../core-rules/attacks.md) against the target have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 

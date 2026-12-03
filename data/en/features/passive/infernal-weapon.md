@@ -17,7 +17,7 @@ uids:
 
 # Infernal Weapon
 
-> For the version used by Vengeful Merregons, see [Infernal Weapon (merregon)](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))
+> For the version used by Vengeful Merregons, see [Infernal Weapon (merregon)](infernal-weapon-merregon.md)
 
 **Infernal Weapon** is a passive feature that poisons your target an addition to your regular damage.
 
@@ -53,7 +53,7 @@ Granted by the weapons:
 
 Used by creatures:
 
-- [Aischa](https://bg3.wiki/wiki/Aischa), [Borri Paver](https://bg3.wiki/wiki/Borri_Paver), [Greyward](https://bg3.wiki/wiki/Greyward), [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives), [Hyrriet](https://bg3.wiki/wiki/Hyrriet), [Ifran](https://bg3.wiki/wiki/Ifran), [Ignur](https://bg3.wiki/wiki/Ignur), [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston), [Melia](https://bg3.wiki/wiki/Melia), [Mian](https://bg3.wiki/wiki/Mian), [Mohlen](https://bg3.wiki/wiki/Mohlen), [Nuff](https://bg3.wiki/wiki/Nuff), [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt), [Uva](https://bg3.wiki/wiki/Uva), [Vengeful Merregon](../../creatures/vengeful-merregon.md), [Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak)
+- [Aischa](../../creatures/aischa.md), [Borri Paver](../../creatures/borri-paver.md), [Greyward](../../creatures/greyward.md), [Hahns Rives](../../creatures/hahns-rives.md), [Hyrriet](../../creatures/hyrriet.md), [Ifran](../../creatures/ifran.md), [Ignur](../../creatures/ignur.md), [Indora Ralston](../../creatures/indora-ralston.md), [Melia](../../creatures/melia.md), [Mian](../../creatures/mian.md), [Mohlen](../../creatures/mohlen.md), [Nuff](../../creatures/nuff.md), [Tamia Holzt](../../creatures/tamia-holzt.md), [Uva](../../creatures/uva.md), [Vengeful Merregon](../../creatures/vengeful-merregon.md), [Volgu Drak](../../creatures/volgu-drak.md)
 
 ## Bugs
 

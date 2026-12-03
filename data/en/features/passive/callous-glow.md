@@ -42,7 +42,7 @@ Granted by the equipment:
 - The effect requires the target to be standing in a light level of [Clear Area](../../conditions/clear-area.md).
 - Actions and spells that deal multiple instances of damage, like [Flurry of Blows](../actions/flurry-of-blows.md), [Magic Missile](../../spells/level-1/magic-missile.md), or [Scorching Ray](../../spells/level-2/scorching-ray.md), apply the additional damage to each instance.
 - The 2 [Radiant](../../core-rules/damage-types/radiant.md) damage is added to almost all damage sources originating from the wearer.
-  - Examples include [Phalar Aluve: Shriek](../actions/phalar-aluve-shriek.md), a [Void Bulb](https://bg3.wiki/wiki/Void_Bulb), [Electrified Water](../../core-rules/surfaces/electrified-water.md), and even self-damage from [Psionic Overload](../illithid-powers/psionic-overload.md).
+  - Examples include [Phalar Aluve: Shriek](../actions/phalar-aluve-shriek.md), a [Void Bulb](../../items/consumables/void-bulb.md), [Electrified Water](../../core-rules/surfaces/electrified-water.md), and even self-damage from [Psionic Overload](../illithid-powers/psionic-overload.md).
 
 ## Bugs
 

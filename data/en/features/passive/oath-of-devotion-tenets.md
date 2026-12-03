@@ -16,7 +16,7 @@ uids:
 
 # Oath of Devotion Tenets
 
-**Oath of Devotion Tenets** is a passive feature that describes the tenets that [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) paladins must adhere to.
+**Oath of Devotion Tenets** is a passive feature that describes the tenets that [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) paladins must adhere to.
 
 ## Description
 
@@ -38,4 +38,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+- Class level 1: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md)

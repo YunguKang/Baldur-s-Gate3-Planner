@@ -26,7 +26,7 @@ properties:
 
 # Acidic Regurgitation
 
-**Acidic Regurgitation** is an action available to [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) while he has the condition [Acid Reflux](https://bg3.wiki/wiki/Acid_Reflux). He vomits up acid in an area and becomes slightly more inebriated.
+**Acidic Regurgitation** is an action available to [Thisobald Thorm](../../creatures/thisobald-thorm.md) while he has the condition [Acid Reflux](../../conditions/acid-reflux.md). He vomits up acid in an area and becomes slightly more inebriated.
 
 ## Description
 
@@ -34,10 +34,10 @@ A sip from the Brewer's special booze causes him to vomit acid, covering creatur
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~48 + modifiers**: 6d8 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Acid](https://bg3.wiki/wiki/Acid)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~48 + modifiers**: 6d8 + [Strength modifier](../../core-rules/abilities/strength.md) [Acid](../../core-rules/damage-types/acid.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16) (On Save: Targets still take half damage.)
   - Range: 4 m (13 ft)
   - Creates Area: Acid
   - Recharge: Per turn
@@ -50,23 +50,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Moderately Inebriated
 
-**[Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated)**
+**[Moderately Inebriated](../../conditions/moderately-inebriated.md)**
 
 - Each sip of his special brew makes Thisobald more intoxicated.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps.
+- He has [Disadvantage](../../core-rules/advantage.md) on Charisma and Dexterity [Checks](../../core-rules/abilities.md), and has started hallucinating imps.
 
 ## Area: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Acid **[Acid](https://bg3.wiki/wiki/Acid_(condition))**Duration: Whilst on surface • Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**[Acid](../../core-rules/surfaces/acid-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Reduces [Armour Class](../../core-rules/armour-class.md) by 2. Type: [Surface](../../core-rules/areas.md) Condition: Acid **[Acid](../../conditions/acid-condition.md)**Duration: Whilst on surface • Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
-Used by creatures: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+Used by creatures: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- After using this action, Thisobald can use [Fire Hallucination](https://bg3.wiki/wiki/Fire_Hallucination) a single time.
+- After using this action, Thisobald can use [Fire Hallucination](fire-hallucination.md) a single time.

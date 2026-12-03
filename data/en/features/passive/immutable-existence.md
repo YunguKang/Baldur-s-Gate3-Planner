@@ -15,9 +15,9 @@ uids:
 
 # Immutable Existence
 
-> Not to be confused with [Immutable Form](https://bg3.wiki/wiki/Immutable_Form)
+> Not to be confused with [Immutable Form](immutable-form.md)
 
-**Immutable Existence** makes the user immune to effects like [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group)). Furthermore, the user cannot be removed from this plane of existence.
+**Immutable Existence** makes the user immune to effects like [Polymorphed](../../conditions/technical/polymorphed-status-group.md). Furthermore, the user cannot be removed from this plane of existence.
 
 ## Description
 
@@ -35,8 +35,8 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+- [Steel Watcher Titan](../../creatures/steel-watcher-titan.md)
 
 ## Notes
 
-- Prevents any condition in the [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group)) status group as well as [Banished](https://bg3.wiki/wiki/Banished)
+- Prevents any condition in the [Polymorphed](../../conditions/technical/polymorphed-status-group.md) status group as well as [Banished](../../conditions/banished.md)

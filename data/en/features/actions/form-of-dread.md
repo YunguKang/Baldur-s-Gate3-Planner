@@ -22,17 +22,17 @@ properties:
 
 # Form of Dread
 
-**Form of Dread** is an [Undead warlock](https://dnd5e.wikidot.com/warlock:undead) class action which grants [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and causes attacks to terrify opponents. The Undead warlock subclass is not available to player characters and is only used by [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an).
+**Form of Dread** is an [Undead warlock](https://dnd5e.wikidot.com/warlock:undead) class action which grants [temporary hit points](../../core-rules/hit-points.md) and causes attacks to terrify opponents. The Undead warlock subclass is not available to player characters and is only used by [Ch'r'ai Tska'an](../../creatures/tskaan.md).
 
 ## Description
 
 Manifest some of Vlaakith's power and appearance.
 
-You gain 15 [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). Each time you attack a foe, that foe can become [Frightened](https://bg3.wiki/wiki/Frightened) for 1 turn.
+You gain 15 [Temporary Hit Points](../../core-rules/hit-points.md) and can't be [Frightened](../../conditions/technical/frightened-status-group.md). Each time you attack a foe, that foe can become [Frightened](../../conditions/frightened.md) for 1 turn.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Recharge: Per combat
@@ -45,30 +45,30 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Form of Dread
 
-**[Form of Dread](https://bg3.wiki/wiki/Form_of_Dread_(condition))**
+**[Form of Dread](../../conditions/form-of-dread-condition.md)**
 
 Duration: 10 turns
 
-- The Ch'r'ai has 15 [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). Each time she attacks a foe, that foe can become [Frightened](https://bg3.wiki/wiki/Frightened) for 1 turn.
+- The Ch'r'ai has 15 [Temporary Hit Points](../../core-rules/hit-points.md) and can't be [Frightened](../../conditions/technical/frightened-status-group.md). Each time she attacks a foe, that foe can become [Frightened](../../conditions/frightened.md) for 1 turn.
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Ch%27r%27ai_Tska%27an)
+Used by creatures: [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Ch'r'ai_Tska'an)
 
 ## Bugs
 
-- This passive can cause Ch'r'ai Tska'an to become Frightened when she uses an action that targets herself, such as [Dash](https://bg3.wiki/wiki/Dash).
+- This passive can cause Ch'r'ai Tska'an to become Frightened when she uses an action that targets herself, such as [Dash](dash.md).

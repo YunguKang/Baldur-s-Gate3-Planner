@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Take the shape of a [Dire Raven](../../creatures/dire-raven.md) that can avoid attention and [Blind](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
+Take the shape of a [Dire Raven](../../creatures/dire-raven.md) that can avoid attention and [Blind](rend-vision-dire-raven.md) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
 
 While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The damage of the Dire Raven form increases with druid level, as shown in the table below:
 
-| Druid level | Hit points | [Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) | [Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) |
+| Druid level | Hit points | [Beak Attack](beak-attack-dire-raven.md) | [Rend Vision](rend-vision-dire-raven.md) |
 |---|---|---|---|
 | 4 | 13 | +1d4 | +1d4 |
 | 8 | 13 | +1d6 | +1d6 |
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Dire Raven
 
@@ -69,15 +69,15 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 16 |
 | Size | Size | Small |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
+- **[Beak Attack](beak-attack-dire-raven.md) (Action)**: Peck at a target.
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
+- **[Rend Vision](rend-vision-dire-raven.md) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## How to learn
 

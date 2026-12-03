@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../../core-rules/advantage.md) on [ability checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md), and they cannot move.
+[Frighten](../../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../../core-rules/advantage.md) on [ability checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md), and they cannot move.
 
 Fiends and undead have [Disadvantage](../../core-rules/advantage.md) on this [Saving Throw](../../core-rules/saving-throws.md).
 
@@ -35,7 +35,7 @@ Fiends and undead have [Disadvantage](../../core-rules/advantage.md) on this [Sa
 
 - **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Target is [Slowed](https://bg3.wiki/wiki/Abjure_Enemy:_Slow) instead.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Target is [Slowed](../../conditions/abjure-enemy-slow.md) instead.)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Abjure Enemy: Frightened
 
-**[Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened)**
+**[Abjure Enemy: Frightened](../../conditions/abjure-enemy-frightened.md)**
 
 Duration: 3 turns
 
@@ -60,7 +60,7 @@ Duration: 3 turns
 
 ## Condition: Abjure Enemy: Slow
 
-**[Abjure Enemy: Slow](https://bg3.wiki/wiki/Abjure_Enemy:_Slow)**
+**[Abjure Enemy: Slow](../../conditions/abjure-enemy-slow.md)**
 
 Duration: 3 turns
 

@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildshape
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), Wildshape
 
 ## Condition: Fierce Perilous Stakes
 
-**[Perilous Stakes](https://bg3.wiki/wiki/Fierce_Perilous_Stakes_(condition))**
+**[Perilous Stakes](../../conditions/fierce-perilous-stakes-condition.md)**
 
 Duration: 3 turns
 
@@ -71,4 +71,4 @@ Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
 
 ## Bugs
 
-- This can be cast multiple times on the same target to apply multiple instances of [Perilous Stakes](https://bg3.wiki/wiki/Fierce_Perilous_Stakes_(condition)) at once, and can even stack with [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes_(condition)). The critical hit threshold reduction, bonus damage, and healing effect from each application all stack with each other. The damage vulnerability does not stack.
+- This can be cast multiple times on the same target to apply multiple instances of [Perilous Stakes](../../conditions/fierce-perilous-stakes-condition.md) at once, and can even stack with [Perilous Stakes](../../conditions/perilous-stakes-condition.md). The critical hit threshold reduction, bonus damage, and healing effect from each application all stack with each other. The damage vulnerability does not stack.

@@ -43,7 +43,7 @@ UID
 
 ## Condition: Action Surge
 
-**[Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition))**
+**[Action Surge](../../conditions/action-surge-condition.md)**
 
 Duration: 1 turn
 
@@ -55,7 +55,7 @@ Classes:
 
 - Class level 2: [Fighter](../../classes/fighter.md)
 
-Used by creatures: [Aradin](https://bg3.wiki/wiki/Aradin), [Baretha](../../creatures/baretha.md), [Breaker of War](https://bg3.wiki/wiki/Breaker_of_War), [Cairos](https://bg3.wiki/wiki/Cairos), [Cragbender](https://bg3.wiki/wiki/Cragbender), [Dror Ragzlin](../../creatures/dror-ragzlin.md), [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron), [Hogi Nuners](https://bg3.wiki/wiki/Hogi_Nuners), [Karcen](https://bg3.wiki/wiki/Karcen), [Nestor](https://bg3.wiki/wiki/Nestor), [Orgarth](https://bg3.wiki/wiki/Orgarth), [Pollo the Muscle](https://bg3.wiki/wiki/Pollo_the_Muscle), [Pumler Grejit](https://bg3.wiki/wiki/Pumler_Grejit), [Thrinn](https://bg3.wiki/wiki/Thrinn), [Voss](../../creatures/voss.md), and [Vrak](https://bg3.wiki/wiki/Vrak)
+Used by creatures: [Aradin](https://bg3.wiki/wiki/Aradin), [Baretha](../../creatures/baretha.md), [Breaker of War](../../creatures/breaker-of-war.md), [Cairos](https://bg3.wiki/wiki/Cairos), [Cragbender](../../creatures/cragbender.md), [Dror Ragzlin](../../creatures/dror-ragzlin.md), [Gyldro Angleiron](../../creatures/gyldro-angleiron.md), [Hogi Nuners](../../creatures/hogi-nuners.md), [Karcen](https://bg3.wiki/wiki/Karcen), [Nestor](../../creatures/nestor.md), [Orgarth](../../creatures/orgarth.md), [Pollo the Muscle](../../creatures/pollo-the-muscle.md), [Pumler Grejit](../../creatures/pumler-grejit.md), [Thrinn](https://bg3.wiki/wiki/Thrinn), [Voss](../../creatures/voss.md), and [Vrak](../../creatures/vrak.md)
 
 ## Notes
 

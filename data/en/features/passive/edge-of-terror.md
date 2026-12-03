@@ -16,7 +16,7 @@ uids:
 
 # Edge of Terror
 
-**Edge of Terror** is a passive feature that applies [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) to the target on every hit.
+**Edge of Terror** is a passive feature that applies [Bone Chilled](../../conditions/bone-chilled.md) to the target on every hit.
 
 ## Description
 
@@ -32,7 +32,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bone Chilled
 
-**[Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled)**
+**[Bone Chilled](../../conditions/bone-chilled.md)**
 
 Duration: 2 turns
 

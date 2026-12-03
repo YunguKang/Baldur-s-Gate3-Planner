@@ -23,7 +23,7 @@ properties:
 
 # Bloodfest
 
-**Bloodfest** is an action that allows [Flind](https://bg3.wiki/wiki/Flind) to gorge on a corpse to regain [hit points](https://bg3.wiki/wiki/Hit_points).
+**Bloodfest** is an action that allows [Flind](../../creatures/flind.md) to gorge on a corpse to regain [hit points](../../core-rules/hit-points.md).
 
 ## Description
 
@@ -31,8 +31,8 @@ Gorge on a corpse of the fallen to regain hit points.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Healing: 1~8**: 1d8 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Healing: 1~8**: 1d8 [Healing](../../core-rules/healing.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
   - Creates Area: Blood
@@ -46,12 +46,12 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Area: Blood
 
-**[Blood](https://bg3.wiki/wiki/Blood_(surface))**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Blood](../../core-rules/surfaces/blood-surface.md)**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
-Used by creatures: [Flind](https://bg3.wiki/wiki/Flind) and [Gnoll Flesh Gnawer](https://bg3.wiki/wiki/Gnoll_Flesh_Gnawer)
+Used by creatures: [Flind](../../creatures/flind.md) and [Gnoll Flesh Gnawer](../../creatures/gnoll-flesh-gnawer.md)

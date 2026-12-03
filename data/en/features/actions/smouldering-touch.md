@@ -27,18 +27,18 @@ properties:
 
 # Smouldering Touch
 
-**Smouldering Touch** is the basic attack used by [Fire Elementals](https://bg3.wiki/wiki/Fire_Elemental). It is an unarmed melee attack that [Burns](https://bg3.wiki/wiki/Burning) the target which makes it susceptible to the Fire Elemental's [Multiattack](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental)).
+**Smouldering Touch** is the basic attack used by [Fire Elementals](../../creatures/fire-elemental.md). It is an unarmed melee attack that [Burns](../../conditions/burning.md) the target which makes it susceptible to the Fire Elemental's [Multiattack](multiattack-fire-elemental.md).
 
 ## Description
 
-Touch a foe with a heat like the bright core of a furnace, searing and [Burning](https://bg3.wiki/wiki/Burning) them.
+Touch a foe with a heat like the bright core of a furnace, searing and [Burning](../../conditions/burning.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - AoE: 1 m (3 ft) Radius
   - Targets: All other creatures in the radius
@@ -52,25 +52,25 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 1 m (3 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 1 m (3 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental)
+Used by creatures: [Fire Elemental](../../creatures/fire-elemental.md)
 
 ## Notes
 
 - This ability is not a single target attack like the in-game tooltip might describe. It has a small 1 m (3 ft) radius area of effect and it can hit every target inside the AoE with a separate attack roll. This includes allies but not the elemental itself.
-- There is no saving throw to avoid the [Burning](https://bg3.wiki/wiki/Burning) effect. As long as the attack hits, the condition will be inflicted.
+- There is no saving throw to avoid the [Burning](../../conditions/burning.md) effect. As long as the attack hits, the condition will be inflicted.

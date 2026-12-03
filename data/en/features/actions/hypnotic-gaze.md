@@ -29,7 +29,7 @@ properties:
 
 [Charm](../../conditions/charmed.md) and [Incapacitates](../../conditions/incapacitated-condition.md) a creature. It cannot attack you. It cannot act.
 
-You can [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) your Hypnotic Gaze each turn to extend its duration.
+You can [Maintain Hypnotic Gaze](maintain-hypnotic-gaze.md) your Hypnotic Gaze each turn to extend its duration.
 
 The condition ends upon taking damage.
 
@@ -49,15 +49,15 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Grants:
 
-- [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze)
+- [Maintain Hypnotic Gaze](maintain-hypnotic-gaze.md)
 
 ## Condition: Hypnotic Gaze
 
-**[Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze_(condition))**
+**[Hypnotic Gaze](../../conditions/hypnotic-gaze-condition.md)**
 
 Duration: 2 turns
 
@@ -66,7 +66,7 @@ Duration: 2 turns
 - Can't move or take actions, bonus actions, or reactions.
 - Spellcaster has [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) in dialogue.
 - Removed upon taking damage.
-- Duration can be extended with [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze)
+- Duration can be extended with [Maintain Hypnotic Gaze](maintain-hypnotic-gaze.md)
 
 ## How to learn
 
@@ -77,5 +77,5 @@ Classes:
 ## Notes
 
 - This action does not count as a spell and cannot be used with [Split Enchantment](../passive/split-enchantment.md).
-- Only the initial application of this effect has a saving throw. [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) will extend the duration without requiring additional saving throws.
+- Only the initial application of this effect has a saving throw. [Maintain Hypnotic Gaze](maintain-hypnotic-gaze.md) will extend the duration without requiring additional saving throws.
 - Under certain conditions, this action does not break [Sanctuary](../../spells/level-1/sanctuary.md), such as being out of combat or being [Invisible](../../conditions/invisible.md), though it will end invisibility. This can allow an enchantment wizard to use hypnotic gaze much more safely than otherwise.

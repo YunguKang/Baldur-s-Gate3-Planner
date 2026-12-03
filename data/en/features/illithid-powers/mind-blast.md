@@ -63,7 +63,7 @@ NPC version without a cooldown
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Stunned
 
@@ -81,7 +81,7 @@ Duration: 1 turn
 
 ## How to learn
 
-Used by creatures: [Mind flayer](../../races/mind-flayer.md), [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist), and [Partial-illithid](../../races/partial-illithid.md)
+Used by creatures: [Mind flayer](../../races/mind-flayer.md), [Illithid Arcanist](../../creatures/illithid-arcanist.md), and [Partial-illithid](../../races/partial-illithid.md)
 
 Other ways to learn:
 

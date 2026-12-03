@@ -38,7 +38,7 @@ Classes:
 
 Used by creatures:
 
-- [Jord](https://bg3.wiki/wiki/Jord)
+- [Jord](../../creatures/jord.md)
 
 ## Notes
 

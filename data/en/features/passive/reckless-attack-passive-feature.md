@@ -18,13 +18,13 @@ uids:
 
 # Reckless Attack (passive feature)
 
-**Reckless Attack** is a [Barbarian](https://bg3.wiki/wiki/Barbarian) passive feature that grants [advantage](https://bg3.wiki/wiki/Advantage) on all attacks for 1 round, but makes all incoming attacks targetting the barbarian also have advantage for the same duration.
+**Reckless Attack** is a [Barbarian](../../classes/barbarian.md) passive feature that grants [advantage](../../core-rules/advantage.md) on all attacks for 1 round, but makes all incoming attacks targetting the barbarian also have advantage for the same duration.
 
 It can alternatively be triggered as a free post-strike reaction on a miss (provided the attack was not already benefiting from advantage).
 
 ## Description
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) until the end of your turn, but enemies also have Advantage against you.
+Gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) until the end of your turn, but enemies also have Advantage against you.
 
 ## Technical details
 
@@ -38,7 +38,7 @@ Stats functor context: `OnAttack`
 
 Reckless Attack
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) until the end of your turn, but enemies also have Advantage against you.
+Gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) until the end of your turn, but enemies also have Advantage against you.
 
 - Recharge: Per turn
 - Ask
@@ -48,8 +48,8 @@ Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.
 
 Classes:
 
-- Class level 2: [Barbarian](https://bg3.wiki/wiki/Barbarian)
+- Class level 2: [Barbarian](../../classes/barbarian.md)
 
 ## Notes
 
-- When toggled in the [Reaction](https://bg3.wiki/wiki/Reaction) menu, Reckless Attack will trigger, or ask, on every melee weapon attack *miss*. It will not trigger on hits. Triggering Reckless Attack this way does not cost a reaction point.
+- When toggled in the [Reaction](../../core-rules/resources.md) menu, Reckless Attack will trigger, or ask, on every melee weapon attack *miss*. It will not trigger on hits. Triggering Reckless Attack this way does not cost a reaction point.

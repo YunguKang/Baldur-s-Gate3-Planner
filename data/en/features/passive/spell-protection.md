@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 Granted by the equipment:
 
-- [Scarab of Protection](https://bg3.wiki/wiki/Scarab_of_Protection) *(unobtainable)*
+- [Scarab of Protection](../../equipment/amulets/scarab-of-protection.md) *(unobtainable)*

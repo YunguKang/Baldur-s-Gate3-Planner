@@ -38,4 +38,4 @@ Granted by the equipment:
 
 ## Notes
 
-- Order of Nature does not trigger on redirected damage, like from [Radiant Retort](https://bg3.wiki/wiki/Radiant_Retort_(condition)).
+- Order of Nature does not trigger on redirected damage, like from [Radiant Retort](../../conditions/radiant-retort-condition.md).

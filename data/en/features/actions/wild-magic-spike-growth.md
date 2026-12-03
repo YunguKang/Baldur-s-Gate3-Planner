@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Spike Growth
 
-**Wild Magic: Spike Growth** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; this particular effect functions the same as [Spike Growth](https://bg3.wiki/wiki/Spike_Growth).
+**Wild Magic: Spike Growth** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; this particular effect functions the same as [Spike Growth](../../spells/level-2/spike-growth.md).
 
 ## Description
 
-Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) it moves.
+Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) it moves.
 
 ## Properties
 
@@ -35,10 +35,10 @@ UID
 
 ## Area: Spikes
 
-**[Spikes](https://bg3.wiki/wiki/Spikes)**Duration: 3 turns Deals 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage every time a creature moves on top of the spikes. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Spike Growth **[Spike Growth](https://bg3.wiki/wiki/Spike_Growth_(condition))**Duration: Whilst on surface • Take 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) moved on the spikes. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Spikes](../../core-rules/surfaces/spikes.md)**Duration: 3 turns Deals 2d4 [Piercing](../../core-rules/damage-types/piercing.md) damage every time a creature moves on top of the spikes. Type: [Surface](../../core-rules/areas.md) Condition: Spike Growth **[Spike Growth](../../conditions/spike-growth-condition.md)**Duration: Whilst on surface • Take 2d4 [Piercing](../../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) moved on the spikes. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

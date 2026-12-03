@@ -29,7 +29,7 @@ properties:
 
 ## Description
 
-Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite).
+Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](lunging-bite.md).
 
 ## Properties
 
@@ -38,7 +38,7 @@ Summon a wolf that can inflict devastating wounds and knock down enemies with it
   - Range: 18 m (60 ft)
   - Recharge: [Short rest](../../core-rules/resting.md)
 
-#### [Lupus](https://bg3.wiki/wiki/Lupus)
+#### [Lupus](../../creatures/lupus.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
@@ -47,11 +47,11 @@ Summon a wolf that can inflict devastating wounds and knock down enemies with it
 
 Summon a **Wolf** that can inflict devastating wounds and knock enemies Prone.
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)**: Bite a target.
+- **[Bite](bite-wolf.md) (Action)**: Bite a target.
 
-- **[Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite) (Action)**: Lunge at a target to bite it and possibly knock it [Prone](../../conditions/prone.md).
+- **[Lunging Bite](lunging-bite.md) (Action)**: Lunge at a target to bite it and possibly knock it [Prone](../../conditions/prone.md).
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../../conditions/incapacitated-condition.md), your [Attack Rolls](../../core-rules/attacks.md) against the target have [Advantage](../../core-rules/advantage.md).
+- **[Pack Tactics](../passive/pack-tactics.md)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../../conditions/incapacitated-condition.md), your [Attack Rolls](../../core-rules/attacks.md) against the target have [Advantage](../../core-rules/advantage.md).
 
 - **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
@@ -61,14 +61,14 @@ Your wolf companion has 11 Hit Points and 13 [Armour Class](../../core-rules/arm
 
 ### Level 5
 
-#### [Lupus Major](https://bg3.wiki/wiki/Lupus_Major)
+#### [Lupus Major](../../creatures/lupus-major.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 31 | 31 | 31 |
 | Armour Class | Armour Class | Armour Class | 16 | 16 | 16 |
 
-- **[Infectious Bite](https://bg3.wiki/wiki/Infectious_Bite_(Wolf_Companion)) (Action)**: Bite a target and possibly turn it [Septic](https://bg3.wiki/wiki/Septic_(Condition)).
+- **[Infectious Bite](infectious-bite-wolf-companion.md) (Action)**: Bite a target and possibly turn it [Septic](https://bg3.wiki/wiki/Septic_(Condition)).
 
 - **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
@@ -76,7 +76,7 @@ Your Wolf companion now has 31 Hit Points and 16 [Armour Class](../../core-rules
 
 ### Level 7
 
-- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](dash-bonus-action.md), [Disengage](disengage-bonus-action.md), and [Help](help-bonus-action.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
@@ -84,7 +84,7 @@ Your Wolf companion now has 61 Hit Points and 16 [Armour Class](../../core-rules
 
 ### Level 11
 
-#### [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
+#### [Lupus Optumus](../../creatures/lupus-optumus.md)
 
 | [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Your Wolf companion now has 61 Hit Points and 16 [Armour Class](../../core-rules
 
 New Ability:
 
-- **[Lupine Slash](https://bg3.wiki/wiki/Lupine_Slash) (Action)**: Strike nearby targets within 3 m (10 ft) using a spectral sword that appears between your jaws.
+- **[Lupine Slash](lupine-slash.md) (Action)**: Strike nearby targets within 3 m (10 ft) using a spectral sword that appears between your jaws.
 
 - **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
@@ -107,7 +107,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## How to learn
 

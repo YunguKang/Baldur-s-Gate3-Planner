@@ -23,9 +23,9 @@ properties:
 
 # Frenzied Strike (Boar)
 
-> This article is about the version of the ability used by Boar companions. For the version available to Berserkers, see [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike).
+> This article is about the version of the ability used by Boar companions. For the version available to Berserkers, see [Frenzied Strike](frenzied-strike.md).
 
-**Frenzied Strike** is a [Boar Companion](https://bg3.wiki/wiki/Boar_Companion) bonus action. Boars use this ability to make additional attacks as long as they are raging.
+**Frenzied Strike** is a [Boar Companion](boar-companion.md) bonus action. Boars use this ability to make additional attacks as long as they are raging.
 
 ## Description
 
@@ -33,10 +33,10 @@ Gore an enemy as a bonus action while in a fit of rage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -47,12 +47,12 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus) and [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+Used by creatures: [Verres Calamitosus](../../creatures/verres-calamitosus.md) and [Verres Major](../../creatures/verres-major.md)

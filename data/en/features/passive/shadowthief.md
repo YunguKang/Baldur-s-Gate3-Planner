@@ -37,7 +37,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha)
+- [Shadow Mastiff Alpha](../../creatures/shadow-mastiff-alpha.md)
 
 ## Notes
 

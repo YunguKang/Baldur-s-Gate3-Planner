@@ -20,17 +20,17 @@ properties:
 
 # Jump (Frog)
 
-> This article is about the special jump action used by frogs. For the normal jump action, see [Jump](https://bg3.wiki/wiki/Jump).
+> This article is about the special jump action used by frogs. For the normal jump action, see [Jump](jump.md).
 
-**Jump** is a bonus action used by [Conjured Frogs](https://bg3.wiki/wiki/Conjured_Frog) that allows them to jump great distances while not suffering fall damage.
+**Jump** is a bonus action used by [Conjured Frogs](../../creatures/conjured-frog.md) that allows them to jump great distances while not suffering fall damage.
 
 ## Description
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 3 m (10 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 3 m (10 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -41,12 +41,12 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Conjured Frog](https://bg3.wiki/wiki/Conjured_Frog)
+Used by creatures: [Conjured Frog](../../creatures/conjured-frog.md)
 
 ## Notes
 
-- This ability is similar to the common [Jump](https://bg3.wiki/wiki/Jump) except the base range is extended to 18 m (60 ft) and the user does not suffer fall damage.
+- This ability is similar to the common [Jump](jump.md) except the base range is extended to 18 m (60 ft) and the user does not suffer fall damage.

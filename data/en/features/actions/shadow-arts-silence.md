@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## Area: Silence
 
-**[Silence](https://bg3.wiki/wiki/Silence_(area))**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md). Type: [Summoned](../../core-rules/areas.md) Condition: Silenced **[Silenced](../../conditions/silenced.md)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
+**[Silence](../../spells/areas/silence-area.md)**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md). Type: [Summoned](../../core-rules/areas.md) Condition: Silenced **[Silenced](../../conditions/silenced.md)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 

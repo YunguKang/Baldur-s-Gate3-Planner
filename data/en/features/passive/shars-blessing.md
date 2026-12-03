@@ -37,7 +37,7 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Shar's Blessing: Barrier of Darkness
 
-**[Shar's Blessing: Barrier of Darkness](https://bg3.wiki/wiki/Shar's_Blessing:_Barrier_of_Darkness)**
+**[Shar's Blessing: Barrier of Darkness](../../conditions/shars-blessing-barrier-of-darkness.md)**
 
 - You have an [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while in darkness or dim light.
 

@@ -24,20 +24,20 @@ properties:
 
 # Rend Vision (Murderous Crow)
 
-> This article is about the version of the ability used by Murderous Crows. For other versions, see [Rend Vision (disambiguation)](https://bg3.wiki/wiki/Rend_Vision_(disambiguation)).
+> This article is about the version of the ability used by Murderous Crows. For other versions, see [Rend Vision (disambiguation)](../../disambiguation/rend-vision-disambiguation.md).
 
-**Rend Vision** is an attack available to [Murderous Crows](https://bg3.wiki/wiki/Murderous_Crow) which deals piercing damage and briefly blinds the target.
+**Rend Vision** is an attack available to [Murderous Crows](../../creatures/murderous-crow.md) which deals piercing damage and briefly blinds the target.
 
 ## Description
 
-Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
+Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,20 +48,20 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
-Used by creatures: [Murderous Crow](https://bg3.wiki/wiki/Murderous_Crow)
+Used by creatures: [Murderous Crow](../../creatures/murderous-crow.md)
 
 ## Notes
 

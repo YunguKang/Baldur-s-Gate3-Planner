@@ -36,7 +36,7 @@ UID
 
 ## Condition: Wild Magic: Enchant Weapons
 
-**[Wild Magic: Enchant Weapons](https://bg3.wiki/wiki/Wild_Magic:_Enchant_Weapons_(condition))**
+**[Wild Magic: Enchant Weapons](../../conditions/wild-magic-enchant-weapons-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

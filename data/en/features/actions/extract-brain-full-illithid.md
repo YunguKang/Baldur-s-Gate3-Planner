@@ -27,7 +27,7 @@ properties:
 
 # Extract Brain (Full-illithid)
 
-> This article is about the version of the ability granted to players after undergoing complete ceremorphosis. For the version used by mind flayer NPCs, see [Extract Brain](https://bg3.wiki/wiki/Extract_Brain).
+> This article is about the version of the ability granted to players after undergoing complete ceremorphosis. For the version used by mind flayer NPCs, see [Extract Brain](extract-brain.md).
 
 **Extract Brain** is an action action and [illithid power](../illithid-powers/illithid-powers.md) available to [Full-illithids](../../races/full-illithid.md). This ability lets a mind flayer try to extract the brain of an unconscious or stunned creature, dealing massive damage and healing itself.
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
@@ -62,4 +62,4 @@ Used by creatures: [Full-illithid](../../races/full-illithid.md)
 
 ## Notes
 
-- Compared with [Extract Brain](https://bg3.wiki/wiki/Extract_Brain), the NPC variant of this action, this version can additionally target [Prone](../../conditions/prone.md) creatures. It also does 5d10 + 50 [Piercing](../../core-rules/damage-types/piercing.md) instead of 10d10 [Piercing](../../core-rules/damage-types/piercing.md) damage.
+- Compared with [Extract Brain](extract-brain.md), the NPC variant of this action, this version can additionally target [Prone](../../conditions/prone.md) creatures. It also does 5d10 + 50 [Piercing](../../core-rules/damage-types/piercing.md) instead of 10d10 [Piercing](../../core-rules/damage-types/piercing.md) damage.

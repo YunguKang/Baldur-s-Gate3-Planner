@@ -16,13 +16,13 @@ uids:
 
 # Legendary Action: Spectral Aspect
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Spectral Aspect** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) that can grant a special spectral form after being struck.
+**Legendary Action: Spectral Aspect** is a [passive feature](../../core-rules/passive-feature.md) that can grant a special spectral form after being struck.
 
 ## Description
 
-Once per round, Balthazar can use his Legendary Action to adopt a [Spectral Aspect](https://bg3.wiki/wiki/Spectral_Aspect_(condition)) after being struck.
+Once per round, Balthazar can use his Legendary Action to adopt a [Spectral Aspect](../../conditions/spectral-aspect-condition.md) after being struck.
 
 Legendary Actions restore at the start of each round.
 
@@ -36,12 +36,12 @@ Stats functor context: `OnCombatStarted`, `OnCreate`, `OnRound`
 
 ## Condition: Legendary Action: Spectral Aspect
 
-**[Legendary Action: Spectral Aspect](https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect_(condition))**
+**[Legendary Action: Spectral Aspect](../../conditions/legendary-action-spectral-aspect-condition.md)**
 
-- Balthazar can adopt his [Spectral Aspect](https://bg3.wiki/wiki/Spectral_Aspect_(condition)) after being struck.
+- Balthazar can adopt his [Spectral Aspect](../../conditions/spectral-aspect-condition.md) after being struck.
 
 ## How to learn
 
 Used by creatures:
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Balthazar](../../creatures/balthazar.md)

@@ -16,11 +16,11 @@ uids:
 
 # Wild Magic: Weapon Infusion
 
-**Wild Magic: Weapon Infusion** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) free action which is randomly used when triggered by a [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) roll; it boosts the user's weapon by adding Force damage and returning it to their hand when thrown.
+**Wild Magic: Weapon Infusion** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) free action which is randomly used when triggered by a [Rage: Wild Magic](rage-wild-magic.md) roll; it boosts the user's weapon by adding Force damage and returning it to their hand when thrown.
 
 ## Description
 
-Magic infuses your weapon. It deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and gains the [Light](https://bg3.wiki/wiki/Light_(weapon_property)) and [Thrown](https://bg3.wiki/wiki/Thrown) properties.
+Magic infuses your weapon. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../equipment/weapon-properties/thrown.md) properties.
 
 If you throw your weapon, it immediately reappears in your hand.
 
@@ -32,17 +32,17 @@ UID
 
 ## Condition: Wild Magic: Weapon Infusion
 
-**[Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion_(condition))**
+**[Wild Magic: Weapon Infusion](../../conditions/wild-magic-weapon-infusion-condition.md)**
 
 Duration: 10 turns
 
-- Magic infuses this weapon. Until the end of the barbarian's [Rage](https://bg3.wiki/wiki/Rage), it deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and gains the [Light](https://bg3.wiki/wiki/Light_(weapon_property)) and [Thrown](https://bg3.wiki/wiki/Thrown) properties. If thrown, it immediately reappears in the barbarian's hand.
+- Magic infuses this weapon. Until the end of the barbarian's [Rage](rage.md), it deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../equipment/weapon-properties/thrown.md) properties. If thrown, it immediately reappears in the barbarian's hand.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Notes
 
@@ -50,4 +50,4 @@ Classes:
 
 ## Bugs
 
-- A ranged weapon does not appear to deal [force](https://bg3.wiki/wiki/Force) damage when thrown.[*verify*]
+- A ranged weapon does not appear to deal [force](../../core-rules/damage-types/force.md) damage when thrown.[*verify*]

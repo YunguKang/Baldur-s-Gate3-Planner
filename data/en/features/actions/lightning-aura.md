@@ -25,20 +25,20 @@ properties:
 
 # Lightning Aura
 
-**Lightning Aura** is a special class action granted by [The Real Sparky Sparkswall](https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall) that allows the wielder to activate a lightning aura that deals damage to enemies on their turn and prevents reactions.
+**Lightning Aura** is a special class action granted by [The Real Sparky Sparkswall](../../equipment/shields/the-real-sparky-sparkswall.md) that allows the wielder to activate a lightning aura that deals damage to enemies on their turn and prevents reactions.
 
 ## Description
 
-Consume 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) and release a blast of electricity that damages and [Jolts](https://bg3.wiki/wiki/Jolted) nearby enemies.
+Consume 3 [Lightning Charges](../../conditions/lightning-charges.md) and release a blast of electricity that damages and [Jolts](../../conditions/jolted.md) nearby enemies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~10**: 1d6 [Lightning](https://bg3.wiki/wiki/Lightning)+ 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~10**: 1d6 [Lightning](../../core-rules/damage-types/lightning.md)+ 1d4 [Lightning](../../core-rules/damage-types/lightning.md) (Per turn)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - AoE: 6 m (20 ft) Radius
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -48,18 +48,18 @@ UID
 
 ## Condition: Lightning Aura
 
-**[Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura_(condition))**
+**[Lightning Aura](../../conditions/lightning-aura-condition.md)**
 
 Duration: 3 turns
 
-- [Jolts](https://bg3.wiki/wiki/Jolted) nearby enemies.
+- [Jolts](../../conditions/jolted.md) nearby enemies.
 
 ## How to learn
 
 Granted by items:
 
-- [The Real Sparky Sparkswall](https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall)
+- [The Real Sparky Sparkswall](../../equipment/shields/the-real-sparky-sparkswall.md)
 
 ## Notes
 
-- Only the initial 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage involves a saving throw. The [Jolted](https://bg3.wiki/wiki/Jolted) condition and its damage are applied automatically when a creature starts its turn in the aura.
+- Only the initial 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage involves a saving throw. The [Jolted](../../conditions/jolted.md) condition and its damage are applied automatically when a creature starts its turn in the aura.

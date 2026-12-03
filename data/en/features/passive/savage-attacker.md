@@ -37,7 +37,7 @@ Granted by the feats: [Savage Attacker (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao'ek'nuk), [Bugbear (creature)](https://bg3.wiki/wiki/Bugbear_(creature)), [Chop](https://bg3.wiki/wiki/Chop), [Fyodor](https://bg3.wiki/wiki/Fyodor), [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Grukkoh](https://bg3.wiki/wiki/Grukkoh), [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry), [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford), [Lady Ague](https://bg3.wiki/wiki/Lady_Ague), [Lady Flux](../../creatures/lady-flux.md), [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy), [Minotaur](../../creatures/minotaur.md), [Scrawny Bugbear](https://bg3.wiki/wiki/Scrawny_Bugbear), [Severn](https://bg3.wiki/wiki/Severn), [Stimk](https://bg3.wiki/wiki/Stimk), [Teghun](https://bg3.wiki/wiki/Teghun)
+- [Bao'ek'nuk](../../creatures/baoeknuk.md), [Bugbear (creature)](../../creatures/bugbear-creature.md), [Chop](../../creatures/chop.md), [Fyodor](../../creatures/fyodor.md), [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Grukkoh](../../creatures/grukkoh.md), [Hairy Henry](../../creatures/hairy-henry.md), [Holli Dylford](../../creatures/holli-dylford.md), [Lady Ague](../../creatures/lady-ague.md), [Lady Flux](../../creatures/lady-flux.md), [Lady Quinsy](../../creatures/lady-quinsy.md), [Minotaur](../../creatures/minotaur.md), [Scrawny Bugbear](../../creatures/scrawny-bugbear.md), [Severn](../../creatures/severn.md), [Stimk](../../creatures/stimk.md), [Teghun](../../creatures/teghun.md)
 
 ## Notes
 

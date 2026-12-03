@@ -16,7 +16,7 @@ uids:
 
 # Eyes of the Dark
 
-> This article is about the passive feature. For the spell, see [Eyes of the Dark: Darkness](../../spells/level-2/eyes-of-the-dark-darkness.md). For the condition, see [Eyes of the Dark (condition)](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)). For the same passive with a different name, see [Superior Darkvision](superior-darkvision.md).
+> This article is about the passive feature. For the spell, see [Eyes of the Dark: Darkness](../../spells/level-2/eyes-of-the-dark-darkness.md). For the condition, see [Eyes of the Dark (condition)](../../conditions/eyes-of-the-dark-condition.md). For the same passive with a different name, see [Superior Darkvision](superior-darkvision.md).
 
 **Eyes of the Dark** is a passive feature that prevents [Disadvantage](../../core-rules/advantage.md) when attacking creatures in the dark within 24 m (80 ft), double the distance of normal [Darkvision](darkvision.md).
 

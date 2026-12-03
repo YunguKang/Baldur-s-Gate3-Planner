@@ -27,7 +27,7 @@ properties:
 
 # Soil-Clogged Slam
 
-**Soil-Clogged Slam** is the basic attack available to [Earth Elementals](https://bg3.wiki/wiki/Earth_Elemental). It is an unarmed melee attack that can knock targets [Prone](https://bg3.wiki/wiki/Prone) which makes them susceptible to the Earth Elemental's [Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)).
+**Soil-Clogged Slam** is the basic attack available to [Earth Elementals](../../creatures/earth-elemental.md). It is an unarmed melee attack that can knock targets [Prone](../../conditions/prone.md) which makes them susceptible to the Earth Elemental's [Multiattack](multiattack-earth-elemental.md).
 
 ## Description
 
@@ -35,10 +35,10 @@ Punch a foe with a landslide's worth of force, leaving behind a residue of mud.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~13 + modifiers**: 2d6 + 1 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~13 + modifiers**: 2d6 + 1 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - AoE: 1 m (3 ft) Radius
   - Targets: All other creatures in the radius
@@ -52,29 +52,29 @@ UID
 
 Spell flags
 
-DisableBlood, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Area: Mud
 
-**[Mud](https://bg3.wiki/wiki/Mud)**Duration: 2 turnsAoE: 1 m (3 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Mud](../../core-rules/surfaces/mud.md)**Duration: 2 turnsAoE: 1 m (3 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved. Type: [Surface](../../core-rules/areas.md) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
-Used by creatures: [Earth Elemental](https://bg3.wiki/wiki/Earth_Elemental)
+Used by creatures: [Earth Elemental](../../creatures/earth-elemental.md)
 
 ## Notes
 
 - This ability is not a single target attack like the in-game tooltip might describe. It has a small 1 m (3 ft) radius area of effect and it can hit every target inside the AoE with a separate attack roll. This includes allies but not the elemental itself.
-- There is no [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid being knocked prone by this attack. If it hits, the target will get knocked prone (unless it is immune).
+- There is no [Saving Throw](../../core-rules/saving-throws.md) to avoid being knocked prone by this attack. If it hits, the target will get knocked prone (unless it is immune).

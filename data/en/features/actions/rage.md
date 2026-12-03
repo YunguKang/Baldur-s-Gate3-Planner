@@ -23,9 +23,9 @@ properties:
 
 # Rage
 
-> This article is about the base barbarian action. For the identically named version used by Beastmaster boars, see [Rage (Boar)](https://bg3.wiki/wiki/Rage_(Boar)). For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
+> This article is about the base barbarian action. For the identically named version used by Beastmaster boars, see [Rage (Boar)](rage-boar.md). For other uses, see [Rage (disambiguation)](../../disambiguation/rage-disambiguation.md).
 
-**Rage** is a [Barbarian](../../classes/barbarian.md) bonus action and class feature. Enter a Rage to gain [resistance](../../core-rules/resistances.md) against physical damage, deal extra melee and thrown damage, and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md). Wearing [heavy armour](../../equipment/armour/armour.md) imposes the [Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded) condition, removing most benefits of Rage.
+**Rage** is a [Barbarian](../../classes/barbarian.md) bonus action and class feature. Enter a Rage to gain [resistance](../../core-rules/resistances.md) against physical damage, deal extra melee and thrown damage, and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md). Wearing [heavy armour](../../equipment/armour/armour.md) imposes the [Rage Impeded](../../conditions/rage-impeded.md) condition, removing most benefits of Rage.
 
 ## Description
 
@@ -54,7 +54,7 @@ UID
 
 ## Grants:
 
-- [End Rage](https://bg3.wiki/wiki/End_Rage)
+- [End Rage](end-rage.md)
 
 ## Condition: Rage
 
@@ -68,7 +68,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 
@@ -83,7 +83,7 @@ Classes:
 ## Notes
 
 - "Attacks" to maintain Rage can be any ability targetting a non-allied creature and are not limited to standard weapon attacks. Abilities like [Shove](shove.md) or [illithid powers](../illithid-powers/illithid-powers.md) like [Black Hole](../illithid-powers/black-hole.md) also count towards maintaining Rage.
-- Rage cannot be used while being [Calmed](https://bg3.wiki/wiki/Calmed).
+- Rage cannot be used while being [Calmed](../../conditions/calmed.md).
 - In a departure from D&D 5e rules, Rage bonus damage can apply to melee weapons not using [Strength](../../core-rules/abilities/strength.md) (e.g. [finesse](../../equipment/weapon-properties/finesse.md) weapons using [Dexterity](../../core-rules/abilities/dexterity.md)).
 - Although not stated in the in-game tooltip, Rage bonus damage also applies to [unarmed strikes](unarmed-strike.md).
 - Entering a rage automatically ends [concentrations](../../core-rules/concentration.md) from all sources but concentrations from non-spell sources can be started during rage e.g. [Blessing of the Trickster](blessing-of-the-trickster.md) and [Mantle of Majesty: Command](mantle-of-majesty-command.md).

@@ -15,11 +15,11 @@ uids:
 
 # Magic Allergy: Chaotic Offence
 
-**Magic Allergy: Chaotic Offence** is one of the random actions used by [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature)) when its [Magic Allergy](https://bg3.wiki/wiki/Magic_Allergy) is activated.
+**Magic Allergy: Chaotic Offence** is one of the random actions used by [Gremishka (creature)](../../creatures/gremishka-creature.md) when its [Magic Allergy](../tables/magic-allergy.md) is activated.
 
 ## Description
 
-Gain 3 [Mirror Images](https://bg3.wiki/wiki/Mirror_Image_(condition)), become [Enlarged](https://bg3.wiki/wiki/Enlarged), and become [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) all at once.
+Gain 3 [Mirror Images](../../conditions/mirror-image-condition.md), become [Enlarged](../../conditions/enlarged.md), and become [Hastened](../../conditions/hastened-condition.md) all at once.
 
 ## Technical details
 
@@ -29,46 +29,46 @@ UID
 
 ## Condition: Enlarged
 
-**[Enlarged](https://bg3.wiki/wiki/Enlarged)**
+**[Enlarged](../../conditions/enlarged.md)**
 
 Duration: 3 turns
 
-- [Size](https://bg3.wiki/wiki/Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../../core-rules/creature-size.md) is increased.
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Condition: Hastened
 
-**[Hastened](https://bg3.wiki/wiki/Hastened_(condition))**
+**[Hastened](../../conditions/hastened-condition.md)**
 
 Duration: 3 turns
 
-- Creature has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Hastened_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/hastened-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](../../conditions/lethargic.md).
 
 ## Condition: Mirror Image
 
-**[Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition))**
+**[Mirror Image](../../conditions/mirror-image-condition.md)**
 
 Duration: 3 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Condition: Second Mirror Image
 
-**[Second Mirror Image](https://bg3.wiki/wiki/Second_Mirror_Image)**
+**[Second Mirror Image](../../conditions/second-mirror-image.md)**
 
 Duration: 3 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Condition: Third Mirror Image
 
-**[Third Mirror Image](https://bg3.wiki/wiki/Third_Mirror_Image)**
+**[Third Mirror Image](../../conditions/third-mirror-image.md)**
 
 Duration: 3 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## How to learn
 
-Used by creatures: [Gremishka](https://bg3.wiki/wiki/Gremishka)
+Used by creatures: [Gremishka](../../races/gremishka.md)

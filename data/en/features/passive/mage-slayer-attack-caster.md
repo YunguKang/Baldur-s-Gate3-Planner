@@ -54,4 +54,4 @@ Granted by the feats: [Mage Slayer](../../feats/feats.md)
 
 ## Bugs
 
-- This reaction is unusable while affected by a condition from [SG_Disguise](https://bg3.wiki/wiki/SG_Disguise), such as [Disguise Self](../../conditions/disguise-self-condition.md)
+- This reaction is unusable while affected by a condition from [SG_Disguise](../../conditions/technical/sg-disguise.md), such as [Disguise Self](../../conditions/disguise-self-condition.md)

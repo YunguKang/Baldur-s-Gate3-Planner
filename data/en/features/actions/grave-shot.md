@@ -30,30 +30,30 @@ properties:
 
 # Grave Shot
 
-**Grave Shot** is a unique weapon action used by [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol). It fires a bolt of necrotic damage which can be significantly strengthened by consuming up to 6 [Predator Essences](https://bg3.wiki/wiki/Predator_Essence).
+**Grave Shot** is a unique weapon action used by [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol). It fires a bolt of necrotic damage which can be significantly strengthened by consuming up to 6 [Predator Essences](../../conditions/predator-essence.md).
 
 ## Description
 
-Loose a bolt of necrotic energy. You can spend [Predator Essence](https://bg3.wiki/wiki/Predator_Essence) to empower the shot.
+Loose a bolt of necrotic energy. You can spend [Predator Essence](../../conditions/predator-essence.md) to empower the shot.
 
-Each Predator Essence adds 4d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals you for 4d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Each Predator Essence adds 4d10 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals you for 4d10 [Hit Points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~15**: 1d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~15**: 1d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- With [Predator Essence: 1](https://bg3.wiki/wiki/Predator_Essence), the attack deals 5d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 4d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- With [Predator Essence: 2](https://bg3.wiki/wiki/Predator_Essence), the attack deals 9d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 8d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- With [Predator Essence: 3](https://bg3.wiki/wiki/Predator_Essence), the attack deals 13d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 12d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- With [Predator Essence: 4](https://bg3.wiki/wiki/Predator_Essence), the attack deals 17d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 16d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- With [Predator Essence: 5](https://bg3.wiki/wiki/Predator_Essence), the attack deals 21d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 20d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- With [Predator Essence: 6](https://bg3.wiki/wiki/Predator_Essence), the attack deals 25d10 + 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals 24d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- With [Predator Essence: 1](../../conditions/predator-essence.md), the attack deals 5d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 4d10 [Hit Points](../../core-rules/hit-points.md).
+- With [Predator Essence: 2](../../conditions/predator-essence.md), the attack deals 9d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 8d10 [Hit Points](../../core-rules/hit-points.md).
+- With [Predator Essence: 3](../../conditions/predator-essence.md), the attack deals 13d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 12d10 [Hit Points](../../core-rules/hit-points.md).
+- With [Predator Essence: 4](../../conditions/predator-essence.md), the attack deals 17d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 16d10 [Hit Points](../../core-rules/hit-points.md).
+- With [Predator Essence: 5](../../conditions/predator-essence.md), the attack deals 21d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 20d10 [Hit Points](../../core-rules/hit-points.md).
+- With [Predator Essence: 6](../../conditions/predator-essence.md), the attack deals 25d10 + 5 [Necrotic](../../core-rules/damage-types/necrotic.md) and heals 24d10 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -89,7 +89,7 @@ Version unlocked with 6 essence
 
 Spell flags
 
-DisplayInItemTooltip, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+DisplayInItemTooltip, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -98,7 +98,7 @@ Used by creatures: [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol)
 ## Notes
 
 - This attack consumes all collected essences on use.
-- While this attack is capable of dealing tremendous damage, it is unlikely that Houndmaster Pol will be able to reach high amounts of [Predator Essence](https://bg3.wiki/wiki/Predator_Essence). The sequence of events required to gain Predator Essence is:
-  - Pol casts [Houndmaster's Mark](https://bg3.wiki/wiki/Houndmaster%27s_Mark) on target.
-  - One of Pol's hounds ([Gordis](https://bg3.wiki/wiki/Gordis), [Rocky](https://bg3.wiki/wiki/Rocky), or [Zina](https://bg3.wiki/wiki/Zina)) lands an attack on the marked creature and gains a [Prey Essence](https://bg3.wiki/wiki/Prey_Essence).
-  - The hound runs back to Pol and uses [Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!) to turn the Prey Essence into a stack of Predator Essence for Pol.
+- While this attack is capable of dealing tremendous damage, it is unlikely that Houndmaster Pol will be able to reach high amounts of [Predator Essence](../../conditions/predator-essence.md). The sequence of events required to gain Predator Essence is:
+  - Pol casts [Houndmaster's Mark](houndmasters-mark.md) on target.
+  - One of Pol's hounds ([Gordis](../../creatures/gordis.md), [Rocky](../../creatures/rocky.md), or [Zina](../../creatures/zina.md)) lands an attack on the marked creature and gains a [Prey Essence](../../conditions/prey-essence.md).
+  - The hound runs back to Pol and uses [Have Nice Gift!](have-nice-gift.md) to turn the Prey Essence into a stack of Predator Essence for Pol.

@@ -26,18 +26,18 @@ properties:
 
 # Blind Terror
 
-**Blind Terror** is a class action used by the [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice) to damage and frighten enemies in an area.
+**Blind Terror** is a class action used by the [Visage of Cowardice](../../creatures/visage-of-cowardice.md) to damage and frighten enemies in an area.
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Frightened) and [Blind](https://bg3.wiki/wiki/Blinded) a foe.
+[Frighten](../../conditions/frightened.md) and [Blind](../../conditions/blinded.md) a foe.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~18**: 2d8 + 2 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~18**: 2d8 + 2 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10) (On Save: Targets still take full damage but are not [Frightened](https://bg3.wiki/wiki/Frightened).)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) (On Save: Targets still take full damage but are not [Frightened](../../conditions/frightened.md).)
   - AoE: 4 m (13 ft) Radius
   - Recharge: Per turn
 
@@ -49,21 +49,21 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
+Used by creatures: [Visage of Cowardice](../../creatures/visage-of-cowardice.md)
 
 ## Bugs
 

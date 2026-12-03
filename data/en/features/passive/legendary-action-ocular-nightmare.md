@@ -16,11 +16,11 @@ uids:
 
 # Legendary Action: Ocular Nightmare
 
-**Legendary Action: Ocular Nightmare** is a passive feature available to the [Spectator](https://bg3.wiki/wiki/Spectator), that lets it use a [legendary action](https://bg3.wiki/wiki/Legendary_action) to attack all creatures nearby with eye beams.
+**Legendary Action: Ocular Nightmare** is a passive feature available to the [Spectator](../../creatures/spectator.md), that lets it use a [legendary action](../honour-mode/legendary-actions.md) to attack all creatures nearby with eye beams.
 
 ## Description
 
-After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare).
+After accumulating five [Paranoid Dreams](../../conditions/paranoid-dreams.md), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](../actions/ocular-nightmare.md).
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Stats functor context: `OnCast`
 
 Used by creatures:
 
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../../creatures/spectator.md)
 
 ## Bugs
 
-- Paranoid Dream increases if the [Spectator](https://bg3.wiki/wiki/Spectator) is targeted with [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) cast by one of the formerly petrified Drow.
+- Paranoid Dream increases if the [Spectator](../../creatures/spectator.md) is targeted with [Mage Armour](../../spells/level-1/mage-armour.md) cast by one of the formerly petrified Drow.

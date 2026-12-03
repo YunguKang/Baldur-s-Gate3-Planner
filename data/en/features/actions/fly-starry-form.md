@@ -23,7 +23,7 @@ properties:
 
 > This article is about the version of Fly granted by Starry Form. For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
 
-**Fly** is a movement action available to [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids with the [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations) level 10 upgrade while [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon) is active.
+**Fly** is a movement action available to [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids with the [Twinkling Constellations](../passive/twinkling-constellations.md) level 10 upgrade while [Starry Form: Dragon](starry-form-dragon.md) is active.
 
 ## Description
 
@@ -31,7 +31,7 @@ Fly to a target position
 
 ## Properties
 
-- **Cost**: [Movement Speed (Half cost)](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Movement Speed (Half cost)](../../core-rules/resources.md)
 - **Details**
   - Range: 6 m (20 ft)
   - Recharge: Per turn
@@ -44,14 +44,14 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag)), Wildshape
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md), Wildshape
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 10: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 Granted by spells:
 
-- [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon)
+- [Starry Form: Dragon](starry-form-dragon.md)

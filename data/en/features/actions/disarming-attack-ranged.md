@@ -29,9 +29,9 @@ properties:
 
 # Disarming Attack (Ranged)
 
-> This article is about the ranged weapon action. For the melee version, see [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)). For the passive feature that grants both class actions, see [Disarming Attack](https://bg3.wiki/wiki/Disarming_Attack).
+> This article is about the ranged weapon action. For the melee version, see [Disarming Attack (Melee)](disarming-attack-melee.md). For the passive feature that grants both class actions, see [Disarming Attack](../passive/disarming-attack.md).
 
-**Disarming Attack (Ranged)** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) [fighter](https://bg3.wiki/wiki/Fighter) class action. This combat manoeuvre allows the Battle Master to deal damage to enemies with ranged weapons and possibly make them drop their [weapons](https://bg3.wiki/wiki/Weapons).
+**Disarming Attack (Ranged)** is a [Battle Master](../../classes/subclasses/battle-master.md) [fighter](../../classes/fighter.md) class action. This combat manoeuvre allows the Battle Master to deal damage to enemies with ranged weapons and possibly make them drop their [weapons](../../equipment/weapons/weapons.md).
 
 ## Description
 
@@ -39,18 +39,18 @@ Focus your shot on your foe's hands and possibly force them to drop the weapons 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Superiority Die](../other/superiority-die.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Does not spend [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die).)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md) (On Miss: Does not spend [Superiority Dice](../other/superiority-die.md).)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
   - Targets: Creature wielding a weapon
 
 ## At higher levels
 
-At level 10 with [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) the damage bonus increases from 1d8 to 1d10.
+At level 10 with [Improved Combat Superiority](../passive/improved-combat-superiority.md) the damage bonus increases from 1d8 to 1d10.
 
 ## Technical details
 
@@ -60,13 +60,13 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
 - An enemy has made you drop your weapon to the ground.
 
@@ -74,8 +74,8 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Disarming Attack](https://bg3.wiki/wiki/Disarming_Attack)
+- [Disarming Attack](../passive/disarming-attack.md)

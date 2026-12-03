@@ -42,13 +42,13 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag))
+[IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md)
 
 ## Variants
 
-- [Pearlescent Restoration Level 1](https://bg3.wiki/wiki/Pearlescent_Restoration_Level_1)
-- [Pearlescent Restoration Level 2](https://bg3.wiki/wiki/Pearlescent_Restoration_Level_2)
-- [Pearlescent Restoration Level 3](https://bg3.wiki/wiki/Pearlescent_Restoration_Level_3)
+- [Pearlescent Restoration Level 1](pearlescent-restoration-level-1.md)
+- [Pearlescent Restoration Level 2](pearlescent-restoration-level-2.md)
+- [Pearlescent Restoration Level 3](pearlescent-restoration-level-3.md)
 
 ## How to learn
 

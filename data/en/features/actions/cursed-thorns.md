@@ -24,9 +24,9 @@ properties:
 
 # Cursed Thorns
 
-> This article is about the version of this action available to normal Shadow Creepers. For the version available to giant Shadow Creepers, see [Cursed Thorns (Giant Shadow Creeper)](https://bg3.wiki/wiki/Cursed_Thorns_(Giant_Shadow_Creeper)).
+> This article is about the version of this action available to normal Shadow Creepers. For the version available to giant Shadow Creepers, see [Cursed Thorns (Giant Shadow Creeper)](cursed-thorns-giant-shadow-creeper.md).
 
-**Cursed Thorns** is a [class action](https://bg3.wiki/wiki/Class_action) available to [Shadow Creepers](https://bg3.wiki/wiki/Shadow_Creeper) which whips a target with deadly thorns dealing 2d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Cursed Thorns** is a [class action](../../core-rules/actions.md) available to [Shadow Creepers](../../creatures/shadow-creeper.md) which whips a target with deadly thorns dealing 2d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
@@ -34,10 +34,10 @@ Whip a target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 6 m (20 ft)
 
 ## Technical details
@@ -48,8 +48,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper)
+Used by creatures: [Shadow Creeper](../../creatures/shadow-creeper.md)

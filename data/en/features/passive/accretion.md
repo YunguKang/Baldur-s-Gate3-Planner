@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-The wearer gains [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge) when they deal damage with close-quarter-range spells or close-quarter-range [cantrips](https://bg3.wiki/wiki/Cantrip).
+The wearer gains [Arcane Charge](../../conditions/arcane-charge.md) when they deal damage with close-quarter-range spells or close-quarter-range [cantrips](../../spells/lists/list-of-cantrips.md).
 
 ## Technical details
 
@@ -36,14 +36,14 @@ Stats functor context: `OnAttack`, `OnCast`
 
 ## Condition: Arcane Charge
 
-**[Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge)**
+**[Arcane Charge](../../conditions/arcane-charge.md)**
 
 Duration: 2 turns
 
-- While damaging [Threatened](https://bg3.wiki/wiki/Threatened) entities, deal +2 bonus damage with spells.*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Charge#Bugs)]*
+- While damaging [Threatened](../../conditions/threatened.md) entities, deal +2 bonus damage with spells.*[[See: Bugs](../../conditions/arcane-charge.md)]*
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Staff of Accretion](https://bg3.wiki/wiki/Staff_of_Accretion) *(unobtainable)*
+- [Staff of Accretion](../../equipment/weapons/staff-of-accretion.md) *(unobtainable)*

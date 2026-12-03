@@ -26,18 +26,18 @@ properties:
 
 # Sphere of Elemental Balance: Poison
 
-**Sphere of Elemental Balance: Poison** is an action that allows a Way of the Four Elements monk to launch a sphere of [Poison](https://bg3.wiki/wiki/Poison) elemental energy which damages the target and leaves a lingering toxic pool behind. This action is the monk's equivalent of [Chromatic Orb: Poison](https://bg3.wiki/wiki/Chromatic_Orb:_Poison).
+**Sphere of Elemental Balance: Poison** is an action that allows a Way of the Four Elements monk to launch a sphere of [Poison](../../core-rules/damage-types/poison.md) elemental energy which damages the target and leaves a lingering toxic pool behind. This action is the monk's equivalent of [Chromatic Orb: Poison](../../spells/level-1/chromatic-orb-poison.md).
 
 ## Description
 
-Hurl poisonous energy that damages the target and creates a bubbling surface to [Poison](https://bg3.wiki/wiki/Simple_Toxin_(condition)) creatures.
+Hurl poisonous energy that damages the target and creates a bubbling surface to [Poison](../../conditions/simple-toxin-condition.md) creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 2~16**: 2d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
+- **Damage: 2~16**: 2d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Creates Area: Simple Toxin
 
@@ -49,24 +49,24 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Martial Arts: Unarmed Strike
 
-**[Martial Arts: Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Unarmed_Strike)**
+**[Martial Arts: Unarmed Strike](../../conditions/martial-arts-unarmed-strike.md)**
 
 Duration: 1 turn
 
-- You can make an unarmed attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this turn.
+- You can make an unarmed attack as a [Bonus Action](../../core-rules/resources.md) this turn.
 
 ## Area: Simple Toxin
 
-**[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Applies Poisoned. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Simple Toxin **[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+**[Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Simple Toxin **[Simple Toxin](../../conditions/simple-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance)
+This spell is a variation of:<br>[Sphere of Elemental Balance](sphere-of-elemental-balance.md)
 
 ## Notes
 
-- Even though the tooltip description says it poisons creatures, it actually applies the [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) condition instead of the normal [Poisoned](https://bg3.wiki/wiki/Poisoned) condition.
+- Even though the tooltip description says it poisons creatures, it actually applies the [Simple Toxin](../../conditions/simple-toxin-condition.md) condition instead of the normal [Poisoned](../../conditions/poisoned.md) condition.

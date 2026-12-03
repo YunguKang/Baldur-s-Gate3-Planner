@@ -26,9 +26,9 @@ properties:
 
 # Bloodlust
 
-> This article is about the redcap class action. For the elixir that grants an action on kill, see [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust).
+> This article is about the redcap class action. For the elixir that grants an action on kill, see [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md).
 
-**Bloodlust** is a [redcap](https://bg3.wiki/wiki/Redcap) action which grants the [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)) condition to one of its allies.
+**Bloodlust** is a [redcap](../../races/redcap.md) action which grants the [Bloodlust](../../conditions/bloodlust-condition.md) condition to one of its allies.
 
 ## Description
 
@@ -36,13 +36,13 @@ The redcap's bloodthirsty cries fill one of its allies with bloodlust. It heals 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 3~18**: 3d6 [Healing](https://bg3.wiki/wiki/Healing) (If the target creature lands a killing blow)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 3~18**: 3d6 [Healing](../../core-rules/healing.md) (If the target creature lands a killing blow)
 - **Details**
   - Range: 12 m (40 ft)
-  - Targets: 1 [redcap](https://bg3.wiki/wiki/Redcap) armed with a weapon
+  - Targets: 1 [redcap](../../races/redcap.md) armed with a weapon
   - Recharge: Once per combat
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -54,29 +54,29 @@ UIDs
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsSpell](../../spells/technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap))
+- [Multiattack](multiattack-redcap.md)
 
 ## Condition: Bloodlust
 
-**[Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition))**
+**[Bloodlust](../../conditions/bloodlust-condition.md)**
 
 Duration: 5 turns
 
-- Creature can attack three times. It regains 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+- Creature can attack three times. It regains 3d8 [Hit Points](../../core-rules/hit-points.md) if it lands a killing blow.
 
 ## How to learn
 
-Used by creatures: [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage) and [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer)
+Used by creatures: [Redcap Blood Sage](../../creatures/redcap-blood-sage.md) and [Redcap Mystic Cannoneer](../../creatures/redcap-mystic-cannoneer.md)
 
 ## Notes
 
-- This action is technically a spell and can be countered with [Counterspell](https://bg3.wiki/wiki/Counterspell).
+- This action is technically a spell and can be countered with [Counterspell](../../spells/level-3/counterspell.md).
 
 ## Bugs
 
-- The version of this action used by Redcap Blood Sages in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) can be cast while affected by [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions), while the version used by Redcap Mystic Cannoneers in [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) cannot.
+- The version of this action used by Redcap Blood Sages in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md) can be cast while affected by [Calm Emotions](../../spells/level-2/calm-emotions.md), while the version used by Redcap Mystic Cannoneers in [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) cannot.
   - Both versions can be cast on a target affected by Calm Emotions.

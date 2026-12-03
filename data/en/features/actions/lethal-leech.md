@@ -25,18 +25,18 @@ properties:
 
 # Lethal Leech
 
-**Lethal Leech** is one of [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)'s class actions that allows him to draw blood from his target with his artificial leech, dealing piercing damage and potentially causing [Bleeding](https://bg3.wiki/wiki/Bleeding). Malus must have his [assistant](https://bg3.wiki/wiki/Sister_Geanne) hand him the tool first.
+**Lethal Leech** is one of [Malus Thorm](../../creatures/malus-thorm.md)'s class actions that allows him to draw blood from his target with his artificial leech, dealing piercing damage and potentially causing [Bleeding](../../conditions/bleeding.md). Malus must have his [assistant](https://bg3.wiki/wiki/Sister_Geanne) hand him the tool first.
 
 ## Description
 
-Suckle a foe with hundreds of piercing teeth, making them [Bleed](https://bg3.wiki/wiki/Bleeding).
+Suckle a foe with hundreds of piercing teeth, making them [Bleed](../../conditions/bleeding.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~64 + modifiers**: 8d8 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~64 + modifiers**: 8d8 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Target still takes half damage.)
   - Range: 2.5 m (8 ft)
 
 ## Technical details
@@ -47,21 +47,21 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by spells:
 
-- [Hand Me My Leech](https://bg3.wiki/wiki/Hand_Me_My_Leech)
+- [Hand Me My Leech](hand-me-my-leech.md)
 
-Used by creatures: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+Used by creatures: [Malus Thorm](../../creatures/malus-thorm.md)

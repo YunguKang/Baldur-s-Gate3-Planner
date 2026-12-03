@@ -13,104 +13,104 @@ wiki_categories:
 
 # Prophecy
 
-**Prophecies** are a mechanic associated with [Divination School](https://bg3.wiki/wiki/Divination_School) wizards after unlocking [Expert Divination](https://bg3.wiki/wiki/Expert_Divination) at level 6.
+**Prophecies** are a mechanic associated with [Divination School](../../classes/subclasses/divination-school.md) wizards after unlocking [Expert Divination](../passive/expert-divination.md) at level 6.
 
 After short resting, wizards with Expert Divination will receive a randomly selected prophecy from the list below for each spent Portent Die. These prophecies are simple tasks which, when fulfilled, will replenish a spent Portent Die with a new random value. They will be shown as conditions that persist until their conditions are fulfilled or a long rest. Short resting with unfulfilled prophecies will not replace them with new prophecies.
 
 ## List of prophecies
 
-**[Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading)**
+**[Prophecy: Burn After Reading](../../conditions/prophecy-burn-after-reading.md)**
 
-- Deal at least 1 [Fire](https://bg3.wiki/wiki/Fire) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Fire](../../core-rules/damage-types/fire.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Frosty Reception](https://bg3.wiki/wiki/Prophecy:_Frosty_Reception)**
+**[Prophecy: Frosty Reception](../../conditions/prophecy-frosty-reception.md)**
 
-- Deal at least 1 [Cold](https://bg3.wiki/wiki/Cold) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Cold](../../core-rules/damage-types/cold.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation)**
+**[Prophecy: Shocking Revelation](../../conditions/prophecy-shocking-revelation.md)**
 
-- Deal at least 1 [Lightning](https://bg3.wiki/wiki/Lightning) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Lightning](../../core-rules/damage-types/lightning.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause)**
+**[Prophecy: Thunderous Applause](../../conditions/prophecy-thunderous-applause.md)**
 
-- Deal at least 1 [Thunder](https://bg3.wiki/wiki/Thunder) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Thunder](../../core-rules/damage-types/thunder.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Forceful Insistence](https://bg3.wiki/wiki/Prophecy:_Forceful_Insistence)**
+**[Prophecy: Forceful Insistence](../../conditions/prophecy-forceful-insistence.md)**
 
-- Deal at least 1 [Force](https://bg3.wiki/wiki/Force) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Force](../../core-rules/damage-types/force.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Grave Fate](https://bg3.wiki/wiki/Prophecy:_Grave_Fate)**
+**[Prophecy: Grave Fate](../../conditions/prophecy-grave-fate.md)**
 
-- Deal at least 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Necrotic](../../core-rules/damage-types/necrotic.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Venomous Words](https://bg3.wiki/wiki/Prophecy:_Venomous_Words)**
+**[Prophecy: Venomous Words](../../conditions/prophecy-venomous-words.md)**
 
-- Deal at least 1 [Poison](https://bg3.wiki/wiki/Poison) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Poison](../../core-rules/damage-types/poison.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Headache](https://bg3.wiki/wiki/Prophecy:_Headache)**
+**[Prophecy: Headache](../../conditions/prophecy-headache.md)**
 
-- Deal at least 1 [Psychic](https://bg3.wiki/wiki/Psychic) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Psychic](../../core-rules/damage-types/psychic.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Holy Epiphany](https://bg3.wiki/wiki/Prophecy:_Holy_Epiphany)**
+**[Prophecy: Holy Epiphany](../../conditions/prophecy-holy-epiphany.md)**
 
-- Deal at least 1 [Radiant](https://bg3.wiki/wiki/Radiant) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Radiant](../../core-rules/damage-types/radiant.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Melting Pot](https://bg3.wiki/wiki/Prophecy:_Melting_Pot)**
+**[Prophecy: Melting Pot](../../conditions/prophecy-melting-pot.md)**
 
-- Deal at least 1 [Acid](https://bg3.wiki/wiki/Acid) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Acid](../../core-rules/damage-types/acid.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: A Blunt Tool](https://bg3.wiki/wiki/Prophecy:_A_Blunt_Tool)**
+**[Prophecy: A Blunt Tool](../../conditions/prophecy-a-blunt-tool.md)**
 
-- Deal at least 1 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: A Little Prick](https://bg3.wiki/wiki/Prophecy:_A_Little_Prick)**
+**[Prophecy: A Little Prick](../../conditions/prophecy-a-little-prick.md)**
 
-- Deal at least 1 [Piercing](https://bg3.wiki/wiki/Piercing) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Piercing](../../core-rules/damage-types/piercing.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Cutting Edge](https://bg3.wiki/wiki/Prophecy:_Cutting_Edge)**
+**[Prophecy: Cutting Edge](../../conditions/prophecy-cutting-edge.md)**
 
-- Deal at least 1 [Slashing](https://bg3.wiki/wiki/Slashing) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Slashing](../../core-rules/damage-types/slashing.md) to an enemy to regain a [Portent Die](../passive/portent.md).
 
-**[Prophecy: Guarded](https://bg3.wiki/wiki/Prophecy:_Guarded)**
+**[Prophecy: Guarded](../../conditions/prophecy-guarded.md)**
 
-- Casting an [Abjuration](https://bg3.wiki/wiki/Abjuration) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Abjuration](../../lists/abjuration.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: A Little Help](https://bg3.wiki/wiki/Prophecy:_A_Little_Help)**
+**[Prophecy: A Little Help](../../conditions/prophecy-a-little-help.md)**
 
-- Casting an [Conjuration](https://bg3.wiki/wiki/Conjuration) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Conjuration](../../lists/conjuration.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Predictable](https://bg3.wiki/wiki/Prophecy:_Predictable)**
+**[Prophecy: Predictable](../../conditions/prophecy-predictable.md)**
 
-- Casting an [Divination](https://bg3.wiki/wiki/Divination) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Divination](../../lists/divination.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Spellbinding](https://bg3.wiki/wiki/Prophecy:_Spellbinding)**
+**[Prophecy: Spellbinding](../../conditions/prophecy-spellbinding.md)**
 
-- Casting an [Enchantment](https://bg3.wiki/wiki/Enchantment) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Enchantment](../../core-rules/enchantment.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Evocative](https://bg3.wiki/wiki/Prophecy:_Evocative)**
+**[Prophecy: Evocative](../../conditions/prophecy-evocative.md)**
 
-- Casting an [Evocation](https://bg3.wiki/wiki/Evocation) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Evocation](../../lists/evocation.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Feign Surprise](https://bg3.wiki/wiki/Prophecy:_Feign_Surprise)**
+**[Prophecy: Feign Surprise](../../conditions/prophecy-feign-surprise.md)**
 
-- Casting an [Illusion](https://bg3.wiki/wiki/Illusion) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Illusion](../../lists/illusion.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Dead Right](https://bg3.wiki/wiki/Prophecy:_Dead_Right)**
+**[Prophecy: Dead Right](../../conditions/prophecy-dead-right.md)**
 
-- Casting an [Necromancy](https://bg3.wiki/wiki/Necromancy) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Necromancy](../../lists/necromancy.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Changes](https://bg3.wiki/wiki/Prophecy:_Changes)**
+**[Prophecy: Changes](../../conditions/prophecy-changes.md)**
 
-- Casting an [Transmutation](https://bg3.wiki/wiki/Transmutation) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Transmutation](../../lists/transmutation.md) spell will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Well-Read](https://bg3.wiki/wiki/Prophecy:_Well-Read)**
+**[Prophecy: Well-Read](../../conditions/prophecy-well-read.md)**
 
-- Learning from or using a [Spell Scroll](https://bg3.wiki/wiki/Scroll) will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Learning from or using a [Spell Scroll](../../disambiguation/scroll.md) will result in a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms)**
+**[Prophecy: Delivering Alms](../../conditions/prophecy-delivering-alms.md)**
 
-- When you [Help](https://bg3.wiki/wiki/Help) an ally, you will gain a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- When you [Help](../actions/help.md) an ally, you will gain a new [Portent Die](../passive/portent.md).
 
-**[Prophecy: Reap Rewards](https://bg3.wiki/wiki/Prophecy:_Reap_Rewards)**
+**[Prophecy: Reap Rewards](../../conditions/prophecy-reap-rewards.md)**
 
-- Dealing the killing blow to an enemy will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Dealing the killing blow to an enemy will result in a new [Portent Die](../passive/portent.md).

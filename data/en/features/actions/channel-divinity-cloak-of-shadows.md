@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md).*[See: Bugs]*
+Wrap yourself in shadows to become [Invisible](../../conditions/cloak-of-shadows-condition.md) if you are [obscured](../../core-rules/obscurity.md).*[See: Bugs]*
 
 Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Channel Divinity: Cloak of Shadows
 
-**[Channel Divinity: Cloak of Shadows](https://bg3.wiki/wiki/Channel_Divinity:_Cloak_of_Shadows_(condition))**
+**[Channel Divinity: Cloak of Shadows](../../conditions/channel-divinity-cloak-of-shadows-condition.md)**
 
 Duration: 2 turns
 

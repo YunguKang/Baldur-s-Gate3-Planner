@@ -17,15 +17,15 @@ uids:
 
 # Cloud of Jellyfish: Shocking Sting
 
-**Cloud of Jellyfish: Shocking Sting** is a free reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Cloud of Jellyfish](https://bg3.wiki/wiki/Cloud_of_Jellyfish). It can be triggered once per turn when hitting an enemy to potentially shock it.
+**Cloud of Jellyfish: Shocking Sting** is a free reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Cloud of Jellyfish](../passive/cloud-of-jellyfish.md). It can be triggered once per turn when hitting an enemy to potentially shock it.
 
 ## Description
 
-Use your swarm [Shock](https://bg3.wiki/wiki/Shocked) your target.
+Use your swarm [Shock](../../conditions/shocked.md) your target.
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades this ability to [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting) which additionally [Disarms](https://bg3.wiki/wiki/Disarmed) the target.
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) upgrades this ability to [Cloud of Jellyfish: Mighty Shocking Sting](cloud-of-jellyfish-mighty-shocking-sting.md) which additionally [Disarms](../../conditions/disarmed.md) the target.
 
 ## Technical details
 
@@ -43,20 +43,20 @@ Stack
 
 ## Condition: Shocked
 
-**[Shocked](https://bg3.wiki/wiki/Shocked)**
+**[Shocked](../../conditions/shocked.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](https://bg3.wiki/wiki/Dexterity).
+- Cannot take [Reactions](../../core-rules/resources.md) and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Dexterity](../../core-rules/abilities/dexterity.md).
 
 ## How to learn
 
 Granted by features:
 
-- [Cloud of Jellyfish](https://bg3.wiki/wiki/Cloud_of_Jellyfish)
+- [Cloud of Jellyfish](../passive/cloud-of-jellyfish.md)
 
 ## Bugs
 
-- A hidden technical condition, which is responsible for applying a visual effect to targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy) when a target successfully rolls a saving throw against this reaction.
+- A hidden technical condition, which is responsible for applying a visual effect to targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md) when a target successfully rolls a saving throw against this reaction.

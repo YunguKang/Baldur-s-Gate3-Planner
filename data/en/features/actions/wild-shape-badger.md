@@ -37,7 +37,7 @@ When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), yo
 
 The hit points and damage of the badger form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Badger)) | [Claws](https://bg3.wiki/wiki/Claws_(Badger)) |  |
+| Druid level | Hit points | [Bite](bite-badger.md) | [Claws](claws-badger.md) |  |
 |---|---|---|---|---|
 | 2 | 13 | 0 | 0 |  |
 | 4 | 17 | +1d6 | +1d6 |  |
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Badger
 
@@ -71,13 +71,13 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 10 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Badger)) (Action)**: Bite a target.
+- **[Bite](bite-badger.md) (Action)**: Bite a target.
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Badger)) (Action)**: Lash out with deadly claws.
+- **[Claws](claws-badger.md) (Action)**: Lash out with deadly claws.
 
 - **[Burrow](burrow-badger.md) (Action + Movement Speed)**: Burrow into the ground and emerge at the target position, possibly knocking nearby creatures [Prone](../../conditions/prone.md).
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 

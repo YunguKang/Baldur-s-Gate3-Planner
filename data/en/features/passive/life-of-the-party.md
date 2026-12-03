@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Every time [Intoxicating Strike](../actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)), which increases [Armour Class](../../core-rules/armour-class.md) and [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
+Every time [Intoxicating Strike](../actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](../../conditions/life-of-the-party-condition.md), which increases [Armour Class](../../core-rules/armour-class.md) and [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Stats functor context: `OnAttack`
 
 ## Condition: Life of the Party
 
-**[Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition))**
+**[Life of the Party](../../conditions/life-of-the-party-condition.md)**
 
 Duration: 1 turn
 

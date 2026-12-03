@@ -25,7 +25,7 @@ properties:
 
 # Polearm Clout
 
-**Polearm Clout** is a bonus action attack granted by the [Polearm Master](https://bg3.wiki/wiki/Polearm_Master) feat after making an attack with a polearm. It is a bludgeoning attack made with the butt of the polearm.
+**Polearm Clout** is a bonus action attack granted by the [Polearm Master](../../feats/feats.md) feat after making an attack with a polearm. It is a bludgeoning attack made with the butt of the polearm.
 
 ## Description
 
@@ -33,10 +33,10 @@ Sweep your polearm around, whacking a foe with the weapon's heavy haft.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -48,15 +48,15 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by features:
 
-- [Polearm Master: Bonus Attack](https://bg3.wiki/wiki/Polearm_Master:_Bonus_Attack)
+- [Polearm Master: Bonus Attack](../passive/polearm-master-bonus-attack.md)
 
 ## Notes
 
-- The damage modifier of this attack uses [Strength](https://bg3.wiki/wiki/Strength) or [Dexterity](https://bg3.wiki/wiki/Dexterity), whichever is higher, even if the weapon does not have the [finesse](https://bg3.wiki/wiki/Finesse) property, or Charisma in the case of [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade)/ [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon). It does not change to spellcasting modifier in the case of [Shillelagh](https://bg3.wiki/wiki/Shillelagh).
-- This attack can only be triggered once per turn. Therefore, a [Thief](https://bg3.wiki/wiki/Thief) who gains [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) through multiclassing cannot use *Polearm Master: Bonus Attack* twice, even though they have two bonus actions. This behaviour is different from that of [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike), which can be used twice (e.g., by attacking with an action, making a bonus action attack, then making the attack granted by Extra Attack, then making a second bonus action attack.
+- The damage modifier of this attack uses [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md), whichever is higher, even if the weapon does not have the [finesse](../../equipment/weapon-properties/finesse.md) property, or Charisma in the case of [Pact of the Blade](pact-of-the-blade.md)/ [Bind Hexed Weapon](bind-hexed-weapon.md). It does not change to spellcasting modifier in the case of [Shillelagh](../../spells/level-0/shillelagh.md).
+- This attack can only be triggered once per turn. Therefore, a [Thief](../../classes/subclasses/thief.md) who gains [Extra Attack](../passive/extra-attack.md) through multiclassing cannot use *Polearm Master: Bonus Attack* twice, even though they have two bonus actions. This behaviour is different from that of [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md), which can be used twice (e.g., by attacking with an action, making a bonus action attack, then making the attack granted by Extra Attack, then making a second bonus action attack.

@@ -16,7 +16,7 @@ uids:
 
 # Oath of the Ancients Tenets
 
-**Oath of the Ancients Tenets** is a passive feature that describes the tenets that [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) paladins must adhere to.
+**Oath of the Ancients Tenets** is a passive feature that describes the tenets that [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) paladins must adhere to.
 
 ## Description
 
@@ -41,4 +41,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients)
+- Class level 1: [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md)

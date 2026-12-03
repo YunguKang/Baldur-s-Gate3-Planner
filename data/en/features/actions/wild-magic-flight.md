@@ -16,11 +16,11 @@ uids:
 
 # Wild Magic: Flight
 
-**Wild Magic: Flight** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it grants the ability to Fly just like the [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) spell.
+**Wild Magic: Flight** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it grants the ability to Fly just like the [Grant Flight](../../spells/level-3/grant-flight.md) spell.
 
 ## Description
 
-You can [Fly](https://bg3.wiki/wiki/Fly_(class_action)) until the end of the turn.
+You can [Fly](fly-class-action.md) until the end of the turn.
 
 ## Technical details
 
@@ -30,17 +30,17 @@ UID
 
 ## Condition: Flight
 
-**[Flight](https://bg3.wiki/wiki/Flight)**
+**[Flight](../../conditions/flight.md)**
 
 Duration: 2 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)
 
 ## Bugs
 

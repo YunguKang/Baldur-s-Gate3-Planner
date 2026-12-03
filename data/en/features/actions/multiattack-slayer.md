@@ -29,28 +29,28 @@ properties:
 
 > This article is about the Multiattack action used by the Slayer. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is a class action that allows the [Slayer](https://bg3.wiki/wiki/Slayer) to attack an enemy four times, with each hit potentially doing more depending on if the target is bleeding or dazed.
+**Multiattack** is a class action that allows the [Slayer](../../creatures/slayer.md) to attack an enemy four times, with each hit potentially doing more depending on if the target is bleeding or dazed.
 
 ## Description
 
 Lash out with your claws, rending foes to screeching slivers.
 
-If the target is [Bleeding](https://bg3.wiki/wiki/Bleeding), you deal an additional [Strength](https://bg3.wiki/wiki/Strength) [modifier](https://bg3.wiki/wiki/Ability_scores#Ability_score_modifiers) damage per hit.
+If the target is [Bleeding](../../conditions/bleeding.md), you deal an additional [Strength](../../core-rules/abilities/strength.md) [modifier](../../core-rules/abilities.md) damage per hit.
 
-If the target is [Dazed](https://bg3.wiki/wiki/Dazed), the attack will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+If the target is [Dazed](../../conditions/dazed.md), the attack will be a [Critical Hit](../../core-rules/critical-hit.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~16**: 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~16**: 1d4 [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
-Against [Bleeding](https://bg3.wiki/wiki/Bleeding) creatures, the damage is
+Against [Bleeding](../../conditions/bleeding.md) creatures, the damage is
 
-Damage: 4~16 + modifiers1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d4 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Slashing](https://bg3.wiki/wiki/Slashing)
+Damage: 4~16 + modifiers1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d4 + [Strength modifier](../../core-rules/abilities/strength.md) [Slashing](../../core-rules/damage-types/slashing.md)
 
 ## Technical details
 
@@ -60,16 +60,16 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Slayer](https://bg3.wiki/wiki/Slayer)
+Used by creatures: [Slayer](../../creatures/slayer.md)
 
 ## Notes
 
-- Contrary to other [Multiattacks](https://bg3.wiki/wiki/Multiattack), this attack does not add the Slayer's Strength modifier to any of its damage rolls unless the target is Bleeding.
+- Contrary to other [Multiattacks](../../disambiguation/multiattack.md), this attack does not add the Slayer's Strength modifier to any of its damage rolls unless the target is Bleeding.
 
 ## Bugs
 
-- The description for this ability states it conditionally deals an additional 4d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage, but this is an analog for the additional Strength modifier damage when the target is Bleeding.
+- The description for this ability states it conditionally deals an additional 4d6 [Slashing](../../core-rules/damage-types/slashing.md) damage, but this is an analog for the additional Strength modifier damage when the target is Bleeding.

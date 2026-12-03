@@ -21,15 +21,15 @@ properties:
 
 # Aura of Murder (action)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../../disambiguation/aura-of-murder-disambiguation.md)
 
-**Aura of Murder** is an action that inflicts [Vulnerability](https://bg3.wiki/wiki/Vulnerability) to Piercing damage, unless they are [Resistant](https://bg3.wiki/wiki/Resistant) or [Immune](https://bg3.wiki/wiki/Immune) to it.
+**Aura of Murder** is an action that inflicts [Vulnerability](../../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../../core-rules/resistances.md) or [Immune](../../core-rules/resistances.md) to it.
 
 ## Description
 
-Make nearby foes [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Resistant](https://bg3.wiki/wiki/Resistant) or [Immune](https://bg3.wiki/wiki/Immune) to it.
+Make nearby foes [Vulnerable](../../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../../core-rules/resistances.md) or [Immune](../../core-rules/resistances.md) to it.
 
-Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) are immune to this aura.*[See: Bugs]*
+Creatures that can't be [Frightened](../../conditions/frightened.md) are immune to this aura.*[See: Bugs]*
 
 ## Properties
 
@@ -46,19 +46,19 @@ UID
 
 ## Condition: Aura of Murder (NPC)
 
-**[Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))**
+**[Aura of Murder](../../conditions/aura-of-murder-npc.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Nearby hostile creatures become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Resistant](https://bg3.wiki/wiki/Resistant) or [Immune](https://bg3.wiki/wiki/Immune) to it.
+- Nearby hostile creatures become [Vulnerable](../../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../../core-rules/resistances.md) or [Immune](../../core-rules/resistances.md) to it.
 
 ## How to learn
 
-Used by creatures: [Cirian](https://bg3.wiki/wiki/Cirian) and [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
+Used by creatures: [Cirian](../../creatures/cirian.md) and [Churg Elvek](../../creatures/churg-elvek.md)
 
 ## Notes
 
-- This feature applies the version of Aura of Murder used by other Bhaalists, [Aura of Murder (NPC)](https://bg3.wiki/wiki/Aura_of_Murder_(NPC)), not the version player characters have access to, [Aura of Murder (Bhaalist Armour)](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour)).
+- This feature applies the version of Aura of Murder used by other Bhaalists, [Aura of Murder (NPC)](../../conditions/aura-of-murder-npc.md), not the version player characters have access to, [Aura of Murder (Bhaalist Armour)](../../conditions/aura-of-murder-bhaalist-armour.md).
 
 ## Bugs
 

@@ -22,7 +22,7 @@ properties:
 
 # Chain Lightning (trap)
 
-**Chain Lightning** is a special trap version of the standard [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) spell, triggered as a trap to catch unsuspecting creatures with intense [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+**Chain Lightning** is a special trap version of the standard [Chain Lightning](../../spells/level-6/chain-lightning.md) spell, triggered as a trap to catch unsuspecting creatures with intense [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Description
 
@@ -30,10 +30,10 @@ Strike an enemy with lightning. Three more bolts will leap from the target, elec
 
 ## Properties
 
-Damage: 10~8010d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+Damage: 10~8010d8 [Lightning](../../core-rules/damage-types/lightning.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Targets: 1 primary target and 3 enemies within 18 m (60 ft) of the primary target
 
@@ -45,10 +45,10 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), ImmediateCast, [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), ImmediateCast, [IsSpell](../../spells/technical/isspell-spell-flag.md), [IsTrap](../../spells/technical/istrap-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by an [Eagle Statue](https://bg3.wiki/wiki/Eagle_Statue_(western_beach)) outside the [Western Beach](https://bg3.wiki/wiki/Western_Beach), and as a trap when opening the [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest) on a beach outside of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+- Triggered by an [Eagle Statue](../../world/eagle-statue-western-beach.md) outside the [Western Beach](../../locations/western-beach.md), and as a trap when opening the [Wooden Chest](../../items/other/wooden-chest.md) on a beach outside of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md).

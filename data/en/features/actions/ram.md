@@ -29,9 +29,9 @@ properties:
 
 # Ram
 
-> This article is about the ability used by Flaming Spheres. For the version used by Hell Spheres, see [Ram (Hell Sphere)](https://bg3.wiki/wiki/Ram_(Hell_Sphere)).
+> This article is about the ability used by Flaming Spheres. For the version used by Hell Spheres, see [Ram (Hell Sphere)](ram-hell-sphere.md).
 
-**Ram** is the main attack available to conjured [Flaming Spheres](https://bg3.wiki/wiki/Flaming_Sphere_(creature)). It allows the Flaming Sphere to slam into a target, dealing [Fire](https://bg3.wiki/wiki/Fire) damage which scales with the level of spell slot used to cast [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere).
+**Ram** is the main attack available to conjured [Flaming Spheres](../../creatures/flaming-sphere-creature.md). It allows the Flaming Sphere to slam into a target, dealing [Fire](../../core-rules/damage-types/fire.md) damage which scales with the level of spell slot used to cast [Flaming Sphere](../../spells/level-2/flaming-sphere.md).
 
 ## Description
 
@@ -39,15 +39,15 @@ Slam into an enemy creature or object. On a successful save, the target still ta
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~12**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell level above 2nd used to cast [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere).
+[Upcasting](../../core-rules/upcasting.md): Deals an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage for each spell level above 2nd used to cast [Flaming Sphere](../../spells/level-2/flaming-sphere.md).
 
 ## Technical details
 
@@ -75,15 +75,15 @@ Level 6 upcasted version
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
+Used by creatures: [Flaming Sphere](../../spells/level-2/flaming-sphere.md)
 
 ## Notes
 
-- [Ethereal](https://bg3.wiki/wiki/Ethereal) characters can not be targeted by this ability.
+- [Ethereal](../passive/ethereal.md) characters can not be targeted by this ability.
 
 ## Bugs
 

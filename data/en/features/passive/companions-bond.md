@@ -41,7 +41,7 @@ Classes:
 
 Used by creatures:
 
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Aranea Major](https://bg3.wiki/wiki/Aranea_Major), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Corvus Major](https://bg3.wiki/wiki/Corvus_Major), [Funglesby](https://bg3.wiki/wiki/Funglesby), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider), [Sharran Wolf](https://bg3.wiki/wiki/Sharran_Wolf), [Sharran Wolf (Viconia)](https://bg3.wiki/wiki/Sharran_Wolf_(Viconia)), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+- [Aranea Aculeata](../../creatures/aranea-aculeata.md), [Aranea Major](../../creatures/aranea-major.md), [Corvus Celer](../../creatures/corvus-celer.md), [Corvus Major](../../creatures/corvus-major.md), [Funglesby](../../creatures/funglesby.md), [Lupus Major](../../creatures/lupus-major.md), [Lupus Optumus](../../creatures/lupus-optumus.md), [Sharran Spider](../../creatures/sharran-spider.md), [Sharran Wolf](../../creatures/sharran-wolf.md), [Sharran Wolf (Viconia)](../../creatures/sharran-wolf-viconia.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Ursa Major](../../creatures/ursa-major.md), [Verres Calamitosus](../../creatures/verres-calamitosus.md), [Verres Major](../../creatures/verres-major.md)
 
 ## Notes
 

@@ -46,7 +46,7 @@ Stats functor context: `OnAttack`
 
 ## Grants:
 
-- [Polearm Clout](https://bg3.wiki/wiki/Polearm_Clout)
+- [Polearm Clout](../actions/polearm-clout.md)
 
 ## How to learn
 
@@ -55,7 +55,7 @@ Granted by the feats: [Polearm Master](../../feats/feats.md)
 ## Notes
 
 - The damage modifier of this attack uses [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md), whichever is higher, even if the weapon does not have the [finesse](../../equipment/weapon-properties/finesse.md) property, or Charisma in the case of [Pact of the Blade](../actions/pact-of-the-blade.md)/ [Bind Hexed Weapon](../actions/bind-hexed-weapon.md). It does not change to spellcasting modifier in the case of [Shillelagh](../../spells/level-0/shillelagh.md).
-- Whether an attack triggers [Polearm Clout](https://bg3.wiki/wiki/Polearm_Clout) is subject to the following conditions:
+- Whether an attack triggers [Polearm Clout](../actions/polearm-clout.md) is subject to the following conditions:
   - It only triggers once per turn. Therefore, a [Thief](../../classes/subclasses/thief.md) who gains [Extra Attack](extra-attack.md) through multiclassing cannot twice benefit from *Polearm Master: Bonus Attack*, even though they have two bonus actions. This behaviour is different from that of [Martial Arts: Bonus Unarmed Strike](martial-arts-bonus-unarmed-strike.md), which can be used twice (e.g., by attacking with an action, making a bonus action attack, then making the attack granted by Extra Attack, then making a second bonus action attack.)
   - It only triggers if the *target* is in turn-based mode. As such, it will not trigger on the opening attack that would initialize combat.
   - It only triggers upon a melee weapon attack. Throw attacks made with polearms do not trigger Polearm Clout.

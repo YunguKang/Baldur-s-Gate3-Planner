@@ -17,19 +17,19 @@ uids:
 
 # Legion of Bees: Attack
 
-**Legion of Bees: Attack** is a free reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees). It can be triggered once per turn when hitting an enemy to deal additional damage.
+**Legion of Bees: Attack** is a free reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Legion of Bees](../passive/legion-of-bees.md). It can be triggered once per turn when hitting an enemy to deal additional damage.
 
 ## Description
 
-Use your swarm to attack the same target and deal 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Properties
 
-Damage: 1~61d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+Damage: 1~61d6 [Piercing](../../core-rules/damage-types/piercing.md)
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) increases the damage to 1d8 [Piercing](https://bg3.wiki/wiki/Piercing).
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) increases the damage to 1d8 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -49,14 +49,14 @@ Stack
 
 Granted by features:
 
-- [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees)
-- [Mighty Legion of Bees](https://bg3.wiki/wiki/Mighty_Legion_of_Bees)
+- [Legion of Bees](../passive/legion-of-bees.md)
+- [Mighty Legion of Bees](../passive/mighty-legion-of-bees.md)
 
 ## Notes
 
-- Due to [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent_(Swarmkeeper)), this ability will deal an additional 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) to targets marked with [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark). This damage does not increase with [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm).
-- The damage from both this ability and the Prey's Scent bonus damage is considered non-magical for the purposes of [resistances](https://bg3.wiki/wiki/Resistance).
+- Due to [Prey's Scent](../passive/preys-scent-swarmkeeper.md), this ability will deal an additional 1d6 [Piercing](../../core-rules/damage-types/piercing.md) to targets marked with [Hunter's Mark](../../spells/level-1/hunters-mark.md). This damage does not increase with [Mighty Swarm](../passive/mighty-swarm.md).
+- The damage from both this ability and the Prey's Scent bonus damage is considered non-magical for the purposes of [resistances](../../core-rules/resistances.md).
 
 ## Bugs
 
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md).

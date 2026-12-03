@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wearer becomes [Blinded](https://bg3.wiki/wiki/Blinded), [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Poisoned](https://bg3.wiki/wiki/Poisoned), they automatically cast [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) on themselves.
+When the wearer becomes [Blinded](../../conditions/blinded.md), [Paralysed](../../conditions/paralysed.md) or [Poisoned](../../conditions/poisoned.md), they automatically cast [Lesser Restoration](../../spells/level-2/lesser-restoration.md) on themselves.
 
 ## Technical details
 
@@ -33,26 +33,26 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Reactive Restoration
 
-**[Reactive Restoration](https://bg3.wiki/wiki/Reactive_Restoration)**
+**[Reactive Restoration](../../conditions/reactive-restoration.md)**
 
-- When [Blinded](https://bg3.wiki/wiki/Blinded), [Paralysed](https://bg3.wiki/wiki/Paralysed), or [Poisoned](https://bg3.wiki/wiki/Poisoned), the affected entity is automatically [Restored](https://bg3.wiki/wiki/Lesser_Restoration).
+- When [Blinded](../../conditions/blinded.md), [Paralysed](../../conditions/paralysed.md), or [Poisoned](../../conditions/poisoned.md), the affected entity is automatically [Restored](../../spells/level-2/lesser-restoration.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl%27s_Gloves)
+- [Jhannyl's Gloves](../../equipment/handwear/jhannyls-gloves.md)
 
 Used by creatures:
 
-- [Isobel](https://bg3.wiki/wiki/Isobel)
+- [Isobel](../../creatures/isobel.md)
 
 ## Notes
 
-- Despite the description, this passive protects from every condition in [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), and [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) condition groups, plus [Bloodless](https://bg3.wiki/wiki/Bloodless).
+- Despite the description, this passive protects from every condition in [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md), and [Blinded](../../conditions/technical/blinded-status-group.md) condition groups, plus [Bloodless](../../conditions/bloodless.md).
 - Prior to Patch 8, this passive had a once-per-long-rest limit, but it was removed and can now trigger an unlimited number of times.
-- Although Jhannyl's Gloves are associated with [Isobel](https://bg3.wiki/wiki/Isobel) (and equipped by her in certain Act Two encounters) the passive from these gloves is hardcoded to function only for player characters, recruited [companions](https://bg3.wiki/wiki/Companions), and [hirelings](https://bg3.wiki/wiki/Hirelings). Therefore Isobel cannot make use of this passive's benefits.
+- Although Jhannyl's Gloves are associated with [Isobel](../../creatures/isobel.md) (and equipped by her in certain Act Two encounters) the passive from these gloves is hardcoded to function only for player characters, recruited [companions](../../characters/companions.md), and [hirelings](../../core-rules/hirelings.md). Therefore Isobel cannot make use of this passive's benefits.
 
 ## Bugs
 
-- This passive emulates [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) spell effects without actually casting it, which would trigger effects like [Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) or restore [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) charges.
+- This passive emulates [Lesser Restoration](../../spells/level-2/lesser-restoration.md) spell effects without actually casting it, which would trigger effects like [Tempestuous Magic: Flight](../actions/tempestuous-magic-flight.md) or restore [Arcane Ward](arcane-ward.md) charges.

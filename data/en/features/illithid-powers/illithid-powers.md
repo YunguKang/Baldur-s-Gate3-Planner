@@ -31,7 +31,7 @@ Companions vary in their willingness and ability to use Illithid Powers:
 
 - Immediately willing to use powers:
   - [Astarion](../../creatures/astarion.md)[3]
-  - [Gale](https://bg3.wiki/wiki/Gale)[4]
+  - [Gale](../../creatures/gale.md)[4]
   - [Minthara](../../creatures/minthara.md) - has the following powers already unlocked on recruitment:
     - [Charm](../passive/charm.md)
     - [Concentrated Blast](concentrated-blast.md)

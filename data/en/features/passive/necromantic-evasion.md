@@ -26,7 +26,7 @@ uids:
 
 ## Description
 
-When you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.
+When you fail a [Saving Throw](../../core-rules/saving-throws.md) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.
 
 ## Technical details
 
@@ -38,10 +38,10 @@ UID
 
 Scarab of Protection (Reaction)
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against necromancy spells or spells cast by undead foes, you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to succeed instead.
+Once per [Long Rest](../../core-rules/resting.md), when you fail a [Saving Throw](../../core-rules/saving-throws.md) against necromancy spells or spells cast by undead foes, you can use your [Reaction](../../core-rules/resources.md) to succeed instead.
 
 - Targets: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_Scarab_Of_Protection`
 
@@ -49,4 +49,4 @@ Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving T
 
 Granted by the equipment:
 
-- [Scarab of Protection](https://bg3.wiki/wiki/Scarab_of_Protection) *(unobtainable)*
+- [Scarab of Protection](../../equipment/amulets/scarab-of-protection.md) *(unobtainable)*

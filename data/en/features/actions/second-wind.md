@@ -49,4 +49,4 @@ Classes:
 
 - Class level 1: [Fighter](../../classes/fighter.md)
 
-Used by creatures: [Brelal'reth](https://bg3.wiki/wiki/Brelal'reth), [Ch'guth](https://bg3.wiki/wiki/Ch'guth), [Dor'il](https://bg3.wiki/wiki/Dor'il), [Ith'dul](https://bg3.wiki/wiki/Ith'dul), [Khunaruth](https://bg3.wiki/wiki/Khunaruth), [Ma'aryk](https://bg3.wiki/wiki/Ma'aryk), [Ni'ima](https://bg3.wiki/wiki/Ni'ima), [Qen](https://bg3.wiki/wiki/Qen), [Vu'un](https://bg3.wiki/wiki/Vu'un), [Warrior (githyanki)](https://bg3.wiki/wiki/Warrior_(githyanki)), [Xon'ar'as](https://bg3.wiki/wiki/Xon'ar'as), and [Yr'rk](https://bg3.wiki/wiki/Yr'rk)
+Used by creatures: [Brelal'reth](../../creatures/brelalreth.md), [Ch'guth](../../creatures/chguth.md), [Dor'il](../../creatures/doril.md), [Ith'dul](../../creatures/ithdul.md), [Khunaruth](../../creatures/khunaruth.md), [Ma'aryk](../../creatures/maaryk.md), [Ni'ima](../../creatures/niima.md), [Qen](../../creatures/qen.md), [Vu'un](../../creatures/vuun.md), [Warrior (githyanki)](../../creatures/warrior-githyanki.md), [Xon'ar'as](../../creatures/xonaras.md), and [Yr'rk](../../creatures/yrrk.md)

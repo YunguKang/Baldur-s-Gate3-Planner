@@ -33,9 +33,9 @@ Stats functor context: `OnDamaged`, `OnStatusApplied`
 
 ## Condition: Undead Ward Aura
 
-**[Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura)**
+**[Undead Ward Aura](../../conditions/undead-ward-aura.md)**
 
-- Allied undead within 9 m (30 ft) are [Resistant](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Slashing](../../core-rules/damage-types/slashing.md), and [Piercing](../../core-rules/damage-types/piercing.md) damage.*[[See: Bugs](https://bg3.wiki/wiki/Undead_Ward_Aura#Bugs)]*
+- Allied undead within 9 m (30 ft) are [Resistant](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Slashing](../../core-rules/damage-types/slashing.md), and [Piercing](../../core-rules/damage-types/piercing.md) damage.*[[See: Bugs](../../conditions/undead-ward-aura.md)]*
 
 ## How to learn
 
@@ -49,5 +49,5 @@ Granted by the equipment:
 
 ## Bugs
 
-- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](../../races/fiend.md), such as [Shovel](../../creatures/shovel-familiar.md), [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally)), and [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp).
+- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](../../races/fiend.md), such as [Shovel](../../creatures/shovel-familiar.md), [Cambion (Planar Ally)](../../creatures/cambion-planar-ally.md), and [Conjured Imp](../../creatures/conjured-imp.md).
 - Though Undead Ward states it has a radius of 6 m (20 ft), it actually has a radius of 9 m (30 ft).

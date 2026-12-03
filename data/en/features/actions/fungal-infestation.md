@@ -21,9 +21,9 @@ properties:
 
 # Fungal Infestation
 
-> This article is about the action learned by Circle of the Spores druids. For the similar action used by Spaw, see [Animating Spores](https://bg3.wiki/wiki/Animating_Spores). For the reaction that triggers automatically, see [Fungal Infestation (reaction)](https://bg3.wiki/wiki/Fungal_Infestation_(reaction)).
+> This article is about the action learned by Circle of the Spores druids. For the similar action used by Spaw, see [Animating Spores](animating-spores.md). For the reaction that triggers automatically, see [Fungal Infestation (reaction)](fungal-infestation-reaction.md).
 
-**Fungal Infestation** is a action gained by [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druids at level 6 that allows them to raise a [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) from a nearby corpse using a resource exclusive to this action.
+**Fungal Infestation** is a action gained by [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druids at level 6 that allows them to raise a [Fungal Zombie](../../creatures/fungal-zombie.md) from a nearby corpse using a resource exclusive to this action.
 
 ## Description
 
@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Creature: Fungal Zombie
 
@@ -54,7 +54,7 @@ Spell flags
 | Hit Points | Hit Points | Hit Points | 9 | 9 | 9 |
 | Armour Class | Armour Class | Armour Class | 8 | 8 | 8 |
 
-- **[Slam](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie)) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
+- **[Slam](slam-animate-dead-zombie.md) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
 
 ## How to learn
 

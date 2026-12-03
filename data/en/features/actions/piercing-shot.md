@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Gaping Wounds
 
@@ -87,7 +87,7 @@ Granted by wielding the following weapon types with [proficiency](../../core-rul
 
 ## Bugs
 
-- Due to a bug in reaction processing, if the target's failure on this ability's saving throws is caused by a reaction such as [Bend Luck](bend-luck.md), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](../passive/cutting-words.md), or [Portent](../passive/portent.md), the normal restrictions around the [Crossbow Expert: Wounding](../passive/crossbow-expert-wounding.md) passive are bypassed, resulting in two chances to apply [Gaping Wounds](../../conditions/gaping-wounds.md).
+- Due to a bug in reaction processing, if the target's failure on this ability's saving throws is caused by a reaction such as [Bend Luck](bend-luck.md), [Cosmic Omen of Woe: Saving Throw](cosmic-omen-of-woe-saving-throw.md), [Cutting Words](../passive/cutting-words.md), or [Portent](../passive/portent.md), the normal restrictions around the [Crossbow Expert: Wounding](../passive/crossbow-expert-wounding.md) passive are bypassed, resulting in two chances to apply [Gaping Wounds](../../conditions/gaping-wounds.md).
   - For an attacker without the passive, a reaction-forced failure on the second saving throw applies the 4-turn Gaping Wounds effect.
   - For an attacker with the passive, a reaction-forced failure on the first saving throw applies the 2-turn Gaping Wounds effect, which can still become a 4-turn effect if the target also fails the second saving throw.
   - When the prompt to alter the saving throw is offered, there is no indication of whether it is the first or the second saving throw.

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain an additional [Portent Die](portent.md). When taking a [Short Rest](../../core-rules/resting.md) you receive a set of [Prophecies](https://bg3.wiki/wiki/Prophecy). Complete them to regain missing Portent Dice.
+You gain an additional [Portent Die](portent.md). When taking a [Short Rest](../../core-rules/resting.md) you receive a set of [Prophecies](../other/prophecy.md). Complete them to regain missing Portent Dice.
 
 ## Technical details
 
@@ -44,34 +44,34 @@ Classes:
 - Altogether, Expert Divination increases the number of Portent Dice a wizard can use from 2 per long rest up to 3 per short rest.
 - The different possible prophecies are:
   - Deal a specific damage type:
-    - [Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading)
-    - [Prophecy: Frosty Reception](https://bg3.wiki/wiki/Prophecy:_Frosty_Reception)
-    - [Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation)
-    - [Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause)
-    - [Prophecy: Forceful Insistence](https://bg3.wiki/wiki/Prophecy:_Forceful_Insistence)
-    - [Prophecy: Grave Fate](https://bg3.wiki/wiki/Prophecy:_Grave_Fate)
-    - [Prophecy: Venomous Words](https://bg3.wiki/wiki/Prophecy:_Venomous_Words)
-    - [Prophecy: Headache](https://bg3.wiki/wiki/Prophecy:_Headache)
-    - [Prophecy: Holy Epiphany](https://bg3.wiki/wiki/Prophecy:_Holy_Epiphany)
-    - [Prophecy: Melting Pot](https://bg3.wiki/wiki/Prophecy:_Melting_Pot)
-    - [Prophecy: A Blunt Tool](https://bg3.wiki/wiki/Prophecy:_A_Blunt_Tool)
-    - [Prophecy: A Little Prick](https://bg3.wiki/wiki/Prophecy:_A_Little_Prick)
-    - [Prophecy: Cutting Edge](https://bg3.wiki/wiki/Prophecy:_Cutting_Edge)
+    - [Prophecy: Burn After Reading](../../conditions/prophecy-burn-after-reading.md)
+    - [Prophecy: Frosty Reception](../../conditions/prophecy-frosty-reception.md)
+    - [Prophecy: Shocking Revelation](../../conditions/prophecy-shocking-revelation.md)
+    - [Prophecy: Thunderous Applause](../../conditions/prophecy-thunderous-applause.md)
+    - [Prophecy: Forceful Insistence](../../conditions/prophecy-forceful-insistence.md)
+    - [Prophecy: Grave Fate](../../conditions/prophecy-grave-fate.md)
+    - [Prophecy: Venomous Words](../../conditions/prophecy-venomous-words.md)
+    - [Prophecy: Headache](../../conditions/prophecy-headache.md)
+    - [Prophecy: Holy Epiphany](../../conditions/prophecy-holy-epiphany.md)
+    - [Prophecy: Melting Pot](../../conditions/prophecy-melting-pot.md)
+    - [Prophecy: A Blunt Tool](../../conditions/prophecy-a-blunt-tool.md)
+    - [Prophecy: A Little Prick](../../conditions/prophecy-a-little-prick.md)
+    - [Prophecy: Cutting Edge](../../conditions/prophecy-cutting-edge.md)
   - Cast a spell from a specific [school](https://bg3.wiki/wiki/School):
-    - [Prophecy: Guarded](https://bg3.wiki/wiki/Prophecy:_Guarded)
-    - [Prophecy: A Little Help](https://bg3.wiki/wiki/Prophecy:_A_Little_Help)
-    - [Prophecy: Predictable](https://bg3.wiki/wiki/Prophecy:_Predictable)
-    - [Prophecy: Spellbinding](https://bg3.wiki/wiki/Prophecy:_Spellbinding)
-    - [Prophecy: Evocative](https://bg3.wiki/wiki/Prophecy:_Evocative)
-    - [Prophecy: Feign Surprise](https://bg3.wiki/wiki/Prophecy:_Feign_Surprise)
-    - [Prophecy: Dead Right](https://bg3.wiki/wiki/Prophecy:_Dead_Right)
-    - [Prophecy: Changes](https://bg3.wiki/wiki/Prophecy:_Changes)
-  - [Prophecy: Well-Read](https://bg3.wiki/wiki/Prophecy:_Well-Read): Learn or cast a spell using a [scroll](../../disambiguation/scroll.md).
-  - [Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms): [Help](../actions/help.md) an ally.*[See: Bugs]*
-  - [Prophecy: Reap Rewards](https://bg3.wiki/wiki/Prophecy:_Reap_Rewards): Kill an enemy.
+    - [Prophecy: Guarded](../../conditions/prophecy-guarded.md)
+    - [Prophecy: A Little Help](../../conditions/prophecy-a-little-help.md)
+    - [Prophecy: Predictable](../../conditions/prophecy-predictable.md)
+    - [Prophecy: Spellbinding](../../conditions/prophecy-spellbinding.md)
+    - [Prophecy: Evocative](../../conditions/prophecy-evocative.md)
+    - [Prophecy: Feign Surprise](../../conditions/prophecy-feign-surprise.md)
+    - [Prophecy: Dead Right](../../conditions/prophecy-dead-right.md)
+    - [Prophecy: Changes](../../conditions/prophecy-changes.md)
+  - [Prophecy: Well-Read](../../conditions/prophecy-well-read.md): Learn or cast a spell using a [scroll](../../disambiguation/scroll.md).
+  - [Prophecy: Delivering Alms](../../conditions/prophecy-delivering-alms.md): [Help](../actions/help.md) an ally.*[See: Bugs]*
+  - [Prophecy: Reap Rewards](../../conditions/prophecy-reap-rewards.md): Kill an enemy.
 
 ## Bugs
 
-- [Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms) can never be completed because it references a passive which does not exist in the game code.
+- [Prophecy: Delivering Alms](../../conditions/prophecy-delivering-alms.md) can never be completed because it references a passive which does not exist in the game code.
 - Divination Wizards can only have one die per value, yet the game only ensures unique values for Portent Dice granted after long rests. This means a fulfilled Prophecy might result in no extra die if a wizard already has a die with the same value. For example, a wizard with 2 remaining Portent Dice has a 10% chance of not getting a new die, while a wizard with a single remaining die has a 5% chance.
-- Casting area of effect spells while not in turn-based mode can make prophecies activated by dealing a certain damage type trigger multiple times, resulting in multiple new Portent Dice, often overcoming the limit of 3. For example, casting a [Fireball](../../spells/level-3/fireball.md) with [Lightning Charges](../../conditions/lightning-charges.md) against a group of five enemies while outside of combat and having both [Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading) and [Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation) results in up to 10 new Portent Dice for a Divination Wizard, as both prophecies are triggered once per enemy.
+- Casting area of effect spells while not in turn-based mode can make prophecies activated by dealing a certain damage type trigger multiple times, resulting in multiple new Portent Dice, often overcoming the limit of 3. For example, casting a [Fireball](../../spells/level-3/fireball.md) with [Lightning Charges](../../conditions/lightning-charges.md) against a group of five enemies while outside of combat and having both [Prophecy: Burn After Reading](../../conditions/prophecy-burn-after-reading.md) and [Prophecy: Shocking Revelation](../../conditions/prophecy-shocking-revelation.md) results in up to 10 new Portent Dice for a Divination Wizard, as both prophecies are triggered once per enemy.

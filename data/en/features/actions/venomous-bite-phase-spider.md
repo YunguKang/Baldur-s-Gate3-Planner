@@ -30,21 +30,21 @@ properties:
 
 > See also: [Venomous Bite (disambiguation)](https://bg3.wiki/wiki/Venomous_Bite_(disambiguation))
 
-**Venomous Bite** is an action available to [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) that deals Poison and Piercing damage, and possibly Poisons the target as well.
+**Venomous Bite** is an action available to [Phase Spiders](../../creatures/phase-spider-creature.md) that deals Poison and Piercing damage, and possibly Poisons the target as well.
 
 ## Description
 
-Bite a target and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+Bite a target and possibly [Poison](../../conditions/poisoned.md) it.
 
-Deals 1d4+2 [Piercing](https://bg3.wiki/wiki/Piercing) damage and 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage, and possibly injects a venom that deals 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4+2 [Piercing](../../core-rules/damage-types/piercing.md) damage and 1d4 [Poison](../../core-rules/damage-types/poison.md) damage, and possibly injects a venom that deals 1d4 [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~18 + modifiers**: 1d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)+ 1d6 [Poison](https://bg3.wiki/wiki/Poison)+ 1d6 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~18 + modifiers**: 1d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 1d6 [Poison](../../core-rules/damage-types/poison.md)+ 1d6 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Negate 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage.)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Negate 1d6 [Poison](../../core-rules/damage-types/poison.md) damage.)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -55,17 +55,17 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
@@ -73,4 +73,4 @@ Used by creatures: [Phase Spider](https://bg3.wiki/wiki/Phase_Spider)
 
 ## Bugs
 
-The description incorrectly states it deals 1d4+2 [Piercing](https://bg3.wiki/wiki/Piercing) and 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage when it does 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) and 1d6 [Poison](https://bg3.wiki/wiki/Poison) instead.
+The description incorrectly states it deals 1d4+2 [Piercing](../../core-rules/damage-types/piercing.md) and 1d4 [Poison](../../core-rules/damage-types/poison.md) damage when it does 1d6 [Piercing](../../core-rules/damage-types/piercing.md) and 1d6 [Poison](../../core-rules/damage-types/poison.md) instead.

@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Bane
 
@@ -81,4 +81,4 @@ Granted by items:
 ## Bugs
 
 - A saving throw roll is still made by non-fiend/non-undead creatures, but otherwise has no effect.
-  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](bend-luck.md), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](../passive/cutting-words.md), or [Portent](../passive/portent.md) reaction.
+  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](bend-luck.md), [Cosmic Omen of Woe: Saving Throw](cosmic-omen-of-woe-saving-throw.md), [Cutting Words](../passive/cutting-words.md), or [Portent](../passive/portent.md) reaction.

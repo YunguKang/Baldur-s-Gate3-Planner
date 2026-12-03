@@ -21,9 +21,9 @@ properties:
 
 # Wrath of the Storm: Lightning
 
-> For the passive feature/reaction that triggers this class action, see [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm).
+> For the passive feature/reaction that triggers this class action, see [Wrath of the Storm](../passive/wrath-of-the-storm.md).
 
-**Wrath of the Storm: Lightning** is a [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) cleric class action triggered by the reaction of the same name. It allows the Cleric to strike back at an attacking creature using a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), doing [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+**Wrath of the Storm: Lightning** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) cleric class action triggered by the reaction of the same name. It allows the Cleric to strike back at an attacking creature using a [Reaction](../../core-rules/resources.md), doing [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Description
 
@@ -31,10 +31,10 @@ Conflagrate a foe with electric bolts.
 
 ## Properties
 
-Damage: 2~162d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+Damage: 2~162d8 [Lightning](../../core-rules/damage-types/lightning.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Damage is halved)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Damage is halved)
   - Range: 2 m (7 ft)
 
 ## Technical details
@@ -47,11 +47,11 @@ UID
 
 Classes:
 
-- Class level 1: [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain)
+- Class level 1: [Tempest Domain](../../classes/subclasses/tempest-domain.md)
 
 ## Notes
 
 - The conditions for triggering this reaction are:
-  - Attacker is within 2 m (7 ft). This means enemies with longer reach can attack you without triggering the reaction. Also, [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) will often land *after* you have left the 2 m (7 ft) range, even against enemies with normal melee range. However, opportunity attack can be triggered without leaving this reaction's range by attempting to [Jump](https://bg3.wiki/wiki/Jump) or [Fly](https://bg3.wiki/wiki/Fly).
-  - Attack does damage. This means completely negating the attack damage with abilities like [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) will prevent the reaction from triggering.
-  - Attack hits. This means that the reaction cannot trigger on an attack that misses but still does damage such as [Tenacity](https://bg3.wiki/wiki/Tenacity)Unknown action.
+  - Attacker is within 2 m (7 ft). This means enemies with longer reach can attack you without triggering the reaction. Also, [Opportunity Attacks](../passive/opportunity-attack.md) will often land *after* you have left the 2 m (7 ft) range, even against enemies with normal melee range. However, opportunity attack can be triggered without leaving this reaction's range by attempting to [Jump](jump.md) or [Fly](../../disambiguation/fly.md).
+  - Attack does damage. This means completely negating the attack damage with abilities like [Arcane Ward](../passive/arcane-ward.md) will prevent the reaction from triggering.
+  - Attack hits. This means that the reaction cannot trigger on an attack that misses but still does damage such as [Tenacity](../passive/tenacity.md)Unknown action.

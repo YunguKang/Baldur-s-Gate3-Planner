@@ -28,25 +28,25 @@ properties:
 
 > This article is about the Dilophosaurus action. For other uses, see [Pounce (disambiguation)](https://bg3.wiki/wiki/Pounce_(disambiguation)).
 
-**Pounce** is a bonus action available in [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus) form. It is a leaping attack that can knock targets [Prone](https://bg3.wiki/wiki/Prone).
+**Pounce** is a bonus action available in [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md) form. It is a leaping attack that can knock targets [Prone](../../conditions/prone.md).
 
 ## Description
 
-Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
-- **Damage: 2~12 + modifiers**: 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Movement Speed](../../core-rules/resources.md)
+- **Damage: 2~12 + modifiers**: 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
-  - Range: [Jump](https://bg3.wiki/wiki/Jump) range
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
+  - Range: [Jump](jump.md) range
 
 ## At higher levels
 
-- At level 4, this attack deals an additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- At level 8, this additional damage becomes 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
-- At level 12, this additional damage becomes 1d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- At level 4, this attack deals an additional 1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
+- At level 8, this additional damage becomes 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
+- At level 12, this additional damage becomes 1d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
 
 ## Technical details
 
@@ -56,32 +56,32 @@ UID
 
 Spell flags
 
-[IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag))
+[IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus)
+Used by creatures: [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md)
 
 ## Notes
 
-- The range is equal to a normal [Jump](https://bg3.wiki/wiki/Jump) range which with the dilophosaurus' [Strength](https://bg3.wiki/wiki/Strength) of 19 is 8.5 m (28 ft). Any modifiers that affect jump range also apply to Pounce.
-- Unlike a normal jump, the movement cost of Pounce is equal to the distance travelled. With jump range bonuses like [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap), the range of Pounce will be limited by your movement speed.
+- The range is equal to a normal [Jump](jump.md) range which with the dilophosaurus' [Strength](../../core-rules/abilities/strength.md) of 19 is 8.5 m (28 ft). Any modifiers that affect jump range also apply to Pounce.
+- Unlike a normal jump, the movement cost of Pounce is equal to the distance travelled. With jump range bonuses like [Enhance Leap](../../spells/level-1/enhance-leap.md), the range of Pounce will be limited by your movement speed.
 - Also unlike a normal jump, this action must explicitly target a creature rather than a point on the ground.
 
 ## Bugs
 
-- The in-game tooltip says the damage dealt is [Piercing](https://bg3.wiki/wiki/Piercing), but it actually is [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
+- The in-game tooltip says the damage dealt is [Piercing](../../core-rules/damage-types/piercing.md), but it actually is [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).

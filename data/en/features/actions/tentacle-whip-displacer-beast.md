@@ -27,7 +27,7 @@ properties:
 
 > This article is about the attack used by Displacer Beasts. For other uses, see [Tentacle Whip (disambiguation)](https://bg3.wiki/wiki/Tentacle_Whip_(disambiguation)).
 
-**Tentacle Whip** is the basic attack available to [displacer beasts](https://bg3.wiki/wiki/Displacer_beast) and their [illusory copies](https://bg3.wiki/wiki/Displacer_Beast_(illusion)). It is an unarmed melee attack with extended reach that deals both [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Tentacle Whip** is the basic attack available to [displacer beasts](../../races/displacer-beast.md) and their [illusory copies](../../creatures/displacer-beast-illusion.md). It is an unarmed melee attack with extended reach that deals both [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
@@ -35,10 +35,10 @@ Lash out with a sleek, spinous tentacle.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~28**: 2d6 + 4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~28**: 2d6 + 4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d6 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 3 m (10 ft)
 
 ## Technical details
@@ -49,8 +49,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_Beast_(creature)) and [Displacer Beast (illusion)](https://bg3.wiki/wiki/Displacer_Beast_(illusion))
+Used by creatures: [Displacer Beast (creature)](../../creatures/displacer-beast-creature.md) and [Displacer Beast (illusion)](../../creatures/displacer-beast-illusion.md)

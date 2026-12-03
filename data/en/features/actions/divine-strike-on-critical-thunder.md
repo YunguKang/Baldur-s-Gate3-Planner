@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Thunder
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Thunder (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Melee)). For the ranged action, see [Divine Strike: Thunder (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Ranged)).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Thunder (Melee)](divine-strike-thunder-melee.md). For the ranged action, see [Divine Strike: Thunder (Ranged)](divine-strike-thunder-ranged.md).
 
-**Divine Strike on Critical: Thunder** is a [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) cleric reaction that deals extra thunder damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Thunder** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) cleric reaction that deals extra thunder damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+Deal an additional 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 ## Properties
 
-Damage: 2~162d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+Damage: 2~162d8 [Thunder](../../core-rules/damage-types/thunder.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Granted after learning [Divine Strike: Thunder](https://bg3.wiki/wiki/Divine_Strike:_Thunder).
+- Granted after learning [Divine Strike: Thunder](divine-strike-thunder.md).

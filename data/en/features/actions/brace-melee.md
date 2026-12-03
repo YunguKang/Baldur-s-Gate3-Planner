@@ -49,7 +49,7 @@ IsDefaultWeaponAction
 
 ## Condition: Braced
 
-**[Braced](https://bg3.wiki/wiki/Braced)**
+**[Braced](../../conditions/braced.md)**
 
 Duration: 1 turn
 

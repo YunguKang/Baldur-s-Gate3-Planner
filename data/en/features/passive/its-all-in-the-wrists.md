@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-This weapon has the [Thrown](https://bg3.wiki/wiki/Thrown) property and deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage when thrown.
+This weapon has the [Thrown](../../equipment/weapon-properties/thrown.md) property and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage when thrown.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 Granted by the weapons:
 
-- [Rebound Battleaxe](https://bg3.wiki/wiki/Rebound_Battleaxe) *(unobtainable)*
+- [Rebound Battleaxe](../../equipment/weapons/rebound-battleaxe.md) *(unobtainable)*

@@ -32,7 +32,7 @@ Stats functor context: `OnHeal`
 
 ## Condition: Disengage
 
-**[Disengage](https://bg3.wiki/wiki/Disengage_(condition))**
+**[Disengage](../../conditions/disengage-condition.md)**
 
 Duration: 1 turn
 
@@ -47,4 +47,4 @@ Granted by the equipment:
 ## Notes
 
 - The wearer is the one who [Disengages](../actions/disengage.md), after healing someone (including themselves).
-- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](cunning-brume.md) on the [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.
+- Despite giving the wearer the [Disengage condition](../../conditions/disengage-condition.md), it does not trigger [Cunning Brume](cunning-brume.md) on the [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.

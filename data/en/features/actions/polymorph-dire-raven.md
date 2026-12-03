@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Polymorphed: Dire Raven
 
-**[Polymorphed: Dire Raven](https://bg3.wiki/wiki/Polymorphed:_Dire_Raven)**
+**[Polymorphed: Dire Raven](../../conditions/polymorphed-dire-raven.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -65,9 +65,9 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 16 |
 | Size | Size | Small |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
+- **[Beak Attack](beak-attack-dire-raven.md) (Action)**: Peck at a target.
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
+- **[Rend Vision](rend-vision-dire-raven.md) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 

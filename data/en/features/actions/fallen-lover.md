@@ -23,18 +23,18 @@ properties:
 
 # Fallen Lover
 
-**Fallen Lover** is a [Dryad](https://bg3.wiki/wiki/Dryad) class action. This ability allows a dryad to summon a wood woad to fight alongside her.
+**Fallen Lover** is a [Dryad](../../creatures/dryad.md) class action. This ability allows a dryad to summon a wood woad to fight alongside her.
 
 ## Description
 
-Summon a [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) bound to your tree to fight alongside you.
+Summon a [Wood Woad](../../creatures/wood-woad.md) bound to your tree to fight alongside you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,25 +44,25 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Creature: Wood Woad
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **12** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **13** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **12** (+1) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **13** (+1) | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 42 | 42 | 42 |
 | Armour Class | Armour Class | Armour Class | 16 | 16 | 16 |
 
-- **[Entangle](https://bg3.wiki/wiki/Entangle_(Wood_Woad)) (Action)**: Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled_(Condition)) them.
+- **[Entangle](../../spells/level-1/entangle-wood-woad.md) (Action)**: Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled_(Condition)) them.
 
-- **[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action)**: Make a melee attack with your equipped weapon.
+- **[Main Hand Attack](main-hand-attack.md) (Action)**: Make a melee attack with your equipped weapon.
 
-- **[Magic Club](https://bg3.wiki/wiki/Magic_Club)**: In the [Wood Woad's](https://bg3.wiki/wiki/Wood_Woad) hand, a common [club](https://bg3.wiki/wiki/Club) becomes magical and deals 3d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage extra.
+- **[Magic Club](../passive/magic-club.md)**: In the [Wood Woad's](../../creatures/wood-woad.md) hand, a common [club](../../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)[DRS](../../core-rules/damage-mechanics.md) damage extra.
 
 ## How to learn
 
-Used by creatures: [Dryad](https://bg3.wiki/wiki/Dryad)
+Used by creatures: [Dryad](../../creatures/dryad.md)
 
 ## Notes
 

@@ -20,7 +20,7 @@ properties:
 
 # Storm's Fury (passive feature)
 
-> For the action triggered by this reaction, see [Storm's Fury](https://bg3.wiki/wiki/Storm's_Fury).
+> For the action triggered by this reaction, see [Storm's Fury](../actions/storms-fury.md).
 
 **Storm's Fury** is a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) sorcerer passive feature and reaction unlocked at level 11. When struck by a melee attacker, the sorcerer can use this reaction push the attacker away with a blast of lightning damage.
 

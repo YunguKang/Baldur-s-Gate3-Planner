@@ -27,18 +27,18 @@ properties:
 
 # Repelling Protocol
 
-**Repelling Protocol** is a bonus action available to the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) while in [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)) mode. It violently pushes away any creatures and knocks them prone.
+**Repelling Protocol** is a bonus action available to the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md) while in [Defensive Protocol: Bulwark](../../conditions/defensive-protocol-bulwark-condition.md) mode. It violently pushes away any creatures and knocks them prone.
 
 ## Description
 
-Expel a wave of force to push assailants back 8 m (27 ft) and knock them [Prone](https://bg3.wiki/wiki/Prone).
+Expel a wave of force to push assailants back 8 m (27 ft) and knock them [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18) (On Save: Targets still take damage but are not pushed back and knocked prone.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18) (On Save: Targets still take damage but are not pushed back and knocked prone.)
   - Range: Self
   - AoE: 10 m (33 ft) Radius
   - Pushes: 8 m (27 ft)
@@ -51,26 +51,26 @@ UID
 
 Spell flags
 
-CannotRotate, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+CannotRotate, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Granted by spells:
 
-- [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark)
+- [Defensive Protocol: Bulwark](defensive-protocol-bulwark.md)
 
-Used by creatures: [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+Used by creatures: [Steel Watcher Titan](../../creatures/steel-watcher-titan.md)

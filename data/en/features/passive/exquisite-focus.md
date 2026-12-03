@@ -32,7 +32,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Supreme Defences
 
-**[Supreme Defences](https://bg3.wiki/wiki/Supreme_Defences)**
+**[Supreme Defences](../../conditions/supreme-defences.md)**
 
 - While [concentrating](https://bg3.wiki/wiki/Concentrating), you add your [Spellcasting Ability Modifier](../../spells/spells.md) to your [Saving Throws](../../core-rules/saving-throws.md) and gain a +1 bonus to [Armour Class](../../core-rules/armour-class.md)
 

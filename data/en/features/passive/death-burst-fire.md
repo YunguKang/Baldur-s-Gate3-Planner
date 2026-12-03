@@ -15,11 +15,11 @@ uids:
 
 # Death Burst: Fire
 
-**Death Burst: Fire** is a [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit) passive feature. If the Magma Mephit dies, it automatically explodes, dealing fire damage to all nearby creatures.
+**Death Burst: Fire** is a [Magma Mephit](../../creatures/magma-mephit.md) passive feature. If the Magma Mephit dies, it automatically explodes, dealing fire damage to all nearby creatures.
 
 ## Description
 
-When the mephit dies, it explodes in a burst of lava that deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage to all creatures within 2 m (7 ft).
+When the mephit dies, it explodes in a burst of lava that deals 2d6 [Fire](../../core-rules/damage-types/fire.md) damage to all creatures within 2 m (7 ft).
 
 On a successful save, the creatures still take half damage.
 
@@ -35,4 +35,4 @@ Property flags: Highlighted
 
 Used by creatures:
 
-- [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit), [Young Magma Mephit](https://bg3.wiki/wiki/Young_Magma_Mephit)
+- [Magma Mephit](../../creatures/magma-mephit.md), [Young Magma Mephit](../../creatures/young-magma-mephit.md)

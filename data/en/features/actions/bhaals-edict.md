@@ -14,9 +14,9 @@ wiki_categories:
 
 # Bhaal's Edict
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Bhaal's Edict** is an action available to the [Boon of Bhaal](https://bg3.wiki/wiki/Boon_of_Bhaal) during combat with [Orin](https://bg3.wiki/wiki/Orin) in [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+**Bhaal's Edict** is an action available to the [Boon of Bhaal](../../creatures/boon-of-bhaal.md) during combat with [Orin](../../creatures/orin.md) in [Honour mode](../../core-rules/difficulty.md).
 
 ## Description
 
@@ -24,14 +24,14 @@ Force a creature to become your murderer - if it does not kill another during it
 
 ## Condition: Bhaal's Edict
 
-**[Bhaal's Edict](https://bg3.wiki/wiki/Bhaal%27s_Edict_(condition))**
+**[Bhaal's Edict](../../conditions/bhaals-edict-condition.md)**
 
 - If you don't kill another creature before the end of your next turn, you will die instantly.
 
 ## How to learn
 
-Used by creatures: [Boon of Bhaal](https://bg3.wiki/wiki/Boon_of_Bhaal)
+Used by creatures: [Boon of Bhaal](../../creatures/boon-of-bhaal.md)
 
 ## Notes
 
-- Using [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam) does not count as killing another creature and does not remove the condition. This may be true when casting [Moonbeam](https://bg3.wiki/wiki/Moonbeam) too. Also, other actions with similar interactions around classifying as "killing another creature" may be affected. This may be a result of Moonbeam being considered a summoned entity.
+- Using [Move Moonbeam](../../spells/level-2/move-moonbeam.md) does not count as killing another creature and does not remove the condition. This may be true when casting [Moonbeam](../../spells/level-2/moonbeam.md) too. Also, other actions with similar interactions around classifying as "killing another creature" may be affected. This may be a result of Moonbeam being considered a summoned entity.

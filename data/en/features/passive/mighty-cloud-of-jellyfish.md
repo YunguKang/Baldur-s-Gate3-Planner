@@ -42,7 +42,7 @@ UID
 
 ## Reaction: Cloud of Jellyfish: Attack
 
-[Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)
+[Cloud of Jellyfish: Attack](../actions/cloud-of-jellyfish-attack.md)
 
 Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
@@ -52,7 +52,7 @@ Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rul
 
 ## Reaction: Cloud of Jellyfish: Mighty Shocking Sting
 
-[Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)
+[Cloud of Jellyfish: Mighty Shocking Sting](../actions/cloud-of-jellyfish-mighty-shocking-sting.md)
 
 Use your swarm to [Shock](../../conditions/shocked.md) and [Disarm](../../conditions/disarmed.md) your target.
 
@@ -62,9 +62,9 @@ Use your swarm to [Shock](../../conditions/shocked.md) and [Disarm](../../condit
 
 ## Reaction: Cloud of Jellyfish: Mighty Teleport
 
-[Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport)
+[Cloud of Jellyfish: Mighty Teleport](../actions/cloud-of-jellyfish-mighty-teleport.md)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
+Use your swarm to [Teleport](../actions/cloud-of-jellyfish-mighty-teleport-class-action.md) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 - Recharge: Per turn
 - Ask

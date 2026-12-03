@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Targets have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [manoeuvre](https://bg3.wiki/wiki/Manoeuvre) and [weapon actions](https://bg3.wiki/wiki/Weapon_actions).
+Targets have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [manoeuvre](../other/manoeuvres.md) and [weapon actions](../actions/weapon-actions.md).
 
 ## Technical details
 
@@ -32,19 +32,19 @@ UID
 
 Granted by the equipment:
 
-- [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster)
+- [Gauntlets of the Warmaster](../../equipment/handwear/gauntlets-of-the-warmaster.md)
 
 ## Notes
 
 - Heightened Manoeuvre affects any action that uses the [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) for its saving throw. This includes:
-  - Every [Battle Master](https://bg3.wiki/wiki/Battle_Master) [manoeuvre](https://bg3.wiki/wiki/Manoeuvre)
+  - Every [Battle Master](../../classes/subclasses/battle-master.md) [manoeuvre](../other/manoeuvres.md)
   - Almost every [weapon action](https://bg3.wiki/wiki/Weapon_action)
-  - Both [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)) and [Stunning Strike (Melee)](https://bg3.wiki/wiki/Stunning_Strike_(Melee))
-  - [Water Whip](https://bg3.wiki/wiki/Water_Whip)
+  - Both [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md) and [Stunning Strike (Melee)](../actions/stunning-strike-melee.md)
+  - [Water Whip](../actions/water-whip.md)
 - Heightened Manoeuvre does not affect weapon actions that do not involve the weapon action DC. These actions include:
   - Every [Arcane Shot](https://bg3.wiki/wiki/Arcane_Shot)
-  - [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray)
-  - [Hellflame Cleave](https://bg3.wiki/wiki/Hellflame_Cleave)
-  - [Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor)
-  - [Zephyr Break](https://bg3.wiki/wiki/Zephyr_Break)
-  - [Zephyr Flash](https://bg3.wiki/wiki/Zephyr_Flash)
+  - [Dazzling Ray](../actions/dazzling-ray.md)
+  - [Hellflame Cleave](../../spells/level-0/hellflame-cleave.md)
+  - [Reposition Malefactor](../actions/reposition-malefactor.md)
+  - [Zephyr Break](../actions/zephyr-break.md)
+  - [Zephyr Flash](../actions/zephyr-flash.md)

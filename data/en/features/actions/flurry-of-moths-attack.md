@@ -17,19 +17,19 @@ uids:
 
 # Flurry of Moths: Attack
 
-**Flurry of Moths: Attack** is a free reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Flurry of Moths](https://bg3.wiki/wiki/Flurry_of_Moths). It can be triggered once per turn when hitting an enemy to deal additional damage.
+**Flurry of Moths: Attack** is a free reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Flurry of Moths](../passive/flurry-of-moths.md). It can be triggered once per turn when hitting an enemy to deal additional damage.
 
 ## Description
 
-Use your swarm to attack the same target and deal 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Properties
 
-Damage: 1~61d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+Damage: 1~61d6 [Psychic](../../core-rules/damage-types/psychic.md)
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) increases the damage to 1d8 [Psychic](https://bg3.wiki/wiki/Psychic).
+At level 11, [Mighty Swarm](../passive/mighty-swarm.md) increases the damage to 1d8 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -49,13 +49,13 @@ Stack
 
 Granted by features:
 
-- [Flurry of Moths](https://bg3.wiki/wiki/Flurry_of_Moths)
-- [Mighty Flurry of Moths](https://bg3.wiki/wiki/Mighty_Flurry_of_Moths)
+- [Flurry of Moths](../passive/flurry-of-moths.md)
+- [Mighty Flurry of Moths](../passive/mighty-flurry-of-moths.md)
 
 ## Notes
 
-- Due to [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent_(Swarmkeeper)), this ability will deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) to targets marked with [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark). This damage does not increase with [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm).
+- Due to [Prey's Scent](../passive/preys-scent-swarmkeeper.md), this ability will deal an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) to targets marked with [Hunter's Mark](../../spells/level-1/hunters-mark.md). This damage does not increase with [Mighty Swarm](../passive/mighty-swarm.md).
 
 ## Bugs
 
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md).

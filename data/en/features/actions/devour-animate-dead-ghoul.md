@@ -28,21 +28,21 @@ properties:
 
 > This article is about the version of the ability available to ghouls raised with Animate Dead. For other uses, see [Devour (disambiguation)](https://bg3.wiki/wiki/Devour_(disambiguation)).
 
-**Devour** is a class action used by [ghouls](https://bg3.wiki/wiki/Ghoul) raised via [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) or [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre). This ability allows these ghouls to bite disabled opponents, inflicting great damage and healing themselves.
+**Devour** is a class action used by [ghouls](../../races/ghoul.md) raised via [Animate Dead](../../spells/level-3/animate-dead.md) or [Danse Macabre](../../spells/level-5/danse-macabre.md). This ability allows these ghouls to bite disabled opponents, inflicting great damage and healing themselves.
 
 ## Description
 
-Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](https://bg3.wiki/wiki/Slashing) damage. Heal that many hit points.
+Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](../../core-rules/damage-types/slashing.md) damage. Heal that many hit points.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30 + modifiers**: 3d10 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Healing: 3~30**: 3d10 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30 + modifiers**: 3d10 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Healing: 3~30**: 3d10 [Healing](../../core-rules/healing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: 1 [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), [Prone](https://bg3.wiki/wiki/Prone), or [Sleeping](https://bg3.wiki/wiki/Sleeping) target
+  - Targets: 1 [Knocked Out](../../conditions/knocked-out.md), [Prone](../../conditions/prone.md), or [Sleeping](../../conditions/sleeping.md) target
 
 ## Technical details
 
@@ -52,12 +52,12 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Ghoul (Animate Dead)](https://bg3.wiki/wiki/Ghoul_(Animate_Dead)) and [Ghoul (Danse Macabre)](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre))
+Used by creatures: [Ghoul (Animate Dead)](../../creatures/ghoul-animate-dead.md) and [Ghoul (Danse Macabre)](../../creatures/ghoul-danse-macabre.md)
 
 ## Notes
 
-- This action cannot target [undeads](https://bg3.wiki/wiki/Undead).
+- This action cannot target [undeads](../../races/undead.md).

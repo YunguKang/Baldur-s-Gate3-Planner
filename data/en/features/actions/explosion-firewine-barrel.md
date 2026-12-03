@@ -23,14 +23,14 @@ properties:
 
 # Explosion (Firewine Barrel)
 
-**Explosion** is an item action used by [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel) when it explodes.
+**Explosion** is an item action used by [Firewine Barrel](../../items/consumables/firewine-barrel.md) when it explodes.
 
 ## Properties
 
-Damage: 4~244d6 [Fire](https://bg3.wiki/wiki/Fire) (halved on save)
+Damage: 4~244d6 [Fire](../../core-rules/damage-types/fire.md) (halved on save)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) (On Save: Targets take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) (On Save: Targets take half damage)
   - AoE: 4 m (13 ft) Radius
   - Pushes: 3 m (10 ft)
 
@@ -42,10 +42,10 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), [CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel) when ignited.
+- Triggered by [Firewine Barrel](../../items/consumables/firewine-barrel.md) when ignited.

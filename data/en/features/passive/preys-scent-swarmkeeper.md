@@ -48,7 +48,7 @@ Classes:
 
 ## Notes
 
-- This effect is only triggered when using the attack ability for the chosen swarm. Other abilities such as [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm) *will not* deal damage from Prey's Scent.
+- This effect is only triggered when using the attack ability for the chosen swarm. Other abilities such as [Flurry of Moths: Blinding Swarm](../actions/flurry-of-moths-blinding-swarm.md) *will not* deal damage from Prey's Scent.
 - The damage type depends on the Gathered Swarm type and matches the damage that it normally deals.
   - Legion of Bees: Attack gets 1d6 [Piercing](../../core-rules/damage-types/piercing.md) bonus damage.
   - Cloud of Jellyfish: Attack gets 1d6 [Lightning](../../core-rules/damage-types/lightning.md) bonus damage.

@@ -47,7 +47,7 @@ When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lo
 
 Used by creatures:
 
-- [Full-illithid](../../races/full-illithid.md), [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor), [Orpheus](../../creatures/orpheus.md)
+- [Full-illithid](../../races/full-illithid.md), [Metamage Persecutor](../../creatures/metamage-persecutor.md), [Orpheus](../../creatures/orpheus.md)
 
 Other ways to learn:
 

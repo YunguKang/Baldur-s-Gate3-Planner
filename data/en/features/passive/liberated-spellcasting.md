@@ -24,7 +24,7 @@ uids:
 
 ## Description
 
-When you kill a creature, you can cast a Level 1 spell without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+When you kill a creature, you can cast a Level 1 spell without expending a [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -36,7 +36,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Liberated Spellcasting
 
-**[Liberated Spellcasting](https://bg3.wiki/wiki/Liberated_Spellcasting_(condition))**
+**[Liberated Spellcasting](../../conditions/liberated-spellcasting-condition.md)**
 
 - You can cast a level 1 spell without spending a spell slot.
 
@@ -44,7 +44,7 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Executioner Sword](https://bg3.wiki/wiki/Executioner_Sword) *(unobtainable)*
+- [Executioner Sword](../../equipment/weapons/executioner-sword.md) *(unobtainable)*
 
 ## Notes
 

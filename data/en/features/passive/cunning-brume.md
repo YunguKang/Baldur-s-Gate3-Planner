@@ -16,7 +16,7 @@ uids:
 
 # Cunning Brume
 
-**Cunning Brume** is a passive feature that creates a [cloud](https://bg3.wiki/wiki/Fog) at the wearer's feet when they disengage.
+**Cunning Brume** is a passive feature that creates a [cloud](../../core-rules/surfaces/fog.md) at the wearer's feet when they disengage.
 
 ## Description
 
@@ -32,7 +32,7 @@ Stats functor context: `OnCast`
 
 ## Area: Fog
 
-**[Fog](https://bg3.wiki/wiki/Fog)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+**[Fog](../../core-rules/surfaces/fog.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
@@ -42,11 +42,11 @@ Granted by the equipment:
 
 ## Notes
 
-- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
+- The effect produces a miniature [fog cloud](../../core-rules/surfaces/fog.md), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
 - This effect triggers when using one of the disengage actions:
   - [Cunning Action: Disengage](../actions/cunning-action-disengage.md)
   - [Disengage](../actions/disengage.md)
-  - [Disengage: Bonus Action](https://bg3.wiki/wiki/Disengage:_Bonus_Action)
+  - [Disengage: Bonus Action](../actions/disengage-bonus-action.md)
   - [Step of the Wind: Disengage](../actions/step-of-the-wind-disengage.md)
 - It *does not* trigger when disengaging through [Cautious Healer](cautious-healer.md)
 - The cloud's area can be expanded each turn if disengaging in a spot which adds any amount of *new* area to the cloud's existing mass, and given some portion of the new cloud overlaps a section of the current cloud's mass. In this way, the whole of the mass's duration is reset with each addition, and may be expanded indefinitely.

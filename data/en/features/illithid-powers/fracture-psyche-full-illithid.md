@@ -58,7 +58,7 @@ CannotTargetItems, CannotTargetTerrain, Wildshape
 
 ## Condition: Fractured Psyche (full-illithid, condition)
 
-**[Fractured Psyche](https://bg3.wiki/wiki/Fractured_Psyche_(full-illithid,_condition))**
+**[Fractured Psyche](../../conditions/fractured-psyche-full-illithid-condition.md)**
 
 Duration: 5 turns
 

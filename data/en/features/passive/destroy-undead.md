@@ -40,4 +40,4 @@ Classes:
 
 Used by creatures:
 
-- [Blasphemous Acolyte](https://bg3.wiki/wiki/Blasphemous_Acolyte)
+- [Blasphemous Acolyte](../../creatures/blasphemous-acolyte.md)

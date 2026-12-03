@@ -47,7 +47,7 @@ Stats functor context: `OnTurn`
 
 ## Condition: Dread Ambusher
 
-**[Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher_(condition))**
+**[Dread Ambusher](../../conditions/dread-ambusher-condition.md)**
 
 Duration: 1 turn
 
@@ -61,7 +61,7 @@ Classes:
 
 Used by creatures:
 
-- [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia), [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
+- [Archer Velicia](../../creatures/archer-velicia.md), [Bug Bludgeon](../../creatures/bug-bludgeon.md)
 
 ## Bugs
 

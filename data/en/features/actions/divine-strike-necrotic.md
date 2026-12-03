@@ -62,7 +62,7 @@ Deal an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Reaction: Divine Strike on Critical: Necrotic
 
-[Divine Strike on Critical: Necrotic](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Necrotic)
+[Divine Strike on Critical: Necrotic](divine-strike-on-critical-necrotic.md)
 
 Deal an additional 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 

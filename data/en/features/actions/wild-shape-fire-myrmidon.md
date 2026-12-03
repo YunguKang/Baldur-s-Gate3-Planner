@@ -26,7 +26,7 @@ properties:
 
 Take the shape of a Fire Myrmidon.
 
-Your fire myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Scorching Strike](scorching-strike.md), [Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon's_Immolation), and [Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe).
+Your fire myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Scorching Strike](scorching-strike.md), [Myrmidon's Immolation](myrmidons-immolation.md), and [Cinderous Swipe](cinderous-swipe.md).
 
 ## Properties
 
@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Wild Shape: Fire Myrmidon
 
@@ -67,23 +67,23 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 18 |
 | Size | Size | Small |
 
-- **[Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe) (Action)**: Create a blooming cone of fire as you swipe at a foe.
+- **[Cinderous Swipe](cinderous-swipe.md) (Action)**: Create a blooming cone of fire as you swipe at a foe.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
+- **[Dismiss Wild Shape](dismiss-wild-shape.md)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon's_Immolation) (Action)**: Ignite with incandescent, primordial flames that [Hasten](https://bg3.wiki/wiki/Hastened_(Condition)) you.
+- **[Myrmidon's Immolation](myrmidons-immolation.md) (Action)**: Ignite with incandescent, primordial flames that [Hasten](https://bg3.wiki/wiki/Hastened_(Condition)) you.
 
 - **[Scorching Strike](scorching-strike.md) (Action)**: Lash out with a blazing strike and possibly [Burn](../../conditions/burning.md) your target.
 
-- **[Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))**: React to your next attacker with flames that deal 2d10 [Fire](../../core-rules/damage-types/fire.md).
+- **[Hellish Rebuke](../passive/hellish-rebuke-passive-feature.md)**: React to your next attacker with flames that deal 2d10 [Fire](../../core-rules/damage-types/fire.md).
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
+- **[Ethereal](../passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
 
 ## How to learn
 

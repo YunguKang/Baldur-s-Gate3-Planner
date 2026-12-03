@@ -42,4 +42,4 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Armoured Owlbear](https://bg3.wiki/wiki/Armoured_Owlbear), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Ulder Ravengard](../../creatures/ulder-ravengard.md)
+- [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md), [Armoured Owlbear](../../creatures/armoured-owlbear.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Ulder Ravengard](../../creatures/ulder-ravengard.md)

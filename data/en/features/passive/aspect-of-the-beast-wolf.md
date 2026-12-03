@@ -22,7 +22,7 @@ uids:
 
 The Aspect of the Wolf boosts your stealthiness.
 
-You gain [Proficiency](../../core-rules/proficiency.md) in [Stealth](../../core-rules/skills/stealth.md), and can use [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf).
+You gain [Proficiency](../../core-rules/proficiency.md) in [Stealth](../../core-rules/skills/stealth.md), and can use [Aspect of the Wolf](../actions/aspect-of-the-wolf.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf)
+- [Aspect of the Wolf](../actions/aspect-of-the-wolf.md)
 
 ## How to learn
 

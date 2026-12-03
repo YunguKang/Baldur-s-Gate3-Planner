@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing).
+A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](chalice-healing.md).
 
 ## Properties
 
@@ -49,15 +49,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), UnavailableInDialogs, Wildshape
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), UnavailableInDialogs, Wildshape
 
 ## Condition: Starry Form: Chalice
 
-**[Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice_(condition))**
+**[Starry Form: Chalice](../../conditions/starry-form-chalice-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
-- In Starry Form. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing).
+- In Starry Form. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](chalice-healing.md).
 
 ## How to learn
 
@@ -70,7 +70,7 @@ This spell is a variation of:<br>[Starry Form](../passive/starry-form.md)
 ## Notes
 
 - This action is listed in the [Wild Shape](wild-shape.md) container ability along with the normal wild shape forms.
-- The criteria for refreshing [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing) are somewhat restrictive. The following spells work:
+- The criteria for refreshing [Chalice Healing](chalice-healing.md) are somewhat restrictive. The following spells work:
   - [Healing Word](../../spells/level-1/healing-word.md)
   - [Mass Healing Word](../../spells/level-3/mass-healing-word.md)
   - [Cure Wounds](../../spells/level-1/cure-wounds.md)
@@ -80,7 +80,7 @@ This spell is a variation of:<br>[Starry Form](../passive/starry-form.md)
   - [Heal](../../spells/level-6/heal.md)
 - Chalice Healing does not refresh when casting any other spell or any other healing action. These include:
   - [Goodberry](../../spells/level-1/goodberry.md)
-  - [Warden of Vitality](../../spells/level-3/warden-of-vitality.md) or [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
+  - [Warden of Vitality](../../spells/level-3/warden-of-vitality.md) or [Restore Vitality](../../spells/level-3/restore-vitality.md)
   - [Aid](../../spells/level-2/aid.md)
   - The versions of [Healing Word](../../spells/level-1/healing-word.md) and [Mass Healing Word](../../spells/level-3/mass-healing-word.md) granted by [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md)
   - [Selûne's Dream](../../spells/level-0/selunes-dream.md) from [Amulet of Selûne's Chosen](../../equipment/amulets/amulet-of-selunes-chosen.md)

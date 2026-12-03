@@ -16,15 +16,15 @@ uids:
 
 # Legendary Action: Torrential Undeath
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Legendary Action: Torrential Undeath** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) available to [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode).
+**Legendary Action: Torrential Undeath** is a [passive feature](../../core-rules/passive-feature.md) available to [Mystic Carrion](../../creatures/mystic-carrion.md) in [Honour Mode](../../core-rules/difficulty.md).
 
 ## Description
 
-Once per turn, Mystic Carrion can use his Legendary Action to release [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath) at his foes when hit.
+Once per turn, Mystic Carrion can use his Legendary Action to release [Torrential Undeath](../actions/torrential-undeath.md) at his foes when hit.
 
-This grants Undead [Guardian Wraiths](https://bg3.wiki/wiki/Guardian_Wraiths) while haunting other creatures with [Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits).
+This grants Undead [Guardian Wraiths](../../conditions/guardian-wraiths.md) while haunting other creatures with [Wrathful Spirits](../../conditions/wrathful-spirits.md).
 
 Legendary Actions restore at the start of each round.
 
@@ -38,16 +38,16 @@ Stats functor context: `OnCombatStarted`, `OnRound`
 
 ## Condition: Legendary Action: Torrential Undeath
 
-**[Legendary Action: Torrential Undeath](https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath_(condition))**
+**[Legendary Action: Torrential Undeath](../../conditions/legendary-action-torrential-undeath-condition.md)**
 
-- Once per turn upon being hit, Mystic Carrion can use [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath).
+- Once per turn upon being hit, Mystic Carrion can use [Torrential Undeath](../actions/torrential-undeath.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 
-- Starting from [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this legendary action is triggered when Mystic Carrion is hit instead of when one of his allies is slain.
+- Starting from [Patch #7](../../meta/patch-notes.md), this legendary action is triggered when Mystic Carrion is hit instead of when one of his allies is slain.

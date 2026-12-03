@@ -17,11 +17,11 @@ properties:
 
 # Wild Magic: Explosive Healing
 
-**Wild Magic: Explosive Healing** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it creates a healing wave when dealing damage to a creature with a spell of level 1 or higher, healing all nearby creatures.
+**Wild Magic: Explosive Healing** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it creates a healing wave when dealing damage to a creature with a spell of level 1 or higher, healing all nearby creatures.
 
 ## Description
 
-When you hit a target with a spell, heal all creatures within 3 m (10 ft) for 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) per [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) level used.
+When you hit a target with a spell, heal all creatures within 3 m (10 ft) for 1d4 [Hit Points](../../core-rules/hit-points.md) per [Spell Slot](../../spells/spells.md) level used.
 
 ## Properties
 
@@ -35,14 +35,14 @@ UID
 
 ## Condition: Wild Magic: Explosive Healing
 
-**[Wild Magic: Explosive Healing](https://bg3.wiki/wiki/Wild_Magic:_Explosive_Healing_(condition))**
+**[Wild Magic: Explosive Healing](../../conditions/wild-magic-explosive-healing-condition.md)**
 
 Duration: 5 turns
 
-- Your spells of Level 1 and higher heal all creatures in a 3 m (10 ft) radius for 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) hit points per [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots) level.
+- Your spells of Level 1 and higher heal all creatures in a 3 m (10 ft) radius for 1d4 [Hit Points](../../core-rules/hit-points.md) hit points per [Spell Slot](../../spells/spells.md) level.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

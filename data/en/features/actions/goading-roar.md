@@ -23,7 +23,7 @@ properties:
 
 # Goading Roar
 
-**Goading Roar** is a [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) and [Bear Companion](https://bg3.wiki/wiki/Bear_Companion) action. Bears use this ability to taunt enemies into attacking them.
+**Goading Roar** is a [Wild Shape: Bear](wild-shape-bear.md) and [Bear Companion](bear-companion.md) action. Bears use this ability to taunt enemies into attacking them.
 
 ## Description
 
@@ -31,9 +31,9 @@ Roar at nearby enemies to goad them into attacking you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - AoE: 9 m (30 ft) Radius
 
 ## Technical details
@@ -46,17 +46,17 @@ UIDs
 
 ## Condition: Goaded (Goading Roar)
 
-**[Goaded](https://bg3.wiki/wiki/Goaded_(Goading_Roar))**
+**[Goaded](../../conditions/goaded-goading-roar.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Must attack the goading creature, if possible.
 
 ## How to learn
 
-Used by creatures: [Ursa](https://bg3.wiki/wiki/Ursa), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), and [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear)
+Used by creatures: [Ursa](../../creatures/ursa.md), [Ursa Ingens](../../creatures/ursa-ingens.md), [Ursa Major](../../creatures/ursa-major.md), and [Wild Shape: Bear](wild-shape-bear.md)
 
 ## Notes
 

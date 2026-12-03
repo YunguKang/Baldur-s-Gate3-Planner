@@ -19,17 +19,17 @@ properties:
 
 # Maintain Intimidating Presence
 
-**Maintain Intimidating Presence** is a [Berserker](https://bg3.wiki/wiki/Berserker) barbarian class action which extends the effect of [Intimidating Presence](https://bg3.wiki/wiki/Intimidating_Presence) on an already frightened creature.
+**Maintain Intimidating Presence** is a [Berserker](../../classes/subclasses/berserker.md) barbarian class action which extends the effect of [Intimidating Presence](intimidating-presence.md) on an already frightened creature.
 
 ## Description
 
-Prolong the [Fear](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence)) inflicted on a target by your [Intimidating Presence](https://bg3.wiki/wiki/Intimidating_Presence).
+Prolong the [Fear](../../conditions/fearful-intimidating-presence.md) inflicted on a target by your [Intimidating Presence](intimidating-presence.md).
 
 If the target resists this effect, it can't be targetted again until it Long Rests.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## Technical details
@@ -40,25 +40,25 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## Condition: Fearful (Intimidating Presence)
 
-**[Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence))**
+**[Fearful](../../conditions/fearful-intimidating-presence.md)**
 
 Duration: 2 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - Must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 10: [Berserker](../../classes/subclasses/berserker.md)
 
 ## Notes
 
 - Extending the fear effect resets its duration to 2 turns. It does not add 2 additional turns.
-- Unlike the initial use of [Intimidating Presence](https://bg3.wiki/wiki/Intimidating_Presence), this action does not involve a saving throw.
+- Unlike the initial use of [Intimidating Presence](intimidating-presence.md), this action does not involve a saving throw.

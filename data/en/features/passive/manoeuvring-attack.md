@@ -31,7 +31,7 @@ UID
 ## Grants:
 
 - [Manoeuvring Attack (Melee)](../actions/manoeuvring-attack-melee.md)
-- [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
+- [Manoeuvring Attack (Ranged)](../actions/manoeuvring-attack-ranged.md)
 
 ## How to learn
 

@@ -28,21 +28,21 @@ properties:
 
 # Bladesong Climax
 
-**Bladesong Climax** is the finale of a [Bladesinging](https://bg3.wiki/wiki/Bladesinging) wizard's [Bladesong](https://bg3.wiki/wiki/Bladesong). The Bladesinger leaps to a target position and unleashes the charges accumulated over the course of the Bladesong to heal allies and damage enemies.
+**Bladesong Climax** is the finale of a [Bladesinging](../../classes/subclasses/bladesinging.md) wizard's [Bladesong](bladesong.md). The Bladesinger leaps to a target position and unleashes the charges accumulated over the course of the Bladesong to heal allies and damage enemies.
 
 ## Description
 
-Unleash the full damaging and healing effects of your Bladesong at once. Your [Bladesong Damage Charges](https://bg3.wiki/wiki/Bladesong_Damage_Charge) will harm enemies an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage, and your [Bladesong Healing Charges](https://bg3.wiki/wiki/Bladesong_Healing_Charge) will heal you and your allies an additional 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Unleash the full damaging and healing effects of your Bladesong at once. Your [Bladesong Damage Charges](../../conditions/bladesong-damage-charge.md) will harm enemies an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage, and your [Bladesong Healing Charges](../../conditions/bladesong-healing-charge.md) will heal you and your allies an additional 1d6 [Hit Points](../../core-rules/hit-points.md).
 
-This will end your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)).
+This will end your [Bladesong](../../conditions/bladesinging-condition.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 3 m (10 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
-- **Damage: 2~12**: 1d6 [Force](https://bg3.wiki/wiki/Force)+ 1d6 [Force](https://bg3.wiki/wiki/Force) (Per Bladesong Damage Charge)
-- **Healing: 2~12**: 1d6 [Healing](https://bg3.wiki/wiki/Healing)+ 1d6 [Healing](https://bg3.wiki/wiki/Healing) (Per Bladesong Healing Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 3 m (10 ft) [Movement Speed](../../core-rules/resources.md)
+- **Damage: 2~12**: 1d6 [Force](../../core-rules/damage-types/force.md)+ 1d6 [Force](../../core-rules/damage-types/force.md) (Per Bladesong Damage Charge)
+- **Healing: 2~12**: 1d6 [Healing](../../core-rules/healing.md)+ 1d6 [Healing](../../core-rules/healing.md) (Per Bladesong Healing Charge)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Enemies still take half damage.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Enemies still take half damage.)
   - Range: 9 m (30 ft)
   - AoE: 3 m (10 ft) Radius
 
@@ -54,14 +54,14 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md), [Temporary](../../spells/technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Bladesong](https://bg3.wiki/wiki/Bladesong)
+- [Bladesong](bladesong.md)
 
 ## Notes
 
-- Bladesong Climax is a [Jump](https://bg3.wiki/wiki/Jump) action with a base range of 9 m (30 ft) instead of 4.5 m (15 ft). Everything that increases the range of normal jumps, particularly [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap), will also increase the range of Bladesong Climax.
+- Bladesong Climax is a [Jump](jump.md) action with a base range of 9 m (30 ft) instead of 4.5 m (15 ft). Everything that increases the range of normal jumps, particularly [Enhance Leap](../../spells/level-1/enhance-leap.md), will also increase the range of Bladesong Climax.

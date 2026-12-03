@@ -33,7 +33,7 @@ UID
 
 ## Condition: Lunar Vitality
 
-**[Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality)**
+**[Lunar Vitality](../../conditions/lunar-vitality.md)**
 
 - You have 22 [temporary hit points](../../core-rules/hit-points.md). While having the temporary hit points, all incoming damage is reduced by 1.
 
@@ -50,4 +50,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Switching Starry Forms with [Twinkling Constellations](twinkling-constellations.md), or dismissing a disguise from [Disguise Self](../../spells/level-1/disguise-self.md) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality). The AC and saving throw bonus from Lunar Protection remains.
+- Switching Starry Forms with [Twinkling Constellations](twinkling-constellations.md), or dismissing a disguise from [Disguise Self](../../spells/level-1/disguise-self.md) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](../../conditions/lunar-vitality.md). The AC and saving throw bonus from Lunar Protection remains.

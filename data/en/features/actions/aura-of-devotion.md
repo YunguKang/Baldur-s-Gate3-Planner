@@ -39,7 +39,7 @@ UID
 
 ## Condition: Aura of Devotion (aura)
 
-**[Aura of Devotion](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))**
+**[Aura of Devotion](../../conditions/aura-of-devotion-aura.md)**
 
 Duration: Permanent
 

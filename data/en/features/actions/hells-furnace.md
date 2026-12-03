@@ -24,18 +24,18 @@ properties:
 
 # Hell's Furnace
 
-**Hell's Furnace** is a special class action used by an [Orthon Explosive](https://bg3.wiki/wiki/Orthon_Explosive) when thrown.
+**Hell's Furnace** is a special class action used by an [Orthon Explosive](../../items/consumables/orthon-explosive.md) when thrown.
 
 ## Description
 
-Fling an explosive that damages creatures and objects. Creatures struck by the blast are stricken with [Fiendish Fire](https://bg3.wiki/wiki/Infernal_Burning) and cannot regain [hit points](https://bg3.wiki/wiki/Hit_points).
+Fling an explosive that damages creatures and objects. Creatures struck by the blast are stricken with [Fiendish Fire](../../conditions/infernal-burning.md) and cannot regain [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~18**: 3d6 [Fire](https://bg3.wiki/wiki/Fire) (halved on save)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~18**: 3d6 [Fire](../../core-rules/damage-types/fire.md) (halved on save)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
   - AoE: 4 m (13 ft) Radius
 
 ## Technical details
@@ -46,20 +46,20 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Infernal Burning
 
-**[Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning)**
+**[Infernal Burning](../../conditions/infernal-burning.md)**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affected entity takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage on their turn and cannot recover [hit points](https://bg3.wiki/wiki/Hit_points).
+- Affected entity takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage on their turn and cannot recover [hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Other ways to learn:
 
-- Used by the [Orthon Explosive](https://bg3.wiki/wiki/Orthon_Explosive) when thrown.
+- Used by the [Orthon Explosive](../../items/consumables/orthon-explosive.md) when thrown.

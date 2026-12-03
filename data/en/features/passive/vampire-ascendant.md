@@ -16,7 +16,7 @@ uids:
 
 # Vampire Ascendant
 
-**Vampire Ascendant** is a passive feature available to [Astarion](../../creatures/astarion.md) if he completes his [quest](https://bg3.wiki/wiki/The_Pale_Elf) by ascending. It gives him the class actions [Ascendant Bite](../actions/ascendant-bite.md) and [Misty Escape (Vampire Ascendant)](../actions/misty-escape-vampire-ascendant.md), as well as a bonus 1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to weapon and unarmed attacks.
+**Vampire Ascendant** is a passive feature available to [Astarion](../../creatures/astarion.md) if he completes his [quest](../../quests/the-pale-elf.md) by ascending. It gives him the class actions [Ascendant Bite](../actions/ascendant-bite.md) and [Misty Escape (Vampire Ascendant)](../actions/misty-escape-vampire-ascendant.md), as well as a bonus 1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to weapon and unarmed attacks.
 
 ## Description
 

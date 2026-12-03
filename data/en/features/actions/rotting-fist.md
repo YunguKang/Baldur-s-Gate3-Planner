@@ -28,19 +28,19 @@ properties:
 
 # Rotting Fist
 
-**Rotting Fist** is a class action available to [mummies](https://bg3.wiki/wiki/Mummy). It deals 2d6+3 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and possibly causes [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
+**Rotting Fist** is a class action available to [mummies](../../races/mummy.md). It deals 2d6+3 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and possibly causes [Mummy Rot](../../conditions/mummy-rot.md).
 
 ## Description
 
-Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
+Drive your fist into a foe and possibly afflict them with [Mummy Rot](../../conditions/mummy-rot.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 5~30 + modifiers**: 2d6 + [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 5~30 + modifiers**: 2d6 + [Strength modifier](../../core-rules/abilities/strength.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -51,21 +51,21 @@ UID
 
 Spell flags
 
-DisableBlood, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+DisableBlood, [IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Mummy Rot
 
-**[Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot)**
+**[Mummy Rot](../../conditions/mummy-rot.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Your maximum hit points are reduced by 8. You cannot be healed.
 
 ## How to learn
 
-Used by creatures: [Ancient Servant](https://bg3.wiki/wiki/Ancient_Servant), [Mummy](https://bg3.wiki/wiki/Mummy), [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion), and [Zara the Mummy](https://bg3.wiki/wiki/Zara_the_Mummy)
+Used by creatures: [Ancient Servant](../../creatures/ancient-servant.md), [Mummy](../../races/mummy.md), [Mystic Carrion](../../creatures/mystic-carrion.md), and [Zara the Mummy](https://bg3.wiki/wiki/Zara_the_Mummy)
 
 ## Bugs
 

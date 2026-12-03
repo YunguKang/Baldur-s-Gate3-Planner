@@ -16,11 +16,11 @@ uids:
 
 # Sunlight Hypersensitivity
 
-**Sunlight Hypersensitivity** is a passive feature that causes a creature to take [Radiant](https://bg3.wiki/wiki/Radiant) damage, and have attack roll and ability check disadvantage while in sunlight.
+**Sunlight Hypersensitivity** is a passive feature that causes a creature to take [Radiant](../../core-rules/damage-types/radiant.md) damage, and have attack roll and ability check disadvantage while in sunlight.
 
 ## Description
 
-This creature takes 20 [Radiant](https://bg3.wiki/wiki/Radiant) damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+This creature takes 20 [Radiant](../../core-rules/damage-types/radiant.md) damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -34,15 +34,15 @@ Stats functor context: `OnObscurityChanged`, `OnStatusApplied`
 
 ## Condition: Sunlight Hypersensitivity
 
-**[Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity_(condition))**
+**[Sunlight Hypersensitivity](../../conditions/sunlight-hypersensitivity-condition.md)**
 
-- This creature takes 20 Radiant damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- This creature takes 20 Radiant damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Used by creatures:
 
-- [Andrik](https://bg3.wiki/wiki/Andrik), [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay), [Aurelia](https://bg3.wiki/wiki/Aurelia), [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), [Chessa](https://bg3.wiki/wiki/Chessa), [Dalyria](https://bg3.wiki/wiki/Dalyria), [Gondlemead](https://bg3.wiki/wiki/Gondlemead), [Hapdim](https://bg3.wiki/wiki/Hapdim), [Kass](https://bg3.wiki/wiki/Kass), [Leon](https://bg3.wiki/wiki/Leon), [Misha](https://bg3.wiki/wiki/Misha), [Petras](https://bg3.wiki/wiki/Petras), [Sebastian](https://bg3.wiki/wiki/Sebastian), [Vanja](https://bg3.wiki/wiki/Vanja), [Violet](https://bg3.wiki/wiki/Violet), [Wensleydale](https://bg3.wiki/wiki/Wensleydale), [Yousen](https://bg3.wiki/wiki/Yousen)
+- [Andrik](../../creatures/andrik.md), [Antwun Dufay](../../creatures/antwun-dufay.md), [Aurelia](../../creatures/aurelia.md), [Cazador Szarr](../../creatures/cazador-szarr.md), [Chessa](../../creatures/chessa.md), [Dalyria](../../creatures/dalyria.md), [Gondlemead](../../creatures/gondlemead.md), [Hapdim](../../creatures/hapdim.md), [Kass](../../creatures/kass.md), [Leon](../../creatures/leon.md), [Misha](../../creatures/misha.md), [Petras](../../creatures/petras.md), [Sebastian](../../creatures/sebastian.md), [Vanja](../../creatures/vanja.md), [Violet](../../creatures/violet.md), [Wensleydale](../../creatures/wensleydale.md), [Yousen](../../creatures/yousen.md)
 
 ## Bugs
 
@@ -50,4 +50,4 @@ Used by creatures:
 
 ## Brief preview
 
-In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
+In sunlight, takes [radiant](../../core-rules/damage-types/radiant.md) damage and has [disadvantage](../../core-rules/advantage.md) on [attacks](../../core-rules/attacks.md) and [ability checks](../../core-rules/abilities.md).

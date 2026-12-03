@@ -43,8 +43,8 @@ Classes:
 
 Used by creatures:
 
-- [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+- [Shiv Dahlia](../../creatures/shiv-dahlia.md)
 
 ## Brief preview
 
-Enter an [eagle-like rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)).
+Enter an [eagle-like rage](../../conditions/rage-eagle-heart-condition.md).

@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md)
 
 ## Condition: Giant Form
 
-**[Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition))**
+**[Giant Form](../../conditions/giant-form-condition.md)**
 
 Duration: 10 turns
 

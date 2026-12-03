@@ -18,17 +18,17 @@ properties:
 
 # Polma's Wrath
 
-> See also: [Buthir's Wrath](https://bg3.wiki/wiki/Buthir%27s_Wrath)
+> See also: [Buthir's Wrath](buthirs-wrath.md)
 
-**Polma's Wrath** is a free class action used by [Polma](https://bg3.wiki/wiki/Polma) if she witnesses [Priestess Gut](https://bg3.wiki/wiki/Priestess_Gut) being killed. This can only happen if Gut imprisons the party in the cell near her chambers.
+**Polma's Wrath** is a free class action used by [Polma](../../creatures/polma.md) if she witnesses [Priestess Gut](https://bg3.wiki/wiki/Priestess_Gut) being killed. This can only happen if Gut imprisons the party in the cell near her chambers.
 
 ## Description
 
-Increase [Strength](https://bg3.wiki/wiki/Strength) by 4, while [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2.
+Increase [Strength](../../core-rules/abilities/strength.md) by 4, while [Armour Class](../../core-rules/armour-class.md) is reduced by 2.
 
 ## Properties
 
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -38,23 +38,23 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Condition: Polma's Wrath
 
-**[Polma's Wrath](https://bg3.wiki/wiki/Polma%27s_Wrath_(condition))**
+**[Polma's Wrath](../../conditions/polmas-wrath-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Polma is enraged! [Strength](https://bg3.wiki/wiki/Strength) increased by 4, [Armour Class](https://bg3.wiki/wiki/Armour_Class) reduced by 2.
+- Polma is enraged! [Strength](../../core-rules/abilities/strength.md) increased by 4, [Armour Class](../../core-rules/armour-class.md) reduced by 2.
 
 ## How to learn
 
-Used by creatures: [Polma](https://bg3.wiki/wiki/Polma)
+Used by creatures: [Polma](../../creatures/polma.md)
 
 ## Notes
 
-- This effect can be prevented or suppressed by [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions).
+- This effect can be prevented or suppressed by [Calm Emotions](../../spells/level-2/calm-emotions.md).
 
 ## Bugs
 

@@ -17,11 +17,11 @@ uids:
 
 # Cloud of Jellyfish: Mighty Teleport
 
-**Cloud of Jellyfish: Mighty Teleport** is a free reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Cloud of Jellyfish](https://bg3.wiki/wiki/Cloud_of_Jellyfish). It can be triggered once per turn when hitting an enemy to teleport a short distance while gaining a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class). It is the upgraded version of [Cloud of Jellyfish: Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport) unlocked at level 11 with [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm).
+**Cloud of Jellyfish: Mighty Teleport** is a free reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Cloud of Jellyfish](../passive/cloud-of-jellyfish.md). It can be triggered once per turn when hitting an enemy to teleport a short distance while gaining a bonus to [Armour Class](../../core-rules/armour-class.md). It is the upgraded version of [Cloud of Jellyfish: Teleport](cloud-of-jellyfish-teleport.md) unlocked at level 11 with [Mighty Swarm](../passive/mighty-swarm.md).
 
 ## Description
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Use your swarm to [Teleport](cloud-of-jellyfish-mighty-teleport-class-action.md) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -41,4 +41,4 @@ Stack
 
 Granted by features:
 
-- [Mighty Cloud of Jellyfish](https://bg3.wiki/wiki/Mighty_Cloud_of_Jellyfish)
+- [Mighty Cloud of Jellyfish](../passive/mighty-cloud-of-jellyfish.md)

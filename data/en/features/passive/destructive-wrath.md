@@ -53,7 +53,7 @@ Classes:
 - The reaction prompt will be shown *before* the attack roll of a triggering action is made. This means it may be wasted on an attack which ends up missing.
 - Not every spell or action that deals lightning or thunder damage can trigger this reaction. Below is a list of player-accessible actions that work with Destructive Wrath. These are actions with the `DamageType` field set to `Lightning` or `Thunder`. This field is not consistently set for all actions which actually deal these damage types and is set for some actions that deal no damage at all:
   - [Arrow of Lightning](../../items/consumables/arrow-of-lightning.md)
-  - [Call Lightning](../../spells/level-3/call-lightning.md) / [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
+  - [Call Lightning](../../spells/level-3/call-lightning.md) / [Activate Call Lightning](../../spells/level-3/activate-call-lightning.md)
   - [Chain Lightning](../../spells/level-6/chain-lightning.md)
   - [Chromatic Orb](../../spells/level-1/chromatic-orb.md) / [Sphere of Elemental Balance](../actions/sphere-of-elemental-balance.md) (Thunder or lightning variants only)
   - [Divine Strike: Thunder (Ranged)](../actions/divine-strike-thunder-ranged.md) but not [Divine Strike: Thunder (Melee)](../actions/divine-strike-thunder-melee.md)
@@ -65,7 +65,7 @@ Classes:
   - [Shocking Grasp](../../spells/level-0/shocking-grasp.md) / [Touch of the Storm](../actions/touch-of-the-storm.md)
   - [Thunderous Smite](../../spells/level-1/thunderous-smite.md)
   - [Thunderwave](../../spells/level-1/thunderwave.md) / [Fist of Four Thunders](../actions/fist-of-four-thunders.md)
-  - [Witch Bolt](../../spells/level-1/witch-bolt.md) / [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
+  - [Witch Bolt](../../spells/level-1/witch-bolt.md) / [Activate Witch Bolt](../../spells/level-0/activate-witch-bolt.md)
   - [Wrath of the Storm](wrath-of-the-storm.md)
   - [Zephyr Flash](../actions/zephyr-flash.md) but not [Zephyr Break](../actions/zephyr-break.md)
 - Other actions, even if they deal lightning or thunder damage, *cannot* trigger Destructive Wrath. Notable examples include:
@@ -77,11 +77,11 @@ Classes:
 
 - Destructive Wrath will trigger when casting the lightning or thunder variants of [Glyph of Warding](../../spells/level-3/glyph-of-warding.md), but the damage of the ward explosion is unaffected.
 - The reaction will also trigger when casting some spells which deal no damage. Destructive Wrath will be wasted if used on these spells:
-  - [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
-  - [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
-  - [Conjure Elemental: Air Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Elemental)
-  - [Conjure Elemental: Air Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon)
-  - [Conjure Elemental: Earth Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental)
-  - [Conjure Elemental: Earth Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon)
-  - [Conjure Minor Elemental: Mud Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Mud_Mephits)
-  - [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni)
+  - [Bolts of Doom](../../spells/level-4/bolts-of-doom.md)
+  - [Bone-shaking Thunder](../../spells/level-4/bone-shaking-thunder.md)
+  - [Conjure Elemental: Air Elemental](../../spells/level-5/conjure-elemental-air-elemental.md)
+  - [Conjure Elemental: Air Myrmidon](../../spells/level-6/conjure-elemental-air-myrmidon.md)
+  - [Conjure Elemental: Earth Elemental](../../spells/level-5/conjure-elemental-earth-elemental.md)
+  - [Conjure Elemental: Earth Myrmidon](../../spells/level-6/conjure-elemental-earth-myrmidon.md)
+  - [Conjure Minor Elemental: Mud Mephits](../../spells/level-4/conjure-minor-elemental-mud-mephits.md)
+  - [Planar Ally: Djinni](../../spells/level-6/planar-ally-djinni.md)

@@ -17,13 +17,13 @@ uids:
 
 # Legion of Bees: Mighty Teleport
 
-> See also: [Legion of Bees: Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport)
+> See also: [Legion of Bees: Teleport](legion-of-bees-teleport.md)
 
-**Legion of Bees: Mighty Teleport** is a reaction available to [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) rangers who have chosen the [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees). It can be triggered once per turn when hitting an enemy to teleport a short distance.
+**Legion of Bees: Mighty Teleport** is a reaction available to [Swarmkeeper](../../classes/subclasses/swarmkeeper.md) rangers who have chosen the [Legion of Bees](../passive/legion-of-bees.md). It can be triggered once per turn when hitting an enemy to teleport a short distance.
 
 ## Description
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport_(class_action)) you to a new location.
+Use your swarm to [Teleport](legion-of-bees-mighty-teleport-class-action.md) you to a new location.
 
 ## Technical details
 
@@ -43,4 +43,4 @@ Stack
 
 Granted by features:
 
-- [Mighty Legion of Bees](https://bg3.wiki/wiki/Mighty_Legion_of_Bees)
+- [Mighty Legion of Bees](../passive/mighty-legion-of-bees.md)

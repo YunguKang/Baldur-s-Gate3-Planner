@@ -23,15 +23,15 @@ properties:
 
 # Kick Up Muck
 
-**Kick Up Muck** is a class action available to the [Boar Companion](https://bg3.wiki/wiki/Boar_Companion) summoned by a level 11 [Beast Master](https://bg3.wiki/wiki/Beast_Master). It slows creatures within a cone for 2 turns.
+**Kick Up Muck** is a class action available to the [Boar Companion](boar-companion.md) summoned by a level 11 [Beast Master](../../classes/subclasses/beast-master.md). It slows creatures within a cone for 2 turns.
 
 ## Description
 
-Slather a target in mud, [Slowing](https://bg3.wiki/wiki/Mud-Drenched) them.
+Slather a target in mud, [Slowing](../../conditions/mud-drenched.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Cone
@@ -45,34 +45,34 @@ UID
 
 Spell flags
 
-[IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Mud-Drenched
 
-**[Mud-Drenched](https://bg3.wiki/wiki/Mud-Drenched)**
+**[Mud-Drenched](../../conditions/mud-drenched.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Thick mud halves your [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), and reduces your [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) by 2.
+- Thick mud halves your [Movement Speed](../../core-rules/resources.md), and reduces your [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) by 2.
 
 ## Area: Mud
 
-**[Mud](https://bg3.wiki/wiki/Mud)**Duration: 2 turnsAoE: 9 m (30 ft) Cone Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Mud](../../core-rules/surfaces/mud.md)**Duration: 2 turnsAoE: 9 m (30 ft) Cone Difficult terrain - [movement speed](../../core-rules/resources.md) is halved. Type: [Surface](../../core-rules/areas.md) Condition: Difficult Terrain: Mud **[Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
+Used by creatures: [Verres Calamitosus](../../creatures/verres-calamitosus.md)
 
 ## Notes
 
-- The [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) of the boar companion is [Strength](https://bg3.wiki/wiki/Strength) so the DC will be 14 by default. This can be increased by feeding the boar an [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) or [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power).
+- The [spell save DC](../../core-rules/dice-rolls.md) of the boar companion is [Strength](../../core-rules/abilities/strength.md) so the DC will be 14 by default. This can be increased by feeding the boar an [Elixir of Hill Giant Strength](../../items/consumables/elixir-of-hill-giant-strength.md) or [Elixir of Battlemage's Power](../../items/consumables/elixir-of-battlemages-power.md).
 
 ## Bugs
 
-- The in-game tooltip shows the [Slowed](https://bg3.wiki/wiki/Slowed) condition, rather than [Mud-Drenched](https://bg3.wiki/wiki/Mud-Drenched). However, the conditions differ as a Mud-Drenched creature can spend both [Actions](https://bg3.wiki/wiki/Resources#Action) and [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- The in-game tooltip shows the [Slowed](../../conditions/slowed.md) condition, rather than [Mud-Drenched](../../conditions/mud-drenched.md). However, the conditions differ as a Mud-Drenched creature can spend both [Actions](../../core-rules/resources.md) and [Bonus Actions](../../core-rules/resources.md).

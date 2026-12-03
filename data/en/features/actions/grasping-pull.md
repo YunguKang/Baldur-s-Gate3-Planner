@@ -25,7 +25,7 @@ properties:
 
 # Grasping Pull
 
-**Grasping Pull** is a class action used by summoned [Grasping Vines](https://bg3.wiki/wiki/Grasping_Vine). It can pull a target creature towards it.
+**Grasping Pull** is a class action used by summoned [Grasping Vines](../../spells/level-4/grasping-vine.md). It can pull a target creature towards it.
 
 ## Description
 
@@ -35,9 +35,9 @@ The target can't be pulled if it is Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
   - Range: 9 m (30 ft)
   - Pulls: 9 m (30 ft) (auto-success on allies)
   - Recharge: Per turn
@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
+Used by creatures: [Grasping Vine](../../spells/level-4/grasping-vine.md)
 
 ## Notes
 

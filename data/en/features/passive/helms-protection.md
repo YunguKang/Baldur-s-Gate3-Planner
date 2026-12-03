@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you heal another creature, it gains [Resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage dealt by weapon attacks *[See: Bugs]* for 2 turns.
+When you heal another creature, it gains [Resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage dealt by weapon attacks *[See: Bugs]* for 2 turns.
 
 ## Technical details
 
@@ -33,22 +33,22 @@ Stats functor context: `OnHeal`
 
 ## Condition: Blade Ward
 
-**[Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition))**
+**[Blade Ward](../../conditions/blade-ward-condition.md)**
 
 Duration: 2 turns
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) against [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Has [Resistance](../../core-rules/damage.md) against [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride)
+- [Hellrider's Pride](../../equipment/handwear/hellriders-pride.md)
 
 ## Notes
 
-- Helm's Protection applies [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) to anyone the wearer heals (except themselves) for 2 turns. It does not stack with or extend the duration of any pre-existing Blade Ward (including its own effect).
+- Helm's Protection applies [Blade Ward](../../spells/level-0/blade-ward.md) to anyone the wearer heals (except themselves) for 2 turns. It does not stack with or extend the duration of any pre-existing Blade Ward (including its own effect).
 
 ## Bugs
 
-- Despite what the in-game description says, the [resistance](https://bg3.wiki/wiki/Resistance) applied by Helm's Protection comes from a normal [Blade Ward](https://bg3.wiki/wiki/Blade_Ward), and applies to any source of [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage, not just damage from weapons.
+- Despite what the in-game description says, the [resistance](../../core-rules/resistances.md) applied by Helm's Protection comes from a normal [Blade Ward](../../spells/level-0/blade-ward.md), and applies to any source of [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage, not just damage from weapons.

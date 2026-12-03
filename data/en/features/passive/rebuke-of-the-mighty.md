@@ -19,11 +19,11 @@ uids:
 
 # Rebuke of the Mighty
 
-**Rebuke of the Mighty** is a passive feature/reaction that allows you to strike back at an enemy that hits you, dealing [Force](https://bg3.wiki/wiki/Force) damage and knocking them [Prone](https://bg3.wiki/wiki/Prone).
+**Rebuke of the Mighty** is a passive feature/reaction that allows you to strike back at an enemy that hits you, dealing [Force](../../core-rules/damage-types/force.md) damage and knocking them [Prone](../../conditions/prone.md).
 
 ## Description
 
-When a foe hits you with a melee attack, you can use your reaction, dealing 2d4 [Force](https://bg3.wiki/wiki/Force) damage and knock it [Prone](https://bg3.wiki/wiki/Prone) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+When a foe hits you with a melee attack, you can use your reaction, dealing 2d4 [Force](../../core-rules/damage-types/force.md) damage and knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 Bulwark Rebuke (Reaction)
 
-When a creature damages you, deal it 2d4 [Force](https://bg3.wiki/wiki/Force) and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+When a creature damages you, deal it 2d4 [Force](../../core-rules/damage-types/force.md) and possibly knock it [Prone](../../conditions/prone.md).
 
 - Targets: Enemy attacker
 - Recharge: Per turn
@@ -46,11 +46,11 @@ When a creature damages you, deal it 2d4 [Force](https://bg3.wiki/wiki/Force) an
 
 Granted by the equipment:
 
-- [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress)
+- [Viconia's Walking Fortress](../../equipment/shields/viconias-walking-fortress.md)
 
 ## Notes
 
-- The reaction Bulwark Rebuke triggers the class action [Bulwark Rebuke](https://bg3.wiki/wiki/Bulwark_Rebuke).
+- The reaction Bulwark Rebuke triggers the class action [Bulwark Rebuke](../actions/bulwark-rebuke.md).
 
 ## Bugs
 

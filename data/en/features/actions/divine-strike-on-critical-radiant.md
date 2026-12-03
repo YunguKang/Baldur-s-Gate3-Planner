@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike on Critical: Radiant
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Radiant (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Radiant_(Melee)). For the ranged action, see [Divine Strike: Radiant (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Radiant_(Ranged)).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Radiant (Melee)](divine-strike-radiant-melee.md). For the ranged action, see [Divine Strike: Radiant (Ranged)](divine-strike-radiant-ranged.md).
 
-**Divine Strike on Critical: Radiant** is a [Life Domain](https://bg3.wiki/wiki/Life_Domain) cleric reaction that deals extra radiant damage upon a critical hit weapon strike.
+**Divine Strike on Critical: Radiant** is a [Life Domain](../../classes/subclasses/life-domain.md) cleric reaction that deals extra radiant damage upon a critical hit weapon strike.
 
 ## Description
 
-Deal an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+Deal an additional 2d8 [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## Properties
 
-Damage: 2~162d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+Damage: 2~162d8 [Radiant](../../core-rules/damage-types/radiant.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Granted after learning [Divine Strike: Radiant](https://bg3.wiki/wiki/Divine_Strike:_Radiant).
+- Granted after learning [Divine Strike: Radiant](divine-strike-radiant.md).

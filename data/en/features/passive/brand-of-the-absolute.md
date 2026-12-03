@@ -17,7 +17,7 @@ The **Brand of the Absolute** is an optional [permanent bonus](https://bg3.wiki/
 
 ## Appearance
 
-The brand is a combination of the symbols of each of the [Dead Three](https://bg3.wiki/wiki/Dead_Three): the black hand of [Bane](https://bg3.wiki/wiki/Bane_(deity)), the bloody skull of [Bhaal](../../creatures/bhaal.md), and the triangle-inset skull of [Myrkul](https://bg3.wiki/wiki/Myrkul).
+The brand is a combination of the symbols of each of the [Dead Three](../../lore/deities/dead-three.md): the black hand of [Bane](../../creatures/bane-deity.md), the bloody skull of [Bhaal](../../creatures/bhaal.md), and the triangle-inset skull of [Myrkul](../../creatures/myrkul.md).
 
 ## Becoming Branded
 
@@ -32,20 +32,20 @@ Becoming branded has the following consequences:
 
 ## Branded dialogue
 
-- [Brakkal](https://bg3.wiki/wiki/Brakkal) recognizes the brand and subsequently refuses to talk to the branded character.
-- [Fezzerk](https://bg3.wiki/wiki/Fezzerk) obliges and leaves [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) alone, leaving the [Blighted Village](../../meta/blighted-village.md) afterwards.
-- [Gekh Coal](../../creatures/gekh-coal.md) backs down without a dialogue check at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../../locations/underdark.md).
-- [Corsair Greymon](https://bg3.wiki/wiki/Greymon) requires an easier dialogue check, made with [Advantage](../../core-rules/advantage.md), to back down on the skiff in the Underdark.
+- [Brakkal](../../creatures/brakkal.md) recognizes the brand and subsequently refuses to talk to the branded character.
+- [Fezzerk](../../creatures/fezzerk.md) obliges and leaves [Barcus Wroot](../../creatures/barcus-wroot.md) alone, leaving the [Blighted Village](../../meta/blighted-village.md) afterwards.
+- [Gekh Coal](../../creatures/gekh-coal.md) backs down without a dialogue check at the [Decrepit Village](../../locations/decrepit-village.md) in the [Underdark](../../locations/underdark.md).
+- [Corsair Greymon](../../creatures/greymon.md) requires an easier dialogue check, made with [Advantage](../../core-rules/advantage.md), to back down on the skiff in the Underdark.
 - [Lump](../../creatures/lump.md) and his fellow Ogres back down without a dialogue check at the Blighted Village.
 
 ## Item synergy
 
 The following pieces of equipment require the Absolute's brand to function at their full potential:
 
-- [Absolute's Protector](https://bg3.wiki/wiki/Absolute's_Protector)
+- [Absolute's Protector](../../equipment/shields/absolutes-protector.md)
 - [Absolute's Talisman](../../equipment/amulets/absolutes-talisman.md)
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard)
-- [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power)
+- [Absolute's Warboard](../../equipment/shields/absolutes-warboard.md)
+- [Gloves of Power](../../equipment/handwear/gloves-of-power.md)
 - [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md)
 
 ## Bugs

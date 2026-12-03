@@ -55,11 +55,11 @@ UIDs
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../../spells/technical/ignorepreviouslypickedentities-spell-flag.md)
 
 ## Condition: Mantle of Inspiration
 
-**[Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration_(condition))**
+**[Mantle of Inspiration](../../conditions/mantle-of-inspiration-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -81,7 +81,7 @@ Classes:
 
 ## Notes
 
-- The charm effect does not protect against various [Multiattack](https://bg3.wiki/wiki/Multiattack) abilities. It charms the attacker after the first hit of the multiattack but this does not prevent the subsequent attacks in the sequence. It works properly against enemies making multiple separate attacks through [Extra Attack](../passive/extra-attack.md) or similar effects.
+- The charm effect does not protect against various [Multiattack](../../disambiguation/multiattack.md) abilities. It charms the attacker after the first hit of the multiattack but this does not prevent the subsequent attacks in the sequence. It works properly against enemies making multiple separate attacks through [Extra Attack](../passive/extra-attack.md) or similar effects.
 - The healing effect of the [Cap of Curing](../../equipment/headwear/cap-of-curing.md) does not trigger when using this variant of Bardic Inspiration.
 - Granting temporary hit points also does not count as providing healing so it does not trigger effects like [The Whispering Promise](../../equipment/rings/the-whispering-promise.md).
 - This action can target Bard themselves.

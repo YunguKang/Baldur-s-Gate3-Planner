@@ -20,7 +20,7 @@ properties:
 
 # Displacer Beast Shape
 
-**Displacer Beast Shape** is an Action and [illithid power](illithid-powers.md). This ability allows a character to transform into a [Displacer Beast](https://bg3.wiki/wiki/Displacer_Beast_(creature)) that can [Displace](../actions/displace-displacer-beast.md) itself and enemies, and has 85 [Hit Points](../../core-rules/hit-points.md).
+**Displacer Beast Shape** is an Action and [illithid power](illithid-powers.md). This ability allows a character to transform into a [Displacer Beast](../../creatures/displacer-beast-creature.md) that can [Displace](../actions/displace-displacer-beast.md) itself and enemies, and has 85 [Hit Points](../../core-rules/hit-points.md).
 
 ## Description
 
@@ -57,13 +57,13 @@ Duration: Until [long rest](../../core-rules/resting.md)
 | Armour Class | Armour Class | 16 |
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 
-- **[Dismiss Displacer Beast Shape](https://bg3.wiki/wiki/Dismiss_Displacer_Beast_Shape)**: Dismiss your displacer beast shape and change back to your original form.
+- **[Dismiss Displacer Beast Shape](../actions/dismiss-displacer-beast-shape.md)**: Dismiss your displacer beast shape and change back to your original form.
 
 - **[Displace](../actions/displace-displacer-beast.md) (Bonus Action)**: Teleport yourself and a target to a nearby location, shredding the target's mind and leaving behind an illusory copy of yourself.
 
-- **[Illusory Copy](https://bg3.wiki/wiki/Illusory_Copy) (Action)**: Create an illusory displacer beast to attack nearby enemies.
+- **[Illusory Copy](../actions/illusory-copy.md) (Action)**: Create an illusory displacer beast to attack nearby enemies.
 
-- **[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)**: Lash out with a sleek, spinous tentacle.
+- **[Tentacle Whip](../actions/tentacle-whip-displacer-beast.md) (Action)**: Lash out with a sleek, spinous tentacle.
 
 - **[Extra Attack](../passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 

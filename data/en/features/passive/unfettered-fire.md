@@ -20,11 +20,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Unfettered Fire** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) that burns the target if they fail constitution saving throw.
+**Unfettered Fire** is a [passive feature](../../core-rules/passive-feature.md) that burns the target if they fail constitution saving throw.
 
 ## Description
 
-The target must succeed a 8 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or [Burn](https://bg3.wiki/wiki/Burn).
+The target must succeed a 8 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or [Burn](https://bg3.wiki/wiki/Burn).
 
 ## Technical details
 
@@ -36,8 +36,8 @@ Stats functor context: `OnDamage`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.

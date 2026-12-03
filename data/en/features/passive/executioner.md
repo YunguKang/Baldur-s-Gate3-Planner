@@ -41,7 +41,7 @@ Property flags: OncePerLongRest
 
 ## Condition: Executioner
 
-**[Executioner](https://bg3.wiki/wiki/Executioner_(condition))**
+**[Executioner](../../conditions/executioner-condition.md)**
 
 - Spurred on by bloodlust. Next [Attack Roll](../../core-rules/attacks.md) will be a [Critical Hit](../../core-rules/critical-hit.md).
 
@@ -59,11 +59,11 @@ Granted by the equipment:
 ## Bugs
 
 - Despite the tooltip suggesting otherwise, Executioner only applies to *[weapon](../../equipment/weapons/weapons.md)* attack rolls.
-- When using weapon specific abilities that impose a [saving throw](../../core-rules/saving-throws.md) such as [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) and [Lacerate](../actions/lacerate.md), **Executioner** attempts to apply its 'Natural 20' effect to the *enemy's* saving throw as well as the character's attack. This creates a risk of wasting the [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) condition to help the enemy.
+- When using weapon specific abilities that impose a [saving throw](../../core-rules/saving-throws.md) such as [Pushing Attack (Melee)](../actions/pushing-attack-melee.md) and [Lacerate](../actions/lacerate.md), **Executioner** attempts to apply its 'Natural 20' effect to the *enemy's* saving throw as well as the character's attack. This creates a risk of wasting the [Executioner](../../conditions/executioner-condition.md) condition to help the enemy.
 - If the Executioner reaction is set to 'Automatic': the game forces the character's attack roll to a 20 (a Critical Hit) but *also* forces the target’s *Saving Throw* to a 20. This grants the enemy a high probability of resisting the secondary effect (e.g., they take the damage but are not pushed).
   - If the Executioner reaction is set to 'Ask': The game triggers two separate prompts:
     - *First Prompt*: asks to turn the character's attack roll into a 20. (Recommend: *Yes*)
     - *Second Prompt:* asks to turn the enemy's *Saving Throw* into a 20. (Recommend: *No*)
-      - If the character accepts the second prompt, the [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) condition is consumed, and the enemy receives a large bonus to their save.
+      - If the character accepts the second prompt, the [Executioner](../../conditions/executioner-condition.md) condition is consumed, and the enemy receives a large bonus to their save.
   - Note: While *Saving Throws* do not technically 'critically succeed' on a 20, the high roll often results in the enemy resisting the effect.
-- **Wasted Charges**: due to a scripting error, [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) fails to check if the attacking character has already rolled a Natural 20 normally. If the character lands a critical hit on their own, the reaction can still trigger (and be consumed) if they either *accept* the reaction prompt *or* have it set to 'Automatic'.
+- **Wasted Charges**: due to a scripting error, [Executioner](../../conditions/executioner-condition.md) fails to check if the attacking character has already rolled a Natural 20 normally. If the character lands a critical hit on their own, the reaction can still trigger (and be consumed) if they either *accept* the reaction prompt *or* have it set to 'Automatic'.

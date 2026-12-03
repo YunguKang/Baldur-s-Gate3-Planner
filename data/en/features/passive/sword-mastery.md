@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) with [shortswords](https://bg3.wiki/wiki/Shortswords), [longswords](https://bg3.wiki/wiki/Longswords), and [greatswords](https://bg3.wiki/wiki/Greatswords). In addition, you gain a +1 bonus to melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).*[See: Bugs]*
+You gain [Proficiency](../../core-rules/proficiency.md) with [shortswords](../../equipment/other/shortswords.md), [longswords](../../equipment/other/longswords.md), and [greatswords](../../equipment/other/greatswords.md). In addition, you gain a +1 bonus to melee [Attack Rolls](../../core-rules/attacks.md).*[See: Bugs]*
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Swordmaster Gloves](https://bg3.wiki/wiki/Swordmaster_Gloves)
+- [Swordmaster Gloves](../../equipment/handwear/swordmaster-gloves.md)
 
 ## Bugs
 

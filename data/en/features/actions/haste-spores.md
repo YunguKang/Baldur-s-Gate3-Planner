@@ -22,7 +22,7 @@ properties:
 
 # Haste Spores
 
-> See also: [Haste Spores (cloud)](https://bg3.wiki/wiki/Haste_Spores_(cloud))
+> See also: [Haste Spores (cloud)](../../core-rules/surfaces/haste-spores-cloud.md)
 
 **Haste Spores** is a special class action available from the [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md) with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) active.
 
@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Haste Spores
 
@@ -58,7 +58,7 @@ Duration: 1 turn
 
 ## Area: Haste Spores
 
-**[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud))**Duration: 3 turnsAoE: 2 m (7 ft) Radius Creatures have a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md), their [movement speed](../../core-rules/resources.md) is doubled, and they can take one additional [action](../../core-rules/resources.md) per turn. Type: [Cloud](../../core-rules/areas.md) Condition: Haste Spores **[Haste Spores](../../conditions/haste-spores-condition.md)**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/haste-spores-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
+**[Haste Spores](../../core-rules/surfaces/haste-spores-cloud.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Creatures have a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md), their [movement speed](../../core-rules/resources.md) is doubled, and they can take one additional [action](../../core-rules/resources.md) per turn. Type: [Cloud](../../core-rules/areas.md) Condition: Haste Spores **[Haste Spores](../../conditions/haste-spores-condition.md)**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/haste-spores-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
 
 ## How to learn
 
@@ -66,4 +66,4 @@ Granted by items:
 
 - [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md)
 
-Used by creatures: [Restless Myconid](https://bg3.wiki/wiki/Restless_Myconid)
+Used by creatures: [Restless Myconid](../../creatures/restless-myconid.md)

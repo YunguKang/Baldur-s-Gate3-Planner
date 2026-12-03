@@ -25,7 +25,7 @@ properties:
 
 # Improvised Melee Weapon
 
-> See also: [Improvised Melee Weapon (Bonus Action)](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action))
+> See also: [Improvised Melee Weapon (Bonus Action)](improvised-melee-weapon-bonus-action.md)
 
 **Improvised Melee Weapon** is a common [Action](../../core-rules/resources.md) that allows the user to improvise an attack by picking up an item or creature off the ground or from their inventory.
 
@@ -63,7 +63,7 @@ UID
 
 Spell flags
 
-AbortOnSecondarySpellRollFail, [AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CombatLogSetSingleLineRoll, [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), InventorySelection, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), PickupEntityAndMove, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+AbortOnSecondarySpellRollFail, [AddFallDamageOnLand](../../spells/technical/addfalldamageonland-spell-flag.md), CombatLogSetSingleLineRoll, [IgnoreSilence](../../spells/technical/ignoresilence-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), InventorySelection, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), PickupEntityAndMove, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Prone
 
@@ -83,7 +83,7 @@ Duration: 1 turn
   - It requires a Strength of at least 20 to pick up a normal humanoid (Weight: 75 kg (150 lb)).
 - Triggers [Extra Attack](../passive/extra-attack.md).
 - Can be done as a free attack after triggering Extra Attack.
-- [Berserker](../../classes/subclasses/berserker.md) can do this as a bonus action via [Improvised Melee Weapon (Bonus Action)](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)).
+- [Berserker](../../classes/subclasses/berserker.md) can do this as a bonus action via [Improvised Melee Weapon (Bonus Action)](improvised-melee-weapon-bonus-action.md).
 - **Improvised Melee Weapon** counts as a melee unarmed attack.
   - The [Tavern Brawler](../passive/tavern-brawler.md) feat improves Improvised Melee Weapon.
 - This ability can allow a strong character to move other creatures and objects to more desirable locations, though it usually involves smashing said creature or object into the ground. Canceling your action allows movement without making the attack, and only uses movement as a result - no actions expended (though you need an action to attempt the Improvised Melee Weapon).

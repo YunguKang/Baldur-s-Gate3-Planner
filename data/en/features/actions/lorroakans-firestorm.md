@@ -26,9 +26,9 @@ properties:
 
 # Lorroakan's Firestorm
 
-> See also: [Rolan's Firestorm](https://bg3.wiki/wiki/Rolan%27s_Firestorm)
+> See also: [Rolan's Firestorm](rolans-firestorm.md)
 
-**Lorroakan's Firestorm** is a unique class action only available during the [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) quest with [Lorroakan](https://bg3.wiki/wiki/Lorroakan) as an ally. It allows the party to call a magical artillery barrage from Ramazith's Tower.
+**Lorroakan's Firestorm** is a unique class action only available during the [Confront the Elder Brain](../../quests/confront-the-elder-brain.md) quest with [Lorroakan](../../creatures/lorroakan.md) as an ally. It allows the party to call a magical artillery barrage from Ramazith's Tower.
 
 ## Description
 
@@ -38,10 +38,10 @@ The caster can only use this feature once in their adventure.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 20~120**: 10d6 [Fire](https://bg3.wiki/wiki/Fire)+ 10d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 20~120**: 10d6 [Fire](../../core-rules/damage-types/fire.md)+ 10d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 20) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 20) (On Save: Targets still take half damage.)
   - Range: 30 m (100 ft)
   - AoE: 6 m (20 ft) Radius
 
@@ -53,12 +53,12 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), Wildshape
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [IsLinkedSpellContainer](../../spells/technical/islinkedspellcontainer-spell-flag.md), Wildshape
 
 ## How to learn
 
-This spell is a variation of:<br>[Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action))
+This spell is a variation of:<br>[Gather Your Allies (class action)](gather-your-allies-class-action.md)
 
 Other ways to learn:
 
-- By gaining [Lorroakan](https://bg3.wiki/wiki/Lorroakan) as an ally during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- By gaining [Lorroakan](../../creatures/lorroakan.md) as an ally during [Gather Your Allies](../../quests/gather-your-allies-quest.md).

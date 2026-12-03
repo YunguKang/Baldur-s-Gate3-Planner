@@ -24,18 +24,18 @@ properties:
 
 # Bursting Brood
 
-**Bursting Brood** is an action available to the level 11 or higher [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion) from the [Beast Master](https://bg3.wiki/wiki/Beast_Master) ranger that deals damage and infests a target.
+**Bursting Brood** is an action available to the level 11 or higher [Wolf Spider Companion](wolf-spider-companion.md) from the [Beast Master](../../classes/subclasses/beast-master.md) ranger that deals damage and infests a target.
 
 ## Description
 
-Launch of clutch of brood to [Infest](https://bg3.wiki/wiki/Infested_(Bursting_Brood)) your target.
+Launch of clutch of brood to [Infest](../../conditions/infested-bursting-brood.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -46,26 +46,26 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Infested (Bursting Brood)
 
-**[Infested](https://bg3.wiki/wiki/Infested_(Bursting_Brood))**
+**[Infested](../../conditions/infested-bursting-brood.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.
-- At the start of your turn you can make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to try and remove the infestation.
+- At the start of your turn you can make a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to try and remove the infestation.
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
-Used by creatures: [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
+Used by creatures: [Aranea Aculeata](../../creatures/aranea-aculeata.md)
 
 ## Notes
 
-- The [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) uses Strength unlike all of [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion)'s other abilities which use Dexterity. At level 11, the spider will have 18 Dexterity, but only 12 Strength, so this attack roll will be significantly more difficult than its other attacks.
-- Both the [Piercing](https://bg3.wiki/wiki/Piercing) and [Necrotic](https://bg3.wiki/wiki/Necrotic) components of [Infested](https://bg3.wiki/wiki/Infested_(Bursting_Brood)) will be boosted by [Companion's Bond](https://bg3.wiki/wiki/Companion%27s_Bond) and [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent) for as long as the spider is alive. If the spider dies these bonuses will no longer apply.
+- The [Attack Roll](../../core-rules/attacks.md) uses Strength unlike all of [Wolf Spider Companion](wolf-spider-companion.md)'s other abilities which use Dexterity. At level 11, the spider will have 18 Dexterity, but only 12 Strength, so this attack roll will be significantly more difficult than its other attacks.
+- Both the [Piercing](../../core-rules/damage-types/piercing.md) and [Necrotic](../../core-rules/damage-types/necrotic.md) components of [Infested](../../conditions/infested-bursting-brood.md) will be boosted by [Companion's Bond](../passive/companions-bond.md) and [Prey's Scent](../passive/preys-scent.md) for as long as the spider is alive. If the spider dies these bonuses will no longer apply.

@@ -23,19 +23,19 @@ properties:
 
 # Seeker Matrix
 
-> See also: [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation))
+> See also: [See Invisibility (disambiguation)](../../disambiguation/see-invisibility-disambiguation.md)
 
-**Seeker Matrix** is a class action only available to [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) that lets them reveal invisible creatures. It is similar to [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) except it only costs a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+**Seeker Matrix** is a class action only available to [Steel Watchers](../../races/steel-watcher.md) that lets them reveal invisible creatures. It is similar to [See Invisibility](../../spells/level-2/see-invisibility.md) except it only costs a [Bonus Action](../../core-rules/resources.md).
 
 ## Description
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../../conditions/invisible.md) creatures, and possibly reveal them to others.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
@@ -47,21 +47,21 @@ UID
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Condition: Revealed
 
-**[Revealed](https://bg3.wiki/wiki/Revealed)**
+**[Revealed](../../conditions/revealed.md)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-Affected entity lost its [Invisibility](https://bg3.wiki/wiki/Invisible) due to the effects of [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)).
+Affected entity lost its [Invisibility](../../conditions/invisible.md) due to the effects of [See Invisibility](../../conditions/see-invisibility-condition.md).
 
 ## How to learn
 
-Used by creatures: [Steel Watcher (creature)](https://bg3.wiki/wiki/Steel_Watcher_(creature))
+Used by creatures: [Steel Watcher (creature)](../../creatures/steel-watcher-creature.md)

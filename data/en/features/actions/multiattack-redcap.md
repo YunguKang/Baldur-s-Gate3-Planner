@@ -27,20 +27,20 @@ properties:
 
 > This article is about the Multiattack action used by redcaps. For other uses, see [Multiattack (disambiguation)](https://bg3.wiki/wiki/Multiattack_(disambiguation)).
 
-**Multiattack** is an action available to [redcaps](https://bg3.wiki/wiki/Redcap) which allows them to attack three times while in a [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+**Multiattack** is an action available to [redcaps](../../races/redcap.md) which allows them to attack three times while in a [Bloodlust](../../conditions/bloodlust-condition.md).
 
 ## Description
 
 Aim multiple attacks at a target
 
-Redcap must be under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+Redcap must be under the effects of [Bloodlust](../../conditions/bloodlust-condition.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage + Normal weapon damage + Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -54,12 +54,12 @@ UIDs
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Bloodlust](https://bg3.wiki/wiki/Bloodlust)
+- [Bloodlust](bloodlust.md)
 
-Used by creatures: [Redcap](https://bg3.wiki/wiki/Redcap)
+Used by creatures: [Redcap](../../races/redcap.md)

@@ -15,17 +15,17 @@ uids:
 
 # Divine Strike: Fire
 
-> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Fire (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Fire_(Melee)). For the ranged action, see [Divine Strike: Fire (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Fire_(Ranged)). For the critical-hit only version, see [Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire).
+> This article is about the reaction that triggers after a weapon strike. For the melee action, see [Divine Strike: Fire (Melee)](divine-strike-fire-melee.md). For the ranged action, see [Divine Strike: Fire (Ranged)](divine-strike-fire-ranged.md). For the critical-hit only version, see [Divine Strike on Critical: Fire](divine-strike-on-critical-fire.md).
 
-**Divine Strike: Fire** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric reaction that deals extra fire damage upon a weapon strike.
+**Divine Strike: Fire** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric reaction that deals extra fire damage upon a weapon strike.
 
 ## Description
 
-Deal an additional 1d8 [Fire](https://bg3.wiki/wiki/Fire).
+Deal an additional 1d8 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Properties
 
-Damage: 1~81d8 [Fire](https://bg3.wiki/wiki/Fire)
+Damage: 1~81d8 [Fire](../../core-rules/damage-types/fire.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Enable Contexts
 
 Other ways to learn:
 
-- Gained when learning [Divine Strike: Elemental Fury](https://bg3.wiki/wiki/Divine_Strike:_Elemental_Fury).
+- Gained when learning [Divine Strike: Elemental Fury](divine-strike-elemental-fury.md).

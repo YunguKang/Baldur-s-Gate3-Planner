@@ -27,7 +27,7 @@ properties:
 
 # Umbral Tangle
 
-**Umbral Tangle** is a class action exclusive to [Nimbus](https://bg3.wiki/wiki/Nimbus) and [Splintered Shadow Hound](https://bg3.wiki/wiki/Splintered_Shadow_Hound) that lets them trap nearby enemies.
+**Umbral Tangle** is a class action exclusive to [Nimbus](../../creatures/nimbus.md) and [Splintered Shadow Hound](../../creatures/splintered-shadow-hound.md) that lets them trap nearby enemies.
 
 ## Description
 
@@ -37,10 +37,10 @@ On a successful save, the target still takes half damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Halve the damage taken)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Halve the damage taken)
   - Range: Self
   - AoE: 3 m (10 ft) Radius
 
@@ -52,22 +52,22 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Shadow-Cursed Vines
 
-**[Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))**
+**[Shadow-Cursed Vines](../../conditions/shadow-cursed-vines-condition.md)**
 
 Duration: 3 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't move and takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage per turn. [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while its Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- Affected entity can't move and takes 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md)[DRS](../../core-rules/damage-mechanics.md) damage per turn. [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), while its Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
 
 ## How to learn
 
-Used by creatures: [Nimbus](https://bg3.wiki/wiki/Nimbus)
+Used by creatures: [Nimbus](../../creatures/nimbus.md)
 
 ## Notes
 
-- This attack uses the hound's spell save DC, not the sorcerer's. It is based on the hound's Wisdom, so the only way to increase the DC is to consume a [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power) with the hound.
+- This attack uses the hound's spell save DC, not the sorcerer's. It is based on the hound's Wisdom, so the only way to increase the DC is to consume a [Elixir of Battlemage's Power](../../items/consumables/elixir-of-battlemages-power.md) with the hound.

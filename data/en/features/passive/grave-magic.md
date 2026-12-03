@@ -16,11 +16,11 @@ uids:
 
 # Grave Magic
 
-**Grave Magic** is a passive feature available to [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) [Necromancers](https://bg3.wiki/wiki/Necromancer). It gives them an extra 1d8 Necrotic damage to their spell attacks.
+**Grave Magic** is a passive feature available to [Cult of the Absolute](../../unsorted/absolute.md) [Necromancers](https://bg3.wiki/wiki/Necromancer). It gives them an extra 1d8 Necrotic damage to their spell attacks.
 
 ## Description
 
-Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Used by creatures:
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar), [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter), [Radija](https://bg3.wiki/wiki/Radija), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), [Susdera](https://bg3.wiki/wiki/Susdera), [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee)
+- [Balthazar](../../creatures/balthazar.md), [Duckie Verish](../../creatures/duckie-verish.md), [Kressa Bonedaughter](../../creatures/kressa-bonedaughter.md), [Radija](../../creatures/radija.md), [Sarabayle](../../creatures/sarabayle.md), [Susdera](../../creatures/susdera.md), [Willinx Jindlebee](../../creatures/willinx-jindlebee.md)
 
 ## Bugs
 

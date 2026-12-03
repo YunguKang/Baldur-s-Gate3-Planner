@@ -40,7 +40,7 @@ Races:
 
 Used by creatures:
 
-- [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot), [Beldron](https://bg3.wiki/wiki/Beldron), [Brounce](https://bg3.wiki/wiki/Brounce), [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel), [Dulbers Frint](https://bg3.wiki/wiki/Dulbers_Frint), [Fuffi Fuffers](https://bg3.wiki/wiki/Fuffi_Fuffers), [Fulguro](https://bg3.wiki/wiki/Fulguro), [Gipkins Jared](https://bg3.wiki/wiki/Gipkins_Jared), [Hogi Nuners](https://bg3.wiki/wiki/Hogi_Nuners), [Laridda](https://bg3.wiki/wiki/Laridda), [Lunkbug](https://bg3.wiki/wiki/Lunkbug), [Meerna](https://bg3.wiki/wiki/Meerna), [Moorcombe](https://bg3.wiki/wiki/Moorcombe), [Philomeen](https://bg3.wiki/wiki/Philomeen), [Skickpit](https://bg3.wiki/wiki/Skickpit), [Thulla](https://bg3.wiki/wiki/Thulla), [Welso](https://bg3.wiki/wiki/Welso), [Wicky](https://bg3.wiki/wiki/Wicky), [Wrint Sprigley](https://bg3.wiki/wiki/Wrint_Sprigley)
+- [Barcus Wroot](../../creatures/barcus-wroot.md), [Beldron](../../creatures/beldron.md), [Brounce](../../creatures/brounce.md), [Bumpnagel](../../creatures/bumpnagel.md), [Dulbers Frint](../../creatures/dulbers-frint.md), [Fuffi Fuffers](../../creatures/fuffi-fuffers.md), [Fulguro](../../creatures/fulguro.md), [Gipkins Jared](../../creatures/gipkins-jared.md), [Hogi Nuners](../../creatures/hogi-nuners.md), [Laridda](../../creatures/laridda.md), [Lunkbug](../../creatures/lunkbug.md), [Meerna](../../creatures/meerna.md), [Moorcombe](../../creatures/moorcombe.md), [Philomeen](../../creatures/philomeen.md), [Skickpit](../../creatures/skickpit.md), [Thulla](../../creatures/thulla.md), [Welso](../../creatures/welso.md), [Wicky](../../creatures/wicky.md), [Wrint Sprigley](../../creatures/wrint-sprigley.md)
 
 ## Brief preview
 

@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Bleeding
 
@@ -70,7 +70,7 @@ Classes:
 
 Granted by conditions:
 
-- [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart_(condition))
+- [Rage: Tiger Heart](../../conditions/rage-tiger-heart-condition.md)
 
 ## Notes
 
@@ -79,4 +79,4 @@ Granted by conditions:
 
 ## Bugs
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

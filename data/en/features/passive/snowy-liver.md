@@ -36,4 +36,4 @@ Granted by the equipment:
 
 ## Notes
 
-- Snowy Liver works with [Drunk](../../conditions/drunk.md), [Alcohol](../../conditions/alcohol-condition.md) or [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) conditions
+- Snowy Liver works with [Drunk](../../conditions/drunk.md), [Alcohol](../../conditions/alcohol-condition.md) or [Drunk (Drunken Master)](../../conditions/drunk-drunken-master.md) conditions

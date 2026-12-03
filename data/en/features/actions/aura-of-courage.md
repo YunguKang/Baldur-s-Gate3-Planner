@@ -39,7 +39,7 @@ UID
 
 ## Condition: Aura of Courage (aura)
 
-**[Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage_(aura))**
+**[Aura of Courage](../../conditions/aura-of-courage-aura.md)**
 
 Duration: Permanent
 

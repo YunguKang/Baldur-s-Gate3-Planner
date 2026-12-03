@@ -15,11 +15,11 @@ uids:
 
 # Unearthly
 
-**Unearthly** is a passive feature available to [Poltergeists](https://bg3.wiki/wiki/Poltergeist) that protects them from falling damage.
+**Unearthly** is a passive feature available to [Poltergeists](../../creatures/poltergeist.md) that protects them from falling damage.
 
 ## Description
 
-This creature is [Immune](https://bg3.wiki/wiki/Immune) to Falling damage.
+This creature is [Immune](../../core-rules/resistances.md) to Falling damage.
 
 ## Technical details
 
@@ -31,4 +31,4 @@ UID
 
 Used by creatures:
 
-- [Poltergeist](https://bg3.wiki/wiki/Poltergeist)
+- [Poltergeist](../../creatures/poltergeist.md)

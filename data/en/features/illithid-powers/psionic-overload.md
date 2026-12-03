@@ -48,7 +48,7 @@ UID
 
 ## Condition: Overloaded With Synaptic Power
 
-**[Overloaded With Synaptic Power](https://bg3.wiki/wiki/Overloaded_With_Synaptic_Power_(condition))**
+**[Overloaded With Synaptic Power](../../conditions/overloaded-with-synaptic-power-condition.md)**
 
 Duration: 10 turns
 

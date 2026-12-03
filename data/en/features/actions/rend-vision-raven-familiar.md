@@ -24,20 +24,20 @@ properties:
 
 # Rend Vision (Raven Familiar)
 
-> This article is about the attack used by raven familiars. For other versions, see [Rend Vision (disambiguation)](https://bg3.wiki/wiki/Rend_Vision_(disambiguation)).
+> This article is about the attack used by raven familiars. For other versions, see [Rend Vision (disambiguation)](../../disambiguation/rend-vision-disambiguation.md).
 
-**Rend Vision** is a [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven) action. It is a melee attack that deals minimal piercing damage and blinds the target.
+**Rend Vision** is a [Find Familiar: Raven](../../spells/level-1/find-familiar-raven.md) action. It is a melee attack that deals minimal piercing damage and blinds the target.
 
 ## Description
 
-Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
+Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1**: 1 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1**: 1 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -48,22 +48,22 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
-Used by creatures: [Quothe](https://bg3.wiki/wiki/Quothe)
+Used by creatures: [Quothe](../../creatures/quothe.md)
 
 ## Notes
 
-- There is no [saving throw](https://bg3.wiki/wiki/Saving_throw) to avoid the [Blinded](https://bg3.wiki/wiki/Blinded) effect. The attack merely needs to hit for the effect to be applied.
-- Unlike the [Wild Shape version](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)), the duration of [Blinded](https://bg3.wiki/wiki/Blinded) is less than one full combat round; it ends at the start of the (blinded) enemy's [turn](https://bg3.wiki/wiki/Turn-based_mode).
+- There is no [saving throw](../../core-rules/saving-throws.md) to avoid the [Blinded](../../conditions/blinded.md) effect. The attack merely needs to hit for the effect to be applied.
+- Unlike the [Wild Shape version](rend-vision-dire-raven.md), the duration of [Blinded](../../conditions/blinded.md) is less than one full combat round; it ends at the start of the (blinded) enemy's [turn](../../core-rules/turn-based-mode.md).

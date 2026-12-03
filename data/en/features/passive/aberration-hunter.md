@@ -39,7 +39,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
+- [Stornugoss](../../creatures/stornugoss.md)
 
 ## Notes
 

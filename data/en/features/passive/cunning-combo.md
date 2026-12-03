@@ -26,9 +26,9 @@ uids:
 
 ## Description
 
-When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](https://bg3.wiki/wiki/Resources#Reaction).
+When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](../../core-rules/resources.md).
 
-This reaction won't trigger on a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+This reaction won't trigger on a [Critical Hit](../../core-rules/critical-hit.md).
 
 ## Technical details
 
@@ -42,9 +42,9 @@ Stats functor context: `OnDamage`
 
 Cunning Combo (Reaction)
 
-"When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](https://bg3.wiki/wiki/Resources#Reaction).
+"When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](../../core-rules/resources.md).
 
-This reaction won't trigger on a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+This reaction won't trigger on a [Critical Hit](../../core-rules/critical-hit.md).
 
 - Targets: Nearby enemy
 - UID `Interrupt_MAG_Cunning_Combo_HandCrossbow`
@@ -53,4 +53,4 @@ This reaction won't trigger on a [Critical Hit](https://bg3.wiki/wiki/Critical_H
 
 Granted by the weapons:
 
-- [Magical Hand Crossbow](https://bg3.wiki/wiki/Magical_Hand_Crossbow) *(unobtainable)*
+- [Magical Hand Crossbow](../../equipment/weapons/magical-hand-crossbow.md) *(unobtainable)*

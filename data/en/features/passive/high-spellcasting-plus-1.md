@@ -40,8 +40,8 @@ Granted by the equipment:
 
 - [Armour of Landfall](../../equipment/armour/armour-of-landfall.md)
 - [Fistbreaker Helm](../../equipment/headwear/fistbreaker-helm.md)
-- [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant)
-- [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) *(inaccessible)*
+- [Gauntlet of the Tyrant](../../equipment/handwear/gauntlet-of-the-tyrant.md)
+- [Netherstone-Studded Gauntlet](../../equipment/handwear/netherstone-studded-gauntlet.md) *(inaccessible)*
 - [Robe of Exquisite Focus](../../equipment/armour/robe-of-exquisite-focus.md)
 - [The Protecty Sparkswall](../../equipment/armour/the-protecty-sparkswall.md)
 

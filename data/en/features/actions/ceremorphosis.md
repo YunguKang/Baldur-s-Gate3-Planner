@@ -46,7 +46,7 @@ UIDs
 
 ## Condition: Mind Flayer Form
 
-**[Mind Flayer Form](https://bg3.wiki/wiki/Mind_Flayer_Form)**
+**[Mind Flayer Form](../../conditions/mind-flayer-form.md)**
 
 Duration: Permanent
 
@@ -54,7 +54,7 @@ Duration: Permanent
 
 ## How to learn
 
-Used by creatures: [Servant Asthena](https://bg3.wiki/wiki/Servant_Asthena), [Tailor Vhynce](https://bg3.wiki/wiki/Tailor_Vhynce), [Marie Taylira](https://bg3.wiki/wiki/Marie_Taylira), [Saer Eleganza](https://bg3.wiki/wiki/Saer_Eleganza), [Muttonchops Dexon](https://bg3.wiki/wiki/Muttonchops_Dexon), [Zgorrellik](https://bg3.wiki/wiki/Zgorrellik), [Morrus Pinfeather](https://bg3.wiki/wiki/Morrus_Pinfeather), [Dubos Clodds](https://bg3.wiki/wiki/Dubos_Clodds), and [Deeziks Tormo](https://bg3.wiki/wiki/Deeziks_Tormo)
+Used by creatures: [Servant Asthena](https://bg3.wiki/wiki/Servant_Asthena), [Tailor Vhynce](https://bg3.wiki/wiki/Tailor_Vhynce), [Marie Taylira](../../creatures/marie-taylira.md), [Saer Eleganza](https://bg3.wiki/wiki/Saer_Eleganza), [Muttonchops Dexon](../../creatures/muttonchops-dexon.md), [Zgorrellik](../../creatures/zgorrellik.md), [Morrus Pinfeather](../../creatures/morrus-pinfeather.md), [Dubos Clodds](../../creatures/dubos-clodds.md), and [Deeziks Tormo](../../creatures/deeziks-tormo.md)
 
 ## Notes
 

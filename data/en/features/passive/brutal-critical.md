@@ -41,7 +41,7 @@ Classes:
 
 Used by creatures:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Minotaur](../../creatures/minotaur.md), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma)
+- [Baff Elkhorn](../../creatures/baff-elkhorn.md), [Bearclaw](../../creatures/bearclaw.md), [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](../../creatures/lobo-denysse.md), [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md), [Minotaur](../../creatures/minotaur.md), [Rage Queller](../../creatures/rage-queller.md), [Tusgront](../../creatures/tusgront.md), [Ulma](../../creatures/ulma.md)
 
 ## Notes
 

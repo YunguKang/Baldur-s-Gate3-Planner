@@ -28,7 +28,7 @@ properties:
 
 ## Description
 
-Roll a [Persuasion](../../core-rules/skills/persuasion.md) check to beguile a humanoid, who must contest it with an [Insight](../../core-rules/skills/insight.md) check. Enemies who fail gain [Panache: Disadvantage](https://bg3.wiki/wiki/Panache:_Disadvantage); others who fail become [Charmed](../../conditions/charmed.md).
+Roll a [Persuasion](../../core-rules/skills/persuasion.md) check to beguile a humanoid, who must contest it with an [Insight](../../core-rules/skills/insight.md) check. Enemies who fail gain [Panache: Disadvantage](../../conditions/panache-disadvantage.md); others who fail become [Charmed](../../conditions/charmed.md).
 
 Doesn't work on beasts, constructs, elementals, monstrosities, plants, or undead.
 
@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Panache: Disadvantage
 
-**[Panache: Disadvantage](https://bg3.wiki/wiki/Panache:_Disadvantage)**
+**[Panache: Disadvantage](../../conditions/panache-disadvantage.md)**
 
 Duration: 10 turns
 
@@ -78,10 +78,10 @@ Classes:
 
 - This action involves a contested skill check similar to [Shove](shove.md). See [Contests](https://bg3.wiki/wiki/Contests) for details. In particular, the character rolls a [Persuasion](../../core-rules/skills/persuasion.md) skill check with a DC equal to the target's *passive* Insight score which is given by 10 + [Wisdom](../../core-rules/abilities/wisdom.md) modifier + [proficiency bonus](../../core-rules/proficiency.md) (if proficient) + other bonuses. [Advantage](../../core-rules/advantage.md) on [Insight](../../core-rules/skills/insight.md) checks (or Wisdom checks in general) gives a +5 flat bonus to this DC, while [Disadvantage](../../core-rules/advantage.md) reduces the DC by 5.
 
-- It is not stated anywhere, but the [Panache: Disadvantage](https://bg3.wiki/wiki/Panache:_Disadvantage) condition is removed when any creature other than the Swashbuckler attacks or targets the affected entity with a [harmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) ability.
+- It is not stated anywhere, but the [Panache: Disadvantage](../../conditions/panache-disadvantage.md) condition is removed when any creature other than the Swashbuckler attacks or targets the affected entity with a [harmful](../../spells/technical/isharmful-spell-flag.md) ability.
 - It is not stated on the action, but in higher difficulty modes, the target might accuse the caster of enchanting them.
 
 ## Bugs
 
 - Enemies with the [War Caster](../../feats/feats.md) or [Polearm Master](../../feats/feats.md) feats still take Opportunity Attacks when otherwise affected by this feature.
-- Due to to a coding error, an enemy with [Panache: Disadvantage](https://bg3.wiki/wiki/Panache:_Disadvantage) can still take Opportunity Attacks against another Swashbuckler rogue that has an active Panache against another target.
+- Due to to a coding error, an enemy with [Panache: Disadvantage](../../conditions/panache-disadvantage.md) can still take Opportunity Attacks against another Swashbuckler rogue that has an active Panache against another target.

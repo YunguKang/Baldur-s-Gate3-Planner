@@ -27,21 +27,21 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Mind Tax** is a class action that allows its user to damage charmed or frightened creatures, granting them 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+**Mind Tax** is a class action that allows its user to damage charmed or frightened creatures, granting them 8 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Description
 
-Cleave into a [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened) foe's brain tissue and invigorate your body.
+Cleave into a [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) foe's brain tissue and invigorate your body.
 
-Can only have [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) from one source.
+Can only have [temporary hit points](../../core-rules/hit-points.md) from one source.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~10**: 1d10 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~10**: 1d10 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,16 +51,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../../spells/technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../../spells/technical/isspell-spell-flag.md)
 
 ## Condition: Temporary Hit Points (8)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(8))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-8.md)**
 
-- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Synaptic Needle Amulet](https://bg3.wiki/wiki/Synaptic_Needle_Amulet)
+- [Synaptic Needle Amulet](../../equipment/amulets/synaptic-needle-amulet.md)

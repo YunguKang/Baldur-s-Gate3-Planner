@@ -51,11 +51,11 @@ UIDs
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsJump](https://bg3.wiki/wiki/IsJump_(spell_flag)), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../../spells/technical/ignorevisionblock-spell-flag.md), [Invisible](../../spells/technical/invisible-spell-flag.md), [IsJump](../../spells/technical/isjump-spell-flag.md), NoAOEDamageOnLand, [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md), [Stealth](../../spells/technical/stealth-spell-flag.md)
 
 ## Condition: Writhing Tide
 
-**[Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide_(condition))**
+**[Writhing Tide](../../conditions/writhing-tide-condition.md)**
 
 Duration: 10 turns
 
@@ -71,4 +71,4 @@ Classes:
 
 - This the only use for [Writhing Currents](../other/writhing-current.md) charges.
 
-- The immunity to surface effects is not applied until *after* landing, so users are not protected from surface effects when they initially fly into them. However, once the [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide_(condition)) condition is active, it is safe to walk over or fly into such surfaces.
+- The immunity to surface effects is not applied until *after* landing, so users are not protected from surface effects when they initially fly into them. However, once the [Writhing Tide](../../conditions/writhing-tide-condition.md) condition is active, it is safe to walk over or fly into such surfaces.

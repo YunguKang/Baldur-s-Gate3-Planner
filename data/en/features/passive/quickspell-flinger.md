@@ -50,7 +50,7 @@ Toggle off context: `OnCastResolved`
 
 ## Condition: Quickspell Flinger
 
-**[Quickspell Flinger](https://bg3.wiki/wiki/Quickspell_Flinger_(condition))**
+**[Quickspell Flinger](../../conditions/quickspell-flinger-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
@@ -55,17 +55,17 @@ Granted by features:
 ## Notes
 
 - The following spells can trigger this reaction:
-  - [Call Lightning](../../spells/level-3/call-lightning.md) / [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
+  - [Call Lightning](../../spells/level-3/call-lightning.md) / [Activate Call Lightning](../../spells/level-3/activate-call-lightning.md)
   - [Chain Lightning](../../spells/level-6/chain-lightning.md)
-  - [Chromatic Orb: Lightning](https://bg3.wiki/wiki/Chromatic_Orb:_Lightning)
-  - [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning)
+  - [Chromatic Orb: Lightning](../../spells/level-1/chromatic-orb-lightning.md)
+  - [Glyph of Warding: Lightning](../../spells/level-3/glyph-of-warding-lightning.md)
   - [Lightning Arrow](../../spells/level-3/lightning-arrow.md)
   - [Lightning Bolt](../../spells/level-3/lightning-bolt.md)
   - [Shocking Grasp](../../spells/level-0/shocking-grasp.md) including through [War Caster: Opportunity Spell](../passive/war-caster-opportunity-spell.md)
-  - [Witch Bolt](../../spells/level-1/witch-bolt.md) / [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
+  - [Witch Bolt](../../spells/level-1/witch-bolt.md) / [Activate Witch Bolt](../../spells/level-0/activate-witch-bolt.md)
 - Additionally, the following non-damaging spells can also trigger this reaction:
-  - [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
-  - [Conjure Elemental: Air Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Elemental)
-  - [Conjure Elemental: Air Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon)
-  - [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni)
+  - [Bolts of Doom](../../spells/level-4/bolts-of-doom.md)
+  - [Conjure Elemental: Air Elemental](../../spells/level-5/conjure-elemental-air-elemental.md)
+  - [Conjure Elemental: Air Myrmidon](../../spells/level-6/conjure-elemental-air-myrmidon.md)
+  - [Planar Ally: Djinni](../../spells/level-6/planar-ally-djinni.md)
 - Any other spell will not trigger this reaction, including spells which deal [Lightning](../../core-rules/damage-types/lightning.md) damage through effects like [Lightning Charges](../../conditions/lightning-charges.md).

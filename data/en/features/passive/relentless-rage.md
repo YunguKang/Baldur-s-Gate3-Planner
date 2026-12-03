@@ -49,4 +49,4 @@ Classes:
 
 Used by creatures:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
+- [Baff Elkhorn](../../creatures/baff-elkhorn.md), [Bearclaw](../../creatures/bearclaw.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](../../creatures/lobo-denysse.md), [Rage Queller](../../creatures/rage-queller.md)

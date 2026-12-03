@@ -21,7 +21,7 @@ properties:
 
 # Repelling Blast
 
-> Not to be confused with [Propelling Strike](https://bg3.wiki/wiki/Propelling_Strike)
+> Not to be confused with [Propelling Strike](propelling-strike.md)
 
 **Repelling Blast** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to push creatures around with [Eldritch Blast](../../spells/level-0/eldritch-blast.md)
 
@@ -61,7 +61,7 @@ Classes:
 
 Used by creatures:
 
-- [Helsik](../../creatures/helsik.md), [Jasin](https://bg3.wiki/wiki/Jasin), [Sumera](https://bg3.wiki/wiki/Sumera), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md)
+- [Helsik](../../creatures/helsik.md), [Jasin](../../creatures/jasin.md), [Sumera](../../creatures/sumera.md), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md)
 
 ## Brief preview
 

@@ -26,7 +26,7 @@ properties:
 
 # Devour Soul
 
-**Devour Soul** is a special class action available to the [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre) and the [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre).
+**Devour Soul** is a special class action available to the [Mundane Spectre](../../creatures/mundane-spectre.md) and the [Primordial Spectre](../../creatures/primordial-spectre.md).
 
 ## Description
 
@@ -34,11 +34,11 @@ Consume the soul of your warlock's enemy while healing the warlock for half the 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12 + modifiers**: 2d6 + Summoner's Charisma modifier [Necrotic](https://bg3.wiki/wiki/Necrotic)
-- **Healing**: Half damage [Healing](https://bg3.wiki/wiki/Healing) (To warlock)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12 + modifiers**: 2d6 + Summoner's Charisma modifier [Necrotic](../../core-rules/damage-types/necrotic.md)
+- **Healing**: Half damage [Healing](../../core-rules/healing.md) (To warlock)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -49,8 +49,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md), [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre) and [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre)
+Used by creatures: [Mundane Spectre](../../creatures/mundane-spectre.md) and [Primordial Spectre](../../creatures/primordial-spectre.md)

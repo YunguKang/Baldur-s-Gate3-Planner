@@ -21,11 +21,11 @@ properties:
 
 # Frenzy
 
-**Frenzy** is a [Berserker](../../classes/subclasses/berserker.md) [barbarian](../../classes/barbarian.md) bonus action that is a variant of [Rage](rage.md). It turns the Berserker's anger into an uncontrollable fury and grants additional abilities in addition to those from Rage. Wearing [Heavy Armour](../../equipment/armour/armour.md) triggers the [Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded) condition, removing some benefits of Frenzy.
+**Frenzy** is a [Berserker](../../classes/subclasses/berserker.md) [barbarian](../../classes/barbarian.md) bonus action that is a variant of [Rage](rage.md). It turns the Berserker's anger into an uncontrollable fury and grants additional abilities in addition to those from Rage. Wearing [Heavy Armour](../../equipment/armour/armour.md) triggers the [Rage Impeded](../../conditions/rage-impeded.md) condition, removing some benefits of Frenzy.
 
 ## Description
 
-Your [Rage](../../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](frenzied-strike.md) and [Enraged Throw](enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](frenzied-strike.md) and [Enraged Throw](enraged-throw.md). You can also make an [Improvised Melee Weapon](improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
 Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../../core-rules/resistances.md) to physical damage, and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
@@ -50,11 +50,11 @@ UID
 
 - [Frenzied Strike](frenzied-strike.md)
 - [Enraged Throw](enraged-throw.md)
-- [Improvised Melee Weapon (Bonus Action)](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action))
+- [Improvised Melee Weapon (Bonus Action)](improvised-melee-weapon-bonus-action.md)
 
 ## Condition: Frenzied
 
-**[Frenzied](https://bg3.wiki/wiki/Frenzied)**
+**[Frenzied](../../conditions/frenzied.md)**
 
 Duration: 10 turns
 
@@ -64,7 +64,7 @@ Duration: 10 turns
 
 ## Condition: Rage Impeded
 
-**[Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded)**
+**[Rage Impeded](../../conditions/rage-impeded.md)**
 
 Duration: Permanent
 
@@ -76,7 +76,7 @@ Classes:
 
 - Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
-Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), and [Morgya](../../creatures/morgya.md)
+Used by creatures: [Abby](../../creatures/abby.md), [Bombasto](../../creatures/bombasto.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](../../creatures/inku-neza.md), [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md), and [Morgya](../../creatures/morgya.md)
 
 ## Bugs
 

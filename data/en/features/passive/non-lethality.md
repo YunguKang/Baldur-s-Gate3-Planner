@@ -34,7 +34,7 @@ UID
 
 ## Condition: Non-Lethal Damage
 
-**[Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage)**
+**[Non-Lethal Damage](../../conditions/non-lethal-damage.md)**
 
 - Non-lethal damage does not kill creatures if it reduces their hit points to 0, it instead leaves them unconscious.
 
@@ -42,4 +42,4 @@ UID
 
 Granted by the weapons:
 
-- [Enforcer Club](https://bg3.wiki/wiki/Enforcer_Club) *(unobtainable)*
+- [Enforcer Club](../../equipment/weapons/enforcer-club.md) *(unobtainable)*

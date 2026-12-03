@@ -48,7 +48,7 @@ Granted by the equipment:
 
 Used by creatures:
 
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../../creatures/raphael.md)
 
 ## Notes
 

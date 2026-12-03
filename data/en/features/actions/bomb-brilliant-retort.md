@@ -25,14 +25,14 @@ properties:
 
 # Bomb (Brilliant Retort)
 
-**Bomb** is an action used when a [Brilliant Retort](https://bg3.wiki/wiki/Brilliant_Retort) is thrown.
+**Bomb** is an action used when a [Brilliant Retort](../../items/consumables/brilliant-retort.md) is thrown.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 12~21**: 3d4 + 9 [Force](https://bg3.wiki/wiki/Force) (halved on save)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 12~21**: 3d4 + 9 [Force](../../core-rules/damage-types/force.md) (halved on save)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
 
@@ -44,24 +44,24 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), DisplayInItemTooltip, ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md), DisplayInItemTooltip, ImmediateCast, [IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
 Other ways to learn:
 
-- Triggered by throwing a [Brilliant Retort](https://bg3.wiki/wiki/Brilliant_Retort)
+- Triggered by throwing a [Brilliant Retort](../../items/consumables/brilliant-retort.md)
 
 ## Notes
 
-- Deals double damage against objects with [Sturdy](https://bg3.wiki/wiki/Sturdy), [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+- Deals double damage against objects with [Sturdy](../../conditions/sturdy.md), [Medium Toughness](../../conditions/medium-toughness.md), or [Greater Toughness](../../conditions/greater-toughness.md).

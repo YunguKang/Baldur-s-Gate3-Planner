@@ -53,7 +53,7 @@ Classes:
 
 Used by creatures:
 
-- [Amira](../../creatures/amira.md), [Lady Croup](../../creatures/lady-croup.md), [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), [Milil](https://bg3.wiki/wiki/Milil), [The Snapping of Strings](https://bg3.wiki/wiki/The_Snapping_of_Strings), [Viola Silvertongue](https://bg3.wiki/wiki/Viola_Silvertongue)
+- [Amira](../../creatures/amira.md), [Lady Croup](../../creatures/lady-croup.md), [Mask of Servitude (The Blushing Mermaid)](../../creatures/mask-of-servitude-the-blushing-mermaid.md), [Milil](../../creatures/milil.md), [The Snapping of Strings](../../creatures/the-snapping-of-strings.md), [Viola Silvertongue](../../characters/viola-silvertongue.md)
 
 ## Brief preview
 

@@ -33,7 +33,7 @@ UID
 
 ## Reaction: Lucky: Reroll with Advantage
 
-[Lucky: Reroll with Advantage](https://bg3.wiki/wiki/Lucky:_Reroll_with_Advantage) (Luck Point)
+[Lucky: Reroll with Advantage](../actions/lucky-reroll-with-advantage.md) (Luck Point)
 
 Spend a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on your [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md).
 
@@ -42,7 +42,7 @@ Spend a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../c
 
 ## Reaction: Lucky: Reroll Attacker's Die
 
-[Lucky: Reroll Attacker's Die](https://bg3.wiki/wiki/Lucky:_Reroll_Attacker's_Die) (Luck Point)
+[Lucky: Reroll Attacker's Die](../actions/lucky-reroll-attackers-die.md) (Luck Point)
 
 Spend a [Luck Point](../../core-rules/luck-point.md) to force a creature to reroll its [Attack Roll](../../core-rules/attacks.md).
 

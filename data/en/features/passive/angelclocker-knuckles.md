@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your unarmed attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Your unarmed attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves)
+- [Seraphic Pugilist Gloves](../../equipment/handwear/seraphic-pugilist-gloves.md)

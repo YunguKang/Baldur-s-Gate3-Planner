@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your attacks ignore [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+Your attacks ignore [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the equipment:
 
-- [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves)
+- [Bonespike Gloves](../../equipment/handwear/bonespike-gloves.md)
 
 ## Notes
 

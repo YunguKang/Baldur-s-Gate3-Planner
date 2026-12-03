@@ -28,7 +28,7 @@ properties:
 
 # Lightning Breath
 
-> This article is about the lightning breath weapon used by Blue and Bronze Dragonborn. For the attack used by Ansur, see [Lightning Breath (Ansur)](https://bg3.wiki/wiki/Lightning_Breath_(Ansur)).
+> This article is about the lightning breath weapon used by Blue and Bronze Dragonborn. For the attack used by Ansur, see [Lightning Breath (Ansur)](lightning-breath-ansur.md).
 
 **Lightning Breath** is a [dragonborn](../../races/dragonborn.md) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a column of damaging lightning in a target direction.
 
@@ -59,7 +59,7 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag))
+[CanAreaDamageEvade](../../spells/technical/canareadamageevade-spell-flag.md)
 
 ## How to learn
 

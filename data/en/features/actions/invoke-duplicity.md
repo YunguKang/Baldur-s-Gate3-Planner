@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [IsConcentration](../../spells/technical/isconcentration-spell-flag.md)
 
 ## How to learn
 

@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[Invisible](../../spells/technical/invisible-spell-flag.md), [IsConcentration](../../spells/technical/isconcentration-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Blessing of the Trickster
 
-**[Blessing of the Trickster](https://bg3.wiki/wiki/Blessing_of_the_Trickster_(condition))**
+**[Blessing of the Trickster](../../conditions/blessing-of-the-trickster-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

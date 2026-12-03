@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your unarmed attacks deal an additional 1d10 [Force](https://bg3.wiki/wiki/Force) damage.
+Your unarmed attacks deal an additional 1d10 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching)
+- [Gloves of Soul Catching](../../equipment/handwear/gloves-of-soul-catching.md)

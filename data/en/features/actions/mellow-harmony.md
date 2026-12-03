@@ -44,11 +44,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md)
 
 ## Condition: Harmonised
 
-**[Harmonised](https://bg3.wiki/wiki/Harmonised)**
+**[Harmonised](../../conditions/harmonised.md)**
 
 Duration: 10 turns
 

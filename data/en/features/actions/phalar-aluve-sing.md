@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## Condition: Singing Sword: Singing
 
-**[Singing Sword: Singing](https://bg3.wiki/wiki/Singing_Sword:_Singing)**
+**[Singing Sword: Singing](../../conditions/singing-sword-singing.md)**
 
 Duration: 5 turns
 

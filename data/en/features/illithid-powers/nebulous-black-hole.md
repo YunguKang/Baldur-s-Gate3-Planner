@@ -54,17 +54,17 @@ UID
 
 Spell flags
 
-DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildshape
+DisableBlood, [IsHarmful](../../spells/technical/isharmful-spell-flag.md), Wildshape
 
 ## Condition: Black Hole
 
-**[Black Hole](https://bg3.wiki/wiki/Black_Hole_(condition))**
+**[Black Hole](../../conditions/black-hole-condition.md)**
 
 Duration: 1 turn
 
 [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The black hole pulls nearby creatures and deals 3d10+4 [Force](../../core-rules/damage-types/force.md) damage. The nearby area is [Difficult Terrain](../../conditions/difficult-terrain.md) and can [Slow](../../conditions/slowed.md) creatures within it.*[[See: Bugs](https://bg3.wiki/wiki/Black_Hole_(condition)#Bugs)]*
+- The black hole pulls nearby creatures and deals 3d10+4 [Force](../../core-rules/damage-types/force.md) damage. The nearby area is [Difficult Terrain](../../conditions/difficult-terrain.md) and can [Slow](../../conditions/slowed.md) creatures within it.*[[See: Bugs](../../conditions/black-hole-condition.md)]*
 
 ## How to learn
 
@@ -73,7 +73,7 @@ Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
 ## Notes
 
 - This action is obtained automatically after becoming a [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid).
-- This action deals damage immediately when cast and then the [Black Hole](https://bg3.wiki/wiki/Black_Hole_(condition)) condition deals damage again when applied, effectively making Nebulous Black Hole deal 6d10+8 [Force](../../core-rules/damage-types/force.md) damage to creatures that fail their saving throws.
+- This action deals damage immediately when cast and then the [Black Hole](../../conditions/black-hole-condition.md) condition deals damage again when applied, effectively making Nebulous Black Hole deal 6d10+8 [Force](../../core-rules/damage-types/force.md) damage to creatures that fail their saving throws.
 
 ## Bugs
 

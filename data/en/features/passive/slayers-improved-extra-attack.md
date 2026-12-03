@@ -15,7 +15,7 @@ uids:
 
 # Slayer's Improved Extra Attack
 
-**Slayer's Improved Extra Attack** is a passive feature available to the [Slayer](https://bg3.wiki/wiki/Slayer), granting it two additional attacks.
+**Slayer's Improved Extra Attack** is a passive feature available to the [Slayer](../../creatures/slayer.md), granting it two additional attacks.
 
 ## Description
 
@@ -35,8 +35,8 @@ Stats functor context: `OnCast`, `OnStatusApplied`, `OnStatusRemoved`
 
 Used by creatures:
 
-- [Orin](https://bg3.wiki/wiki/Orin), [Slayer](https://bg3.wiki/wiki/Slayer)
+- [Orin](../../creatures/orin.md), [Slayer](../../creatures/slayer.md)
 
 ## Notes
 
-- Despite the description, there is no requirement for the attack to use a weapon. See [Slayer's Extra Attack](https://bg3.wiki/wiki/Slayer%27s_Extra_Attack) for the mechanics of how this ability works.
+- Despite the description, there is no requirement for the attack to use a weapon. See [Slayer's Extra Attack](slayers-extra-attack.md) for the mechanics of how this ability works.

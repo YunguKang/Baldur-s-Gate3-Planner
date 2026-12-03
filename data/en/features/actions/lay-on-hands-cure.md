@@ -19,17 +19,17 @@ properties:
 
 # Lay on Hands: Cure
 
-**Lay on Hands: Cure** is a variant of the [Paladin](https://bg3.wiki/wiki/Paladin) class action [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands). This ability allows the paladin to cure a creature of diseases and poisons.
+**Lay on Hands: Cure** is a variant of the [Paladin](../../classes/paladin.md) class action [Lay on Hands](lay-on-hands.md). This ability allows the paladin to cure a creature of diseases and poisons.
 
 ## Description
 
-Imbue your hands with divine power to cure all [diseases](https://bg3.wiki/wiki/Diseased_(status_group)) and [poisons](https://bg3.wiki/wiki/Poisoned_(status_group)) affecting a creature.
+Imbue your hands with divine power to cure all [diseases](../../conditions/technical/diseased-status-group.md) and [poisons](../../conditions/technical/poisoned-status-group.md) affecting a creature.
 
 No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Lay on Hands Charges](../other/lay-on-hands-charge.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -40,12 +40,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsMelee](../../spells/technical/ismelee-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Paladin](../../classes/paladin.md)
 
-This spell is a variation of:<br>[Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands)
+This spell is a variation of:<br>[Lay on Hands](lay-on-hands.md)

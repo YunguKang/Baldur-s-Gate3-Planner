@@ -48,11 +48,11 @@ UIDs
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../../spells/technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../../spells/technical/hasverbalcomponent-spell-flag.md), [RangeIgnoreVerticalThreshold](../../spells/technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Benign Transposition: Spent
 
-**[Benign Transposition: Spent](https://bg3.wiki/wiki/Benign_Transposition:_Spent)**
+**[Benign Transposition: Spent](../../conditions/benign-transposition-spent.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

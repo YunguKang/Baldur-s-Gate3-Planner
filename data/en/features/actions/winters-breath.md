@@ -26,18 +26,18 @@ properties:
 
 # Winter's Breath
 
-**Winter's Breath** is an Action unique to the [Water Elemental](https://bg3.wiki/wiki/Water_Elemental).
+**Winter's Breath** is an Action unique to the [Water Elemental](../../creatures/water-elemental.md).
 
 ## Description
 
-Exhale a freezing torrent of ice. [Burning](https://bg3.wiki/wiki/Burning) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle). Has no effect on inanimate objects.
+Exhale a freezing torrent of ice. [Burning](../../conditions/burning.md) creatures undergo rapid cooling and become [Brittle](../../conditions/brittle.md). Has no effect on inanimate objects.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~24**: 4d6 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~24**: 4d6 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 6 m (20 ft) Cone
   - Creates Area: Ice
@@ -50,28 +50,28 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IsHarmful](../../spells/technical/isharmful-spell-flag.md)
 
 ## Condition: Brittle
 
-**[Brittle](https://bg3.wiki/wiki/Brittle)**
+**[Brittle](../../conditions/brittle.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity has been rapidly cooled while aflame, making it [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Thunder](https://bg3.wiki/wiki/Thunder) and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- Takes 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage at the start of their turn.
+- Affected entity has been rapidly cooled while aflame, making it [Vulnerable](../../core-rules/resistances.md) to [Thunder](../../core-rules/damage-types/thunder.md) and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
+- Takes 2d6 [Cold](../../core-rules/damage-types/cold.md) damage at the start of their turn.
 
 ## Area: Ice
 
-**[Ice](https://bg3.wiki/wiki/Ice)**Duration: 2 turns Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Ice](../../core-rules/surfaces/ice.md)**Duration: 2 turns Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
-Used by creatures: [Water Elemental](https://bg3.wiki/wiki/Water_Elemental)
+Used by creatures: [Water Elemental](../../creatures/water-elemental.md)
 
 ## Notes
 
 - When the ice created by this attack melts, it leaves behind a water surface that lasts indefinitely.
-- This action normally has a spell save DC of 16, as the Water Elemental uses [Strength](https://bg3.wiki/wiki/Strength) as its spellcasting ability. This means the DC can be reliably increased by giving it Strength-setting elixirs, such as the [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) (Strength 21 raises the DC to 17) or the [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength) (Strength 27 raises the DC to 20).
+- This action normally has a spell save DC of 16, as the Water Elemental uses [Strength](../../core-rules/abilities/strength.md) as its spellcasting ability. This means the DC can be reliably increased by giving it Strength-setting elixirs, such as the [Elixir of Hill Giant Strength](../../items/consumables/elixir-of-hill-giant-strength.md) (Strength 21 raises the DC to 17) or the [Elixir of Cloud Giant Strength](../../items/consumables/elixir-of-cloud-giant-strength.md) (Strength 27 raises the DC to 20).

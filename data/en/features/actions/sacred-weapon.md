@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Turn your weapon into a [Sacred Weapon](https://bg3.wiki/wiki/Sacred_Weapon_(condition)). It has a higher chance of hitting, and emits a bright light.
+Turn your weapon into a [Sacred Weapon](../../conditions/sacred-weapon-condition.md). It has a higher chance of hitting, and emits a bright light.
 
 ## Properties
 
@@ -44,7 +44,7 @@ UID
 
 ## Condition: Sacred Weapon
 
-**[Sacred Weapon](https://bg3.wiki/wiki/Sacred_Weapon_(condition))**
+**[Sacred Weapon](../../conditions/sacred-weapon-condition.md)**
 
 Duration: 10 turns
 

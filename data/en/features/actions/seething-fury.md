@@ -21,7 +21,7 @@ properties:
 
 # Seething Fury
 
-**Seething Fury** is an action that allows some [Gnolls](https://bg3.wiki/wiki/Gnoll) to descend into a frenzy. It will start as a [Seething Fury](https://bg3.wiki/wiki/Seething_Fury_(condition)) before growing into a [Festering Frenzy](https://bg3.wiki/wiki/Festering_Frenzy) after 2 turns (3 turns for Flind). Once this happens, Gnolls can finally use [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury) to unlock powerful multiattacks.
+**Seething Fury** is an action that allows some [Gnolls](../../races/gnoll.md) to descend into a frenzy. It will start as a [Seething Fury](../../conditions/seething-fury-condition.md) before growing into a [Festering Frenzy](../../conditions/festering-frenzy.md) after 2 turns (3 turns for Flind). Once this happens, Gnolls can finally use [Frenzied Fury](frenzied-fury.md) to unlock powerful multiattacks.
 
 ## Description
 
@@ -29,7 +29,7 @@ Let the rage build within you. Once it overflows, you'll be able to attack multi
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Recharge: Per combat
@@ -42,27 +42,27 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasSomaticComponent](../../spells/technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../../spells/technical/isenemyspell-spell-flag.md)
 
 ## Grants:
 
-- [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury)
+- [Frenzied Fury](frenzied-fury.md)
 
 ## Condition: Seething Fury
 
-**[Seething Fury](https://bg3.wiki/wiki/Seething_Fury_(condition))**
+**[Seething Fury](../../conditions/seething-fury-condition.md)**
 
 Duration: 2 turns
 
 - Rage brews within the gnoll. Once it gives in to its fury, it'll be able to attack multiple times per turn.
 
-- This will evolve into [Festering Frenzy](https://bg3.wiki/wiki/Festering_Frenzy) and then [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury_(condition)), which will allow the gnoll to attack three times per turn.
+- This will evolve into [Festering Frenzy](../../conditions/festering-frenzy.md) and then [Frenzied Fury](../../conditions/frenzied-fury-condition.md), which will allow the gnoll to attack three times per turn.
 
 ## How to learn
 
-Used by creatures: [Gnoll](https://bg3.wiki/wiki/Gnoll)
+Used by creatures: [Gnoll](../../races/gnoll.md)
 
 ## Notes
 
-- This effect can be prevented or removed by [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) at any point in the sequence.
+- This effect can be prevented or removed by [Calm Emotions](../../spells/level-2/calm-emotions.md) at any point in the sequence.
 - Flind receives 3 turns of Seething Fury.

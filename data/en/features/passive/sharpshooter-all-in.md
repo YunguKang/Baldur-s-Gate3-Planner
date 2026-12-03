@@ -44,7 +44,7 @@ Granted by the feats: [Sharpshooter](../../feats/feats.md)
 
 Used by creatures:
 
-- [Devotee of Mahkloompah](https://bg3.wiki/wiki/Devotee_of_Mahkloompah)
+- [Devotee of Mahkloompah](../../creatures/devotee-of-mahkloompah.md)
 
 ## Notes
 

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you use [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)), gain a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) for the rest of your turn.
+When you use [Action Surge](../../conditions/action-surge-condition.md), gain a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) for the rest of your turn.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Burst of Accuracy
 
-**[Burst of Accuracy](https://bg3.wiki/wiki/Burst_of_Accuracy)**
+**[Burst of Accuracy](../../conditions/burst-of-accuracy.md)**
 
 Duration: 1 turn
 
@@ -42,4 +42,4 @@ Duration: 1 turn
 
 Granted by the equipment:
 
-- [Gauntlets of Surging Accuracy](https://bg3.wiki/wiki/Gauntlets_of_Surging_Accuracy)
+- [Gauntlets of Surging Accuracy](../../equipment/handwear/gauntlets-of-surging-accuracy.md)

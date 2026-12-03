@@ -27,7 +27,7 @@ properties:
 
 # Displace (Displacer Beast)
 
-**Displace** is a class action available to [displacer beasts](../../races/displacer-beast.md) which allows them to teleport up to 18 m (60 ft) along with their prey who suffer [Psychic](../../core-rules/damage-types/psychic.md) damage. An [illusory copy](https://bg3.wiki/wiki/Displacer_Beast_(illusion)) of the displacer beast is left behind which lasts for 3 turns.
+**Displace** is a class action available to [displacer beasts](../../races/displacer-beast.md) which allows them to teleport up to 18 m (60 ft) along with their prey who suffer [Psychic](../../core-rules/damage-types/psychic.md) damage. An [illusory copy](../../creatures/displacer-beast-illusion.md) of the displacer beast is left behind which lasts for 3 turns.
 
 ## Description
 
@@ -57,11 +57,11 @@ UID
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Movement Speed | Movement Speed | Movement Speed | 0 m (0 ft) | 0 m (0 ft) | 0 m (0 ft) |
 
-- **[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)**: Lash out with a sleek, spinous tentacle.
+- **[Tentacle Whip](tentacle-whip-displacer-beast.md) (Action)**: Lash out with a sleek, spinous tentacle.
 
 ## How to learn
 
-Used by creatures: [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_Beast_(creature))
+Used by creatures: [Displacer Beast (creature)](../../creatures/displacer-beast-creature.md)
 
 Other ways to learn:
 

@@ -35,7 +35,7 @@ Granted by the feats: [Moderately Armoured (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan)
+- [Cordula Eltan](../../creatures/cordula-eltan.md)
 
 ## Brief preview
 

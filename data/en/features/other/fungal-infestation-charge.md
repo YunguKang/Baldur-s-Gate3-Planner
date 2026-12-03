@@ -29,7 +29,7 @@ Fungal Infestation Charge **Fungal Infestation Charge** is a subclass-specific r
 
 ## Overview
 
-Fungal Infestation Charges are a limited resource that druids of the Circle of the Spores can use to summon [Fungal Zombies](https://bg3.wiki/wiki/Fungal_Zombie). Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), and Level 1 Spell SlotSpell Slots.
+Fungal Infestation Charges are a limited resource that druids of the Circle of the Spores can use to summon [Fungal Zombies](../../creatures/fungal-zombie.md). Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), and Level 1 Spell SlotSpell Slots.
 
 ## Gaining Fungal Infestation Charges
 

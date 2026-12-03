@@ -26,7 +26,7 @@ properties:
 
 # Shadow Pull
 
-**Shadow Pull** is a [class action](https://bg3.wiki/wiki/Class_action) available to [Shadow Creepers](https://bg3.wiki/wiki/Shadow_Creeper).
+**Shadow Pull** is a [class action](../../core-rules/actions.md) available to [Shadow Creepers](../../creatures/shadow-creeper.md).
 
 ## Description
 
@@ -36,10 +36,10 @@ The target can't be pulled if is Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6**: 1d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 6 m (20 ft)
   - Pulls: 3 m (10 ft)
 
@@ -51,8 +51,8 @@ UID
 
 Spell flags
 
-[IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag))
+[IsAttack](../../spells/technical/isattack-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper)
+Used by creatures: [Shadow Creeper](../../creatures/shadow-creeper.md)
