@@ -644,6 +644,7 @@ Bhaal	바알	draft	high	character
 Bhaal Temple	바알 신전	draft	medium	location
 Bhaal's Boon	바알의 은혜	draft	low	condition
 Bhaal's Edict	바알의 칙령	draft	low	feature
+Bhaal's Murderous Mark	바알의 살인 표식	draft	low	condition
 Bhaal's Power Word Kill Ritual	바알의 권능어: 죽음 의식	draft	medium	feature
 Bhaalist	바알 신도	draft	medium	other
 Bhaalist Ritual Target	바알 신도 의식 대상	draft	low	condition
@@ -2143,6 +2144,7 @@ Eternally Bound	영원히 속박됨	draft	low	condition
 Ethel	에델	draft	medium	character
 Ethel's Insect Plague	에델의 곤충 떼	draft	low	spell
 Ethel's Ray of Sickness	에델의 질병 광선	draft	low	spell
+Ether	에테르	draft	medium	item
 Ether-Essence Slumber	에테르 정수의 잠	draft	low	condition
 Ethereal	에테르체	draft	low	condition
 Ethereal Escape	에테르 탈출	draft	low	condition
@@ -2171,6 +2173,7 @@ ExcludeFromPortraitRendering	ExcludeFromPortraitRendering	draft	high	other
 Executioner	처형자	draft	low	feature
 Executioner (condition)	처형자 (상태)	draft	low	condition
 Exerting Judgement	판결 내리기	draft	low	inspiration
+Exhausted	탈진	draft	medium	condition
 Exhausted Bird	지친 새	draft	low	creature
 Exhaustion	탈진	draft	medium	condition
 Exhort the Risen	되살아난 자 독려	draft	low	spell
@@ -2294,6 +2297,7 @@ Festering Cove	곪아 터진 후미	draft	low	location
 Festering Frenzy	곪아 터지는 광분	draft	low	condition
 Fetcher's Favour	페처의 호의	draft	low	condition
 Fetid Aura	악취 오라	draft	low	condition
+Fetid Fumes	악취 연기	draft	low	feature
 Fetish of Callarduran Smoothhands	칼라두란 스무스핸즈의 주물	draft	low	item
 Feverish	열병	draft	low	condition
 fey	요정	draft	high	rule
@@ -3139,6 +3143,7 @@ Hot Exit	뜨거운 탈출	draft	low	feature
 hotbar	단축바	draft	medium	rule
 hotfix	핫픽스	draft	high	rule
 Hound of Ill Omen	흉조의 사냥개	draft	low	feature
+Houndmaster	사냥개 조련사	draft	low	character
 Houndmaster Pol	사냥개 조련사 폴	draft	low	character
 Houndmaster's Prey	사냥개 조련사의 먹잇감	draft	low	condition
 House of Grief	비탄의 집	draft	medium	location
@@ -3189,6 +3194,7 @@ Ice Storm	얼음 폭풍	draft	medium	spell
 Ice Surface	얼음 지면 효과	draft	medium	rule
 Icebite Robe	얼음물림 로브	draft	low	item
 Ichorous Gloves	농혈 장갑	draft	low	item
+Icy Cloud	얼음 구름	draft	low	condition
 Icy Crystal	얼음 결정	draft	low	item
 Icy Helve	얼음 자루	draft	low	item
 Icy Metal	얼음 금속	draft	low	item
@@ -4141,6 +4147,7 @@ Morally Grey	도덕적 회색 지대	draft	low	background goal
 Morbus	모르부스	draft	low	character
 Mordenkainen's Tome of Foes	모덴카이넨의 적들의 서	draft	low	rule
 More properties	추가 속성	draft	low	rule
+More...	더 보기...	draft	medium	rule
 Morfred	모프레드	draft	low	character
 Morghal	모르갈	draft	low	character
 Morgue	시체 안치소	draft	low	location
@@ -4307,6 +4314,7 @@ Never Trust Those Above You	윗사람을 절대 믿지 마라	draft	low	inspirat
 New abilities	새 능력	draft	low	other
 New Management	새 경영진	draft	low	background goal
 New Normal	새로운 일상	draft	low	inspiration
+Newborn	갓 태어남	draft	low	condition
 Newborn Gnoll	갓 태어난 놀	draft	low	creature
 Newborn Zombie	갓 태어난 좀비	draft	low	condition
 Newfound Subject	새로 얻은 신민	draft	low	background goal
@@ -4677,6 +4685,7 @@ Planetar Feather	플라네타르 깃털	draft	low	item
 Plant	식물	draft	medium	creature
 Plant Growth	식물 성장	draft	medium	spell
 Plant Growth (condition)	식물 성장 (상태)	draft	medium	condition
+Plant Growth Surface	식물 성장 지면 효과	draft	low	rule
 Plate Armour	판금 갑옷	draft	medium	item
 Playable races	플레이 가능 종족	draft	medium	rule
 player character	플레이어 캐릭터	draft	high	rule
@@ -5486,6 +5495,7 @@ Seeking Spell	추적 주문	draft	low	feature
 Seeming	외견 변화	draft	low	spell
 Seeming (condition)	외견 변화 (상태)	draft	medium	condition
 Seemingly Gleaming Ring	반짝이는 듯한 반지	draft	low	item
+Seething Fury	끓어오르는 분노	draft	low	condition
 Seismic Strike	지진 타격	draft	low	spell
 Seize Soul	영혼 강탈	draft	low	action
 Seized By Planar Binding	이계 속박에 붙잡힘	draft	low	condition
@@ -6139,6 +6149,7 @@ Steelwatcher Helmet	강철 감시자 투구	draft	low	item
 Steeped In Bliss	희열에 잠김	draft	low	condition
 Steeped in Slaughter	학살에 젖음	draft	low	feature
 Stelmane	스텔메인	draft	low	character
+Stench of Death	죽음의 악취	draft	low	condition
 Step of the Wind	바람의 걸음	draft	medium	feature
 Step of the Wind: Dash	바람의 걸음: 질주	draft	low	feature
 Step of the Wind: Disengage	바람의 걸음: 퇴각	draft	low	feature
@@ -6875,6 +6886,7 @@ Viconia's Priestess Robe	비코니아의 여사제 로브	draft	low	item
 Viconia's Walking Fortress	비코니아의 걸어다니는 요새	draft	low	item
 Villain of the Ages	시대의 악당	draft	low	inspiration
 Vine Growth	덩굴 성장	draft	low	feature
+Vine Surface	덩굴 지면 효과	draft	low	rule
 Violent	난폭함	draft	low	condition
 Violent Heart	난폭한 심장	draft	low	condition
 Violet	바이올렛	draft	medium	character
